@@ -1,0 +1,79 @@
+---
+title: "INCT INTERAS participa da 23ª Semana Nacional de Ciência e Tecnologia em Brasília junto ao estande da CNEN"
+author: "Mário O. de Menezes"
+date: "2026-11-27"
+categories: [divulgação, institucional, CNEN, SNCT]
+image: "featured.jpg"
+---
+
+O Instituto Nacional de Ciência e Tecnologia em Radiações na Saúde (**INCT INTERAS**) integra a programação da **23ª Semana Nacional de Ciência e Tecnologia (SNCT)**, realizada de **24 a 29 de novembro de 2026**, em Brasília (DF). Promovido pelo Ministério da Ciência, Tecnologia e Inovação (**MCTI**), o evento ocorre no Pavilhão das unidades vinculadas ao Ministério, na Esplanada dos Ministérios (em frente ao Bloco E), com visitação pública gratuita das 9h às 17h.
+
+Durante os dias de exposição, o INTERAS atua de forma integrada ao estande da Comissão Nacional de Energia Nuclear (**CNEN**), que recebeu um grande número de visitantes, com destaque para a presença marcante de estudantes da rede de ensino do Distrito Federal e do público em geral. O espaço também recebeu a **visita da ministra da Ciência, Tecnologia e Inovação** e contou com programação especial, incluindo a palestra e exibição do documentário **"Se Não Nós, Quem?"**, sobre o acidente com o Césio-137, realizada no dia **26 de novembro, às 14h30**.
+
+![Equipe reunida no estande da CNEN na 23ª Semana Nacional de Ciência e Tecnologia, em Brasília, com a participação do INCT INTERAS. Foto: Luiz Carlos Braz (COCOM/CNEN).](featured.jpg)
+
+### Presença Marcante de Estudantes e Público Geral
+
+A bancada do **INCT INTERAS** — conduzida pelos pesquisadores do IPEN **Evandro Drigo da Silva**, **Victória Raposo da Silva** e **Vinícius Pereira dos Anjos** — desperta a curiosidade de crianças, jovens, professores e famílias ao traduzir conceitos de biofotônica, óptica e aplicações das radiações na saúde em demonstrações visuais e interativas. Por meio de experimentos com lasers, fibras ópticas, óculos de difração e modelos anatômicos, os visitantes acompanham de perto como a ciência básica e a tecnologia nuclear se conectam diretamente ao diagnóstico médico e às terapias avançadas.
+
+::: {layout-ncol=2}
+![Demonstração prática de óptica e lasers para estudantes na bancada do INCT INTERAS/IPEN.](interas-estudantes-experimento.jpg)
+
+![Atendimento a estudantes na bancada de materiais educativos e divulgação do INCT INTERAS/IPEN.](interas-estudantes-bancada.jpg)
+:::
+
+### Integração no Estande da CNEN e Tema "Ciência Delas"
+
+A edição de 2026 da SNCT tem como tema **"Ciência Delas"**, voltado à valorização do protagonismo feminino na produção científica nacional. No estande da CNEN, a temática ganha destaque visual no painel *DELAS*, que homenageia pesquisadoras pioneiras da área nuclear — entre elas a professora **Helen Khoury**, referência nacional e internacional em metrologia das radiações ionizantes.
+
+::: {.callout-note}
+### Sobre o Estande Conjunto da CNEN
+O espaço reúne cinco unidades técnico-científicas da Comissão Nacional de Energia Nuclear — **IPEN** (São Paulo), **IEN** (Rio de Janeiro), **CDTN** (Belo Horizonte), **CRCN-NE** (Recife) e **CRCN-CO** (Abadia de Goiás) — oferecendo ao público experiências interativas sobre radioproteção, medicina nuclear e radiofármacos, resposta a emergências, dosimetria biológica, realidade virtual e maquetes de instalações, somadas às demonstrações do **INCT INTERAS** na área de radiações na saúde.
+:::
+
+### Galeria de Registros no Estande
+
+A movimentação intensa ao longo da semana reforça o papel da SNCT como espaço de aproximação entre os institutos de pesquisa e a sociedade, aproximando o trabalho desenvolvido nos laboratórios do IPEN e da rede INTERAS da população brasiliense.
+
+::: {layout-ncol=2}
+![Estudantes experimentando óculos de difração durante atividade interativa no estande.](interas-estudantes-oculos.jpg)
+
+![Visitantes acompanham explicação com modelos anatômicos utilizados na divulgação científica.](interas-modelos-anatomicos.jpg)
+
+![Estudantes observam experimentos com fibras ópticas e modelos anatômicos na bancada do INTERAS.](interas-fibras-opticas.jpg)
+
+![Público e estudantes interagem com a equipe do INCT INTERAS/IPEN na bancada de demonstrações.](interas-visitantes-bancada.jpg)
+:::
+
+::: {.callout-note collapse="true"}
+### Equipe da CNEN participante na 23ª SNCT (Brasília – DF)
+1. Almir Aniceto de Sousa Filho (CRCN-CO)
+2. Ana Carolina dos Santos Fraga Nogueira (IEN)
+3. Ana Paula Saint’Clair (IEN)
+4. Antonio Fernando Alvarez (IPEN)
+5. Bianca Senário Félix (CDTN)
+6. Camila Engler (CDTN)
+7. Carlos Gonzales (IPEN)
+8. Luiz Claudio Braz (COCOM)
+9. Evandro Drigo da Silva (IPEN)
+10. Fernanda Celina Tavares de Moraes (CRCN-NE)
+11. Renata Rodrigues Alves (CRCN-CO)
+12. Heliana Ferreira da Costa (CRCN-CO)
+13. Leonardo Zortea (IEN)
+14. Lucas Coelho Gabriel (IEN)
+15. Maíra Goes Nunes (IPEN)
+16. Patrícia Wieland (IEN)
+17. Paula Falcão (COCOM)
+18. Raphael Rodrigo Pereira (IEN)
+19. Ricardo Fernandes (ESBRA)
+20. Robson Bruno Fernandes da Silva Amador (IEN)
+21. Suy Ferreira Hwang (CRCN-NE)
+22. Tiago Fernandes (CDTN)
+23. Victoria Raposo da Silva (IPEN)
+24. Vinicius Pereira dos Anjos (IPEN)
+:::
+
+*Créditos fotográficos: Luiz Carlos Braz (COCOM/CNEN).*
+
+---
+*Para mais informações sobre a programação nacional do evento, acesse o portal oficial da [23ª Semana Nacional de Ciência e Tecnologia (MCTI)](https://semanact.mcti.gov.br/) e acompanhe as ações do [INCT INTERAS](https://www.interas.org/), da [CNEN](https://www.gov.br/cnen) e do [IPEN](https://www.ipen.br).*
