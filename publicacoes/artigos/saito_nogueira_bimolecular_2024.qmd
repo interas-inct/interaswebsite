@@ -14,7 +14,7 @@ author:
   - name: Felipe Das Chagas E Silva De Carvalho, Luis
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Journal of Pharmacy and Pharmacology Research"
   volume: 8
@@ -30,3 +30,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Bimolecular Profile of Tobacco Users by Infrared Spectroscopy and Machine Learning Approaches</li>
   </ol>
 </nav>
+```

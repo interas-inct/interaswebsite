@@ -4,6 +4,7 @@ author: "Mário O. de Menezes"
 date: "2026-11-27"
 categories: [divulgação, institucional, CNEN, SNCT]
 image: "featured.jpg"
+image-alt: "INCT INTERAS participa da 23ª Semana Nacional de Ciência e Tecnologia em Brasília junto ao estande da CNEN"
 ---
 
 O Instituto Nacional de Ciência e Tecnologia em Radiações na Saúde (**INCT INTERAS**) integra a programação da **23ª Semana Nacional de Ciência e Tecnologia (SNCT)**, realizada de **24 a 29 de novembro de 2026**, em Brasília (DF). Promovido pelo Ministério da Ciência, Tecnologia e Inovação (**MCTI**), o evento ocorre no Pavilhão das unidades vinculadas ao Ministério, na Esplanada dos Ministérios (em frente ao Bloco E), com visitação pública gratuita das 9h às 17h.

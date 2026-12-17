@@ -10,7 +10,7 @@ author:
   - name: Canevari, Renata A.
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Journal of Pharmaceutical and Biomedical Analysis"
   volume: 261
@@ -25,3 +25,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Integrating Raman spectroscopy and RT-qPCR for enhanced diagnosis of thyroid lesions: A comparative study of biochemical and molecular markers</li>
   </ol>
 </nav>
+```

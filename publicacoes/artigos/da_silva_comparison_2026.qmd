@@ -9,7 +9,7 @@ author:
   - name: Carneiro-Ramos, Marcela Sorelli
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Analytical Chemistry"
   volume: 98
@@ -25,3 +25,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">The Comparison between Different Extracellular Vesicle Isolation Methods by AFM-IR Nanospectroscopy</li>
   </ol>
 </nav>
+```

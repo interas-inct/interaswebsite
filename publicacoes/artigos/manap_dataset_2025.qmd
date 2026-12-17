@@ -15,7 +15,7 @@ author:
   - name: Martinho, Herculano
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Data in Brief"
   volume: 61
@@ -30,3 +30,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Dataset of Fourier transform infrared (FTIR) spectra of a primary amine, selected aldehydes, and their Schiff bases acquired using the Invenio-R spectrometer</li>
   </ol>
 </nav>
+```

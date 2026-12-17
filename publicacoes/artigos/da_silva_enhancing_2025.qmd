@@ -15,7 +15,7 @@ author:
   - name: Lopes, Daniela Siqueira
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Lasers in Medical Science"
   volume: 40
@@ -31,3 +31,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Enhancing cementoenamel junction (CEJ) imaging using gold nanorods in optical coherence tomography (OCT)</li>
   </ol>
 </nav>
+```

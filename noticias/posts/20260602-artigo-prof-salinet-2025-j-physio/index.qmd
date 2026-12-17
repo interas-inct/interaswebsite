@@ -4,6 +4,7 @@ author: "Mário O. de Menezes"
 date: "2026-06-02"
 categories: [divulgação, pesquisa]
 image: "figura1.jpg"
+image-alt: "O Coração em Alta Definição: Plataforma 3D Combina Luz e Eletricidade para Desvendar Arritmias"
 ---
 
 

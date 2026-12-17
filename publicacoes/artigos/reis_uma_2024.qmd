@@ -7,7 +7,7 @@ author:
   - name: Souza, Divanizia Do Nascimento
 abstract: > 
   Para um ensino de física que vise a aprendizagem ampla dos alunos é necessário o uso de abordagens didáticas que busquem estimular o seu desenvolvimento crítico. Neste trabalho foram analisadas as aprendizagens desenvolvidas por alunos da primeira série do ensino médio durante a vivência de uma Sequência de Ensino Investigativa - SEI sobre Queda Livre. Neste estudo, de abordagem qualitativa e natureza interventiva do tipo aplicação, os dados registrados das atividades da vivência da SEI foram analisados por meio da técnica de Análise do conteúdo de Bardin (2011). Os resultados indicam que a vivência da SEI promoveu nos alunos aprendizagem conceitual, procedimental e atitudinal.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Revista Insignare Scientia - RIS"
   volume: 7
@@ -23,3 +23,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Uma Sequência de Ensino Investigativa para o Estudo de Queda Livre dos Corpos</li>
   </ol>
 </nav>
+```

@@ -2,12 +2,13 @@
 title: "Laboratório de Biofotônica Aplicada"
 description: "Nosso laboratório busca gerar conhecimento científico, formar profissionais e desenvolver novas terapias e diagnósticos a laser. Nossa principal pesquisa é entender as mudanças que o laser provoca nos tecidos, o que nos permite criar novos tratamentos para a medicina e odontologia."
 image: "/images/grupos/lab_biofotonica_g.jpeg"
+image-alt: "Laboratório de Biofotônica Aplicada"
 categories:
-  - diagnostico
+  - diagnóstico
   - terapias
   - dados
   - inteligência artificial
-  - formacao
+  - formação
 ---
 
 ## Sobre o Laboratório

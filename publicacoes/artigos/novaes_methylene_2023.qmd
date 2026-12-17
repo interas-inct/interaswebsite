@@ -9,7 +9,7 @@ author:
   - name: Pereira, Rjg
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Photodiagnosis and Photodynamic Therapy"
   volume: 41
@@ -24,3 +24,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Methylene blue-mediated antimicrobial photodynamic therapy on chicken semen</li>
   </ol>
 </nav>
+```

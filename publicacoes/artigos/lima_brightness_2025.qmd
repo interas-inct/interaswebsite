@@ -11,7 +11,7 @@ author:
   - name: Fontes, Adriana
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Biophysical Reviews"
   volume: 17
@@ -27,3 +27,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">The brightness of lectins conjugated to quantum dots</li>
   </ol>
 </nav>
+```

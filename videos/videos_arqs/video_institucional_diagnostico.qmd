@@ -3,6 +3,7 @@ title: "Vídeo Institucional - Eixo Diagnóstico (INTERAS 2026)"
 date: "2026-09-24"
 description: "Vídeo Institucional do INTERAS - Eixo Diagnóstico"
 image: "video_institucional_diagnostico.jpg"
+image-alt: "Vídeo Institucional - Eixo Diagnóstico (INTERAS 2026)"
 categories: [Institucional, Diagnóstico]
 ---
 

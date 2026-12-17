@@ -17,7 +17,7 @@ author:
   - name: De Bem, Andreza Fabro
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "The Journal of Nutritional Biochemistry"
   volume: 117
@@ -32,3 +32,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Early-life metabolic dysfunction impairs cognition and mitochondrial function in mice</li>
   </ol>
 </nav>
+```

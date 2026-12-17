@@ -8,7 +8,7 @@ author:
   - name: Paulo Fabi, João
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Critical Reviews in Food Science and Nutrition"
   volume: 64
@@ -24,3 +24,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Plant-derived polyphenolic compounds: nanodelivery through polysaccharide-based systems to improve the biological properties</li>
   </ol>
 </nav>
+```

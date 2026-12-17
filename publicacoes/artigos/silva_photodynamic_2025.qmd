@@ -8,7 +8,7 @@ author:
   - name: Ribeiro, Martha Simões
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Breast Cancer Research and Treatment"
   doi: "10.1007/s10549-024-07607-0"
@@ -22,3 +22,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Photodynamic therapy as a strategic ally in radiotherapy for triple-negative breast cancer: the importance of treatment order</li>
   </ol>
 </nav>
+```

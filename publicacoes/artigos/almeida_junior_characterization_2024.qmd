@@ -7,7 +7,7 @@ author:
   - name: Rodrigues Junior, Orlando
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Radiation Physics and Chemistry"
   volume: 223
@@ -22,3 +22,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Characterization of a 3D prototyping semi-automated filter holder system for RQR radiation qualities</li>
   </ol>
 </nav>
+```

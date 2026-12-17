@@ -10,7 +10,7 @@ author:
   - name: Wetter, Niklaus
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Brazilian Journal of Physics"
   volume: 55
@@ -26,3 +26,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Differentiation of Clay Content in Soil Samples Containing Clay, Silt, and Sand Using the Speckle Methodology</li>
   </ol>
 </nav>
+```

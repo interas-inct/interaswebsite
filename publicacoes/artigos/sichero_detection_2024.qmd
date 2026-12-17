@@ -23,7 +23,7 @@ author:
   - name: Villa, Luisa Lina
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Oral Oncology"
   volume: 149
@@ -38,3 +38,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Detection of serum biomarkers of HPV-16 driven oropharynx and oral cavity cancer in Brazil</li>
   </ol>
 </nav>
+```

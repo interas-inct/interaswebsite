@@ -7,7 +7,7 @@ author:
   - name: Campos, L.L.
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Materialia"
   volume: 30
@@ -22,3 +22,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Building up europium thulium co-doped yttria nanoparticles with electron paramagnetic resonance response by colloidal synthesis</li>
   </ol>
 </nav>
+```

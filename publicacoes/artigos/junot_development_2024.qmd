@@ -9,7 +9,7 @@ author:
   - name: Caldas, Linda V.E.
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Radiation Measurements"
   volume: 176
@@ -24,3 +24,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Development of CaSO4:RE,Li (RE = Tm, Eu, Tb) composites for thermally or optically stimulated luminescence dosimetry</li>
   </ol>
 </nav>
+```

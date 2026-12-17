@@ -3,6 +3,7 @@ title: "Dosimetria Ótica em Tecidos Biológicos - INTERAS 2026"
 date: "2026-04-10"
 description: "Apresentação da pesquisa de doutorado do Murilo"
 image: "INTERAS_AlunoLuciano.png"
+image-alt: "Dosimetria Ótica em Tecidos Biológicos - INTERAS 2026"
 categories: [Dosimetria, Fotônica, Ótica]
 ---
 

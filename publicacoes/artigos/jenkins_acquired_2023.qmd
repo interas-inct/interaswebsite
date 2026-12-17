@@ -14,7 +14,7 @@ author:
   - name: Dings, Ruud P.M.
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Radiation Research"
   volume: 201
@@ -30,3 +30,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Acquired Radiation Resistance Induces Thiol-dependent Cisplatin Cross-resistance</li>
   </ol>
 </nav>
+```

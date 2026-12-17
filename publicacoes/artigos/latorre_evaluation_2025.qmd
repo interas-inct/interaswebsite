@@ -14,7 +14,7 @@ author:
   - name: Prates, Renato Araujo
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Lasers in Medical Science"
   volume: 40
@@ -30,3 +30,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Evaluation of antimicrobial photodynamic therapy with erythrosine and blue light emitting diode for inactivation of Aggregatibacter actinomycetemcomitans</li>
   </ol>
 </nav>
+```

@@ -9,7 +9,7 @@ author:
   - name: Wetter, Niklaus
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Road Materials and Pavement Design"
   volume: 26
@@ -24,3 +24,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">The effect of gamma-irradiated recycled polyolefins as asphalt binder modifiers</li>
   </ol>
 </nav>
+```

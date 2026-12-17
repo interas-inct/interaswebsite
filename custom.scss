@@ -1,79 +1,159 @@
-/*-- scss:defaults --*/
+/*-- scss:rules --*/
 
 /* Arquivo: custom.scss */
 
-.hero-section {
-  height: 80vh;
+/* ======================================================= */
+/* Tipografia, Acessibilidade e Interações Naturais        */
+/* ======================================================= */
 
-  // --- A Mágica Acontece Aqui ---
-  // Usamos a variável definida no YAML.
-  // O Quarto garantirá que o caminho dentro da variável esteja correto.
-  // background-image: url('images/topo_desvanecendo_sem_texto.jpeg');
-  background-image: url('images/topo_desvanecendo_sem_texto_logo_interas2.png');
+h1, h2, h3 {
+  text-wrap: balance;
+}
+
+p, li {
+  text-wrap: pretty;
+}
+
+:where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+  outline: 2px solid #0d6efd;
+  outline-offset: 3px;
+}
+
+/* Contraste do logotipo na navbar azul */
+.navbar-brand-logo img {
+  background: rgba(255, 255, 255, 0.94);
+  padding: 4px 10px;
+  border-radius: 6px;
+  max-height: 44px;
+  width: auto;
+}
+
+@media (max-width: 576px) {
+  .navbar-brand-container {
+    max-width: calc(100% - 96px) !important;
+  }
+
+  .navbar-brand {
+    margin-right: 0 !important;
+    font-size: 1.05rem;
+  }
+
+  .navbar-brand-logo img {
+    padding: 2px 5px;
+    max-height: 28px;
+  }
+}
+
+/* Alvos de toque confortáveis em dispositivos móveis / touch */
+@media (max-width: 992px), (pointer: coarse) {
+  .navbar-toggler,
+  .quarto-search-button,
+  .aa-DetachedSearchButton {
+    min-width: 44px;
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .quarto-announcement a {
+    display: inline-block;
+    padding: 0.35rem 0.5rem;
+  }
+}
+
+/* Corrige truncamento e seta duplicada do select "Ordenar por" nas listagens */
+.quarto-listing-sort {
+  flex-wrap: nowrap !important;
+  align-items: center;
+}
+
+.quarto-listing-sort select.form-select {
+  min-width: 11.5rem !important;
+  width: auto !important;
+  padding: 0.375rem 2.25rem 0.375rem 0.75rem !important;
+  appearance: none !important;
+  -webkit-appearance: none !important;
+  background-image: var(--bs-form-select-bg-img) !important;
+  background-repeat: no-repeat !important;
+  background-position: right 0.65rem center !important;
+  background-size: 16px 12px !important;
+}
+
+/* Preserva proporção 16:9 sem cortar rostos/títulos nos cards */
+.quarto-grid-item .card-img-top,
+.quarto-grid-item img.thumbnail-image {
+  aspect-ratio: 16 / 9;
+  height: auto !important;
+  object-fit: cover;
+  object-position: center top;
+}
+
+/* ======================================================= */
+/* Hero Section                                            */
+/* ======================================================= */
+
+.hero-section {
+  min-height: clamp(480px, 66vh, 660px);
+  background-image:
+    linear-gradient(to bottom, rgba(255, 255, 255, 0) 58%, rgba(255, 255, 255, 0.92) 100%),
+    url('images/topo_desvanecendo_sem_texto_logo_interas2.webp');
   background-size: cover;
   background-position: center center;
-  /* 1. Garante que a imagem não vai se repetir */
   background-repeat: no-repeat;
 
   display: flex;
   align-items: flex-end;
   justify-content: center;
-  padding-bottom: 1vh;
-  // padding-top: 70vh;
-  /* Se ele tiver 'position: absolute', tente mudar para 'relative' */
-  // position: relative; 
-  
-  /* Dê a ele um z-index menor que o banner */
-  // z-index: 1;
+  padding-top: 2rem;
+  padding-bottom: 2rem;
 }
 
 .hero-content {
-  //color: black;
   text-align: center;
-  
-//  h1, p {
-//    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
-//  }
 }
 
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  justify-content: center;
+  margin-top: 1.25rem;
+}
 
 /* ======================================================= */
 /* Delimitação para Telas Pequenas (Mobile)                */
 /* ======================================================= */
 
-/* Aplica estas regras em qualquer tela com 768px de largura ou menos */
 @media (max-width: 768px) {
-  
   .hero-section {
-    /* 1. Desliga o alinhamento flexível que joga o texto para baixo */
     display: block;
-    
-    /* 2. Deixa a altura ser definida pelo conteúdo (logo + texto) */
+    min-height: auto;
     height: auto;
-    
-    /* 3. (A MÁGICA) Cria uma "área segura" no topo SÓ PARA O LOGO.
-       Seu logo (com 'contain' e 'center top') vai viver aqui.
-       Ajuste este valor (30vh, 40vh, ou 250px) para dar o espaço ideal. */
-    padding-top: 50vh; 
-    
-    /* 4. Garante um respiro na parte de baixo */
-    padding-bottom: 4rem; 
+    background-position: center top;
+    background-size: 100% auto;
+    padding-top: clamp(210px, 42vw, 320px);
+    padding-bottom: 2rem;
   }
 
   .hero-content {
-    /* 5. Como o flex está desligado, o texto agora flui 
-       naturalmente abaixo da área de padding-top que criamos. */
-       
-    /* Garante que o texto não fique colado nas bordas */
-    padding-left: 1rem;
-    padding-right: 1rem;
+    background: rgba(255, 255, 255, 0.94);
+    backdrop-filter: blur(8px);
+    border-radius: 0.75rem;
+    padding: 1.5rem 1.25rem;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    margin: 0 0.5rem;
   }
 }
+
 /* ======================================================= */
 /* Estilos para os Cards (Implementação com Variantes)     */
 /* ======================================================= */
 
-// A classe base que define o comportamento da grade.
+.feature-band-alt {
+  background-color: #f8f9fa;
+}
+
 .feature-grid {
   display: grid;
   align-items: center;
@@ -81,27 +161,42 @@
   padding: 4rem 0;
 }
 
-// MODIFICADOR: Para o layout com a imagem à esquerda.
-// Proporção: Imagem (menor) | Texto (maior)
 .grid-image-left {
-  grid-template-columns: 5fr 7fr; 
+  grid-template-columns: 5fr 7fr;
 }
 
-// MODIFICADOR: Para o layout com a imagem à direita.
-// Proporção: Texto (maior) | Imagem (menor)
 .grid-image-right {
   grid-template-columns: 7fr 5fr;
 }
 
-// Regra de responsividade que se aplica a AMBAS as variantes.
-@media (max-width: 992px) {
-  .feature-grid {
-    // Em telas pequenas, tudo vira uma única coluna.
-    grid-template-columns: 1fr;
+@media (min-width: 993px) {
+  .feature-offset-left {
+    margin-left: -5%;
+  }
+
+  .feature-offset-right {
+    margin-right: -5%;
   }
 }
 
-// O resto dos estilos permanece igual.
+@media (max-width: 992px) {
+  .feature-grid {
+    grid-template-columns: 1fr;
+    padding: 2.5rem 0;
+    gap: 1.5rem;
+  }
+
+  .feature-image-wrapper {
+    min-height: 260px;
+  }
+
+  .fade-to-right::after,
+  .fade-to-left::after,
+  .fade-on-alt::after {
+    background: none;
+  }
+}
+
 .feature-image-wrapper {
   width: 100%;
   height: 100%;
@@ -109,7 +204,7 @@
   background-size: cover;
   background-position: center;
   border-radius: 0.5rem;
-  box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
   position: relative;
 }
 
@@ -121,11 +216,15 @@
 }
 
 .fade-to-right::after {
-  background: linear-gradient(to right, rgba(255,255,255,0) 65%, rgba(255,255,255,1) 100%);
+  background: linear-gradient(to right, rgba(255, 255, 255, 0) 65%, rgba(255, 255, 255, 1) 100%);
 }
 
 .fade-to-left::after {
-  background: linear-gradient(to left, rgba(255,255,255,0) 65%, rgba(255,255,255,1) 100%);
+  background: linear-gradient(to left, rgba(255, 255, 255, 0) 65%, rgba(255, 255, 255, 1) 100%);
+}
+
+.fade-on-alt::after {
+  background: linear-gradient(to left, rgba(248, 249, 250, 0) 65%, rgba(248, 249, 250, 1) 100%);
 }
 
 .feature-text-content {
@@ -135,24 +234,18 @@
 
 .page-banner-interas {
   height: 60vh;
-  /* A cor de fundo bege/cinza claro da sua Imagem 2 */
   background-image: url('images/logoINTERASSemfundo_redim.png');
-  
   background-size: cover;
   background-position: center center;
-  background-color: #fcfcf9; 
+  background-color: #fcfcf9;
   padding: 1.5rem 0;
   border-bottom: 1px solid #eee;
   text-align: center;
-  /* --- AS LINHAS IMPORTANTES --- */
-  /* Garante que este elemento esteja no fluxo normal */
-  position: relative; 
-  /* Define uma ordem de empilhamento alta, para ficar "na frente" */
+  position: relative;
   z-index: 5;
 }
 
 .page-banner-interas img {
-  /* Define uma largura máxima para o banner não ficar gigante em telas 4K */
   max-width: 1000px;
-  margin: 0 auto; /* Centraliza a imagem */
+  margin: 0 auto;
 }

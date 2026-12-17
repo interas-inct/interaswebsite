@@ -5,7 +5,7 @@ author:
   - name: Autor Desconhecido
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "British Journal of Surgery"
   volume: 110
@@ -20,3 +20,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Reducing the environmental impact of surgery on a global scale: systematic review and co-prioritization with healthcare workers in 132 countries</li>
   </ol>
 </nav>
+```

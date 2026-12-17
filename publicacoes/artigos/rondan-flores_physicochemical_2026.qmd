@@ -11,7 +11,7 @@ author:
   - name: Cano, Nilo F.
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Spectrochimica Acta Part A: Molecular and Biomolecular Spectroscopy"
   volume: 356
@@ -26,3 +26,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Physicochemical characterization of red pitaya (Hylocereus sp.) peel flour using FT-IR, Raman, and EPR spectroscopy: Effects of γ-irradiation on its intrinsic properties</li>
   </ol>
 </nav>
+```

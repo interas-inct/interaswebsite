@@ -4,6 +4,7 @@ author: "Mário O. de Menezes"
 date: "2026-03-05"
 categories: [internacionalização, pesquisa, física médica]
 image: "image.jpg"
+image-alt: "Vice-Coordenador do INTERAS participará de prestigiado programa sobre Física Cardíaca na UC Santa Barbara"
 ---
 
 O Prof. Emiliano, vice-coordenador do **INTERAS (INCT de Radiações na Saúde)**, foi selecionado para participar do programa internacional *"Multi-Scale Physics of Normal and Diseased Heart: from Ion Channels to Whole Organ"*, que ocorrerá no renomado **Kavli Institute for Theoretical Physics (KITP)**, na Universidade da Califórnia - Santa Barbara (UCSB).

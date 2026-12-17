@@ -11,7 +11,7 @@ author:
   - name: Carvalho, Luis Felipe Das Chagas E Silva De
 abstract: > 
   OBJETIVO: O presente estudo teve como objetivo analisar as características bioquímicas da saliva de pacientes saudáveis e pré-diabéticos, usando espectroscopia ATR FT-IR. MATERIAL E MÉTODOS: Amostras de saliva foram coletadas de pacientes na Universidade de Taubaté (Taubaté/SP) e no Centro de Ensaios Clínicos da Universidade de Guarulhos (Guarulhos/SP) e, então, os espectros foram obtidos no espectrômetro Bruker Alpha II e analisados utilizando o programa MATLAB. RESULTADOS: Uma clara diferença foi observada na região de alta frequência relacionada às cadeias alifáticas, enquanto na região de impressão digital, houve uma diferença em ésteres, proteínas, carboidratos e ácidos nucleicos. CONCLUSÕES: A técnica discriminante seguida de validação cruzada obteve uma acurácia de 84% para região de highwavenumber e 99% para região de fingerprint, classificando com sucesso pacientes saudáveis e com pré-diabetes. Esse método oferece vantagens como análise rápida, preparação mínima da amostra e potencial para testes no ponto de atendimento, tornando-o uma ferramenta promissora para o diagnóstico e manejo do diabetes. PALAVRAS-CHAVE: Pré-diabetes. Diabetes. Saliva. FT-IR. Diagnóstico. Espectroscopia.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Brazilian Journal of Periodontology"
   volume: 34
@@ -27,3 +27,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Espectroscopia FT-IR para avaliação de pacientes com pré-diabetes Nidia</li>
   </ol>
 </nav>
+```

@@ -44,6 +44,8 @@ ul.task-list li input[type="checkbox"] {
 <script src="../../site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="../../">
 <link href="../../images/favicon.ico" rel="icon">
+<script src="../../site_libs/cookie-consent/cookie-consent.js"></script>
+<link href="../../site_libs/cookie-consent/cookie-consent.css" rel="stylesheet">
 <script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="../../site_libs/quarto-html/popper.min.js"></script>
@@ -53,7 +55,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-a3c04294e2884985dc00f41ee4d0433c.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-7b544c22bd50ba3f7a69371f8e445a03.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -83,7 +85,7 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-GSTPFS7CEE"></script>
 
-<script type="text/javascript">
+<script type="text/plain" cookie-consent="tracking">
 
 window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
@@ -91,7 +93,31 @@ gtag('js', new Date());
 gtag('config', 'G-GSTPFS7CEE', { 'anonymize_ip': true});
 </script>
 
+<script type="text/javascript" charset="UTF-8">
+document.addEventListener('DOMContentLoaded', function () {
+cookieconsent.run({
+  "notice_banner_type":"simple",
+  "consent_type":"express",
+  "palette":"light",
+  "language":"en",
+  "page_load_consent_levels":["strictly-necessary"],
+  "notice_banner_reject_button_hide":false,
+  "preferences_center_close_button_hide":false,
+  "website_name":""
+  ,
+"language":"pt-BR"
+  });
+});
+</script> 
+  
 
+
+<meta property="og:title" content="Monte Carlo simulations to evaluate geometric variations of a new Iodine-125 seed – INTERAS">
+<meta property="og:description" content="Abstract The Nuclear and Energy Research Institute and the National Nuclear Energy Commission (IPEN-CNEN/SP) are developing a new Iodine-125 seed for use in brachytherapy. The manufacturing process includes cutting the titanium tube, welding the ends, and performing leak tests. Seed approval is based on a microscopic analysis of its external geometry. The dosimetric methodology follows Task Group 43 (TG-43), which adopts the Monte Carlo method as the standard simulation technique. However, TG-43 does not account for geometric variations that may occur during the manufacturing process. This study investigated two types of variation: (1) the seed width after welding, and (2) the random positions that the core may assume within the seed. A total of 100 simulations were performed for each variation. The width was measured experimentally using a caliper, after welding, while the core position was modeled using a random number generator, since it is not feasible to measure it directly. These values were used to generate 201 input files for simulations in MCNP 6.2: 100 for each investigated parameter and one for the reference geometry (IPEN-CNEN/SP seed). The results were analyzed using MATLAB through bidimensional matrices of 101&nbsp;×&nbsp;101 points. For each point in the matrix, the mean, standard deviation, relative difference (compared to the reference geometry), and Type A uncertainty were calculated. The main results were: a standard deviation of 0.6% and a relative difference of 11% for the seed width; and a standard deviation of 50% and a relative difference of 25% for the core position. The Type A uncertainty was below 0.3% in all cases.">
+<meta property="og:site_name" content="INTERAS">
+<meta name="twitter:title" content="Monte Carlo simulations to evaluate geometric variations of a new Iodine-125 seed – INTERAS">
+<meta name="twitter:description" content="Abstract The Nuclear and Energy Research Institute and the National Nuclear Energy Commission (IPEN-CNEN/SP) are developing a new Iodine-125 seed for use in brachytherapy. The manufacturing process includes cutting the titanium tube, welding the ends, and performing leak tests. Seed approval is based on a microscopic analysis of its external geometry. The dosimetric methodology follows Task Group 43 (TG-43), which adopts the Monte Carlo method as the standard simulation technique. However, TG-43 does not account for geometric variations that may occur during the manufacturing process. This study investigated two types of variation: (1) the seed width after welding, and (2) the random positions that the core may assume within the seed. A total of 100 simulations were performed for each variation. The width was measured experimentally using a caliper, after welding, while the core position was modeled using a random number generator, since it is not feasible to measure it directly. These values were used to generate 201 input files for simulations in MCNP 6.2: 100 for each investigated parameter and one for the reference geometry (IPEN-CNEN/SP seed). The results were analyzed using MATLAB through bidimensional matrices of 101&nbsp;×&nbsp;101 points. For each point in the matrix, the mean, standard deviation, relative difference (compared to the reference geometry), and Type A uncertainty were calculated. The main results were: a standard deviation of 0.6% and a relative difference of 11% for the seed width; and a standard deviation of 50% and a relative difference of 25% for the core position. The Type A uncertainty was below 0.3% in all cases.">
+<meta name="twitter:card" content="summary">
 </head>
 
 <body class="nav-fixed fullcontent quarto-light">
@@ -187,7 +213,7 @@ gtag('config', 'G-GSTPFS7CEE', { 'anonymize_ip': true});
 <div class="quarto-title">
 <h1 class="title">Monte Carlo simulations to evaluate geometric variations of a new Iodine-125 seed</h1>
   <div class="quarto-categories">
-    <div class="quarto-category">article</div>
+    <div class="quarto-category">Artigo</div>
   </div>
   </div>
 
@@ -230,17 +256,11 @@ gtag('config', 'G-GSTPFS7CEE', { 'anonymize_ip': true});
 
 
 <nav aria-label="breadcrumb">
-<ol class="breadcrumb">
-<li class="breadcrumb-item">
-<a href="../../index.html">Home</a>
-</li>
-<li class="breadcrumb-item">
-<a href="../index.html">Publicações</a>
-</li>
-<li class="breadcrumb-item active" aria-current="page">
-Monte Carlo simulations to evaluate geometric variations of a new Iodine-125 seed
-</li>
-</ol>
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Monte Carlo simulations to evaluate geometric variations of a new Iodine-125 seed</li>
+  </ol>
 </nav>
 
 
@@ -255,6 +275,7 @@ Monte Carlo simulations to evaluate geometric variations of a new Iodine-125 see
   volume = {12},
   number = {2},
   date = {2026-04-01},
+  url = {https://www.interas.org/publicacoes/artigos/de_chico_monte_2026.html},
   doi = {10.1088/2057-1976/ae43ef},
   langid = {pt-BR},
   abstract = {Abstract The Nuclear and Energy Research Institute and the
@@ -363,7 +384,7 @@ Biomedical Physics &amp; Engineering Express, April 1. <a href="https://doi.org/
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/www\.interas\.org");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
@@ -707,18 +728,12 @@ Biomedical Physics &amp; Engineering Express, April 1. <a href="https://doi.org/
     </div>   
     <div class="nav-footer-center">
 <p>Copyright 2026 INTERAS</p>
-</div>
+<div class="cookie-consent-footer"><a href="#" id="open_preferences_center">Cookie Preferences</a></div></div>
     <div class="nav-footer-right">
       <ul class="footer-items list-unstyled">
     <li class="nav-item compact">
     <a class="nav-link" href="https://github.com/ipencnensp/interaswebsite">
-      <i class="bi bi-github" role="img">
-</i> 
-    </a>
-  </li>  
-    <li class="nav-item compact">
-    <a class="nav-link" href="https://twitter.com/">
-      <i class="bi bi-twitter" role="img">
+      <i class="bi bi-github" role="img" aria-label="Repositório GitHub do INTERAS">
 </i> 
     </a>
   </li>  

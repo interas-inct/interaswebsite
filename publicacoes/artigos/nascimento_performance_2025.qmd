@@ -9,7 +9,7 @@ author:
   - name: Potiens, M.P.A.
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Radiation Physics and Chemistry"
   volume: 232
@@ -24,3 +24,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Performance evaluation of a new dosimetric system for lens dosimetry made using 3D printing</li>
   </ol>
 </nav>
+```

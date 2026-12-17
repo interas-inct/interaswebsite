@@ -9,7 +9,7 @@ author:
   - name: Souza, Divanízia N.
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Applied Radiation and Isotopes"
   volume: 226
@@ -24,3 +24,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Changes to the configuration of angiography equipment to reduce exposure to ionizing radiation in FGI procedures</li>
   </ol>
 </nav>
+```

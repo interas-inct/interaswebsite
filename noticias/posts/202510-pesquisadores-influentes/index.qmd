@@ -4,6 +4,7 @@ author: "Mário O. de Menezes"
 date: "2025-10-29"
 categories: [divulgação, ciência, reconhecimento]
 image: "imagem_ciencia_laboratorio.jpeg"
+image-alt: "Pesquisadores do INTERAS entre os Mais Influentes do Mundo em Ranking Internacional"
 execute: 
   echo: false
 ---

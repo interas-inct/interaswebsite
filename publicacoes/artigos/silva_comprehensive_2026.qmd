@@ -14,7 +14,7 @@ author:
   - name: Dos S. Rezende, Marcos V.
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Physica B: Condensed Matter"
   volume: 728
@@ -29,3 +29,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Comprehensive DFT study of the optoelectronic and thermomechanical properties of orthorhombic RbBaPO4 for device applications</li>
   </ol>
 </nav>
+```

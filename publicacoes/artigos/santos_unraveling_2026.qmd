@@ -14,7 +14,7 @@ author:
   - name: Souza, Divanizia N.
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Computational Condensed Matter"
   volume: 46
@@ -29,3 +29,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Unraveling the structural, optoelectronic, and mechanical properties of calcium sulfate</li>
   </ol>
 </nav>
+```

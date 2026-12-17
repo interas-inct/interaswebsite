@@ -22,7 +22,7 @@ author:
   - name: Marta, Gustavo Nader
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Critical Reviews in Oncology/Hematology"
   volume: 212
@@ -37,3 +37,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Preoperative neoadjuvant chemotherapy or immunotherapy in head and neck cancer: A systematic review and meta-analysis of surgical risk and pathologic response</li>
   </ol>
 </nav>
+```

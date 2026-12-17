@@ -12,7 +12,7 @@ author:
   - name: He, Qinggang
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Nuclear Medicine and Biology"
   volume: 154-155
@@ -27,3 +27,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Post-column derivatization high-performance liquid chromatography-ultraviolet-ultraviolet (HPLC-UV) method for the detection of Kryptofix 2.2.2 content in Positron Emission Tomography (PET) tracers</li>
   </ol>
 </nav>
+```

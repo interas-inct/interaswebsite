@@ -12,7 +12,7 @@ author:
   - name: Gouvea, Douglas
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "ACS Applied Nano Materials"
   volume: 8
@@ -28,3 +28,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Cl-Doped ZnO Nanoparticles with Enhanced Photocatalytic Activity via Selective Surface Lixiviation: Implications for Acetaminophen Degradation</li>
   </ol>
 </nav>
+```

@@ -8,7 +8,7 @@ author:
   - name: De Rossi, W.
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Discover Nano"
   volume: 20
@@ -24,3 +24,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Green synthesis of silica-coated gold nanoparticles employing femtosecond laser, solid targets, and water</li>
   </ol>
 </nav>
+```

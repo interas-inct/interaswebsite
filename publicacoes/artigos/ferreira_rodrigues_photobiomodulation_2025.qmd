@@ -9,7 +9,7 @@ author:
   - name: Simões Ribeiro, Martha
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Lasers in Medical Science"
   volume: 40
@@ -25,3 +25,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Photobiomodulation therapy and 5% minoxidil in female pattern hair loss: a case series focusing on hair growth phases over a shorter timeframe</li>
   </ol>
 </nav>
+```

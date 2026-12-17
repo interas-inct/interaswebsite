@@ -12,7 +12,7 @@ author:
   - name: Carvalho, Luis Felipe Das Chagas E Silva De
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Photodiagnosis and Photodynamic Therapy"
   volume: 46
@@ -27,3 +27,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Infrared spectroscopy for fast screening of diabetes and periodontitis</li>
   </ol>
 </nav>
+```

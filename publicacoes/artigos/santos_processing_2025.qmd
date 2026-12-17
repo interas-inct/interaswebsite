@@ -7,7 +7,7 @@ author:
   - name: Caldas, L.V. E.
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Next Materials"
   volume: 9
@@ -22,3 +22,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Processing and EPR characterization of europium, thulium co-doped yttria (YET) powders for radiation dosimetry</li>
   </ol>
 </nav>
+```

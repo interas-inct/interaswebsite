@@ -11,7 +11,7 @@ author:
   - name: Junho, Carolina Victoria Cruz
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Life Sciences"
   volume: 378
@@ -26,3 +26,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">From AKI to CKD: Role of miRNAs in disease progression</li>
   </ol>
 </nav>
+```

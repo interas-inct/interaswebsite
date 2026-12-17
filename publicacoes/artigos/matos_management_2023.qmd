@@ -30,7 +30,7 @@ author:
   - name: Ferlito, Alfio
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Advances in Therapy"
   volume: 40
@@ -46,3 +46,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Management of Older Patients with Head and Neck Cancer: A Comprehensive Review</li>
   </ol>
 </nav>
+```

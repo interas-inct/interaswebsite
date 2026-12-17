@@ -21,7 +21,7 @@ author:
   - name: Moll-Bernardes, Renata
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "IJC Heart & Vasculature"
   volume: 54
@@ -36,3 +36,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Cardiac remodeling and inflammation detected by magnetic resonance imaging in COVID-19 survivors</li>
   </ol>
 </nav>
+```

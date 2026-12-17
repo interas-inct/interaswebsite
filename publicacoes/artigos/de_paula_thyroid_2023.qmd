@@ -8,7 +8,7 @@ author:
   - name: Matos, Leandro Luongo
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Archives of Head and Neck Surgery"
   volume: 52
@@ -22,3 +22,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Thyroid hemiagenesis: description of two clinical cases, anatomical review, and critical synthesis of the literature</li>
   </ol>
 </nav>
+```

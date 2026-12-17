@@ -9,7 +9,7 @@ author:
   - name: Da Silva Martinho, Herculano
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Spectrochimica Acta Part A: Molecular and Biomolecular Spectroscopy"
   volume: 344
@@ -24,3 +24,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Vibrational and electronic spectral analysis of Hepcidin-25 hormone: Perspectives for hyperinflammation diagnosis</li>
   </ol>
 </nav>
+```

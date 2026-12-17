@@ -14,7 +14,7 @@ author:
   - name: Matos, Leandro Luongo
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Endocrine"
   volume: 91
@@ -30,3 +30,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">MicroRNA signatures associated with radioiodine refractoriness and tumor dedifferentiation in metastatic papillary thyroid carcinoma</li>
   </ol>
 </nav>
+```

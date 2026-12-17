@@ -8,7 +8,7 @@ author:
   - name: Campos, L.L.
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Radiation Physics and Chemistry"
   volume: 224
@@ -23,3 +23,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Attenuation images of optical CT using Fricke xylenol orange gel for dose mapping in radiotherapy</li>
   </ol>
 </nav>
+```

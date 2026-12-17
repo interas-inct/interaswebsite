@@ -4,6 +4,7 @@ author: "Mário O. de Menezes"
 date: "2026-03-04"
 categories: [divulgação, mulheres na ciência, MCTI]
 image: "ciclo-webinars-mulheres-na-ciencia-marco-2026.jpeg"
+image-alt: "Mês da Mulher: Coordenadora do INTERAS é destaque em série de webinários do MCTI"
 ---
 
 Em celebração ao **Mês da Mulher**, o Ministério da Ciência, Tecnologia e Inovação (MCTI) lançou a série de webinários **“Mulheres que habilitam o futuro”**. Temos a honra de anunciar que a **Dra. Denise Zezell**, coordenadora do INTERAS (INCT de Radiações na Saúde), é uma das pesquisadoras convidadas para este ciclo de conversas estratégico.

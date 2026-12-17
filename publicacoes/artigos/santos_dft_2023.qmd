@@ -10,7 +10,7 @@ author:
   - name: Souza, Divanizia Do Nascimento
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Computational Condensed Matter"
   volume: 35
@@ -25,3 +25,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">DFT and DFPT calculations of the structural, electronic, optical, vibrational and thermodynamic properties of silicon tetraborate</li>
   </ol>
 </nav>
+```

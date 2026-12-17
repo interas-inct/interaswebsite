@@ -4,6 +4,7 @@ author: "Mário O. de Menezes"
 date: "2026-09-01"
 categories: [divulgação, institucional, CNPq, inovação]
 image: "featured.jpg"
+image-alt: "INCT INTERAS é selecionado para o Programa de Mentoria Jornada do Conhecimento (CNPq-EMBRAPII)"
 ---
 
 O Instituto Nacional de Ciência e Tecnologia em Radiações na Saúde (**INCT INTERAS**) foi um dos 30 Institutos Nacionais de Ciência e Tecnologia selecionados em chamada pública promovida pelo Conselho Nacional de Desenvolvimento Científico e Tecnológico (**CNPq**) para integrar o programa de mentoria **Jornada do Conhecimento**, desenvolvido em parceria estratégica com a Empresa Brasileira de Pesquisa e Inovação Industrial (**EMBRAPII**).

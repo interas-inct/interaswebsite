@@ -12,7 +12,7 @@ author:
   - name: Silva, Anielle C.A.
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Applied Radiation and Isotopes"
   volume: 201
@@ -27,3 +27,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Luminescence characterization of BioGlass undoped and doped with europium and silver ions</li>
   </ol>
 </nav>
+```

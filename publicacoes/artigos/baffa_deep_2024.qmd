@@ -10,7 +10,7 @@ author:
   - name: Felipe, Joaquim Cezar
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Computer Methods and Programs in Biomedicine"
   volume: 247
@@ -25,3 +25,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Deep neural networks can differentiate thyroid pathologies on infrared hyperspectral images</li>
   </ol>
 </nav>
+```

@@ -39,6 +39,8 @@ ul.task-list li input[type="checkbox"] {
 <script src="../../site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="../../">
 <link href="../../images/favicon.ico" rel="icon">
+<script src="../../site_libs/cookie-consent/cookie-consent.js"></script>
+<link href="../../site_libs/cookie-consent/cookie-consent.css" rel="stylesheet">
 <script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="../../site_libs/quarto-html/popper.min.js"></script>
@@ -48,7 +50,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-a3c04294e2884985dc00f41ee4d0433c.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-7b544c22bd50ba3f7a69371f8e445a03.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -78,7 +80,7 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-GSTPFS7CEE"></script>
 
-<script type="text/javascript">
+<script type="text/plain" cookie-consent="tracking">
 
 window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
@@ -86,7 +88,31 @@ gtag('js', new Date());
 gtag('config', 'G-GSTPFS7CEE', { 'anonymize_ip': true});
 </script>
 
+<script type="text/javascript" charset="UTF-8">
+document.addEventListener('DOMContentLoaded', function () {
+cookieconsent.run({
+  "notice_banner_type":"simple",
+  "consent_type":"express",
+  "palette":"light",
+  "language":"en",
+  "page_load_consent_levels":["strictly-necessary"],
+  "notice_banner_reject_button_hide":false,
+  "preferences_center_close_button_hide":false,
+  "website_name":""
+  ,
+"language":"pt-BR"
+  });
+});
+</script> 
+  
 
+
+<meta property="og:title" content="Machine-learning-based estimate of the wind speed over complex terrain using the long short-term memory (LSTM) recurrent neural network – INTERAS">
+<meta property="og:description" content="Abstract. Accurate estimation of the wind speed profile is crucial for a range of activities such as wind energy and aviation. The power law and the logarithmic-based profiles have been widely used as universal formulas to extrapolate the wind speed profile. However, these traditional methods have limitations in capturing the complexity of the wind flow, mainly over complex terrain. In recent years, the machine-learning techniques have emerged as a promising tool for estimating the wind speed profiles. In this study, we used the long short-term memory&nbsp;(LSTM) recurrent neural network and observational lidar datasets from three different sites over complex terrain to estimate the wind profile up to 230 m. Our results showed that the LSTM outperformed the power law as the distance from the surface increased. The coefficient of determination&nbsp;(R2) was greater than 90 % up to 100 m for input variables up to a 40 m height only. However, the performance of the model improved when the 60 m wind speed was added to the input dataset. Furthermore, we found that the LSTM model trained on one site with 40&nbsp;and 60 m observational data and when applied to other sites also outperformed the power law. Our results show that the machine-learning techniques, particularly LSTM, are a promising tool for accurately estimating the wind speed profiles over complex terrain, even for short observational campaigns.">
+<meta property="og:site_name" content="INTERAS">
+<meta name="twitter:title" content="Machine-learning-based estimate of the wind speed over complex terrain using the long short-term memory (LSTM) recurrent neural network – INTERAS">
+<meta name="twitter:description" content="Abstract. Accurate estimation of the wind speed profile is crucial for a range of activities such as wind energy and aviation. The power law and the logarithmic-based profiles have been widely used as universal formulas to extrapolate the wind speed profile. However, these traditional methods have limitations in capturing the complexity of the wind flow, mainly over complex terrain. In recent years, the machine-learning techniques have emerged as a promising tool for estimating the wind speed profiles. In this study, we used the long short-term memory&nbsp;(LSTM) recurrent neural network and observational lidar datasets from three different sites over complex terrain to estimate the wind profile up to 230 m. Our results showed that the LSTM outperformed the power law as the distance from the surface increased. The coefficient of determination&nbsp;(R2) was greater than 90 % up to 100 m for input variables up to a 40 m height only. However, the performance of the model improved when the 60 m wind speed was added to the input dataset. Furthermore, we found that the LSTM model trained on one site with 40&nbsp;and 60 m observational data and when applied to other sites also outperformed the power law. Our results show that the machine-learning techniques, particularly LSTM, are a promising tool for accurately estimating the wind speed profiles over complex terrain, even for short observational campaigns.">
+<meta name="twitter:card" content="summary">
 </head>
 
 <body class="nav-fixed fullcontent quarto-light">
@@ -182,7 +208,7 @@ gtag('config', 'G-GSTPFS7CEE', { 'anonymize_ip': true});
 <div class="quarto-title">
 <h1 class="title">Machine-learning-based estimate of the wind speed over complex terrain using the long short-term memory (LSTM) recurrent neural network</h1>
   <div class="quarto-categories">
-    <div class="quarto-category">article</div>
+    <div class="quarto-category">Artigo</div>
   </div>
   </div>
 
@@ -220,17 +246,11 @@ gtag('config', 'G-GSTPFS7CEE', { 'anonymize_ip': true});
 
 
 <nav aria-label="breadcrumb">
-<ol class="breadcrumb">
-<li class="breadcrumb-item">
-<a href="../../index.html">Home</a>
-</li>
-<li class="breadcrumb-item">
-<a href="../index.html">Publicações</a>
-</li>
-<li class="breadcrumb-item active" aria-current="page">
-Machine-learning-based estimate of the wind speed over complex terrain using the long short-term memory (LSTM) recurrent neural network
-</li>
-</ol>
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Machine-learning-based estimate of the wind speed over complex terrain using the long short-term memory (LSTM) recurrent neural network</li>
+  </ol>
 </nav>
 
 
@@ -243,6 +263,7 @@ Machine-learning-based estimate of the wind speed over complex terrain using the
   volume = {9},
   number = {6},
   date = {2024-06-27},
+  url = {https://www.interas.org/publicacoes/artigos/leme_beu_machine-learning-based_2024.html},
   doi = {10.5194/wes-9-1431-2024},
   langid = {pt-BR},
   abstract = {Abstract. Accurate estimation of the wind speed profile is
@@ -347,7 +368,7 @@ network.”</span> Vol. 9. Wind Energy Science, June 27. <a href="https://doi.or
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/www\.interas\.org");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
@@ -691,18 +712,12 @@ network.”</span> Vol. 9. Wind Energy Science, June 27. <a href="https://doi.or
     </div>   
     <div class="nav-footer-center">
 <p>Copyright 2026 INTERAS</p>
-</div>
+<div class="cookie-consent-footer"><a href="#" id="open_preferences_center">Cookie Preferences</a></div></div>
     <div class="nav-footer-right">
       <ul class="footer-items list-unstyled">
     <li class="nav-item compact">
     <a class="nav-link" href="https://github.com/ipencnensp/interaswebsite">
-      <i class="bi bi-github" role="img">
-</i> 
-    </a>
-  </li>  
-    <li class="nav-item compact">
-    <a class="nav-link" href="https://twitter.com/">
-      <i class="bi bi-twitter" role="img">
+      <i class="bi bi-github" role="img" aria-label="Repositório GitHub do INTERAS">
 </i> 
     </a>
   </li>  

@@ -13,7 +13,7 @@ author:
   - name: Pallos, Debora
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Journal of Proteome Research"
   volume: 24
@@ -29,3 +29,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Evaluation of Peri-Implantitis through Fourier-Transform Infrared Spectroscopy on Saliva</li>
   </ol>
 </nav>
+```

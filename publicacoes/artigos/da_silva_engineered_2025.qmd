@@ -12,7 +12,7 @@ author:
   - name: Ribeiro, Martha S.
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "BioNanoScience"
   volume: 15
@@ -28,3 +28,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Engineered Nanoparticles Enhance Photodynamic Inactivation Against the WHO Fungal Priority Pathogens. A Systematic Review</li>
   </ol>
 </nav>
+```

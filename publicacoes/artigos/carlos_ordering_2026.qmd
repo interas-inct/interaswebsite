@@ -11,7 +11,7 @@ author:
   - name: Martinho, Herculano
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Materials Science and Engineering: B"
   volume: 327
@@ -26,3 +26,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Ordering of diphenylalanine micro/nanotubes prepared in PDMS microchannels with and without electric field</li>
   </ol>
 </nav>
+```

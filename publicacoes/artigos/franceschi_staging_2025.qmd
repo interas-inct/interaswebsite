@@ -12,7 +12,7 @@ author:
   - name: Matos, Leandro Luongo
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Brazilian Journal of Otorhinolaryngology"
   volume: 91
@@ -27,3 +27,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Staging of oral cavity cancer in the 8th edition of the TNM classification: The role of computed tomography in the assessment of depth of invasion and extranodal extension</li>
   </ol>
 </nav>
+```

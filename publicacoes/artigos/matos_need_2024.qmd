@@ -6,7 +6,7 @@ author:
   - name: Kowalski, Luiz Paulo
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "The Lancet Healthy Longevity"
   volume: 5
@@ -22,3 +22,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">The need to include older patients with head and neck cancer in clinical trials</li>
   </ol>
 </nav>
+```

@@ -13,7 +13,7 @@ author:
   - name: Das Chagas E Silva De Carvalho, Luis Felipe
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "BMC Pregnancy and Childbirth"
   volume: 25
@@ -29,3 +29,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Machine learning combined with infrared spectroscopy for detection of hypertension pregnancy: towards newborn and pregnant blood analysis</li>
   </ol>
 </nav>
+```

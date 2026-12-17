@@ -11,7 +11,7 @@ author:
   - name: Partezani, Daniel Herman
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Archives of Head and Neck Surgery"
   volume: 52
@@ -25,3 +25,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Endoscopic and videofluoroscopic evaluations of swallowing for dysphagia: a systematic review</li>
   </ol>
 </nav>
+```

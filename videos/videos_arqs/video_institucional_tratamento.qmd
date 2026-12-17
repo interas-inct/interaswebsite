@@ -3,6 +3,7 @@ title: "Vídeo Institucional - Eixo Tratamento (INTERAS 2026)"
 date: "2026-09-24"
 description: "Vídeo Institucional do INTERAS - Eixo Tratamento"
 image: "video_institucional_tratamento.jpg"
+image-alt: "Vídeo Institucional - Eixo Tratamento (INTERAS 2026)"
 categories: [Institucional, Tratamento]
 ---
 

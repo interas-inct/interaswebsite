@@ -6,7 +6,7 @@ author:
   - name: Kulcsar, Marco Aurélio Vamondes
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Archives of Head and Neck Surgery"
   volume: 52
@@ -20,3 +20,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Training of head and neck surgeons in Brazil: biannual evaluation by the Brazilian Society of Head and Neck Surgery</li>
   </ol>
 </nav>
+```

@@ -12,7 +12,7 @@ author:
   - name: Souza, Divanizia N.
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Applied Radiation and Isotopes"
   volume: 224
@@ -27,3 +27,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Effect of Ce3+ doping on the structural, optical, and dosimetric properties of magnesium-borate glasses</li>
   </ol>
 </nav>
+```

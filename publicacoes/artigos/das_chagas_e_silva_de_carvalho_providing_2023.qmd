@@ -7,7 +7,7 @@ author:
   - name: Nogueira, Marcelo Saito
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Photodiagnosis and Photodynamic Therapy"
   volume: 44
@@ -22,3 +22,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Providing potential solutions by using FT-IR spectroscopy for biofluid analysis: Clinical impact of optical screening and diagnostic tests</li>
   </ol>
 </nav>
+```

@@ -9,7 +9,7 @@ author:
   - name: Caldas, Linda V.E.
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Radiation Measurements"
   volume: 192
@@ -24,3 +24,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Luminescent and dosimetric properties of CaSO4:RE,Mn (RE = Dy, Tb, Tm, Yb, Eu, Ce) phosphors synthesized by the slow evaporation method</li>
   </ol>
 </nav>
+```

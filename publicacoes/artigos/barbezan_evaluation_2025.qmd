@@ -16,7 +16,7 @@ author:
   - name: Rostelato, Maria Elisa C. M.
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "ACS Omega"
   volume: 10
@@ -32,3 +32,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Evaluation of<sup>198</sup> Au Nanoparticles Coated with Gum Arabic for Prostate Cancer: A Contextual Comparison with BSA-Coated</li>
   </ol>
 </nav>
+```

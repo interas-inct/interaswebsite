@@ -9,7 +9,7 @@ author:
   - name: Felipe, Joaquim Cezar
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Scientific Reports"
   volume: 15
@@ -25,3 +25,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">A comparative analysis of deep learning architectures for thyroid tissue classification with hyperspectral imaging</li>
   </ol>
 </nav>
+```

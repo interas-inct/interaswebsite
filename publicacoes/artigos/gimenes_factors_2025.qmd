@@ -9,7 +9,7 @@ author:
   - name: Matos, Leandro Luongo
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Brazilian Journal of Otorhinolaryngology"
   volume: 91
@@ -24,3 +24,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Factors associated with post‑operative complications in oral carcinoma: Prospective study</li>
   </ol>
 </nav>
+```

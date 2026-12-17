@@ -18,7 +18,7 @@ author:
   - name: Kowalski, Luiz Paulo
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Journal of Robotic Surgery"
   volume: 19
@@ -34,3 +34,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Transoral robotic thyroidectomy using Versius platform: a preclinical feasibility study in cadavers</li>
   </ol>
 </nav>
+```

@@ -14,7 +14,7 @@ author:
   - name: Prates, Renato Araujo
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Photodiagnosis and Photodynamic Therapy"
   volume: 41
@@ -29,3 +29,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Antimicrobial photodynamic therapy mediated by methylene blue in surfactant vehicle as adjuvant to periodontal treatment. Randomized, controlled, double-blind clinical trial</li>
   </ol>
 </nav>
+```

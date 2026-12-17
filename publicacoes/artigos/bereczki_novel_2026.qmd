@@ -9,7 +9,7 @@ author:
   - name: Santiago, Elisabete Inacio
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Spectrochimica Acta Part A: Molecular and Biomolecular Spectroscopy"
   volume: 353
@@ -24,3 +24,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Novel chemometric Raman approach for spatially resolved quantification of graft distribution in anion exchange membranes</li>
   </ol>
 </nav>
+```

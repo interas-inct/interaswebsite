@@ -9,7 +9,7 @@ author:
   - name: Zezell, D M
 abstract: > 
   Abstract Changes in the crystal lattices and compositions of the dental enamel powders were evaluated after oven or Er,Cr:YSGG laser irradiation. A decrease in the Ca/P ratio to levels close to the ideal theoretical value of laser irradiation caused a considerable decrease in the hydroxyapatite crystallite size but without changes in the crystallographic phase. These changes alter the material, can affect the demineralization process, and are useful for the prevention of caries and dental erosion.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Laser Physics"
   volume: 34
@@ -25,3 +25,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Structural changes in the crystal lattice in enamel under Er,Cr:YSGG laser irradiation and oven heated by Rietveld analysis</li>
   </ol>
 </nav>
+```

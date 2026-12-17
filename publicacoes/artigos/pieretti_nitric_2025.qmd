@@ -8,7 +8,7 @@ author:
   - name: Seabra, Amedea Barozzi
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Nitric Oxide"
   volume: 158
@@ -23,3 +23,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Nitric oxide tuning enhances cytotoxicity and reduces inflammation in prostate cancer nanotherapy</li>
   </ol>
 </nav>
+```

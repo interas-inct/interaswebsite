@@ -3,6 +3,7 @@ title: "Braquiterapia e Nanobraquiterapia - INTERAS 2026"
 date: "2026-04-08"
 description: "Apresentação do desenvolvimento da Nanobraquiterapia no INTERAS."
 image: "screenshotnanobraqui.jpg"
+image-alt: "Braquiterapia e Nanobraquiterapia - INTERAS 2026"
 categories: [Braquiterapia, Nanobraquiterapia]
 ---
 

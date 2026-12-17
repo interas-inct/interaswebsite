@@ -11,7 +11,7 @@ author:
   - name: Da Silva, Marcelo Moreira
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Hematology, Transfusion and Cell Therapy"
   volume: 46
@@ -26,3 +26,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">CONTRIBUIÇÕES DO PET/CT FDG-18F NA DETECÇÃO DE DOENÇA AVANÇADA NO CÂNCER DE MAMA</li>
   </ol>
 </nav>
+```

@@ -39,6 +39,8 @@ ul.task-list li input[type="checkbox"] {
 <link href="./images/favicon.ico" rel="icon">
 <script src="site_libs/quarto-listing/list.min.js"></script>
 <script src="site_libs/quarto-listing/quarto-listing.js"></script>
+<script src="site_libs/cookie-consent/cookie-consent.js"></script>
+<link href="site_libs/cookie-consent/cookie-consent.css" rel="stylesheet">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
@@ -48,7 +50,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-a3c04294e2884985dc00f41ee4d0433c.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-bdd75a0af598ba504db65a9679fb3ec3.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -136,13 +138,31 @@ ul.task-list li input[type="checkbox"] {
   </script>
 <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-GSTPFS7CEE"></script>
 
-<script type="text/javascript">
+<script type="text/plain" cookie-consent="tracking">
 
 window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
 gtag('js', new Date());
 gtag('config', 'G-GSTPFS7CEE', { 'anonymize_ip': true});
 </script>
+
+<script type="text/javascript" charset="UTF-8">
+document.addEventListener('DOMContentLoaded', function () {
+cookieconsent.run({
+  "notice_banner_type":"headline",
+  "consent_type":"express",
+  "palette":"light",
+  "language":"en",
+  "page_load_consent_levels":["strictly-necessary"],
+  "notice_banner_reject_button_hide":false,
+  "preferences_center_close_button_hide":false,
+  "website_name":""
+  ,
+"language":"pt"
+  });
+});
+</script> 
+  
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
   <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
@@ -174,6 +194,14 @@ window.Quarto = {
 };
 </script>
 
+<meta property="og:title" content="Instituto Nacional de Ciência e Tecnologia das Radiações na Saúde — INTERAS">
+<meta property="og:image" content="https://www.interas.org/noticias/posts/20261127-snct-brasilia-2026/featured.jpg">
+<meta property="og:site_name" content="INTERAS">
+<meta property="og:image:alt" content="INCT INTERAS participa da 23ª Semana Nacional de Ciência e Tecnologia em Brasília junto ao estande da CNEN">
+<meta name="twitter:title" content="Instituto Nacional de Ciência e Tecnologia das Radiações na Saúde — INTERAS">
+<meta name="twitter:image" content="https://www.interas.org/noticias/posts/20261127-snct-brasilia-2026/featured.jpg">
+<meta name="twitter:image:alt" content="INCT INTERAS participa da 23ª Semana Nacional de Ciência e Tecnologia em Brasília junto ao estande da CNEN">
+<meta name="twitter:card" content="summary_large_image">
 </head>
 
 <body class="nav-fixed quarto-light">
@@ -273,9 +301,13 @@ window.Quarto = {
     <div class="row">
       <div class="col-lg-10 mx-auto">
         
-        <p class="lead mt-4">
-        No INTERAS, unimos os maiores especialistas do país para transformar as radiações — da luz visível às radiações atômicas  — em poderosas ferramentas para diagnósticos precoces e terapias inovadoras. Nossa missão é clara: usar a ciência da radiação para salvar vidas e melhorar a saúde de todos.
+        <p class="lead mt-3">
+        No INTERAS, unimos os maiores especialistas do país para transformar as radiações — da luz visível às radiações atômicas — em poderosas ferramentas para diagnósticos precoces e terapias inovadoras. Nossa missão é clara: usar a ciência da radiação para salvar vidas e melhorar a saúde de todos.
         </p>
+        <div class="hero-actions">
+          <a href="areas-de-pesquisa.html" class="btn btn-primary">Áreas de Pesquisa</a>
+          <a href="grupos.html" class="btn btn-outline-primary">Grupos e Laboratórios</a>
+        </div>
       </div>
     </div>
   </div>
@@ -292,15 +324,17 @@ window.Quarto = {
 <div class="container-fluid">
   <div class="container">
     <div class="feature-grid grid-image-left">
-      <div class="feature-image-wrapper fade-to-right" style="background-image: url('images/luz_que_revela.jpeg');">
+      <div class="feature-image-wrapper fade-to-right" role="img" aria-label="Ilustração de feixe de luz incidindo sobre molécula de DNA" style="background-image: url('images/luz_que_revela.webp');">
       </div>
-      <div class="feature-text-content" style="margin-left: -5%;"> <h2 class="display-6 anchored">A Luz que Revela</h2>
+      <div class="feature-text-content feature-offset-left">
+        <h2 class="display-6 anchored">A Luz que Revela</h2>
         <p class="lead">
-        Utilizamos a luz como uma poderosa ferramenta de investigação, atuando em duas frentes cruciais. Em nível fundamental, usamos feixes de luz para entender os mecanismos das doenças em modelos experimentais, iluminando seus processos e nos permitindo descobrir novos alvos terapêuticos.<br>
-
-Em paralelo, transformamos esse conhecimento em diagnóstico precoce. Desenvolvemos métodos de alta precisão que usam espectroscopia (Raman e Infravermelho), inteligência artificial e biofluídos — como sangue e saliva — para detectar câncer, infecções e outras doenças em seus estágios iniciais. Nosso objetivo é criar exames mais rápidos, precisos e menos invasivos, transformando o prognóstico e salvando vidas.
+        Utilizamos a luz como uma poderosa ferramenta de investigação, atuando em duas frentes cruciais. Em nível fundamental, usamos feixes de luz para entender os mecanismos das doenças em modelos experimentais, iluminando seus processos e nos permitindo descobrir novos alvos terapêuticos.
         </p>
-        <a href="grupos.html#category=diagnostico" class="btn btn-primary">
+        <p class="lead">
+        Em paralelo, transformamos esse conhecimento em diagnóstico precoce. Desenvolvemos métodos de alta precisão que usam espectroscopia (Raman e Infravermelho), inteligência artificial e biofluídos — como sangue e saliva — para detectar câncer, infecções e outras doenças em seus estágios iniciais. Nosso objetivo é criar exames mais rápidos, precisos e menos invasivos, transformando o prognóstico e salvando vidas.
+        </p>
+        <a href="grupos.html#category=diagnóstico" class="btn btn-primary">
             Veja os grupos que atuam nesse tema
         </a>
       </div>
@@ -308,10 +342,11 @@ Em paralelo, transformamos esse conhecimento em diagnóstico precoce. Desenvolve
   </div>
 </div>
 
-<div class="container-fluid" style="background-color: #f8f9fa;">
+<div class="container-fluid feature-band-alt">
   <div class="container">
     <div class="feature-grid grid-image-right">
-      <div class="feature-text-content text-end" style="margin-right: -5%;"> <h2 class="display-6 anchored">Radiação que Cura</h2>
+      <div class="feature-text-content feature-offset-right text-md-end">
+        <h2 class="display-6 anchored">Radiação que Cura</h2>
         <p class="lead">
         Vamos além do diagnóstico. Pesquisamos e desenvolvemos terapias de ponta que usam a radiação de forma controlada e precisa para tratar doenças. Nossas frentes incluem desde o aprimoramento da radioterapia, o uso de nanopartículas para tratamentos localizados (nanobraquiterapia), até a aplicação de lasers em cirurgias e terapias fotodinâmicas para combater infecções. Buscamos tratamentos mais eficazes, seguros e personalizados.
         </p>
@@ -319,81 +354,80 @@ Em paralelo, transformamos esse conhecimento em diagnóstico precoce. Desenvolve
             Veja os grupos que atuam nesse tema
         </a>
       </div>
-      <div class="feature-image-wrapper fade-to-left" style="background-image: url('images/feixe_incidindo_celulas_cancerosas_v2.jpeg');">
+      <div class="feature-image-wrapper fade-to-left fade-on-alt" role="img" aria-label="Ilustração de feixe de radiação incidindo sobre células tumorais" style="background-image: url('images/feixe_incidindo_celulas_cancerosas_v2.webp');">
       </div>
-    </div>
-  </div>
-</div>
-
-
-
-
-<div class="container-fluid">
-  <div class="container">
-    <div class="feature-grid  grid-image-left">
-      <div class="feature-image-wrapper fade-to-right" style="background-image: url('images/imagem_pet_estilizada_v2.jpeg');">
-      </div>
-    <div class="feature-text-content" style="margin-left: -5%;"> <h2 class="display-6 anchored">Moléculas Inteligentes</h2>
-      <p class="lead">
-          Para que as imagens médicas revelem o que é invisível e as terapias atinjam apenas o alvo certo, criamos "moléculas inteligentes" chamadas radiofármacos. Desenvolvemos e testamos novos compostos que guiam os equipamentos de imagem (PET/SPECT) ou entregam doses terapêuticas diretamente nas células doentes. Toda essa inovação é validada em rigorosos ensaios pré-clínicos, garantindo a segurança e a eficácia das tecnologias que chegarão aos hospitais.
-      </p>
     </div>
   </div>
 </div>
 
 <div class="container-fluid">
+  <div class="container">
+    <div class="feature-grid grid-image-left">
+      <div class="feature-image-wrapper fade-to-right" role="img" aria-label="Ilustração estilizada de tomografia por emissão de pósitrons (PET)" style="background-image: url('images/imagem_pet_estilizada_v2.webp');">
+      </div>
+      <div class="feature-text-content feature-offset-left">
+        <h2 class="display-6 anchored">Moléculas Inteligentes</h2>
+        <p class="lead">
+            Para que as imagens médicas revelem o que é invisível e as terapias atinjam apenas o alvo certo, criamos "moléculas inteligentes" chamadas radiofármacos. Desenvolvemos e testamos novos compostos que guiam os equipamentos de imagem (PET/SPECT) ou entregam doses terapêuticas diretamente nas células doentes. Toda essa inovação é validada em rigorosos ensaios pré-clínicos, garantindo a segurança e a eficácia das tecnologias que chegarão aos hospitais.
+        </p>
+        <a href="grupos.html" class="btn btn-primary">
+            Conheça os grupos de pesquisa
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="container-fluid feature-band-alt">
   <div class="container">
     <div class="feature-grid grid-image-right">
-      <div class="feature-text-content text-end" style="margin-right: -5%;"> <h2 class="display-6 anchored">Inteligência que Acelera</h2>
+      <div class="feature-text-content feature-offset-right text-md-end">
+        <h2 class="display-6 anchored">Inteligência que Acelera</h2>
         <p class="lead">
-          O futuro da saúde passa pela análise inteligente de dados. No INTERAS, usamos aprendizado de máquina e <i>deep learning</i> para decifrar a complexa informação contida em imagens médicas e dados espectrais. Nossos algoritmos ajudam a identificar padrões invisíveis ao olho humano, tornando o diagnóstico mais rápido e assertivo. Além disso, criamos simulações computacionais para melhorar a entrega de doses,  para entender a origem das doenças e desenhar novas terapias.
+          O futuro da saúde passa pela análise inteligente de dados. No INTERAS, usamos aprendizado de máquina e <i>deep learning</i> para decifrar a complexa informação contida em imagens médicas e dados espectrais. Nossos algoritmos ajudam a identificar padrões invisíveis ao olho humano, tornando o diagnóstico mais rápido e assertivo. Além disso, criamos simulações computacionais para melhorar a entrega de doses, para entender a origem das doenças e desenhar novas terapias.
         </p>
         <a href="grupos.html#category=inteligência artificial" class="btn btn-primary">
             Veja os grupos que atuam nesse tema
         </a>
       </div>
-      <div class="feature-image-wrapper fade-to-left" style="background-image: url('images/imagem_microscopia_rede_neural_v2.jpeg');">
+      <div class="feature-image-wrapper fade-to-left fade-on-alt" role="img" aria-label="Ilustração de microscopia integrada a rede neural artificial" style="background-image: url('images/imagem_microscopia_rede_neural_v2.webp');">
       </div>
     </div>
   </div>
 </div>
-
 
 <div class="container-fluid">
   <div class="container">
-    <div class="feature-grid  grid-image-left">
-      <div class="feature-image-wrapper fade-to-right" style="background-image: url('images/image_conhecimento_transforma.jpeg');">
+    <div class="feature-grid grid-image-left">
+      <div class="feature-image-wrapper fade-to-right" role="img" aria-label="Ilustração sobre formação científica e translação do conhecimento para a saúde" style="background-image: url('images/image_conhecimento_transforma.webp');">
       </div>
-    <div class="feature-text-content" style="margin-left: -5%;"> <h2 class="display-6 anchored"> Conhecimento que Transforma</h2>
-      <p class="lead">
-         Acreditamos que o conhecimento deve ser compartilhado. Formamos a próxima geração de cientistas, desde a iniciação científica até o pós-doutorado; através da atuação dos nossos pesquisadores nos diversos cursos de graduação e nos programas de pós-graduação, atuamos para melhorar a formação da nova geração, aperfeiçoar os profissionais em programas de Mestrado Profissional, Pós-Graduação Acadêmica e outros cursos para profissionais da saúde. Promovemos a colaboração internacional e trabalhamos para que nossas descobertas se tornem produtos e protocolos acessíveis no mercado e no SUS. Nosso compromisso é levar a ciência para além dos laboratórios, impactando diretamente a vida das pessoas. 
-      </p>
-      <a href="grupos.html#category=formacao" class="btn btn-primary">
+      <div class="feature-text-content feature-offset-left">
+        <h2 class="display-6 anchored">Conhecimento que Transforma</h2>
+        <p class="lead">
+           Acreditamos que o conhecimento deve ser compartilhado. Formamos a próxima geração de cientistas, desde a iniciação científica até o pós-doutorado; através da atuação dos nossos pesquisadores nos diversos cursos de graduação e nos programas de pós-graduação, atuamos para melhorar a formação da nova geração, aperfeiçoar os profissionais em programas de Mestrado Profissional, Pós-Graduação Acadêmica e outros cursos para profissionais da saúde. Promovemos a colaboração internacional e trabalhamos para que nossas descobertas se tornem produtos e protocolos acessíveis no mercado e no SUS. Nosso compromisso é levar a ciência para além dos laboratórios, impactando diretamente a vida das pessoas.
+        </p>
+        <a href="grupos.html#category=formação" class="btn btn-primary">
             Veja os grupos que atuam nesse tema
         </a>
+      </div>
     </div>
   </div>
 </div>
-
 <blockquote class="blockquote">
-<blockquote class="blockquote">
-<p><strong>Coordenação</strong>: <a href="./pessoas/coordenacao/denise-maria-zezell.html">Denise M. Zezell - IPEN - CNEN</a><br>
-<strong>Vice-Coordenação</strong>: <a href="./pessoas/coordenacao/emiliano-horacio-medei.html">Emiliano H. Medei - UFRJ</a></p>
-</blockquote>
+<p><strong>Coordenação:</strong> <a href="./pessoas/coordenacao/denise-maria-zezell.html">Denise M. Zezell — IPEN/CNEN</a><br>
+<strong>Vice-Coordenação:</strong> <a href="./pessoas/coordenacao/emiliano-horacio-medei.html">Emiliano H. Medei — UFRJ</a></p>
 </blockquote>
 <hr>
 <div class="content-container">
-<div class="listing-block">
-<p><a href="./noticias/index.html"></a></p><a href="./noticias/index.html">
-<h2 id="últimas-notícias-do-interas" class="anchored">Últimas notícias do INTERAS</h2>
-</a><p><a href="./noticias/index.html"></a></p>
+<section id="últimas-notícias-do-interas" class="listing-block">
+<h2 class="anchored"><a href="./noticias/index.html">Últimas notícias do INTERAS</a></h2>
 <div id="listing-noticias" class="quarto-listing quarto-listing-container-grid">
 <div class="list grid quarto-listing-cols-3">
-<div class="g-col-1" data-index="0" data-categories="ZGl2dWxnYSVDMyVBNyVDMyVBM28lMkNpbnN0aXR1Y2lvbmFsJTJDQ05FTiUyQ1NOQ1Q=" data-listing-date-sort="1795748400000" data-listing-file-modified-sort="1795805071015" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="675">
+<div class="g-col-1" data-index="0" data-categories="ZGl2dWxnYSVDMyVBNyVDMyVBM28lMkNpbnN0aXR1Y2lvbmFsJTJDQ05FTiUyQ1NOQ1Q=" data-listing-date-sort="1795748400000" data-listing-file-modified-sort="1797518032366" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="675">
 <a href="./noticias/posts/20261127-snct-brasilia-2026/index.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
-<img loading="lazy" src="./noticias/posts/20261127-snct-brasilia-2026/featured.jpg" class="thumbnail-image card-img" style="height: 150px;">
+<img loading="lazy" src="./noticias/posts/20261127-snct-brasilia-2026/featured.jpg" class="thumbnail-image card-img" style="height: 150px;" alt="INCT INTERAS participa da 23ª Semana Nacional de Ciência e Tecnologia em Brasília junto ao estande da CNEN">
 </p>
 <div class="card-body post-contents">
 <h5 class="no-anchor card-title listing-title">
@@ -407,11 +441,11 @@ INCT INTERAS participa da 23ª Semana Nacional de Ciência e Tecnologia em Bras�
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="1" data-categories="ZGl2dWxnYSVDMyVBNyVDMyVBM28lMkNpbnN0aXR1Y2lvbmFsJTJDdiVDMyVBRGRlb3MlMkNwZXNxdWlzYQ==" data-listing-date-sort="1790218800000" data-listing-file-modified-sort="1790212707918" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="699">
+<div class="g-col-1" data-index="1" data-categories="ZGl2dWxnYSVDMyVBNyVDMyVBM28lMkNpbnN0aXR1Y2lvbmFsJTJDdiVDMyVBRGRlb3MlMkNwZXNxdWlzYQ==" data-listing-date-sort="1790218800000" data-listing-file-modified-sort="1797518032365" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="699">
 <a href="./noticias/posts/20260924-videos-institucionais-eixos-tematicos/index.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
-<img loading="lazy" src="./noticias/posts/20260924-videos-institucionais-eixos-tematicos/featured.png" class="thumbnail-image card-img" style="height: 150px;">
+<img loading="lazy" src="./noticias/posts/20260924-videos-institucionais-eixos-tematicos/featured.png" class="thumbnail-image card-img" style="height: 150px;" alt="INCT INTERAS lança série de vídeos institucionais dedicados aos seus eixos estratégicos de pesquisa">
 </p>
 <div class="card-body post-contents">
 <h5 class="no-anchor card-title listing-title">
@@ -425,11 +459,11 @@ INCT INTERAS lança série de vídeos institucionais dedicados aos seus eixos es
 </div>
 </div></a>
 </div>
-<div class="g-col-1" data-index="2" data-categories="ZGl2dWxnYSVDMyVBNyVDMyVBM28lMkNpbnN0aXR1Y2lvbmFsJTJDQ05QcSUyQ2lub3ZhJUMzJUE3JUMzJUEzbw==" data-listing-date-sort="1788231600000" data-listing-file-modified-sort="1790209623513" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="795">
+<div class="g-col-1" data-index="2" data-categories="ZGl2dWxnYSVDMyVBNyVDMyVBM28lMkNpbnN0aXR1Y2lvbmFsJTJDQ05QcSUyQ2lub3ZhJUMzJUE3JUMzJUEzbw==" data-listing-date-sort="1788231600000" data-listing-file-modified-sort="1797518032365" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="795">
 <a href="./noticias/posts/20260901-jornada-conhecimento-cnpq-embrapii/index.html" class="quarto-grid-link">
 <div class="quarto-grid-item card h-100 card-left">
 <p class="card-img-top">
-<img loading="lazy" src="./noticias/posts/20260901-jornada-conhecimento-cnpq-embrapii/featured.jpg" class="thumbnail-image card-img" style="height: 150px;">
+<img loading="lazy" src="./noticias/posts/20260901-jornada-conhecimento-cnpq-embrapii/featured.jpg" class="thumbnail-image card-img" style="height: 150px;" alt="INCT INTERAS é selecionado para o Programa de Mentoria Jornada do Conhecimento (CNPq-EMBRAPII)">
 </p>
 <div class="card-body post-contents">
 <h5 class="no-anchor card-title listing-title">
@@ -446,16 +480,14 @@ INCT INTERAS é selecionado para o Programa de Mentoria Jornada do Conhecimento 
 </div>
 <div class="listing-no-matching d-none">Sem itens correspondentes</div>
 </div>
-</div>
+</section>
 </div>
 <div class="content-container">
-<div class="listing-block">
-<p><a href="./publicacoes/index.html"></a></p><a href="./publicacoes/index.html">
-<h2 id="últimas-publicações-do-interas" class="anchored">Últimas publicações do INTERAS</h2>
-</a><p><a href="./publicacoes/index.html"></a></p>
+<section id="últimas-publicações-do-interas" class="listing-block">
+<h2 class="anchored"><a href="./publicacoes/index.html">Últimas publicações do INTERAS</a></h2>
 <div id="listing-publicacoes" class="quarto-listing quarto-listing-container-default">
 <div class="list quarto-listing-default">
-<div class="quarto-post image-right" data-index="0" data-categories="YXJ0aWNsZQ==" data-listing-date-sort="1785553200000" data-listing-file-modified-sort="1776294981773" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="47">
+<div class="quarto-post image-right" data-index="0" data-categories="QXJ0aWdv" data-listing-date-sort="1785553200000" data-listing-file-modified-sort="1797518004863" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="47">
 <div class="body">
 <h3 class="no-anchor listing-title">
 <a href="./publicacoes/artigos/rondan-flores_physicochemical_2026.html" class="no-external">Physicochemical characterization of red pitaya (Hylocereus sp.) peel flour using FT-IR, Raman, and EPR spectroscopy: Effects of γ-irradiation on its intrinsic properties</a>
@@ -469,7 +501,7 @@ INCT INTERAS é selecionado para o Programa de Mentoria Jornada do Conhecimento 
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="1" data-categories="YXJ0aWNsZQ==" data-listing-date-sort="1782874800000" data-listing-file-modified-sort="1776294981827" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="37">
+<div class="quarto-post image-right" data-index="1" data-categories="QXJ0aWdv" data-listing-date-sort="1782874800000" data-listing-file-modified-sort="1797518004865" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="37">
 <div class="body">
 <h3 class="no-anchor listing-title">
 <a href="./publicacoes/artigos/telles_feasibility_2026.html" class="no-external">Feasibility of using MOSFET to measure output factors of small radiotherapy fields</a>
@@ -483,7 +515,7 @@ INCT INTERAS é selecionado para o Programa de Mentoria Jornada do Conhecimento 
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="2" data-categories="YXJ0aWNsZQ==" data-listing-date-sort="1780282800000" data-listing-file-modified-sort="1776294981750" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="38">
+<div class="quarto-post image-right" data-index="2" data-categories="QXJ0aWdv" data-listing-date-sort="1780282800000" data-listing-file-modified-sort="1797518004862" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="38">
 <div class="body">
 <h3 class="no-anchor listing-title">
 <a href="./publicacoes/artigos/fernandes_towards_2026.html" class="no-external">Towards Integrated Photonics: a review of femtosecond laser-written double-line waveguides in GeO2-PbO glasses</a>
@@ -497,7 +529,7 @@ INCT INTERAS é selecionado para o Programa de Mentoria Jornada do Conhecimento 
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="3" data-categories="YXJ0aWNsZQ==" data-listing-date-sort="1777604400000" data-listing-file-modified-sort="1776294981718" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="40">
+<div class="quarto-post image-right" data-index="3" data-categories="QXJ0aWdv" data-listing-date-sort="1777604400000" data-listing-file-modified-sort="1797518004861" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="40">
 <div class="body">
 <h3 class="no-anchor listing-title">
 <a href="./publicacoes/artigos/bereczki_novel_2026.html" class="no-external">Novel chemometric Raman approach for spatially resolved quantification of graft distribution in anion exchange membranes</a>
@@ -511,7 +543,7 @@ INCT INTERAS é selecionado para o Programa de Mentoria Jornada do Conhecimento 
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="4" data-categories="YXJ0aWNsZQ==" data-listing-date-sort="1777604400000" data-listing-file-modified-sort="1776294981721" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="38">
+<div class="quarto-post image-right" data-index="4" data-categories="QXJ0aWdv" data-listing-date-sort="1777604400000" data-listing-file-modified-sort="1797518004861" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="38">
 <div class="body">
 <h3 class="no-anchor listing-title">
 <a href="./publicacoes/artigos/carlos_ordering_2026.html" class="no-external">Ordering of diphenylalanine micro/nanotubes prepared in PDMS microchannels with and without electric field</a>
@@ -525,7 +557,7 @@ INCT INTERAS é selecionado para o Programa de Mentoria Jornada do Conhecimento 
 </a>
 </div>
 </div>
-<div class="quarto-post image-right" data-index="5" data-categories="YXJ0aWNsZQ==" data-listing-date-sort="1777604400000" data-listing-file-modified-sort="1776294981725" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="39">
+<div class="quarto-post image-right" data-index="5" data-categories="QXJ0aWdv" data-listing-date-sort="1777604400000" data-listing-file-modified-sort="1797518004861" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="39">
 <div class="body">
 <h3 class="no-anchor listing-title">
 <a href="./publicacoes/artigos/cavalheiro_prognostic_2026.html" class="no-external">Prognostic significance of minimal extrathyroidal extension in differentiated thyroid carcinoma: a retrospective cohort study</a>
@@ -542,13 +574,24 @@ INCT INTERAS é selecionado para o Programa de Mentoria Jornada do Conhecimento 
 </div>
 <div class="listing-no-matching d-none">Sem itens correspondentes</div>
 </div>
+<script>
+(() => {
+  const el = document.getElementById('listing-publicacoes');
+  if (el && !el.querySelector('.pagination')) {
+    const ul = document.createElement('ul');
+    ul.className = 'pagination d-none';
+    ul.setAttribute('aria-hidden', 'true');
+    el.appendChild(ul);
+  }
+})();
+</script>
+</section>
 </div>
-</div>
 
 
 
 
-</div></div></main> <!-- /main -->
+</main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";
@@ -622,7 +665,7 @@ INCT INTERAS é selecionado para o Programa de Mentoria Jornada do Conhecimento 
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/www\.interas\.org");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
@@ -966,18 +1009,12 @@ INCT INTERAS é selecionado para o Programa de Mentoria Jornada do Conhecimento 
     </div>   
     <div class="nav-footer-center">
 <p>Copyright 2026 INTERAS</p>
-</div>
+<div class="cookie-consent-footer"><a href="#" id="open_preferences_center">Cookie Preferences</a></div></div>
     <div class="nav-footer-right">
       <ul class="footer-items list-unstyled">
     <li class="nav-item compact">
     <a class="nav-link" href="https://github.com/ipencnensp/interaswebsite">
-      <i class="bi bi-github" role="img">
-</i> 
-    </a>
-  </li>  
-    <li class="nav-item compact">
-    <a class="nav-link" href="https://twitter.com/">
-      <i class="bi bi-twitter" role="img">
+      <i class="bi bi-github" role="img" aria-label="Repositório GitHub do INTERAS">
 </i> 
     </a>
   </li>  

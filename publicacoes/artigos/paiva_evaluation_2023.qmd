@@ -13,7 +13,7 @@ author:
   - name: França, Elvis
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Aerosol and Air Quality Research"
   volume: 23
@@ -29,3 +29,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Evaluation of the Microbiota and Integrity of Respirators Reused by Health Professionals in a Hospital Environment</li>
   </ol>
 </nav>
+```

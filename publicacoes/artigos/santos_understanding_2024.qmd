@@ -12,7 +12,7 @@ author:
   - name: Do Nascimento Souza, Divanizia
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Optical Materials"
   volume: 157
@@ -27,3 +27,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Understanding the optoelectronic and vibrational properties of MB<sub>4</sub>O<sub>7</sub> , using density functional theory, where M = Yb or Ce</li>
   </ol>
 </nav>
+```

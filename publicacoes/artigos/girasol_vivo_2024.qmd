@@ -11,7 +11,7 @@ author:
   - name: De Jesus Guirro, Rinaldo Roberto
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Lasers in Medical Science"
   volume: 39
@@ -27,3 +27,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">In vivo attenuation profile of 660 nm and 830 nm wavelengths on human elbow skin and calcaneus tendon of different phototypes</li>
   </ol>
 </nav>
+```

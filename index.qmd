@@ -40,9 +40,13 @@ toc: false
     <div class="row">
       <div class="col-lg-10 mx-auto">
         <h1 class="display-4">Iluminando o Futuro da Saúde</h1>
-        <p class="lead mt-4">
-        No INTERAS, unimos os maiores especialistas do país para transformar as radiações — da luz visível às radiações atômicas  — em poderosas ferramentas para diagnósticos precoces e terapias inovadoras. Nossa missão é clara: usar a ciência da radiação para salvar vidas e melhorar a saúde de todos.
+        <p class="lead mt-3">
+        No INTERAS, unimos os maiores especialistas do país para transformar as radiações — da luz visível às radiações atômicas — em poderosas ferramentas para diagnósticos precoces e terapias inovadoras. Nossa missão é clara: usar a ciência da radiação para salvar vidas e melhorar a saúde de todos.
         </p>
+        <div class="hero-actions">
+          <a href="areas-de-pesquisa.html" class="btn btn-primary">Áreas de Pesquisa</a>
+          <a href="grupos.html" class="btn btn-outline-primary">Grupos e Laboratórios</a>
+        </div>
       </div>
     </div>
   </div>
@@ -71,15 +75,19 @@ toc: false
   <div class="container">
     <div class="feature-grid grid-image-left">
       <div class="feature-image-wrapper fade-to-right" 
-           style="background-image: url('images/luz_que_revela.jpeg');">
+           role="img"
+           aria-label="Ilustração de feixe de luz incidindo sobre molécula de DNA"
+           style="background-image: url('images/luz_que_revela.webp');">
       </div>
-      <div class="feature-text-content" style="margin-left: -5%;"> <h2 class="display-6">A Luz que Revela</h2>
+      <div class="feature-text-content feature-offset-left">
+        <h2 class="display-6">A Luz que Revela</h2>
         <p class="lead">
-        Utilizamos a luz como uma poderosa ferramenta de investigação, atuando em duas frentes cruciais. Em nível fundamental, usamos feixes de luz para entender os mecanismos das doenças em modelos experimentais, iluminando seus processos e nos permitindo descobrir novos alvos terapêuticos.</br>
-
-Em paralelo, transformamos esse conhecimento em diagnóstico precoce. Desenvolvemos métodos de alta precisão que usam espectroscopia (Raman e Infravermelho), inteligência artificial e biofluídos — como sangue e saliva — para detectar câncer, infecções e outras doenças em seus estágios iniciais. Nosso objetivo é criar exames mais rápidos, precisos e menos invasivos, transformando o prognóstico e salvando vidas.
+        Utilizamos a luz como uma poderosa ferramenta de investigação, atuando em duas frentes cruciais. Em nível fundamental, usamos feixes de luz para entender os mecanismos das doenças em modelos experimentais, iluminando seus processos e nos permitindo descobrir novos alvos terapêuticos.
         </p>
-        <a href="grupos.html#category=diagnostico" class="btn btn-primary">
+        <p class="lead">
+        Em paralelo, transformamos esse conhecimento em diagnóstico precoce. Desenvolvemos métodos de alta precisão que usam espectroscopia (Raman e Infravermelho), inteligência artificial e biofluídos — como sangue e saliva — para detectar câncer, infecções e outras doenças em seus estágios iniciais. Nosso objetivo é criar exames mais rápidos, precisos e menos invasivos, transformando o prognóstico e salvando vidas.
+        </p>
+        <a href="grupos.html#category=diagnóstico" class="btn btn-primary">
             Veja os grupos que atuam nesse tema
         </a>
       </div>
@@ -87,10 +95,11 @@ Em paralelo, transformamos esse conhecimento em diagnóstico precoce. Desenvolve
   </div>
 </div>
 
-<div class="container-fluid" style="background-color: #f8f9fa;">
+<div class="container-fluid feature-band-alt">
   <div class="container">
     <div class="feature-grid grid-image-right">
-      <div class="feature-text-content text-end" style="margin-right: -5%;"> <h2 class="display-6">Radiação que Cura</h2>
+      <div class="feature-text-content feature-offset-right text-md-end">
+        <h2 class="display-6">Radiação que Cura</h2>
         <p class="lead">
         Vamos além do diagnóstico. Pesquisamos e desenvolvemos terapias de ponta que usam a radiação de forma controlada e precisa para tratar doenças. Nossas frentes incluem desde o aprimoramento da radioterapia, o uso de nanopartículas para tratamentos localizados (nanobraquiterapia), até a aplicação de lasers em cirurgias e terapias fotodinâmicas para combater infecções. Buscamos tratamentos mais eficazes, seguros e personalizados.
         </p>
@@ -98,92 +107,87 @@ Em paralelo, transformamos esse conhecimento em diagnóstico precoce. Desenvolve
             Veja os grupos que atuam nesse tema
         </a>
       </div>
-      <div class="feature-image-wrapper fade-to-left"
-           style="background-image: url('images/feixe_incidindo_celulas_cancerosas_v2.jpeg');">
+      <div class="feature-image-wrapper fade-to-left fade-on-alt"
+           role="img"
+           aria-label="Ilustração de feixe de radiação incidindo sobre células tumorais"
+           style="background-image: url('images/feixe_incidindo_celulas_cancerosas_v2.webp');">
       </div>
     </div>
   </div>
 </div>
 
-
-
-
 <div class="container-fluid">
   <div class="container">
-    <div class="feature-grid  grid-image-left">
+    <div class="feature-grid grid-image-left">
       <div class="feature-image-wrapper fade-to-right" 
-           style="background-image: url('images/imagem_pet_estilizada_v2.jpeg');">
+           role="img"
+           aria-label="Ilustração estilizada de tomografia por emissão de pósitrons (PET)"
+           style="background-image: url('images/imagem_pet_estilizada_v2.webp');">
       </div>
-    <div class="feature-text-content" style="margin-left: -5%;"> <h2 class="display-6">Moléculas Inteligentes</h2>
-      <p class="lead">
-          Para que as imagens médicas revelem o que é invisível e as terapias atinjam apenas o alvo certo, criamos "moléculas inteligentes" chamadas radiofármacos. Desenvolvemos e testamos novos compostos que guiam os equipamentos de imagem (PET/SPECT) ou entregam doses terapêuticas diretamente nas células doentes. Toda essa inovação é validada em rigorosos ensaios pré-clínicos, garantindo a segurança e a eficácia das tecnologias que chegarão aos hospitais.
-      </p>
+      <div class="feature-text-content feature-offset-left">
+        <h2 class="display-6">Moléculas Inteligentes</h2>
+        <p class="lead">
+            Para que as imagens médicas revelem o que é invisível e as terapias atinjam apenas o alvo certo, criamos "moléculas inteligentes" chamadas radiofármacos. Desenvolvemos e testamos novos compostos que guiam os equipamentos de imagem (PET/SPECT) ou entregam doses terapêuticas diretamente nas células doentes. Toda essa inovação é validada em rigorosos ensaios pré-clínicos, garantindo a segurança e a eficácia das tecnologias que chegarão aos hospitais.
+        </p>
+        <a href="grupos.html" class="btn btn-primary">
+            Conheça os grupos de pesquisa
+        </a>
+      </div>
     </div>
   </div>
 </div>
 
-<div class="container-fluid">
+<div class="container-fluid feature-band-alt">
   <div class="container">
     <div class="feature-grid grid-image-right">
-      <div class="feature-text-content text-end" style="margin-right: -5%;"> <h2 class="display-6">Inteligência que Acelera</h2>
+      <div class="feature-text-content feature-offset-right text-md-end">
+        <h2 class="display-6">Inteligência que Acelera</h2>
         <p class="lead">
-          O futuro da saúde passa pela análise inteligente de dados. No INTERAS, usamos aprendizado de máquina e <i>deep learning</i> para decifrar a complexa informação contida em imagens médicas e dados espectrais. Nossos algoritmos ajudam a identificar padrões invisíveis ao olho humano, tornando o diagnóstico mais rápido e assertivo. Além disso, criamos simulações computacionais para melhorar a entrega de doses,  para entender a origem das doenças e desenhar novas terapias.
+          O futuro da saúde passa pela análise inteligente de dados. No INTERAS, usamos aprendizado de máquina e <i>deep learning</i> para decifrar a complexa informação contida em imagens médicas e dados espectrais. Nossos algoritmos ajudam a identificar padrões invisíveis ao olho humano, tornando o diagnóstico mais rápido e assertivo. Além disso, criamos simulações computacionais para melhorar a entrega de doses, para entender a origem das doenças e desenhar novas terapias.
         </p>
         <a href="grupos.html#category=inteligência%20artificial" class="btn btn-primary">
             Veja os grupos que atuam nesse tema
         </a>
       </div>
-      <div class="feature-image-wrapper fade-to-left"
-           style="background-image: url('images/imagem_microscopia_rede_neural_v2.jpeg');">
+      <div class="feature-image-wrapper fade-to-left fade-on-alt"
+           role="img"
+           aria-label="Ilustração de microscopia integrada a rede neural artificial"
+           style="background-image: url('images/imagem_microscopia_rede_neural_v2.webp');">
       </div>
     </div>
   </div>
 </div>
-
 
 <div class="container-fluid">
   <div class="container">
-    <div class="feature-grid  grid-image-left">
+    <div class="feature-grid grid-image-left">
       <div class="feature-image-wrapper fade-to-right" 
-           style="background-image: url('images/image_conhecimento_transforma.jpeg');">
+           role="img"
+           aria-label="Ilustração sobre formação científica e translação do conhecimento para a saúde"
+           style="background-image: url('images/image_conhecimento_transforma.webp');">
       </div>
-    <div class="feature-text-content" style="margin-left: -5%;"> <h2 class="display-6"> Conhecimento que Transforma</h2>
-      <p class="lead">
-         Acreditamos que o conhecimento deve ser compartilhado. Formamos a próxima geração de cientistas, desde a iniciação científica até o pós-doutorado; através da atuação dos nossos pesquisadores nos diversos cursos de graduação e nos programas de pós-graduação, atuamos para melhorar a formação da nova geração, aperfeiçoar os profissionais em programas de Mestrado Profissional, Pós-Graduação Acadêmica e outros cursos para profissionais da saúde. Promovemos a colaboração internacional e trabalhamos para que nossas descobertas se tornem produtos e protocolos acessíveis no mercado e no SUS. Nosso compromisso é levar a ciência para além dos laboratórios, impactando diretamente a vida das pessoas. 
-      </p>
-      <a href="grupos.html#category=formacao" class="btn btn-primary">
+      <div class="feature-text-content feature-offset-left">
+        <h2 class="display-6">Conhecimento que Transforma</h2>
+        <p class="lead">
+           Acreditamos que o conhecimento deve ser compartilhado. Formamos a próxima geração de cientistas, desde a iniciação científica até o pós-doutorado; através da atuação dos nossos pesquisadores nos diversos cursos de graduação e nos programas de pós-graduação, atuamos para melhorar a formação da nova geração, aperfeiçoar os profissionais em programas de Mestrado Profissional, Pós-Graduação Acadêmica e outros cursos para profissionais da saúde. Promovemos a colaboração internacional e trabalhamos para que nossas descobertas se tornem produtos e protocolos acessíveis no mercado e no SUS. Nosso compromisso é levar a ciência para além dos laboratórios, impactando diretamente a vida das pessoas.
+        </p>
+        <a href="grupos.html#category=formação" class="btn btn-primary">
             Veja os grupos que atuam nesse tema
         </a>
+      </div>
     </div>
   </div>
 </div>
-
 ```
 
-
-
-
-
-
-
-
-
->>
-**Coordenação**: [Denise M. Zezell - IPEN - CNEN](/pessoas/coordenacao/denise-maria-zezell.html)  
-**Vice-Coordenação**: [Emiliano H. Medei  - UFRJ](/pessoas/coordenacao/emiliano-horacio-medei.html)
->>
-
-
-
+> **Coordenação:** [Denise M. Zezell — IPEN/CNEN](/pessoas/coordenacao/denise-maria-zezell.html)  
+> **Vice-Coordenação:** [Emiliano H. Medei — UFRJ](/pessoas/coordenacao/emiliano-horacio-medei.html)
 
 ---
 
 ::: {.content-container}
 ::: {.listing-block}
-<a href="noticias/index.qmd">
-
-## Últimas notícias do INTERAS 
-</a>
+## [Últimas notícias do INTERAS](noticias/index.qmd)
 
 ::: {#noticias}
 :::
@@ -191,17 +195,26 @@ Em paralelo, transformamos esse conhecimento em diagnóstico precoce. Desenvolve
 :::
 :::
 
-
-
 ::: {.content-container}
 ::: {.listing-block}
-<a href="publicacoes/index.qmd">
-
-## Últimas publicações do INTERAS 
-</a>
+## [Últimas publicações do INTERAS](publicacoes/index.qmd)
 
 ::: {#publicacoes}
 :::
+
+```{=html}
+<script>
+(() => {
+  const el = document.getElementById('listing-publicacoes');
+  if (el && !el.querySelector('.pagination')) {
+    const ul = document.createElement('ul');
+    ul.className = 'pagination d-none';
+    ul.setAttribute('aria-hidden', 'true');
+    el.appendChild(ul);
+  }
+})();
+</script>
+```
 
 :::
 :::

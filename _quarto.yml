@@ -19,6 +19,14 @@ project:
 
 website:
   title: "INTERAS"
+  site-url: "https://www.interas.org"
+  open-graph: true
+  twitter-card: true
+  cookie-consent:
+    type: express
+    style: headline
+    palette: light
+    language: pt
   announcement:
     id: news-video2-inst-1-2026
     icon: play-btn
@@ -67,8 +75,7 @@ website:
     right: 
       - icon: github
         href: https://github.com/ipencnensp/interaswebsite
-      - icon: twitter 
-        href: https://twitter.com/ 
+        aria-label: "Repositório GitHub do INTERAS"
   google-analytics: 'G-GSTPFS7CEE'
          
 # Adicione esta seção para que o Quarto copie os diretórios de fotos
@@ -79,14 +86,13 @@ resources:
   - "videos/videos_arqs/*.png"
   - "videos/videos_arqs/*.jpg"
   - "CNAME"
+  - "robots.txt"
   
 format:
   html:
     theme: 
       - materia
       - custom.scss
-    css-vars:
-      hero-bg: "url('images/topo_desvanecendo_sem_texto.jpeg')"
     link-external-newwindow: true
 
 lang: pt-BR

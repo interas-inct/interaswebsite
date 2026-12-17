@@ -45,6 +45,8 @@ ul.task-list li input[type="checkbox"] {
 <script src="../../site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="../../">
 <link href="../../images/favicon.ico" rel="icon">
+<script src="../../site_libs/cookie-consent/cookie-consent.js"></script>
+<link href="../../site_libs/cookie-consent/cookie-consent.css" rel="stylesheet">
 <script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="../../site_libs/quarto-html/popper.min.js"></script>
@@ -54,7 +56,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-a3c04294e2884985dc00f41ee4d0433c.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-7b544c22bd50ba3f7a69371f8e445a03.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -84,7 +86,7 @@ ul.task-list li input[type="checkbox"] {
 }</script>
 <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-GSTPFS7CEE"></script>
 
-<script type="text/javascript">
+<script type="text/plain" cookie-consent="tracking">
 
 window.dataLayer = window.dataLayer || [];
 function gtag(){dataLayer.push(arguments);}
@@ -92,7 +94,31 @@ gtag('js', new Date());
 gtag('config', 'G-GSTPFS7CEE', { 'anonymize_ip': true});
 </script>
 
+<script type="text/javascript" charset="UTF-8">
+document.addEventListener('DOMContentLoaded', function () {
+cookieconsent.run({
+  "notice_banner_type":"simple",
+  "consent_type":"express",
+  "palette":"light",
+  "language":"en",
+  "page_load_consent_levels":["strictly-necessary"],
+  "notice_banner_reject_button_hide":false,
+  "preferences_center_close_button_hide":false,
+  "website_name":""
+  ,
+"language":"pt-BR"
+  });
+});
+</script> 
+  
 
+
+<meta property="og:title" content="Método de dosimetria de aceleradores lineares com medidas ponto a ponto e sistema automatizado 3D – INTERAS">
+<meta property="og:description" content="Uma Radioterapia de qualidade requer a habilidade de determinar a dose absorvida com acurácia mínima de 95% em qualquer ponto de interesse no volume alvo no paciente. Para tanto, dados dosimétricos do feixe de tratamento são necessários para alimentar o sistema de planejamento que libera a dose de radiação. Para obtenção de tais dados deve ser empregado sistema automatizado de varredura de campo de radiação 3D, composto por fantoma e software. Tal sistema requer o uso de método de integração de sinal detector sincronizado com o seu tempo de varredura. O objetivo deste trabalho foi desenvolver um sistema de automatizado de varredura ponto a ponto para obtenção de parâmetros dosimétricos de feixes do acelerador linear utilizados em radioterapia. Para isso, sistema composto por um fantoma de água com sistema automatizado de posicionamento de detector e um modelo matemático (software) foi desenvolvido, sendo denominado de Phantom Telles. O modelo matemático, chamado de FOCAL usa aproximações da equação de transporte para interpolar os dados medidos e simular medidas realizadas com sistemas de varredura comerciais. O Phantom-Telles foi validado no Real Hospital Português em Recife, por meio de comparação com dados de percentagem de dose profunda (PDD) e perfil de campo de radiação de 6 MV do acelerador linear VARIAN-Truebeam obtidas com um 3D Blue Phantom (IBA). Os resultados das medições de PDD e perfil de campo mostraram que os dados obtidos com o Phantom-Telles estavam em conformidade com os obtidos com o Blue Phantom, com variações de até 1% em regiões de alto gradiente de dose, sendo menores que 1% nas outras regiões. Os resultados indicam que o Phantom-Telles tem potencial para uso em controle de qualidade e comissionamento de aceleradores lineares.">
+<meta property="og:site_name" content="INTERAS">
+<meta name="twitter:title" content="Método de dosimetria de aceleradores lineares com medidas ponto a ponto e sistema automatizado 3D – INTERAS">
+<meta name="twitter:description" content="Uma Radioterapia de qualidade requer a habilidade de determinar a dose absorvida com acurácia mínima de 95% em qualquer ponto de interesse no volume alvo no paciente. Para tanto, dados dosimétricos do feixe de tratamento são necessários para alimentar o sistema de planejamento que libera a dose de radiação. Para obtenção de tais dados deve ser empregado sistema automatizado de varredura de campo de radiação 3D, composto por fantoma e software. Tal sistema requer o uso de método de integração de sinal detector sincronizado com o seu tempo de varredura. O objetivo deste trabalho foi desenvolver um sistema de automatizado de varredura ponto a ponto para obtenção de parâmetros dosimétricos de feixes do acelerador linear utilizados em radioterapia. Para isso, sistema composto por um fantoma de água com sistema automatizado de posicionamento de detector e um modelo matemático (software) foi desenvolvido, sendo denominado de Phantom Telles. O modelo matemático, chamado de FOCAL usa aproximações da equação de transporte para interpolar os dados medidos e simular medidas realizadas com sistemas de varredura comerciais. O Phantom-Telles foi validado no Real Hospital Português em Recife, por meio de comparação com dados de percentagem de dose profunda (PDD) e perfil de campo de radiação de 6 MV do acelerador linear VARIAN-Truebeam obtidas com um 3D Blue Phantom (IBA). Os resultados das medições de PDD e perfil de campo mostraram que os dados obtidos com o Phantom-Telles estavam em conformidade com os obtidos com o Blue Phantom, com variações de até 1% em regiões de alto gradiente de dose, sendo menores que 1% nas outras regiões. Os resultados indicam que o Phantom-Telles tem potencial para uso em controle de qualidade e comissionamento de aceleradores lineares.">
+<meta name="twitter:card" content="summary">
 </head>
 
 <body class="nav-fixed fullcontent quarto-light">
@@ -188,7 +214,7 @@ gtag('config', 'G-GSTPFS7CEE', { 'anonymize_ip': true});
 <div class="quarto-title">
 <h1 class="title">Método de dosimetria de aceleradores lineares com medidas ponto a ponto e sistema automatizado 3D</h1>
   <div class="quarto-categories">
-    <div class="quarto-category">article</div>
+    <div class="quarto-category">Artigo</div>
   </div>
   </div>
 
@@ -232,17 +258,11 @@ gtag('config', 'G-GSTPFS7CEE', { 'anonymize_ip': true});
 
 
 <nav aria-label="breadcrumb">
-<ol class="breadcrumb">
-<li class="breadcrumb-item">
-<a href="../../index.html">Home</a>
-</li>
-<li class="breadcrumb-item">
-<a href="../index.html">Publicações</a>
-</li>
-<li class="breadcrumb-item active" aria-current="page">
-Método de dosimetria de aceleradores lineares com medidas ponto a ponto e sistema automatizado 3D
-</li>
-</ol>
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Método de dosimetria de aceleradores lineares com medidas ponto a ponto e sistema automatizado 3D</li>
+  </ol>
 </nav>
 
 
@@ -255,6 +275,7 @@ Método de dosimetria de aceleradores lineares com medidas ponto a ponto e siste
     ponto a ponto e sistema automatizado 3D},
   volume = {17},
   date = {2023-12-18},
+  url = {https://www.interas.org/publicacoes/artigos/telles_metodo_2023.html},
   doi = {10.29384/rbfm.2023.v17.19849001750},
   langid = {pt-BR},
   abstract = {Uma Radioterapia de qualidade requer a habilidade de
@@ -365,7 +386,7 @@ Física Médica, December 18. <a href="https://doi.org/10.29384/rbfm.2023.v17.19
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/www\.interas\.org");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
@@ -709,18 +730,12 @@ Física Médica, December 18. <a href="https://doi.org/10.29384/rbfm.2023.v17.19
     </div>   
     <div class="nav-footer-center">
 <p>Copyright 2026 INTERAS</p>
-</div>
+<div class="cookie-consent-footer"><a href="#" id="open_preferences_center">Cookie Preferences</a></div></div>
     <div class="nav-footer-right">
       <ul class="footer-items list-unstyled">
     <li class="nav-item compact">
     <a class="nav-link" href="https://github.com/ipencnensp/interaswebsite">
-      <i class="bi bi-github" role="img">
-</i> 
-    </a>
-  </li>  
-    <li class="nav-item compact">
-    <a class="nav-link" href="https://twitter.com/">
-      <i class="bi bi-twitter" role="img">
+      <i class="bi bi-github" role="img" aria-label="Repositório GitHub do INTERAS">
 </i> 
     </a>
   </li>  

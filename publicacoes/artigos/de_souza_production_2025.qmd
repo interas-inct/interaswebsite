@@ -9,7 +9,7 @@ author:
   - name: Machado, Álisson Rocha
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Tribology International"
   volume: 212
@@ -24,3 +24,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Production and characterization of texture in PCD cutting tools with femtosecond laser: Analysis of texture quality and surface integrity in the turning of AA2011-T4 aluminum</li>
   </ol>
 </nav>
+```

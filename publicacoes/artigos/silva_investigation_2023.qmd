@@ -10,7 +10,7 @@ author:
   - name: Souza, Divanizia N.
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Applied Radiation and Isotopes"
   volume: 199
@@ -25,3 +25,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Investigation of dosimetric properties of CaSO4:Mn phosphor prepared using slow evaporation route</li>
   </ol>
 </nav>
+```

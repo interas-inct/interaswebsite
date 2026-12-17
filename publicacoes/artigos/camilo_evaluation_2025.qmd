@@ -12,7 +12,7 @@ author:
   - name: Leite, Ana Kober Nogueira
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Brazilian Journal of Otorhinolaryngology"
   volume: 91
@@ -28,3 +28,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Evaluation of epithelial-to-mesenchymal transition and Ki-67 index in aggressive papillary thyroid cancer</li>
   </ol>
 </nav>
+```

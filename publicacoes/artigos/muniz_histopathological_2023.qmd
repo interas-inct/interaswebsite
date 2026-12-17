@@ -9,7 +9,7 @@ author:
   - name: Felipe, Joaquim Cezar
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Computer Methods and Programs in Biomedicine"
   volume: 231
@@ -24,3 +24,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Histopathological diagnosis of colon cancer using micro-FTIR hyperspectral imaging and deep learning</li>
   </ol>
 </nav>
+```

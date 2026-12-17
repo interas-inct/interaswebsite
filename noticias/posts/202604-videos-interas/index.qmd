@@ -4,6 +4,7 @@ author: "Mário O. de Menezes"
 date: "2026-04-15"
 categories: [divulgação, pesquisa, vídeos]
 image: "noticia-videos.png"
+image-alt: "INTERAS lança série de vídeos sobre as diversas pesquisas em andamento"
 ---
 
 O INTERAS acaba de disponibilizar uma série de vídeos divulgando algumas de suas pesquisas e laboratórios integrantes do Instituto. 

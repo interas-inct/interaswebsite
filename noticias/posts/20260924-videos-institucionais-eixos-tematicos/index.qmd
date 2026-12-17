@@ -4,6 +4,7 @@ author: "Mário O. de Menezes"
 date: "2026-09-24"
 categories: [divulgação, institucional, vídeos, pesquisa]
 image: "featured.png"
+image-alt: "INCT INTERAS lança série de vídeos institucionais dedicados aos seus eixos estratégicos de pesquisa"
 ---
 
 O Instituto Nacional de Ciência e Tecnologia em Radiações na Saúde (**INCT INTERAS**) acaba de lançar uma trilogia de vídeos institucionais temáticos, concebida para aprofundar, detalhar e complementar a visão panorâmica apresentada em seu [Vídeo Institucional Geral](/videos/videos_arqs/video_institucional_1.qmd). A nova série audiovisual percorre as três vertentes científicas fundamentais que estruturam as pesquisas e inovações do Instituto: **Diagnóstico**, **Pesquisa Translacional** e **Tratamento**.

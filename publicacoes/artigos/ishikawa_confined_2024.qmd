@@ -10,7 +10,7 @@ author:
   - name: Martinho, Herculano
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "ACS Omega"
   volume: 9
@@ -26,3 +26,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Confined Water Dynamics in the Scaffolds of Polylactic Acid</li>
   </ol>
 </nav>
+```

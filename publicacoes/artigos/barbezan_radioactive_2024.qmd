@@ -17,7 +17,7 @@ author:
   - name: Rostelato, Maria Elisa C. M.
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Nanotheranostics"
   volume: 8
@@ -33,3 +33,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Radioactive gold nanoparticles coated with BSA: A promising approach for prostate cancer treatment</li>
   </ol>
 </nav>
+```

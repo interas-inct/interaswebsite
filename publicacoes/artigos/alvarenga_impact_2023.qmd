@@ -14,7 +14,7 @@ author:
   - name: Matos, Leandro Luongo De
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Brazilian Journal of Otorhinolaryngology"
   volume: 89
@@ -30,3 +30,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Impact of the COVID-19 Pandemic on Brazilian Head and Neck Surgery Centers</li>
   </ol>
 </nav>
+```

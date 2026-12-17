@@ -11,7 +11,7 @@ author:
   - name: Waldman, Walter R.
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Journal of Environmental Management"
   volume: 373
@@ -26,3 +26,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Forensic determination of adhesive vinyl microplastics in urban soils</li>
   </ol>
 </nav>
+```

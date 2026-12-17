@@ -13,7 +13,7 @@ author:
   - name: Santos, Thiago Oliveira
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Journal of Radioanalytical and Nuclear Chemistry"
   volume: 332
@@ -29,3 +29,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Natural radioisotopes and chemical elements causing carcinogenic risks in soils of urban green spaces in the Metropolitan Region of Recife, Pernambuco, Brazil?</li>
   </ol>
 </nav>
+```

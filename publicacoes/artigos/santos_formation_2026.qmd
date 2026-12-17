@@ -7,7 +7,7 @@ author:
   - name: Caldas, L.
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Next Materials"
   volume: 11
@@ -22,3 +22,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Formation of dysprosium doped yttria (YDy) powders with EPR response</li>
   </ol>
 </nav>
+```

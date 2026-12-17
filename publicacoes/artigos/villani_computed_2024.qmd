@@ -9,7 +9,7 @@ author:
   - name: Campos, L.L.
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Radiation Physics and Chemistry"
   volume: 224
@@ -24,3 +24,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Computed tomography imaging analysis of a fused filament fabrication (FFF) 3D printed neck-thyroid phantom for multidisciplinary purposes</li>
   </ol>
 </nav>
+```

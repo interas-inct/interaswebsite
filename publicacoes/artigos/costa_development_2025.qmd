@@ -14,7 +14,7 @@ author:
   - name: Genezini, F. A.
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Journal of Radioanalytical and Nuclear Chemistry"
   volume: 334
@@ -30,3 +30,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Development and performance of a low-cost, solid-state, thermal neutron sensor with a 10B converter</li>
   </ol>
 </nav>
+```

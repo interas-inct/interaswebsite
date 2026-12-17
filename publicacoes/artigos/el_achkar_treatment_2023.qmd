@@ -12,7 +12,7 @@ author:
   - name: others
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Oral Surgery, Oral Medicine, Oral Pathology and Oral Radiology"
   volume: 136
@@ -27,3 +27,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">TREATMENT OF ORAL VASCULAR MALFORMATIONS WITH ETHAMOLIN: A REPORT OF TWO CASES</li>
   </ol>
 </nav>
+```

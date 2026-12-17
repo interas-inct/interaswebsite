@@ -7,7 +7,7 @@ author:
   - name: Matos, Leandro Luongo
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Oral Oncology"
   volume: 159
@@ -22,3 +22,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Metastasis to the ciliary body and iris from a parotid carcinoma</li>
   </ol>
 </nav>
+```

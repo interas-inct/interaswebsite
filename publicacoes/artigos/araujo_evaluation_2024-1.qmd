@@ -14,7 +14,7 @@ author:
   - name: Landulfo, Eduardo
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Ocean and Coastal Research"
   volume: 72
@@ -29,3 +29,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Evaluation of the potential for greenhouse gas (CO2, CH4) emissions in the southern São Paulo coastal region, Cananéia-Iguape system</li>
   </ol>
 </nav>
+```

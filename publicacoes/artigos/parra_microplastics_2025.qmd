@@ -11,7 +11,7 @@ author:
   - name: Cotrim, Marycel Elena Barboza
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Marine Pollution Bulletin"
   volume: 210
@@ -26,3 +26,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Microplastics in Santos São Vicente estuarine – Hotspot in sediments caused by low energy hydrodynamic events in strongly populated areas</li>
   </ol>
 </nav>
+```

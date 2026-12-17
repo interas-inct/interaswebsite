@@ -4,6 +4,7 @@ author: "Mário O. de Menezes"
 date: "2025-04-02"
 categories: [divulgação]
 image: "heart-atrial-fibrillation-artistic.jpg"
+image-alt: "Vice-Coordenador do INTERAS teve artigo figurando na Capa da Revista Nature"
 ---
 
 # Fibrilação Atrial e Inflamação: A Descoberta do Prof. Emiliano Medei que Conquistou a Capa da Nature

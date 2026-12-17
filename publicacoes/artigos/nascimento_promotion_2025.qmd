@@ -16,7 +16,7 @@ author:
   - name: Pacheco, Jose G.A.
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Catalysis Today"
   volume: 458
@@ -31,3 +31,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Promotion effect of nickel on the stability of NiMnAl catalysts for the PET glycolysis</li>
   </ol>
 </nav>
+```

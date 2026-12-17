@@ -15,7 +15,7 @@ author:
   - name: Fontes, Adriana
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "International Journal of Nanomedicine"
   volume: Volume 18
@@ -30,3 +30,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">A Novel Strategy Based on Zn(II) Porphyrins and Silver Nanoparticles to Photoinactivate Candida albicans</li>
   </ol>
 </nav>
+```

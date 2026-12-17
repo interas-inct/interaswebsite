@@ -11,7 +11,7 @@ author:
   - name: Seabra, Amedea Barozzi
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "International Journal of Pharmaceutics"
   volume: 640
@@ -26,3 +26,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Chronic exposure to nitric oxide sensitizes prostate cancer cells and improved ZnO/CisPt NPs cytotoxicity and selectivity</li>
   </ol>
 </nav>
+```

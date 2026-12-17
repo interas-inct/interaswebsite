@@ -28,7 +28,7 @@ author:
   - name: Diaz, Thiago P.
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Scientific Reports"
   volume: 15
@@ -44,3 +44,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Evidence of the consequences of the prolonged fire season on air quality and public health from 2024 São Paulo (Brazil) data</li>
   </ol>
 </nav>
+```

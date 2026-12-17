@@ -2,11 +2,12 @@
 title: "Grupo de Pesquisas em Computação e Inteligência Artificial em Nuclear e Saúde"
 description: "O Grupo de Computação e Inteligência Artificial em Nuclear e Saúde (CINAS) atua na fronteira do conhecimento, preenchendo a lacuna entre o desenvolvimento algorítmico e a aplicação crítica em infraestruturas nucleares e ambientes clínicos. Nossa missão é desenvolver metodologias que incorporam o conhecimento físico e biológico (domain knowledge) dentro da arquitetura de modelos inteligentes."
 image: "/images/grupos/logo_CINAS_348x348.png"
+image-alt: "Grupo de Pesquisas em Computação e Inteligência Artificial em Nuclear e Saúde"
 categories:
   - inteligência artificial
   - computação científica
   - dados
-  - formacao
+  - formação
 ---
 
 ## Sobre o Grupo

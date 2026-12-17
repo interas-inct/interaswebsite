@@ -10,7 +10,7 @@ author:
   - name: Matos, Leandro Luongo
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Oral Oncology"
   volume: 169
@@ -25,3 +25,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Survival patterns and prognostic stratification based on distant metastasis characteristics in oral squamous cell carcinoma</li>
   </ol>
 </nav>
+```

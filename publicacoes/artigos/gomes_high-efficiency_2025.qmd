@@ -10,7 +10,7 @@ author:
   - name: De Rossi, Wagner
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "EJNMMI Radiopharmacy and Chemistry"
   volume: 10
@@ -26,3 +26,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">High-efficiency [18F]fluoride pre-concentration using a laser-micromachined anion-exchange micro-cartridge</li>
   </ol>
 </nav>
+```

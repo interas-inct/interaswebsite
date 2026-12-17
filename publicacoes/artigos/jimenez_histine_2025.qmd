@@ -13,7 +13,7 @@ author:
   - name: Da Silva Martinho, Herculano
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Spectrochimica Acta Part A: Molecular and Biomolecular Spectroscopy"
   volume: 340
@@ -28,3 +28,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Histine, carbohydrates/polysaccharides, and proteins with β -sheet conformation as promising staging markers for oral squamous cell carcinoma</li>
   </ol>
 </nav>
+```

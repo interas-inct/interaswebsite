@@ -57,6 +57,8 @@ for (i in 1:nrow(pubs_df)) {
     # Etapa 1: Conversões específicas de LaTeX para HTML
     text <- gsub("\\$\\^\\{(?:\\\\textrm\\{)?(.*?)\\}?\\}\\$", "<sup>\\1</sup>", text, perl = TRUE)
     text <- gsub("\\$\\_\\{(?:\\\\textrm\\{)?(.*?)\\}?\\}\\$", "<sub>\\1</sub>", text, perl = TRUE)
+    text <- gsub("\\\\textit\\{(.*?)\\}", "<i>\\1</i>", text, perl = TRUE)
+    text <- gsub("\\\\textbf\\{(.*?)\\}", "<b>\\1</b>", text, perl = TRUE)
     
     # Etapa 2: Tratamento de comandos LaTeX e caracteres de escape comuns
     text <- gsub("\\\\textless\\s*\\{?\\}?", "<", text)
@@ -82,7 +84,7 @@ for (i in 1:nrow(pubs_df)) {
   raw_author <- ifelse("AUTHOR" %in% names(pub) && !is.na(pub$AUTHOR), pub$AUTHOR, "Autor Desconhecido")
   authors_list <- unlist(strsplit(raw_author, " and "))
   authors_list <- sapply(authors_list, sanitize_for_yaml, USE.NAMES = FALSE) # Limpa as chaves e sujeiras de cada autor
-  authors_yaml <- paste0("  - name: ", authors_list, collapse = "\n")
+  authors_yaml <- paste0('  - name: "', authors_list, '"', collapse = "\n")
   
   date_formatted <- NA
   if ("DATE" %in% names(pub) && !is.na(pub$DATE)) {
@@ -95,7 +97,14 @@ for (i in 1:nrow(pubs_df)) {
     date_formatted <- ifelse("YEAR" %in% names(pub) && !is.na(pub$YEAR), paste0(pub$YEAR, "-01-01"), as.character(Sys.Date()))
   }
   
-  bibtype <- ifelse("BIBTYPE" %in% names(pub) && !is.na(pub$BIBTYPE), pub$BIBTYPE, "misc")
+  bibtype_raw <- ifelse("BIBTYPE" %in% names(pub) && !is.na(pub$BIBTYPE), tolower(pub$BIBTYPE), "misc")
+  bibtype <- switch(bibtype_raw,
+    "article" = "Artigo",
+    "inproceedings" = "Anais de Evento",
+    "incollection" = "Capítulo de Livro",
+    "book" = "Livro",
+    "Outros"
+  )
   
   iniciohtml <- "{=html}"
   
@@ -150,6 +159,7 @@ categories: [{bibtype}]
     <li class="breadcrumb-item active" aria-current="page">{title}</li>
   </ol>
 </nav>
+```
 ')
   
   # 4. Escrever o conteúdo no arquivo .qmd

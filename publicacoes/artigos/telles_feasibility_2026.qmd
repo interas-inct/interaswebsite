@@ -14,7 +14,7 @@ author:
   - name: Santos, Luiz Antonio P.
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Radiation Physics and Chemistry"
   volume: 244
@@ -29,3 +29,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Feasibility of using MOSFET to measure output factors of small radiotherapy fields</li>
   </ol>
 </nav>
+```

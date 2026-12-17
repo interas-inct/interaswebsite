@@ -2,9 +2,10 @@
 title: "Laboratório de Imunologia Cardiovascular"
 description: "Nosso principal eixo de pesquisa diz respeito ao estudo do impacto da resposta inflamatória e o sistema imune nas mudanças cardiovasculares observadas na Síndrome Cardiorenal e o papel das toxinas urêmicas sulfato de indoxyl e sulfato p-cresyl no desenvolvimento da síndrome cardiorenal."
 image: "/images/grupos/logo_lab_imunologia_cardiovascular_ufabc.jpg"
+image-alt: "Laboratório de Imunologia Cardiovascular"
 categories:
-  - diagnostico
-  - formacao
+  - diagnóstico
+  - formação
 bread-crumbs: true
 ---
 

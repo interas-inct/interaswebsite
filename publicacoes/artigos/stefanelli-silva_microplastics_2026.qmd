@@ -13,7 +13,7 @@ author:
   - name: Sumida, Paulo Y.G.
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Marine Pollution Bulletin"
   volume: 224
@@ -28,3 +28,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Microplastics and POPs on the Southwestern Atlantic deep-sea floor: a study of megafauna and sediments</li>
   </ol>
 </nav>
+```

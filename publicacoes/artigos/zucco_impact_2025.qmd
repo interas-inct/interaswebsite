@@ -17,7 +17,7 @@ author:
   - name: Almeida, Janete Dias
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Heliyon"
   volume: 11
@@ -33,3 +33,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Impact of crack cocaine on salivary nucleic acids, enzymes, esters, and lipids: A fourier-transform infrared spectroscopy study</li>
   </ol>
 </nav>
+```

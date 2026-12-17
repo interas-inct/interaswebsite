@@ -7,7 +7,7 @@ author:
   - name: Campos, L.L.
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Journal of Alloys and Compounds"
   volume: 1003
@@ -22,3 +22,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Effect of thulium on promotion of dose-response behaviour of yttria based rods by Electron Paramagnetic Resonance</li>
   </ol>
 </nav>
+```

@@ -15,7 +15,7 @@ author:
   - name: Silva, Bruna Carteiro
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Brazilian Journal of Otorhinolaryngology"
   volume: 92
@@ -31,3 +31,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Competencies in head and neck surgery teaching for specialty residents. Position statement of Brazilian Head and Neck Surgery Society</li>
   </ol>
 </nav>
+```

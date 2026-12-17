@@ -10,7 +10,7 @@ author:
   - name: Cernea, Claudio Roberto
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Brazilian Journal of Otorhinolaryngology"
   volume: 91
@@ -26,3 +26,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Can the co-localization of CD8+, PD-1, PD-L1 AND PD-L2 patterns provide guidance in clinical outcomes of patients with head and neck cutaneous squamous cell carcinoma?</li>
   </ol>
 </nav>
+```

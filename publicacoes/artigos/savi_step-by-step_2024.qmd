@@ -11,7 +11,7 @@ author:
   - name: Potiens, M.P.A.
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Radiation Physics and Chemistry"
   volume: 223
@@ -26,3 +26,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Step-by-step of 3D printing a head-and-neck phantom: Proposal of a methodology using fused filament fabrication (FFF) technology</li>
   </ol>
 </nav>
+```

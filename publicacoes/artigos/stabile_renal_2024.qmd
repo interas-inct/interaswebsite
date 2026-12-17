@@ -12,7 +12,7 @@ author:
   - name: Fürstenau, Cristina Ribas
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Biochimie"
   volume: 222
@@ -27,3 +27,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Renal ischemia and reperfusion impact the purinergic signaling in a vascular bed distant from the injured site</li>
   </ol>
 </nav>
+```

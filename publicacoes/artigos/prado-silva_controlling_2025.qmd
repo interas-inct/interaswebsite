@@ -10,7 +10,7 @@ author:
   - name: Sant’Ana, Anderson S.
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Food Control"
   volume: 167
@@ -25,3 +25,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Controlling Alicyclobacillus acidoterrestris spores contamination on orange surfaces using different photosensitizers and light sources</li>
   </ol>
 </nav>
+```

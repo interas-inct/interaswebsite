@@ -11,7 +11,7 @@ author:
   - name: Kowalski, Luiz Paulo
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Clinics"
   volume: 80
@@ -26,3 +26,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Different treatment modalities for advanced laryngeal cancer: improvement of oncological outcomes after tumor board implementation</li>
   </ol>
 </nav>
+```

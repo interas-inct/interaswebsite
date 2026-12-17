@@ -7,7 +7,7 @@ author:
   - name: Souza, Divanizia.N.
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Radiation and Environmental Biophysics"
   volume: 63
@@ -23,3 +23,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Evaluation of conventional IMRT and VMAT strategies for postmastectomy radiation therapy after immediate implant-based reconstruction using the new ESTRO-ACROP contouring guidelines</li>
   </ol>
 </nav>
+```

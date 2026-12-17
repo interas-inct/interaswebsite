@@ -8,7 +8,7 @@ author:
   - name: Wetter, Niklaus Ursus
 abstract: > 
   The photoelastic dispersion coefficient represents the relationship between stress and the differences in refractive indices in a birefringent material. However, determining the coefficient using photoelasticity is challenging, as it is difficult to determine the refractive indices within photoelastic samples that are under tension. Here we present, for the first time, to our knowledge, the use of polarized digital holography to investigate the wavelength dependence of the dispersion coefficient in a photoelastic material. A digital method is proposed to analyze and correlate the differences in mean external stress with differences in mean phase. The results confirm the wavelength dependence of the dispersion coefficient, with an accuracy improvement of 25% compared to other photoelasticity methods.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Journal of the Optical Society of America A"
   volume: 40
@@ -24,3 +24,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Characterization of the photoelastic dispersion coefficient using polarized digital holography</li>
   </ol>
 </nav>
+```

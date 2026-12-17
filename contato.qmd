@@ -9,7 +9,7 @@ bread-crumbs: false
 
 ## Sede do INTERAS
 
-#### IPEN 
+### IPEN 
 
 O INTERAS tem sede no IPEN - Instituto de Pesquisas Energéticas e Nucleares.
 
@@ -29,9 +29,8 @@ O INTERAS tem sede no IPEN - Instituto de Pesquisas Energéticas e Nucleares.
   <p class="card-text text-muted small mb-1">Secretaria INTERAS</p>
   
   <div class="d-flex align-items-center gap-3">
-    <span>
-      <i class="bi bi-telephone-fill text-secondary"></i> +5511 2810-1646
-    </span>
+    <a href="tel:+551128101646" class="text-decoration-none">
+      <i class="bi bi-telephone-fill text-secondary" aria-hidden="true"></i> +55 11 2810-1646
     </a>
   </div>
 </div>
@@ -39,24 +38,8 @@ O INTERAS tem sede no IPEN - Instituto de Pesquisas Energéticas e Nucleares.
 <hr>
 
 <div class="alert alert-light mt-3 mb-0 border" role="alert">
-  <small><strong><i class="bi bi-clock"></i> Horário de Atendimento:</strong><br>
+  <small><strong><i class="bi bi-clock" aria-hidden="true"></i> Horário de Atendimento:</strong><br>
   Segunda a Sexta-feira: 08h00 às 16h45</small>
-</div>
-
-
-<hr>
-
-<!-- <i class="bi bi-share-fill text-primary"></i> Redes Sociais<br> -->
-
-<!-- Acompanhe nossas novidades, defesas e eventos: -->
-
-<div class="d-flex gap-3 mt-3">
-  <!-- <a href="https://www.instagram.com/mptrcs.ipen/" class="btn btn-outline-danger" target="_blank"> -->
-  <!--   <i class="bi bi-instagram"></i> Instagram -->
-  <!-- </a> -->
-  <!-- <a href="LINK_LINKEDIN" class="btn btn-outline-primary" target="_blank"> -->
-  <!--   <i class="bi bi-linkedin"></i> LinkedIn -->
-  <!-- </a> -->
 </div>
 ```
 
@@ -75,7 +58,10 @@ Para entrar em contato, use nosso email:
 
 <br>
 
-### <i class="bi bi-envelope-at text-primary"></i> inctinteras@gmail.com
+<p class="h5 mb-3">
+  <i class="bi bi-envelope-at text-primary" aria-hidden="true"></i>
+  <a href="mailto:inctinteras@gmail.com">inctinteras@gmail.com</a>
+</p>
 
 <br>
 

@@ -2,9 +2,10 @@
 title: "Laboratório de Cardioimunologia"
 description: "Nosso principal eixo de pesquisa diz respeito ao estudo de como o coração e o sistema imune conversam entre si."
 image: "/images/grupos/lab_cardioimunologia_g.jpeg"
+image-alt: "Laboratório de Cardioimunologia"
 categories:
-  - diagnostico
-  - formacao
+  - diagnóstico
+  - formação
 ---
 
 ## Sobre o Laboratório

@@ -21,7 +21,7 @@ author:
   - name: Ferrarotto, Renata
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Oral Oncology"
   volume: 169
@@ -36,3 +36,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Exploring TROP2 expression in oropharyngeal squamous cell carcinoma: Association with prognosis and tumor immune microenvironment composition</li>
   </ol>
 </nav>
+```

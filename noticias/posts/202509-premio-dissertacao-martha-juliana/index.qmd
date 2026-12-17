@@ -4,6 +4,7 @@ author: "Mário O. de Menezes"
 date: "2025-09-10"
 categories: [divulgação]
 image: "image1 - Mario Menezes.jpg"
+image-alt: "Prêmio CNEN 2025 de Teses e Dissertações"
 ---
 
 Parabenizamos a Dra. Martha Simões Ribeiro e sua aluna, Juliana Cristina Oliverio de Araújo, pelo prêmio de melhor dissertação na Categoria Pós-Graduação Stricto-Sensu Mestrado Profissional. 

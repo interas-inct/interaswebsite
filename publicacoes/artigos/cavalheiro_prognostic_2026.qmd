@@ -10,7 +10,7 @@ author:
   - name: Kowalski, Luiz Paulo
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Brazilian Journal of Otorhinolaryngology"
   volume: 92
@@ -26,3 +26,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Prognostic significance of minimal extrathyroidal extension in differentiated thyroid carcinoma: a retrospective cohort study</li>
   </ol>
 </nav>
+```

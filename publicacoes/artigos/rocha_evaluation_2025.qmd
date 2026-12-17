@@ -11,7 +11,7 @@ author:
   - name: Cernea, Claudio Roberto
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Brazilian Journal of Otorhinolaryngology"
   volume: 91
@@ -26,3 +26,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Evaluation of clinical outcomes after partial horizontal laryngectomy</li>
   </ol>
 </nav>
+```

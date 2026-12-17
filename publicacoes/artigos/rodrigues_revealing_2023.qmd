@@ -11,7 +11,7 @@ author:
   - name: Souza, Divanizia Do Nascimento
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Physica B: Condensed Matter"
   volume: 666
@@ -26,3 +26,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Revealing the intrinsic nature of Eu-doped lead phosphate: A study using density functional theory</li>
   </ol>
 </nav>
+```

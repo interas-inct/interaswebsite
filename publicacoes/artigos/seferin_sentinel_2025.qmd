@@ -13,7 +13,7 @@ author:
   - name: Matos, Leandro Luongo
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Brazilian Journal of Otorhinolaryngology"
   volume: 91
@@ -28,3 +28,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Sentinel lymph node biopsy in early oral cavity tumors: Evaluation of the oncologic efficacy compared to elective neck dissection</li>
   </ol>
 </nav>
+```

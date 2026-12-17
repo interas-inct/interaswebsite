@@ -10,7 +10,7 @@ author:
   - name: Kato, Mario T.
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Food Chemistry"
   volume: 481
@@ -25,3 +25,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Microwave-assisted digestion for multi-elemental determination in beans, basil, and mint by ICP OES and flame photometry: An eco-friendly alternative</li>
   </ol>
 </nav>
+```

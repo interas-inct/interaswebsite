@@ -15,7 +15,7 @@ author:
   - name: Rohde, Claudia
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Bulletin of Environmental Contamination and Toxicology"
   volume: 112
@@ -31,3 +31,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Accessing the Health Risk of Ingestion of Surface Water from Lucrécia and Parelhas Dams in Northeast Brazil Using the Sentinel Organism Drosophila melanogaster</li>
   </ol>
 </nav>
+```

@@ -10,7 +10,7 @@ author:
   - name: Neto, Miguel M.
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Journal of Radioanalytical and Nuclear Chemistry"
   volume: 334
@@ -26,3 +26,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Analysis of filters in the recovery of Cs, Co, U, and Th isotopes through chemical extraction</li>
   </ol>
 </nav>
+```

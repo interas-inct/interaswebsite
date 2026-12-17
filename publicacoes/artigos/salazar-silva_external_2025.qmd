@@ -10,7 +10,7 @@ author:
   - name: Caldeira, Celso Luiz
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Journal of Endodontics"
   volume: 51
@@ -26,3 +26,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">External Root Temperature and Its Relationship With Dentin Thickness During Gutta-Percha Removal Procedures With Ultrasound. An Ex Vivo Study</li>
   </ol>
 </nav>
+```

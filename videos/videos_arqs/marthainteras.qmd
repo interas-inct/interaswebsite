@@ -3,6 +3,7 @@ title: "Diversas aplicações de lasers como coadjuvante em processos clínicos 
 date: "2026-04-10"
 description: "Apresentação do trabalho da Dra Martha Simões"
 image: "INTERAS_Martha.png"
+image-alt: "Diversas aplicações de lasers como coadjuvante em processos clínicos -- INTERAS 2026"
 categories: [Dosimetria, Fotônica, Ótica]
 ---
 

@@ -11,7 +11,7 @@ author:
   - name: Bachmann, Luciano
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Instrumentation Science & Technology"
   volume: 54
@@ -27,3 +27,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Portable spatial frequency Domain imaging using Open-source tools</li>
   </ol>
 </nav>
+```

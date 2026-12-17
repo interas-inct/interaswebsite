@@ -2,3 +2,29 @@
 title: "Áreas de Pesquisa"
 ---
 
+O INCT INTERAS articula uma rede transdisciplinar em torno de cinco eixos principais, integrando radiações (da luz visível às radiações ionizantes), nanotecnologia, radiofármacos e Inteligência Artificial aplicados à saúde.
+
+## 1. A Luz que Revela (Diagnóstico Óptico e Espectroscopia)
+Investigação de mecanismos de doenças em modelos experimentais com feixes de luz e desenvolvimento de métodos diagnósticos rápidos e minimamente invasivos baseados em espectroscopia Raman e no Infravermelho associadas a algoritmos de Inteligência Artificial sobre biofluídos (como sangue e saliva).
+
+[Ver grupos que atuam em Diagnóstico](grupos.html#category=diagnóstico)
+
+## 2. Radiação que Cura (Terapias Avançadas)
+Desenvolvimento e aprimoramento de estratégias terapêuticas com radiação controlada, abrangendo radioterapia, nanobraquiterapia com nanopartículas para tratamentos localizados, lasers cirúrgicos e terapias fotodinâmicas para controle de infecções e tumores.
+
+[Ver grupos que atuam em Terapias](grupos.html#category=terapias)
+
+## 3. Moléculas Inteligentes (Radiofármacos e Imagem Molecular)
+Síntese, marcação e validação pré-clínica de novos radiofármacos para diagnóstico por imagem molecular (PET/SPECT) e radioterapia alvo-dirigida, visando maior especificidade e segurança na translação clínica.
+
+[Conhecer os grupos de pesquisa](grupos.html)
+
+## 4. Inteligência que Acelera (Ciência de Dados e IA)
+Aplicação de aprendizado de máquina (*machine learning*), *deep learning* e simulações computacionais para extrair padrões de imagens médicas e dados espectrais, otimizar dosimetria e apoiar o desenho de novas terapias.
+
+[Ver grupos que atuam em Inteligência Artificial](grupos.html#category=inteligência%20artificial)
+
+## 5. Conhecimento que Transforma (Formação e Translação)
+Formação de recursos humanos da iniciação científica ao pós-doutorado, atuação em programas de pós-graduação acadêmicos e profissionais, colaboração internacional e transferência de protocolos e tecnologias para o setor produtivo e o SUS.
+
+[Ver grupos que atuam em Formação](grupos.html#category=formação)

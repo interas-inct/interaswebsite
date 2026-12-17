@@ -9,7 +9,7 @@ author:
   - name: Zezell, Denise Maria
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Spectrochimica Acta Part A: Molecular and Biomolecular Spectroscopy"
   volume: 310
@@ -24,3 +24,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Recognition of breast cancer subtypes using FTIR hyperspectral data</li>
   </ol>
 </nav>
+```

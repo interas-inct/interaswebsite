@@ -13,7 +13,7 @@ author:
   - name: Kowalski, Luiz Paulo
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "The Laryngoscope"
   volume: 136
@@ -29,3 +29,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Rare Case of Vallecular Hemangioma With Complete Regression in an Adult Patient</li>
   </ol>
 </nav>
+```

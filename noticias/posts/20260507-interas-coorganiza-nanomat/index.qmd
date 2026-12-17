@@ -4,6 +4,7 @@ author: "Mário O. de Menezes"
 date: "2026-05-07"
 categories: [evento, pesquisa, nanomateriais]
 image: "evento-286384-banner.jpeg"
+image-alt: "INTERAS co-organiza o IX NanoMat"
 ---
 
 

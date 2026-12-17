@@ -11,7 +11,7 @@ author:
   - name: Matos, Leandro Luongo
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Oral Oncology"
   volume: 167
@@ -26,3 +26,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Prognostic stratification of stage III oral squamous cell carcinoma based on tumor extension, depth of invasion, and nodal status</li>
   </ol>
 </nav>
+```

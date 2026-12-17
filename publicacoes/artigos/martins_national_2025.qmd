@@ -10,7 +10,7 @@ author:
   - name: Leite, Ana Kober Nogueira
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Brazilian Journal of Otorhinolaryngology"
   volume: 91
@@ -26,3 +26,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">National trends in laryngectomy and the influence of hospital volume on short-term outcomes in Brazil: A 16-year cross-sectional analysis</li>
   </ol>
 </nav>
+```

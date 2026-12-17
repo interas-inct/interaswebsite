@@ -8,7 +8,7 @@ author:
   - name: Cernea, Claudio Roberto
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Current Oncology Reports"
   volume: 25
@@ -24,3 +24,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Management of Stage III Oral Cavity Squamous Cell Carcinoma in Light of the New Staging System: a Critical Review</li>
   </ol>
 </nav>
+```

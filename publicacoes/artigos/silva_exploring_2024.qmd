@@ -12,7 +12,7 @@ author:
   - name: Souza, Divanizia N.
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Radiation Measurements"
   volume: 177
@@ -27,3 +27,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Exploring the luminescence properties and dosimetric characteristics of CaSO4:Tb, CaSO4:Mn, and CaSO4:Mn,Tb phosphors synthesized by slow evaporation route</li>
   </ol>
 </nav>
+```

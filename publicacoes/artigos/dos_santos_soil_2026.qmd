@@ -11,7 +11,7 @@ author:
   - name: Vanderlei, Renato Soares
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Journal of Arid Environments"
   volume: 235
@@ -26,3 +26,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Soil attributes are key drivers of calcium, potassium, and magnesium concentrations and stocks in a tropical dry forest</li>
   </ol>
 </nav>
+```

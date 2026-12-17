@@ -16,7 +16,7 @@ author:
   - name: Póvoa-Corrêa, Mariana
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "International Journal of Cardiology Congenital Heart Disease"
   volume: 22
@@ -31,3 +31,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Burden of diffuse myocardial fibrosis assessed by cardiac magnetic resonance in repaired tetralogy of Fallot: A systematic review and meta-analysis</li>
   </ol>
 </nav>
+```

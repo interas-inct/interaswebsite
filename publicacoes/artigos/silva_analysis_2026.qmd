@@ -9,7 +9,7 @@ author:
   - name: Caldas, Linda V.E.
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Applied Radiation and Isotopes"
   volume: 229
@@ -24,3 +24,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Analysis of dosimetric characteristics of CaSO4:Mn,Tb phosphors synthesized by four different routes</li>
   </ol>
 </nav>
+```

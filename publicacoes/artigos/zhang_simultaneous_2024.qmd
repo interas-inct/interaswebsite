@@ -33,7 +33,7 @@ author:
   - name: Liu, Dong
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "IEEE Transactions on Geoscience and Remote Sensing"
   volume: 62
@@ -48,3 +48,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Simultaneous Retrieval Algorithm of Water Cloud Optical and Microphysical Properties by High-Spectral-Resolution Lidar</li>
   </ol>
 </nav>
+```

@@ -22,7 +22,7 @@ author:
   - name: Zhao, Liang
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Computers and Electronics in Agriculture"
   volume: 243
@@ -37,3 +37,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Explainability and privacy in AI-enabled crop monitoring: Trends and future directions in soybean research</li>
   </ol>
 </nav>
+```

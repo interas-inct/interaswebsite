@@ -9,7 +9,7 @@ author:
   - name: Ribeiro, Martha S.
 abstract: > 
   Cutaneous leishmaniasis is a neglected parasitic disease that leads to destructive lesions. The emergence of drug resistance has been a global concern over the past years. Photodynamic therapy (PDT) mediated by a red LED and methylene blue (MB) involves the overproduction of oxidative stress, which oxidizes several cellular biomolecules and prevents the selection of resistant strains. Herein, we investigated the potential of PDT mediated by MB against wild-type and miltefosine-resistant strains of Leishmania amazonensis . As a result, both strains were susceptible to PDT, thus encouraging us to seek the best conditions to overcome the drug resistance problem in cutaneous leishmaniasis.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Journal of the Optical Society of America A"
   volume: 40
@@ -25,3 +25,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Photodynamic therapy mediated by a red LED and methylene blue inactivates resistant Leishmania amazonensis</li>
   </ol>
 </nav>
+```

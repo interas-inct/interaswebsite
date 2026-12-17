@@ -12,7 +12,7 @@ author:
   - name: Silva, Tatiana Valeria Novais
 abstract: > 
   Introduction: Congenital midline cervical cleft is a rare condition and is frequently misdiagnosed as thyroglossal duct cyst. Otherwise, the combination of congenital midline cervical cleft and thyroglossal duct fibrosis in the same patient is as rare as important to be registered with the intention to inform and offer specific managements details for the literature. Case Presentation: Eight-year-old boy with simultaneous congenital midline cervical cleft and a thyroglossal duct fibrosis. The anatomic, clinical, radiologic, and pathologic characteristics of the congenital midline cervical cleft are described as well as surgical technique for removal and repair with Z-plasty. Conclusion: Congenital midline cervical cleft is a rare condition and when diagnosed must be surgically treated as early as possible. Its differential diagnosis is a clinical challenge.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Journal of Craniofacial Surgery"
   doi: "10.1097/SCS.0000000000009559"
@@ -26,3 +26,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Congenital Midline Cervical Cleft and Thyroglossal Duct Fibrous Cord-Like, is There a Mixed Presentation?</li>
   </ol>
 </nav>
+```

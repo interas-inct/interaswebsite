@@ -23,7 +23,7 @@ author:
   - name: D’Império Lima, Maria Regina
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Mucosal Immunology"
   doi: "10.1016/j.mucimm.2026.03.007"
@@ -37,3 +37,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">CD39 regulates P2RX7-mediated lung necrotic lesions in severe experimental tuberculosis</li>
   </ol>
 </nav>
+```

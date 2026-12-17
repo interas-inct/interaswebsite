@@ -2,14 +2,15 @@
 title: "Laboratório de Investigação Médica 28 (Cirurgia de Cabeça e Pescoço)"
 description: "Nosso laboratório investiga MicroRNAs associados ao processo de invasão tumoral do câncer de cavidade oral com o uso de modelos experimentais"
 image: "/images/grupos/lab_investigacaomedica_g.jpeg"
+image-alt: "Laboratório de Investigação Médica 28 (Cirurgia de Cabeça e Pescoço)"
 categories:
-  - diagnostico
-  - formacao
+  - diagnóstico
+  - formação
 ---
 
 ## Sobre o Laboratório
 
-Com sede no Faculdade de Medicina da Universidade de São Paulo, o Laboratório de Investigação Médica 28/08 (Cirurgia de Cabeça e Pescoço) é coordenado pelo [Dr. Leandro Luongo de Matos](/pessoas/lider-de-laboratorio-associado/leandro-luongo-de-matos.qmd).
+Com sede na Faculdade de Medicina da Universidade de São Paulo, o Laboratório de Investigação Médica 28 (Cirurgia de Cabeça e Pescoço) é coordenado pelo [Dr. Leandro Luongo de Matos](/pessoas/lider-de-laboratorio-associado/leandro-luongo-de-matos.qmd).
 
 
 
@@ -28,13 +29,8 @@ Visite a [página do Laboratório para conhecer mais!](https://limhc.fm.usp.br/p
 
 [Dr. Leandro Luongo de Matos](/pessoas/lider-de-laboratorio-associado/leandro-luongo-de-matos.qmd)
 
-#### Pós Docs
-Ricardo Correia
-
-
-#### Doutorandos, Mestrandos, ICs e ITs
-Guilherme Muradas Pires  
-Simone Reis Barbosa
+#### Pós Docs e Pesquisadores Associados
+*Lista de membros em atualização.*
 
 
 :::

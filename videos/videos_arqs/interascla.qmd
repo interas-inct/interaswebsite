@@ -3,6 +3,7 @@ title: "Centro de Lasers e Aplicações do IPEN-CNEN"
 date: "2026-04-10"
 description: "Apresentação de algumas pesquisas do CELAP"
 image: "INTERAS_CLA.png"
+image-alt: "Centro de Lasers e Aplicações do IPEN-CNEN"
 categories: [Dosimetria, Fotônica, Ótica]
 ---
 

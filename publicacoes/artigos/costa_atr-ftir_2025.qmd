@@ -15,7 +15,7 @@ author:
   - name: Vivan, Rodrigo Ricci
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Clinical Oral Investigations"
   volume: 29
@@ -31,3 +31,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">ATR-FTIR and confocal microscopy evaluation of irrigation protocols: correlating dentin alteration and biofilm reduction</li>
   </ol>
 </nav>
+```

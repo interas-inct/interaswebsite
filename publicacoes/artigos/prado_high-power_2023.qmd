@@ -8,7 +8,7 @@ author:
   - name: Wetter, Niklaus Ursus
 abstract: > 
   Three laser resonators are demonstrated emitting at 1053 nm and pumped at 797 nm by volume Bragg grating-equipped diodes, achieving the highest reported efficiencies for Nd:YLF in a four-level system, to the best of our knowledge. A peak output power of 880 W is achieved by pumping the crystal with a diode stack of 1.4 kW of peak pump power.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Applied Optics"
   volume: 62
@@ -24,3 +24,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">High-power Nd:YLF four-level lasers with 68% slope efficiency</li>
   </ol>
 </nav>
+```

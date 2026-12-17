@@ -11,7 +11,7 @@ author:
   - name: Lima Ferreira Novais, Andréa De
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Journal of Alloys and Compounds"
   volume: 1038
@@ -26,3 +26,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">DFT to study the structural, optoelectronic and mechanical properties of CuNiPd and Cu2PPd2 alloys</li>
   </ol>
 </nav>
+```

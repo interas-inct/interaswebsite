@@ -7,7 +7,7 @@ author:
   - name: Ursus Wetter, Niklaus
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Optics & Laser Technology"
   volume: 162
@@ -22,3 +22,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Sub-nanosecond, 41 mJ pulse energy, passively Q-switched Nd:YLF laser</li>
   </ol>
 </nav>
+```

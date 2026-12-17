@@ -13,7 +13,7 @@ author:
   - name: Carvalho, Luis Felipe Das Chagas E Silva De
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "ACS Omega"
   volume: 11
@@ -29,3 +29,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Comparative FT-IR Spectroscopy Salivary Profiles of University Students: E-Cigarette Users vs Nonusers</li>
   </ol>
 </nav>
+```

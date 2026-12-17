@@ -12,7 +12,7 @@ author:
   - name: Sabino-Silva, Robinson
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Spectrochimica Acta Part A: Molecular and Biomolecular Spectroscopy"
   volume: 290
@@ -27,3 +27,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Monitoring glucose levels in urine using FTIR spectroscopy combined with univariate and multivariate statistical methods</li>
   </ol>
 </nav>
+```

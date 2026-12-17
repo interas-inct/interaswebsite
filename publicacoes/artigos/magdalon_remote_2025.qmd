@@ -11,7 +11,7 @@ author:
   - name: Pires, Elda Maria Stafuzza Gonçalves
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Einstein (São Paulo)"
   volume: 23
@@ -26,3 +26,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Remote team-based learning during COVID-19: lower academic performance is associated with the exclusion of test grades from final grades</li>
   </ol>
 </nav>
+```

@@ -12,7 +12,7 @@ author:
   - name: Kulcsar, Marco Aurélio Vamondes
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Brazilian Journal of Otorhinolaryngology"
   volume: 91
@@ -27,3 +27,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Recurrence of laryngeal squamous cell carcinoma in patients undergoing organ preservation therapy: Are there symptoms associated with recurrence?</li>
   </ol>
 </nav>
+```

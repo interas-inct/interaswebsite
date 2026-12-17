@@ -11,7 +11,7 @@ author:
   - name: Raele, Marcus Paulo
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Journal of Radioanalytical and Nuclear Chemistry"
   volume: 332
@@ -27,3 +27,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Surface contaminants’ incorporation after nanosecond laser ablation</li>
   </ol>
 </nav>
+```

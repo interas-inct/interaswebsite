@@ -12,7 +12,7 @@ author:
   - name: Fontes, Adriana
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Journal of Photochemistry and Photobiology B: Biology"
   volume: 262
@@ -27,3 +27,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Targeting effective treatment to cutaneous Leishmaniasis: A preclinical investigation on photodynamic therapy mediated by the water-soluble Zn(II) porphyrin, ZnTnHex-2-PyP4+</li>
   </ol>
 </nav>
+```

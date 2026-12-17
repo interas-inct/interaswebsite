@@ -15,7 +15,7 @@ author:
   - name: Almeida, Janete Dias
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "ACS Omega"
   volume: 10
@@ -31,3 +31,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Decoding E-Cigarette Secrets: Unveiling Saliva and E-Liquid Composition through Fourier-Transform Infrared Spectroscopy</li>
   </ol>
 </nav>
+```

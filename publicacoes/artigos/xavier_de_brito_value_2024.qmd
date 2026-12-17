@@ -21,7 +21,7 @@ author:
   - name: Moll-Bernardes, Renata J.
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "IJC Heart & Vasculature"
   volume: 52
@@ -36,3 +36,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Value of 123I-MIBG SPECT for the assessment of dysautonomia in patients with long COVID</li>
   </ol>
 </nav>
+```

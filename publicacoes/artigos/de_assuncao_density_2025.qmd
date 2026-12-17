@@ -12,7 +12,7 @@ author:
   - name: De Lima Ferreira Novais, Andréa
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Computational Condensed Matter"
   volume: 43
@@ -27,3 +27,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Density functional theory to probe the structural and electronic properties of Pb2(PO4)2:x (x=Ce and V)</li>
   </ol>
 </nav>
+```

@@ -3,6 +3,7 @@ title: "Vídeo Institucional - INTERAS 2026"
 date: "2026-06-16"
 description: "Vídeo Institucional do INTERAS"
 image: "video_institucional_1.jpg"
+image-alt: "Vídeo Institucional - INTERAS 2026"
 categories: [Institucional]
 ---
 

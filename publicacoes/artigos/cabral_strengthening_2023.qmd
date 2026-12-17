@@ -9,7 +9,7 @@ author:
   - name: Ribeiro, Martha Simões
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Biophysical Reviews"
   volume: 15
@@ -25,3 +25,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Strengthening collaborations at the Biology-Physics interface: trends in antimicrobial photodynamic therapy</li>
   </ol>
 </nav>
+```

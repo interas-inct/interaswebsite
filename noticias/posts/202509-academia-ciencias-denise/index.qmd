@@ -4,6 +4,7 @@ author: "Mário O. de Menezes"
 date: "2025-09-02"
 categories: [divulgação]
 image: "ilustracao-areas-denise.png"
+image-alt: "Coordenadora do INTERAS eleita para Academia de Ciências do Estado de São Paulo"
 ---
 
 Temos a honra e grande alegria de divulgar que a **Dra. Denise Zezell**, Coordenadora do INTERAS, foi eleita como Membro Titular da Academia de Ciências do Estado de São Paulo (ACIESP) na área de Ciências Físicas, passando a integrar de forma permanente o quadro da academia.

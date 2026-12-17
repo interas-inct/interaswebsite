@@ -10,7 +10,7 @@ author:
   - name: Teixeira, Antonio Carlos Silva Costa
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Journal of Materials Science"
   volume: 59
@@ -26,3 +26,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Enhanced visible light photocatalytic VOC oxidation via Ag-loaded TiO2/SiO2 materials</li>
   </ol>
 </nav>
+```

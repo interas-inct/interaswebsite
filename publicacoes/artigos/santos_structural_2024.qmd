@@ -9,7 +9,7 @@ author:
   - name: Souza, Divanizia N.
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Applied Radiation and Isotopes"
   volume: 214
@@ -24,3 +24,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Structural, vibrational, and luminescent properties of pure and Ce-doped magnesium lithium aluminoborate glass</li>
   </ol>
 </nav>
+```

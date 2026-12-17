@@ -29,7 +29,7 @@ author:
   - name: Hosni, Ali
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "International Journal of Radiation Oncology*Biology*Physics"
   volume: 124
@@ -45,3 +45,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Nomogram for Risk-Adaptive Estimation of the Locoregional Control Benefit Following Postoperative Radiation Therapy for Pathologic N0 Oral Cavity Cancer: A Retrospective Analysis</li>
   </ol>
 </nav>
+```

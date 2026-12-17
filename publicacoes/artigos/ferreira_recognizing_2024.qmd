@@ -14,7 +14,7 @@ author:
   - name: Siegle, Eduardo
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "Marine Pollution Bulletin"
   volume: 209
@@ -29,3 +29,4 @@ citation:
     <li class="breadcrumb-item active" aria-current="page">Recognizing microplastic deposits on sandy beaches by altimetric positioning, μ-Raman spectroscopy and multivariate statistical models</li>
   </ol>
 </nav>
+```

@@ -1,5 +1,5 @@
 ---
-title: "In Vitro Bactericidal Activity of Biogenic Copper Oxide Nanoparticles for textitNeisseria gonorrhoeae with Enhanced Compatibility for Human Cells"
+title: "In Vitro Bactericidal Activity of Biogenic Copper Oxide Nanoparticles for <i>Neisseria</i> gonorrhoeae with Enhanced Compatibility for Human Cells"
 date: 2024-05-01
 author:
   - name: Santana, Bianca De Melo
@@ -11,7 +11,7 @@ author:
   - name: Christodoulides, Myron
 abstract: > 
   Resumo não disponível.
-categories: [article]
+categories: [Artigo]
 citation: 
   container-title: "ACS Applied Materials & Interfaces"
   volume: 16
@@ -24,6 +24,7 @@ citation:
   <ol class="breadcrumb">
     <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
     <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
-    <li class="breadcrumb-item active" aria-current="page">In Vitro Bactericidal Activity of Biogenic Copper Oxide Nanoparticles for textitNeisseria gonorrhoeae with Enhanced Compatibility for Human Cells</li>
+    <li class="breadcrumb-item active" aria-current="page">In Vitro Bactericidal Activity of Biogenic Copper Oxide Nanoparticles for <i>Neisseria</i> gonorrhoeae with Enhanced Compatibility for Human Cells</li>
   </ol>
 </nav>
+```
