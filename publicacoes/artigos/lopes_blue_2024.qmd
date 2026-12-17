@@ -2,18 +2,16 @@
 title: "Blue nests: The use of plastics in the nests of the crested oropendola (Psarocolius decumanus) on the Brazilian Amazon coast"
 date: 2024-08-01
 author:
-  - name: Lopes, Adrielle Caroline
-  - name: Kuznetsova, Maria
-  - name: Ferreira, Anderson Targino S.
-  - name: Wetter, Niklaus Ursus
-  - name: Giarrizzo, Tommaso
-  - name: Martinelli Filho, José Eduardo
-abstract: > 
-  Resumo não disponível.
+  - name: "Adrielle Caroline Lopes"
+  - name: "Maria Kuznetsova"
+  - name: "Anderson Targino S. Ferreira"
+  - name: "Niklaus Ursus Wetter"
+  - name: "Tommaso Giarrizzo"
+  - name: "José Eduardo Martinelli Filho"
 categories: [Artigo]
 citation: 
   container-title: "Marine Pollution Bulletin"
-  volume: 205
+  volume: "205"
   doi: "10.1016/j.marpolbul.2024.116695"
 ---
 

@@ -20,6 +20,9 @@ about:
     - icon: bank
       text: Instituição
       href: "http://www.usp.br"
+    - icon: person-badge
+      text: ORCID
+      href: "https://orcid.org/0000-0002-1364-5321"
 ---
 
 ```{=html}
@@ -46,3 +49,23 @@ Física Aplicada, Física da Matéria Condensada, Divulgação Científica
 ### Atuação no Projeto
 
 Caracterização óptica de amostras altamente espalhadoras na região espectral do visível e infravermelho próximo
+
+<!-- INTERAS:AUTO-START -->
+### Indicadores Bibliométricos (OpenAlex)
+
+- **Índice h:** 5 | **Índice i10:** 4 | **Citações:** 87 | **Obras indexadas:** 27
+
+### Publicações no INTERAS (11)
+
+- **2026** — [Skin Simulations Modelling Using Color Map Guidance](/publicacoes/artigos/sampaio_skin_2026.qmd) (*Zenodo (CERN European Organization for Nuclear Research)*)
+- **2026** — [From Peripheral Perfusion to Clinical Validation: Translational Considerations for Pulse Oximetry Accuracy Studies](/publicacoes/artigos/barros_from_2026.qmd) (*Nursing in Critical Care*)
+- **2026** — [Monte Carlo simulations of optical propagation in human skin using experimentally measured laser parameters](/publicacoes/artigos/girasol_monte_2026.qmd) (*Lasers in Medical Science*)
+- **2026** — [Evaluating pulse oximeters in ICU according to the new FDA guidances: skin tone and LED spectra assessment](/publicacoes/artigos/barros_evaluating_2026.qmd) (*Physiological Measurement*)
+- **2026** — [Accuracy and Bias of Pulse Oximetry in the Intensive Care Unit: A Prospective Observational Study](/publicacoes/artigos/barros_accuracy_2026.qmd) (*Nursing in Critical Care*)
+- **2026** — [Portable spatial frequency Domain imaging using Open-source tools](/publicacoes/artigos/sampaio_portable_2026.qmd) (*Instrumentation Science & Technology*)
+- **2026** — [Estimation of skin optical properties with a Monte Carlo simulation and a genetic algorithm](/publicacoes/artigos/sanches_sampaio_estimation_2026.qmd) (*Applied Optics*)
+- **2025** — [Absorption Coefficient Estimation of Pigmented Skin Phantoms Using Colorimetric Parameters](/publicacoes/artigos/barbosa_da_cruz_junior_absorption_2025.qmd) (*Applied Spectroscopy*)
+- **2025** — [Pigment-Aware: Understanding Skin Tone Variations in Digital Image Analysis](/publicacoes/artigos/marasco_pigment_2025.qmd) (*IEEE Access*)
+- **2023** — [Absorption and reduced scattering coefficient estimation in pigmented human skin tissue by experimental colorimetric fitting](/publicacoes/artigos/cruz_junior_absorption_2023.qmd) (*Journal of the Optical Society of America A*)
+- **2023** — [Optical Properties of Human Skin Phototypes and Their Correlation with Individual Angle Typology](/publicacoes/artigos/da_cruz_optical_2023.qmd) (*Photobiomodulation, Photomedicine, and Laser Surgery*)
+<!-- INTERAS:AUTO-END -->

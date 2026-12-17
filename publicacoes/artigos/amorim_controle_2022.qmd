@@ -1,0 +1,25 @@
+---
+title: "Controle de qualidade em unidades móveis de mamografia"
+date: 2022-12-31
+author:
+  - name: "Priscila Santos Amorim"
+  - name: "Isis Larissa Dos Santos Barreto"
+  - name: "Divanízia N. Souza"
+abstract: >
+  As neoplasias mamárias são doenças frequentes na população feminina mundial, representam 24,5% de todos os cânceres femininos, ocupando atualmente o primeiro lugar em incidência dentre os cânceres que acometem a mulher. Neste trabalho, buscou-se investigar sobre um programa de rastreamento mamográfico itinerante para mulheres, considerando os procedimentos técnicos e o controle de qualidade realizado pelos profissionais que trabalham no Hospital de Câncer de Barretos (HCB). Por meio de entrevista com um físico médico do HCB, foram obtidas informações relacionadas ao controle de qualidade dos mamógrafos das unidades móveis. Na entrevista, foi compreendido sobre o papel da Instrução Normativa n° 54 (IN-54) para esse controle. Aqueles testes de controle de qualidade que não estão contemplados na IN-54 são realizados de acordo com protocolos publicados pela Organização Europeia de Referência para Garantia da Qualidade em Rastreamento da Mama e Serviços de Diagnóstico (EUREF, do inglês, European Reference Organization for Quality Assured Breast Screening and Diagnostic Services). A partir das informações obtidas, tem-se que os serviços de mamografia itinerante disponibilizados pelo HCB seguem um rígido controle de qualidade, o que garante a aquisição de imagens radiográficas da mama de boa qualidade, como é esperado. Essa qualidade resulta em exames adequados para o diagnóstico de doenças mamárias, servindo principalmente a mulheres que vivem distantes de grandes centros urbanos.
+categories: [Artigo]
+citation: 
+  container-title: "Revista Brasileira de Física Médica"
+  volume: "16"
+  doi: "10.29384/rbfm.2022.v16.19849001699"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Controle de qualidade em unidades móveis de mamografia</li>
+  </ol>
+</nav>
+```

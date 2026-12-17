@@ -2,20 +2,18 @@
 title: "Comparison of 2 methods for sterilization of filtering facepiece respirators worn for extended periods during the COVID-19 pandemic: An experimental laboratory study"
 date: 2024-11-01
 author:
-  - name: Costa, Daniela Galdino
-  - name: Margatho, Amanda Salles
-  - name: Ciol, Marcia A.
-  - name: Hoffman, Jeanne Marie
-  - name: Ferreira, Elaine Barros
-  - name: Do Monte, Adamo Ferreira Gomes
-  - name: Silveira, Renata Cristina De Campos Pereira
-abstract: > 
-  Resumo não disponível.
+  - name: "Daniela Galdino Costa"
+  - name: "Amanda Salles Margatho"
+  - name: "Marcia A. Ciol"
+  - name: "Jeanne Marie Hoffman"
+  - name: "Elaine Barros Ferreira"
+  - name: "Adamo Ferreira Gomes Do Monte"
+  - name: "Renata Cristina De Campos Pereira Silveira"
 categories: [Artigo]
 citation: 
   container-title: "American Journal of Infection Control"
-  volume: 52
-  issue: 11
+  volume: "52"
+  issue: "11"
   doi: "10.1016/j.ajic.2024.06.006"
 ---
 

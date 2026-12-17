@@ -2,16 +2,14 @@
 title: "Thyroid hemiagenesis: description of two clinical cases, anatomical review, and critical synthesis of the literature"
 date: 2023-01-01
 author:
-  - name: de Paula, Enzo Greco
-  - name: Soares, Júlia Laudares
-  - name: de Aquino Capelli, Fabio
-  - name: Matos, Leandro Luongo
-abstract: > 
-  Resumo não disponível.
+  - name: "Enzo Greco de Paula"
+  - name: "Júlia Laudares Soares"
+  - name: "Fabio de Aquino Capelli"
+  - name: "Leandro Luongo Matos"
 categories: [Artigo]
 citation: 
   container-title: "Archives of Head and Neck Surgery"
-  volume: 52
+  volume: "52"
 ---
 
 ```{=html}

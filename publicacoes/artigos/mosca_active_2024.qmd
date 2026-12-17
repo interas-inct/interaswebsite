@@ -1,0 +1,30 @@
+---
+title: "Active Surface-Enhanced Raman Spectroscopy (SERS): A Novel Concept for Enhancing Signal Contrast in Complex Matrices Using External Perturbation"
+date: 2024-08-07
+author:
+  - name: "Sara Mosca"
+  - name: "Megha Mehta"
+  - name: "William H. Skinner"
+  - name: "Benjamin Gardner"
+  - name: "Francesca Palombo"
+  - name: "Nicholas Stone"
+  - name: "Pavel Matousek"
+abstract: >
+  Noninvasive detection of surface-enhanced Raman spectroscopy (SERS) signals from deep within tissue represents a common challenge in many biological and clinical applications including disease diagnosis and therapy monitoring. Such signals are typically weak and not readily discernible from often much larger Raman and fluorescence background signals (e.g., from surrounding tissue). Consequently, suboptimal sensitivity in the detection of SERS signals is often achieved in these situations. Similar issues can arise in SERS measurements in other diffusely scattering samples and complex matrices. Here, we propose a novel concept, active SERS, for the efficient retrieval of SERS signals from deep within complex matrices such as biological tissues that mitigates these issues. It relies on applying an external perturbation to the sample to alter the SERS signal from nanoparticles (NPs) deep inside the matrix. A measurement with and without, or before and after, such perturbation then can provide powerful contrasting data enabling an effective elimination of the matrix signals to reveal more clearly the desired SERS signal without the interfering background and associated artifacts. The concept is demonstrated using ultrasound (US) as an external source of perturbation and SERS NPs inserted deep within a heterogeneous tissue phantom mimicking a cluster of NPs accumulated within a small target lesion. The overall SERS signal intensity induced by the applied US perturbation decreased by ∼21% and the SERS signal contrast was considerably improved by eliminating subtraction artifacts present in a conventional measurement performed at a neighboring spatial location in a heterogeneous tissue sample. Although the technique was demonstrated with SERS gold NPs with a standard Raman label, it is envisaged that active SERS NPs (both the nanoscale metal geometry and Raman label) could be specifically designed to deliver an augmented response to the external stimulus to further enhance the achievable SERS signal contrast and yield even greater improvement in detection sensitivity. The method was demonstrated using transmission Raman spectroscopy; however, it is also applicable to other Raman implementations including spatially offset Raman spectroscopy and conventional Raman spectroscopy performed both at depth and at surfaces of complex matrices.
+categories: [Artigo]
+citation: 
+  container-title: "Applied Spectroscopy"
+  volume: "79"
+  issue: "2"
+  doi: "10.1177/00037028241267898"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Active Surface-Enhanced Raman Spectroscopy (SERS): A Novel Concept for Enhancing Signal Contrast in Complex Matrices Using External Perturbation</li>
+  </ol>
+</nav>
+```

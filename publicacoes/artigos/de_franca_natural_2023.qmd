@@ -2,22 +2,20 @@
 title: "Natural radioisotopes and chemical elements causing carcinogenic risks in soils of urban green spaces in the Metropolitan Region of Recife, Pernambuco, Brazil?"
 date: 2023-10-01
 author:
-  - name: De França, Elvis Joacir
-  - name: De Lira, Marcelo Belmiro Gomes
-  - name: Ferreira, Fabiano Silva
-  - name: Silva, Ítalo Brás
-  - name: Santos, Mechele Silva
-  - name: Filho, Crescêncio Andrade Silva
-  - name: Nascimento, Alesxandro Francisco
-  - name: Costa, Matheus Andrade Rocha
-  - name: Santos, Thiago Oliveira
-abstract: > 
-  Resumo não disponível.
+  - name: "Elvis Joacir De França"
+  - name: "Marcelo Belmiro Gomes De Lira"
+  - name: "Fabiano Silva Ferreira"
+  - name: "Ítalo Brás Silva"
+  - name: "Mechele Silva Santos"
+  - name: "Crescêncio Andrade Silva Filho"
+  - name: "Alesxandro Francisco Nascimento"
+  - name: "Matheus Andrade Rocha Costa"
+  - name: "Thiago Oliveira Santos"
 categories: [Artigo]
 citation: 
   container-title: "Journal of Radioanalytical and Nuclear Chemistry"
-  volume: 332
-  issue: 10
+  volume: "332"
+  issue: "10"
   doi: "10.1007/s10967-023-09098-7"
 ---
 

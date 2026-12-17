@@ -1,0 +1,26 @@
+---
+title: "USO DA APDT NO TRATAMENTO ENDODÔNTICO DE DENTE COM LESÃO PERIRRADICULAR EXTENSA: RELATO DE CASO"
+date: 2025-01-01
+author:
+  - name: "Iasmim Azevedo Madeira"
+  - name: "Márcia Cristina Dias de Moraes"
+  - name: "Simone S.M. Paiva"
+abstract: >
+  As lesões perirradiculares são inflamações causadas pela morte do tecido pulpar e contaminação bacteriana nos canais radiculares, resultando em destruição óssea ao redor da raiz dentária. O tratamento convencional inclui várias etapas para controlar a infecção e obter a cicatrização. Recentemente, a Antimicrobial Photodynamic Therapy (aPDT) tem sido usada como coadjuvante ao tratamento endodôntico, mostrando eficácia na descontaminação dos canais radiculares e melhorando a taxa de sucesso. Este estudo teve como objetivo relatar um caso clínico de tratamento endodôntico de dente com lesão perirradicular extensa utilizando aPDT como uma alternativa ou complemento à medicação intracanal, buscando aprimorar os resultados terapêuticos, além de verificar a eficácia da aPDT na redução de microrganismos e elucidar a técnica de aPDT no tratamento endodôntico. Paciente do gênero feminino, buscou atendimento odontológico de rotina se queixando da aparência de seus dentes anteriores. A partir dos exames clínicos e radiográficos, verificou-se a presença de uma lesão perirradicular no elemento dentário 12, como hipótese diagnóstica de cisto perirradicular. Foi realizado tratamento endodôntico e aPDT como coadjuvante, utilizando o fotossensibilizador Azul de Metileno 0,005% e o laser diodo, DMC Therapy EC, sem o uso de medicação intracanal, entretanto, após o canal obturado, a paciente retornou com fístula, então, fez-se o retratamento endodôntico utilizando medicação intracanal a base de hidróxido de cálcio e aPDT. Após 9 meses de proservação, foi possível identificar imagem sugestiva de formação óssea e redução da lesão perirradicular.
+categories: [Artigo]
+citation: 
+  container-title: "Cadernos de Odontologia do Unifeso"
+  volume: "7"
+  issue: "1"
+  doi: "10.29327/2715939.7.1-10"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">USO DA APDT NO TRATAMENTO ENDODÔNTICO DE DENTE COM LESÃO PERIRRADICULAR EXTENSA: RELATO DE CASO</li>
+  </ol>
+</nav>
+```

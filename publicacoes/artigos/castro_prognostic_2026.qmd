@@ -1,0 +1,32 @@
+---
+title: "Prognostic Value of Adverse Pathological Features in Early‐Stage Oral Cavity Squamous Cell Carcinoma: A Systematic Review and Meta‐Analysis"
+date: 2026-11-18
+author:
+  - name: "Luciana Campos Monteiro Castro"
+  - name: "Wagner Patrick Sousa Silva"
+  - name: "Mário Sérgio Rocha Macedo"
+  - name: "Rafael Bustamante de Castro"
+  - name: "Francisco Januário Farias Pereira Filho"
+  - name: "Willer Everton Feitosa Meneses"
+  - name: "Teresa Neuma Albuquerque Gomes Nogueira"
+  - name: "Leandro Luongo Matos"
+  - name: "Luiz Paulo Kowalski"
+  - name: "Márcio Ribeiro Studart da Fonseca"
+  - name: "Wellington Alves Filho"
+abstract: >
+  BACKGROUND: Depth of invasion, perineural invasion, lymphovascular invasion, and worst pattern of invasion (WPOI) increasingly guide management of early-stage oral cavity squamous cell carcinoma (OCSCC), yet their prognostic value across clinically relevant outcomes remains incompletely synthesized. We systematically reviewed and meta-analyzed their association with nodal metastasis, recurrence, and survival. METHODS: MEDLINE, Embase, Scopus, Web of Science, and trial registries were searched for cohort studies of these predictors in surgically treated early-stage OCSCC (T1-T2N0M0). Study quality was assessed and data extracted per PRISMA 2020. Random-effects meta-analyses were performed when outcomes were compatible, with sensitivity analyses restricted to multivariable estimates and to alternative harmonization choices. Certainty of evidence was graded using GRADE. RESULTS: Forty studies (15 674 patients) met inclusion criteria; 30 were meta-analyzed. Perineural invasion was associated with worse disease-free survival (HR: 2.23, 95% CI: 1.80-2.77), recurrence, and nodal metastasis (OR: 4.06, 95% CI: 2.22-7.42). Depth of invasion, lymphovascular invasion, and WPOI were associated with nodal metastasis (ORs 2.92, 3.11, and 5.68, respectively), with widely overlapping confidence intervals across predictors; associations with survival outcomes were imprecise. Certainty of evidence was moderate at best and low or very low for most associations. CONCLUSIONS: Perineural invasion, depth of invasion, lymphovascular invasion, and WPOI were each associated with adverse outcomes in early-stage OCSCC, particularly nodal metastasis. These estimates derive from heterogeneous retrospective studies and do not allow ranking of the predictors against one another. Prospective studies with standardized definitions and adjusted analyses are needed.
+categories: [Artigo]
+citation: 
+  container-title: "Head & Neck"
+  doi: "10.1002/hed.70556"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Prognostic Value of Adverse Pathological Features in Early‐Stage Oral Cavity Squamous Cell Carcinoma: A Systematic Review and Meta‐Analysis</li>
+  </ol>
+</nav>
+```

@@ -1,0 +1,44 @@
+---
+title: "Extracellular Matrix Protein-1 as a Mediator of Inflammation-Induced Fibrosis After Myocardial Infarction"
+date: 2023-08-16
+author:
+  - name: "Sean A. Hardy"
+  - name: "Laura Liesinger"
+  - name: "Ralph Patrick"
+  - name: "Maria Poettler"
+  - name: "Lavinia Rech"
+  - name: "Juergen Gindlhuber"
+  - name: "Nishani S. Mabotuwana"
+  - name: "DiyaaElDin Ashour"
+  - name: "Verena Stangl"
+  - name: "Mark J. Bigland"
+  - name: "Lucy A. Murtha"
+  - name: "Malcolm Ronald Starkey"
+  - name: "Daniel Scherr"
+  - name: "Philip M. Hansbro"
+  - name: "Gerald Höefler"
+  - name: "Gustavo Campos Ramos"
+  - name: "Clément Cochain"
+  - name: "Richard Paul Harvey"
+  - name: "Ruth Birner‐Gruenberger"
+  - name: "Andrew Boyle"
+  - name: "Peter P. Rainer"
+abstract: >
+  Irreversible fibrosis is a hallmark of myocardial infarction (MI) and heart failure. Extracellular matrix protein-1 (ECM-1) is up-regulated in these hearts, localized to fibrotic, inflammatory, and perivascular areas. ECM-1 originates predominantly from fibroblasts, macrophages, and pericytes/vascular cells in uninjured human and mouse hearts, and from M1 and M2 macrophages and myofibroblasts after MI. ECM-1 stimulates fibroblast-to-myofibroblast transition, up-regulates key fibrotic and inflammatory pathways, and inhibits cardiac fibroblast migration. ECM-1 binds HuCFb cell surface receptor LRP1, and LRP1 inhibition blocks ECM-1 from stimulating fibroblast-to-myofibroblast transition, confirming a novel ECM-1-LRP1 fibrotic signaling axis. ECM-1 may represent a novel mechanism facilitating inflammation-fibrosis crosstalk.
+categories: [Artigo]
+citation: 
+  container-title: "JACC: Basic to Translational Science"
+  volume: "8"
+  issue: "12"
+  doi: "10.1016/j.jacbts.2023.05.010"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Extracellular Matrix Protein-1 as a Mediator of Inflammation-Induced Fibrosis After Myocardial Infarction</li>
+  </ol>
+</nav>
+```

@@ -2,16 +2,14 @@
 title: "Towards effective natural anthraquinones to mediate antimicrobial photodynamic therapy of cutaneous leishmaniasis"
 date: 2023-06-01
 author:
-  - name: Dimmer, Jesica A.
-  - name: Cabral, Fernanda V.
-  - name: Núñez Montoya, Susana C.
-  - name: Ribeiro, Martha S.
-abstract: > 
-  Resumo não disponível.
+  - name: "Jesica A. Dimmer"
+  - name: "Fernanda V. Cabral"
+  - name: "Susana C. Núñez Montoya"
+  - name: "Martha S. Ribeiro"
 categories: [Artigo]
 citation: 
   container-title: "Photodiagnosis and Photodynamic Therapy"
-  volume: 42
+  volume: "42"
   doi: "10.1016/j.pdpdt.2023.103525"
 ---
 

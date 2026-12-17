@@ -1,0 +1,26 @@
+---
+title: "Avaliação do teor de gordura no leite utilizando métodos ópticos"
+date: 2024-10-25
+author:
+  - name: "Larissa Silva Paiva"
+  - name: "Adamo F. G. do Monte"
+  - name: "Fabiana Regina Xavier Batista"
+abstract: >
+  O leite pasteurizado pode ser categorizado em integral, semidesnatado e desnatado, com teores de gordura acima de 3%, entre 0,6% e 2,9% e menor ou igual a 0,5%, respectivamente. Neste estudo foram apresentadas duas técnicas para classificar o leite com base no teor de gordura, utilizando o coeficiente de espalhamento reduzido (µs’). Para determinar esses dados na esfera integradora, a relação direta entre o teor de gordura do leite e µs’ foi estabelecida. Ou seja, quanto maior o teor de gordura, maior o valor de µs’. Isto ocorre devido à relação direta entre µs’ e o tamanho, geometria e quantidade de partículas/moléculas presentes na amostra. A técnica visa estabelecer uma faixa de valores para determinar cada tipo de leite, µs' ≤ 1,5±0,035 mm-1 para desnatado, entre 1,5 e 3,1±0,035 mm-1 para semidesnatado e µs' ≥ 3,1±0,035 mm-1 para leite integral. Além disso, o diâmetro médio dos glóbulos de gordura, que varia entre 2 e 2,5 µm após a homogeneização, foi determinado. Utilizando o método Spatial Frequency Domain Imaging (SFDI), a faixa de classificação obtida foi µs' ≤ 0,35±0,016 mm-1 (leite desnatado), µs' entre 0,35 e 0,60±0,016 mm-1 (leite semidesnatado) e µs' ≥ 0,6±0,016 mm-1 (leite integral). Complementarmente, a formulação de fantomas foi mencionada para apresentar a praticidade das técnicas. Quanto à implementação industrial, recomenda-se a utilização desta técnica imediatamente após a padronização do leite, verificando assim se o teor de gordura do leite está dentro do desejado.
+categories: [Artigo]
+citation: 
+  container-title: "OBSERVATÓRIO DE LA ECONOMÍA LATINOAMERICANA"
+  volume: "22"
+  issue: "10"
+  doi: "10.55905/oelv22n10-238"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Avaliação do teor de gordura no leite utilizando métodos ópticos</li>
+  </ol>
+</nav>
+```

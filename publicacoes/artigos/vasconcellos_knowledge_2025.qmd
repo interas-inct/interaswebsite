@@ -2,18 +2,16 @@
 title: "Knowledge about head and neck cancer among adolescents"
 date: 2025-07-01
 author:
-  - name: Vasconcellos, Vinicius M.
-  - name: Matos, Leandro Luongo
-  - name: Hojaij, Flavio Carneiro
-  - name: Alves, Edevaldo Miguel
-  - name: Martins, Beatriz Costa N.
-  - name: Nava, Arthur C.
-abstract: > 
-  Resumo não disponível.
+  - name: "Vinicius M. Vasconcellos"
+  - name: "Leandro Luongo Matos"
+  - name: "Flavio Carneiro Hojaij"
+  - name: "Edevaldo Miguel Alves"
+  - name: "Beatriz Costa N. Martins"
+  - name: "Arthur C. Nava"
 categories: [Artigo]
 citation: 
   container-title: "Brazilian Journal of Otorhinolaryngology"
-  volume: 91
+  volume: "91"
   doi: "10.1016/j.bjorl.2025.101608"
 ---
 

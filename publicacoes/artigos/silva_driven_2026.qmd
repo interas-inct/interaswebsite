@@ -1,0 +1,32 @@
+---
+title: "AI-driven infrared spectroscopy in salivary oral leukoplakia"
+date: 2026-11-05
+author:
+  - name: "Sara Maria Santos Dias da Silva"
+  - name: "Jaqueline Maria Brandão Rizzato"
+  - name: "Ana Carolina Yumi Taromaru"
+  - name: "Yuri de Lima Medeiros"
+  - name: "Fábio Abreu Alves"
+  - name: "Thiago Martini Pereira"
+  - name: "Camila de Barros Gallo"
+  - name: "Fabianne Soares Lima"
+  - name: "Luis Felipe das Chagas e Silva de Carvalho"
+abstract: >
+  OBJECTIVES: Oral potentially malignant disorders (OPMDs), particularly leukoplakia, are strongly linked to an increased risk of oral squamous cell carcinoma. Saliva has gained attention as a diagnostic biofluid due to its simple, non-invasive collection and complex biochemical composition. This study aimed to investigate the application of Fourier-transform infrared (FTIR) spectroscopy combined with machine learning to identify salivary biochemical changes. MATERIALS AND METHODS: Saliva samples were collected from healthy control participants (n = 22), participants with oral leukoplakia (n = 22). Spectral data were acquired by ATR-FTIR, pre-processed with derivative analysis, normalization, and baseline correction, then analyzed using PCA and classified with Extra Trees, Random Forest, and XGBoost algorithms. RESULTS: The analysis revealed consistent biochemical differences within the 900-1800 cm⁻¹ region, mainly associated with proteins (Amide I and II), nucleic acids, and collagen. PCA revealed partial but relevant group separation, while machine learning models, especially Extra Trees and Random Forest, the MLP classifier achieved an AUC of 0.992 for initial dysplasia and 0.974 for severe dysplasia versus controls, indicating promising classification perfomance. CONCLUSION: These findings support FTIR spectroscopy integrated with machine learning, as a powerful, non-invasive approach for salivary profiling in leukoplakia. This optical biopsy method shows promise as an auxiliary diagnostic tool for early detection and monitoring of OPMDs, enhancing preventive strategies in oral oncology.
+categories: [Artigo]
+citation: 
+  container-title: "Clinical Oral Investigations"
+  volume: "30"
+  issue: "11"
+  doi: "10.1007/s00784-026-07246-3"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">AI-driven infrared spectroscopy in salivary oral leukoplakia</li>
+  </ol>
+</nav>
+```

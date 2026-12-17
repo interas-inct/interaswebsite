@@ -2,19 +2,17 @@
 title: "Prevalence of tonsillar human papillomavirus infection in low-risk individuals without cancer"
 date: 2025-06-03
 author:
-  - name: Silva, Jéssica Boscariol Da
-  - name: Silva, Aline Oliveira
-  - name: Sacoman, Luciana Reis Rosa
-  - name: Matos, Leandro Luongo
-  - name: Frizzarini, Ronaldo
-  - name: Moyses, Raquel Ajub
-  - name: Levi, José Eduardo
-abstract: > 
-  Resumo não disponível.
+  - name: "Jéssica Boscariol Da Silva"
+  - name: "Aline Oliveira Silva"
+  - name: "Luciana Reis Rosa Sacoman"
+  - name: "Leandro Luongo Matos"
+  - name: "Ronaldo Frizzarini"
+  - name: "Raquel Ajub Moyses"
+  - name: "José Eduardo Levi"
 categories: [Artigo]
 citation: 
   container-title: "einstein (São Paulo)"
-  volume: 23
+  volume: "23"
   doi: "10.31744/einstein_journal/2025AO1715"
 ---
 

@@ -2,20 +2,18 @@
 title: "2120: Dosimetric impact on fiducial array distortion for tracking in robotic radiosurgery: a phantom study"
 date: 2024-05-01
 author:
-  - name: Picioli, Marcelo Ribeiro
-  - name: Zeituni, Carlos Alberto
-  - name: Plata, Alvaro Ruiz
-  - name: Mongua, Jose Luis Rodriguez
-  - name: Villamizar, Rixy Plata
-  - name: Arcila, Jhonalbert Aponte
-  - name: Marangonni, Filippo
-  - name: Pino, Matias
-abstract: > 
-  Resumo não disponível.
+  - name: "Marcelo Ribeiro Picioli"
+  - name: "Carlos Alberto Zeituni"
+  - name: "Alvaro Ruiz Plata"
+  - name: "Jose Luis Rodriguez Mongua"
+  - name: "Rixy Plata Villamizar"
+  - name: "Jhonalbert Aponte Arcila"
+  - name: "Filippo Marangonni"
+  - name: "Matias Pino"
 categories: [Artigo]
 citation: 
   container-title: "Radiotherapy and Oncology"
-  volume: 194
+  volume: "194"
   doi: "10.1016/S0167-8140(24)02384-3"
 ---
 

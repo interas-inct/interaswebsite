@@ -1,0 +1,28 @@
+---
+title: "Beyond Color: Hybrid Vibrational–Electronic Broadband Coherent Anti-Stokes Raman Scattering for Molecularly Informed Digital Pathology"
+date: 2026-06-20
+author:
+  - name: "Paul Ebersbach"
+  - name: "Jayakrupakar Nallala"
+  - name: "Neil A. Shepherd"
+  - name: "Nick Stone"
+  - name: "Julian Moger"
+abstract: >
+  We demonstrate that broadband coherent anti-Stokes Raman scattering (BCARS) on hematoxylin and eosin (H&E)-stained tissue generates a hybrid vibrational-electronic spectroscopic contrast arising from coupled Raman-active vibrations and chromatin-hematoxylin electronic resonances. This hybrid response, inaccessible to conventional spontaneous Raman or infrared microscopy due to fluorescence and substrate interference, transforms routine histology slides into sources of quantitative molecular information. The resulting spectra encode both Raman-active vibrations and resonance-modulated four-wave-mixing contributions arising from hemalum-chromatin interactions, thereby linking histological color contrast to quantitative, machine-readable spectral features. In breast tissue microarrays, we show (i) pixel-wise wavenumber-shift mapping that resolves subnuclear domains and highlights necrosis-associated nuclear shrinkage; (ii) phase-retrieved Raman-like spectra that separate hemalum-associated resonant features from nonpigmented contributions attributable to processing reagents; and (iii) nucleus-level discrimination of ductal carcinoma in situ (DCIS), invasive ductal carcinoma (IDC), and invasive lobular carcinoma (ILC) using a PCA-LDA workflow. This study is a feasibility demonstration rather than a clinical validation, but establishes electronically enhanced BCARS on routine H&E slides as a route to unlock archival repositories for molecular phenotyping and AI-enabled histopathology.
+categories: [Artigo]
+citation: 
+  container-title: "Analytical Chemistry"
+  volume: "98"
+  issue: "25"
+  doi: "10.1021/acs.analchem.6c01408"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Beyond Color: Hybrid Vibrational–Electronic Broadband Coherent Anti-Stokes Raman Scattering for Molecularly Informed Digital Pathology</li>
+  </ol>
+</nav>
+```

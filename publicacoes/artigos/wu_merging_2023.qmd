@@ -1,0 +1,29 @@
+---
+title: "Merging Boron and Carbonyl based MR‐TADF Emitter Designs to Achieve High Performance Pure Blue OLEDs**"
+date: 2023-06-05
+author:
+  - name: "Sen Wu"
+  - name: "Le Zhang"
+  - name: "Jingxiang Wang"
+  - name: "Abhishek Kumar Gupta"
+  - name: "Ifor D. W. Samuel"
+  - name: "Eli Zysman‐Colman"
+abstract: >
+  Multiresonant thermally activated delayed fluorescence (MR-TADF) compounds are attractive as emitters for organic light-emitting diodes (OLEDs) as they can simultaneously harvest both singlet and triplet excitons to produce light in the device and show very narrow emission spectra, which translates to excellent color purity. Here, we report the first example of an MR-TADF emitter (DOBDiKTa) that fuses together fragments from the two major classes of MR-TADF compounds, those containing boron (DOBNA) and those containing carbonyl groups (DiKTa) as acceptor fragments in the MR-TADF skeleton. The resulting molecular design, this compound shows desirable narrowband pure blue emission and efficient TADF character. The co-host OLED with DOBDiKTa as the emitter showed a maximum external quantum efficiency (EQEmax ) of 17.4 %, an efficiency roll-off of 32 % at 100 cd m-2 , and Commission Internationale de l'Éclairage (CIE) coordinates of (0.14, 0.12). Compared to DOBNA and DiKTa, DOBDiKTa shows higher device efficiency with reduced efficiency roll-off while maintaining a high color purity, which demonstrates the promise of the proposed molecular design.
+categories: [Artigo]
+citation: 
+  container-title: "Angewandte Chemie International Edition"
+  volume: "62"
+  issue: "28"
+  doi: "10.1002/anie.202305182"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Merging Boron and Carbonyl based MR‐TADF Emitter Designs to Achieve High Performance Pure Blue OLEDs**</li>
+  </ol>
+</nav>
+```

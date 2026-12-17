@@ -1,0 +1,26 @@
+---
+title: "Using spatial frequency domain imaging to monitor a skin biopsy wound: a pilot study"
+date: 2024-09-13
+author:
+  - name: "Lai Zhang"
+  - name: "Alistair D. Bounds"
+  - name: "John M. Girkin"
+abstract: >
+  Surgical wound infection is a global postoperative issue adding a significant clinical burden and increasing healthcare costs. Early detection and subsequent diagnosis of infection is vital for accurate, early, and effective treatments. In this paper, we report a pilot study exploring spatial frequency domain imaging (SFDI) to monitor, in-vivo, a biopsy wound in human skin. The reduced scattering coefficient, μ s ' , absorption coefficient, μ a and the oxygen saturation, StO 2, were measured using a SFDI system at 617 and 850 nm. We found the μ s ' was better capable of monitoring structural changes, possible pus within the wound, re-epithelialization, and collagen fiber remodeling, than with the eye alone. The μ a map is capable of revealing the total hemoglobin distribution in the wound area but was limited in some regions due to the scab covering. This case study indicates SFDI's potential for monitoring and quantifying the process of surgical wound healing and infection.
+categories: [Artigo]
+citation: 
+  container-title: "Biomedical Optics Express"
+  volume: "15"
+  issue: "10"
+  doi: "10.1364/boe.536843"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Using spatial frequency domain imaging to monitor a skin biopsy wound: a pilot study</li>
+  </ol>
+</nav>
+```

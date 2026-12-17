@@ -1,0 +1,24 @@
+---
+title: "Dosimetric characterization of the Xoft Axxent electronic brachytherapy source: A Monte Carlo study"
+date: 2025-12-23
+author:
+  - name: "Ahtesham Ullah Khan"
+  - name: "Autumn E. Walter"
+  - name: "Larry A. DeWerd"
+categories: [Artigo]
+citation: 
+  container-title: "Brachytherapy"
+  volume: "25"
+  issue: "3"
+  doi: "10.1016/j.brachy.2025.11.003"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Dosimetric characterization of the Xoft Axxent electronic brachytherapy source: A Monte Carlo study</li>
+  </ol>
+</nav>
+```

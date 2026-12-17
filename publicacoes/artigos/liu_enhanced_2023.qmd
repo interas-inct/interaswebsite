@@ -1,0 +1,31 @@
+---
+title: "Enhanced Photoluminescence and Reduced Dimensionality via Vacancy Ordering in a 10H Halide Perovskite"
+date: 2023-02-13
+author:
+  - name: "Hang Liu"
+  - name: "Hassan Hafeez"
+  - name: "David B. Cordes"
+  - name: "Alexandra M. Z. Slawin"
+  - name: "Gavin S. Peters"
+  - name: "Stephen Lee"
+  - name: "Ifor D. W. Samuel"
+  - name: "Finlay D. Morrison"
+abstract: >
+  Vacancy-ordered halide perovskites have received great interest in optoelectronic applications. In this work, we report the novel inorganic halide Cs10MnSb6Cl30 with a distinctive 10H (10-layer hexagonal) perovskite polytype structure with (hcccc)2 stacking. Cs10MnSb6Cl30 has 30% B-site vacancies ordered at both corner- and face-sharing sites, resulting in [MnSb6Cl30]10-n columns, i.e., a reduction of octahedral connectivity to 1D. This results in enhanced photoluminescence in comparison to the previously reported 25% vacancy-ordered 3C polytype Cs4MnSb2Cl12 with 2D connectivity. This demonstrates not only the existence of the 10H perovskite structure in halides but also demonstrates the degree of B-site deficiency and stacking sequence variation as a direction to tune the optical properties of perovskite polytypes via vacancy rearrangements.
+categories: [Artigo]
+citation: 
+  container-title: "Inorganic Chemistry"
+  volume: "62"
+  issue: "8"
+  doi: "10.1021/acs.inorgchem.2c04433"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Enhanced Photoluminescence and Reduced Dimensionality via Vacancy Ordering in a 10H Halide Perovskite</li>
+  </ol>
+</nav>
+```

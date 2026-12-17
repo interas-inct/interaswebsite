@@ -1,0 +1,25 @@
+---
+title: "Vibration amplitude mapping by stroboscopic structured light projection"
+date: 2022-12-20
+author:
+  - name: "I.L.F. Ribeiro"
+  - name: "G.L. Carvalho"
+  - name: "Luiz Felipe Gonçalves Dib"
+  - name: "Eduardo Acedo Barbosa"
+  - name: "Niklaus Ursus Wetter"
+categories: [Artigo]
+citation: 
+  container-title: "Optics Communications"
+  volume: "531"
+  doi: "10.1016/j.optcom.2022.129219"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Vibration amplitude mapping by stroboscopic structured light projection</li>
+  </ol>
+</nav>
+```

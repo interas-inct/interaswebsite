@@ -2,21 +2,19 @@
 title: "Engineered Nanoparticles Enhance Photodynamic Inactivation Against the WHO Fungal Priority Pathogens. A Systematic Review"
 date: 2025-09-01
 author:
-  - name: Da Silva, Abdênego R.
-  - name: Raposo, Bruno L.
-  - name: De Lima, Geyse S.
-  - name: Bueno-Janice, Jacqueline C.
-  - name: Sellera, Fábio P.
-  - name: Cabral Filho, Paulo E.
-  - name: Fontes, Adriana
-  - name: Ribeiro, Martha S.
-abstract: > 
-  Resumo não disponível.
+  - name: "Abdênego R. Da Silva"
+  - name: "Bruno L. Raposo"
+  - name: "Geyse S. De Lima"
+  - name: "Jacqueline C. Bueno-Janice"
+  - name: "Fábio P. Sellera"
+  - name: "Paulo E. Cabral Filho"
+  - name: "Adriana Fontes"
+  - name: "Martha S. Ribeiro"
 categories: [Artigo]
 citation: 
   container-title: "BioNanoScience"
-  volume: 15
-  issue: 3
+  volume: "15"
+  issue: "3"
   doi: "10.1007/s12668-025-01932-4"
 ---
 

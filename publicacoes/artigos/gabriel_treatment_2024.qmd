@@ -1,0 +1,30 @@
+---
+title: "Treatment of lingual nerve paresthesia through photobiomodulation therapy: a case report employing an approach integrating extraoral and intraoral modalities"
+date: 2024-07-03
+author:
+  - name: "Amanda de Farias Gabriel"
+  - name: "Júlia Breda Soares"
+  - name: "Laura Borges Kirschnick"
+  - name: "Tiago Fiorini"
+  - name: "Ana Cecília Corrêa Aranha"
+  - name: "Marco Antônio Trevizani Martins"
+  - name: "Manoela Domingues Martins"
+abstract: >
+  Aims: Oral nerve injuries are the primary cause of paresthesia in the head and neck regions. To report the managing of a combined protocol involving extraoral and intraoral photobiomodulation (PBM) therapy for lingual nerve paresthesia. Case report: A 38-year-old female patient underwent 25 PBM sessions using laser with dual wavelength infrared (810nm + 980 nm). The extraoral application included 6 seconds and 6J per point. per point, 1W, 4.91 cm², 1.2 J/cm. The intraoral protocol with 0.3W of power, a spot size of 0.38 cm², 15.78 J/cm² of energy density, 6J of energy per point, for 20 seconds. Results: Assessment of neurosensitivity on the dorsum of the tongue was a 75% improvement. On the lateral tongue improved to 50%. In the floor of the mouth, PBM demonstrated a 25% improvement. Conclusion: PBM is an important treatment option in the case of lingual nerve paresthesia. The use of PBM should be considered as a feasible, non-invasive treatment approach.
+categories: [Artigo]
+citation: 
+  container-title: "Journal of Research in Dentistry"
+  volume: "12"
+  issue: "1"
+  doi: "10.59306/jrd.v12e1202429-34"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Treatment of lingual nerve paresthesia through photobiomodulation therapy: a case report employing an approach integrating extraoral and intraoral modalities</li>
+  </ol>
+</nav>
+```

@@ -1,0 +1,30 @@
+---
+title: "On the Molecular Origin of Photoinduced Dimerization of 3‐ and 4‐Phenylcoumarin"
+date: 2026-10-30
+author:
+  - name: "Pavel V. Kolesnichenko"
+  - name: "Sebastian Inacker"
+  - name: "Nils Oberhof"
+  - name: "Kilian Rösel"
+  - name: "Andreas Dreuw"
+  - name: "Norbert Hampp"
+  - name: "Tiago Buckup"
+abstract: >
+  Due to their ability to undergo photocycloaddition and cycloreversion reactions under continuous irradiation, coumarins are well‐established building blocks for advanced photo‐responsive materials. However, fundamental structure–function relationships for the targeted design of coumarin‐based functional materials remain largely unexplored. Here, using transient absorption spectroscopy and quantum chemical calculations, we aim to bridge this gap by investigating 3‐ and 4‐phenyl‐7‐methoxycoumarin. Despite their structurally similar nature, a pronounced difference in their photoinduced behavior is observed: 3‐phenyl‐7‐methoxycoumarin follows a triplet formation pathway mediated by the phenyl moiety, while 4‐phenyl‐7‐methoxycoumarin returns to the electronic ground state on an ultrafast timescale via an S 1 /S 0 near‐degeneracy along the lactone C─O bond stretch within the coumarin frame, consistent with a conical intersection. Therefore, only 3‐phenyl‐7‐methoxycoumarin dimerizes in the long‐lived triplet state under continuous irradiation, making it a suitable building block for photoreactive functional materials, as alternative fast non‐radiative decay channels are suppressed.
+categories: [Artigo]
+citation: 
+  container-title: "ChemPhotoChem"
+  volume: "10"
+  issue: "11"
+  doi: "10.1002/cptc.70333"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">On the Molecular Origin of Photoinduced Dimerization of 3‐ and 4‐Phenylcoumarin</li>
+  </ol>
+</nav>
+```

@@ -14,12 +14,12 @@ about:
     - icon: link
       text: Lattes
       href: "http://lattes.cnpq.br/4654359799078855"
-    - icon: mortarboard
-      text: scholar
-      href: ""
     - icon: bank
       text: Instituição
       href: "http://www.ufabc.br"
+    - icon: person-badge
+      text: ORCID
+      href: "https://orcid.org/0000-0002-0321-2290"
 ---
 
 ```{=html}
@@ -46,3 +46,17 @@ Engenharia Biomédica, Biologia Geral, Biofísica, Bioquímica, Bioinformática,
 ### Atuação no Projeto
 
 Irá implementar algoritmos e simulações de dinâmica molecular "course- grained" e "fine-grained" para avaliação de ação de fármacos e principios ativos sobre a pele.
+
+<!-- INTERAS:AUTO-START -->
+### Indicadores Bibliométricos (OpenAlex)
+
+- **Índice h:** 6 | **Índice i10:** 4 | **Citações:** 111 | **Obras indexadas:** 13
+
+### Publicações no INTERAS (5)
+
+- **2026** — [From Lipid Composition to Electroporation: Mechanical Encoding of Barrier Resilience in Stratum Corneum Membranes](/publicacoes/artigos/machado_from_2026.qmd) (*ACS Omega*)
+- **2026** — [Insights into van der Waals correction effects on Raman vibrational spectra of L-cysteine I](/publicacoes/artigos/machado_insights_2026.qmd) (*Journal of Molecular Structure*)
+- **2025** — [In situ investigation of water-alcohol binary solutions in a PDMS microfluidic device by Raman microspectroscopy](/publicacoes/artigos/batista_situ_2025.qmd) (*Journal of Molecular Structure*)
+- **2025** — [Enhanced transdermal permeation of caffeine through a skin model using electric field-induced lipid vesicles: a novel approach for drug transport](/publicacoes/artigos/machado_enhanced_2025.qmd) (*Physical Chemistry Chemical Physics*)
+- **2023** — [Vibrational spectra of human tissues: Experimental data and density functional theory calculations comparison](/publicacoes/artigos/machado_vibrational_2023.qmd) (*Vibrational Spectroscopy*)
+<!-- INTERAS:AUTO-END -->

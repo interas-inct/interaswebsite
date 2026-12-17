@@ -2,23 +2,21 @@
 title: "Development and performance of a low-cost, solid-state, thermal neutron sensor with a 10B converter"
 date: 2025-02-01
 author:
-  - name: Costa, P.
-  - name: Weaver, J. L.
-  - name: Raele, M. P.
-  - name: Pritchard, K.
-  - name: Leão, J. B.
-  - name: Domienikan, C.
-  - name: Maliszewskyj, N. C.
-  - name: Da Silva, F. S.
-  - name: Pereira, W. W.
-  - name: Genezini, F. A.
-abstract: > 
-  Resumo não disponível.
+  - name: "P. Costa"
+  - name: "J. L. Weaver"
+  - name: "M. P. Raele"
+  - name: "K. Pritchard"
+  - name: "J. B. Leão"
+  - name: "C. Domienikan"
+  - name: "N. C. Maliszewskyj"
+  - name: "F. S. Da Silva"
+  - name: "W. W. Pereira"
+  - name: "F. A. Genezini"
 categories: [Artigo]
 citation: 
   container-title: "Journal of Radioanalytical and Nuclear Chemistry"
-  volume: 334
-  issue: 2
+  volume: "334"
+  issue: "2"
   doi: "10.1007/s10967-024-09878-9"
 ---
 

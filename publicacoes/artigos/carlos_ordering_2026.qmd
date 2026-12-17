@@ -2,19 +2,17 @@
 title: "Ordering of diphenylalanine micro/nanotubes prepared in PDMS microchannels with and without electric field"
 date: 2026-05-01
 author:
-  - name: Carlos, Giovana Bonano
-  - name: Bandeira, Carla Carolina Silva
-  - name: Batista, André Mourão
-  - name: Elegbe, Benjamin Osebi
-  - name: Lima, Eduardo C.
-  - name: Marques, Breno
-  - name: Martinho, Herculano
-abstract: > 
-  Resumo não disponível.
+  - name: "Giovana Bonano Carlos"
+  - name: "Carla Carolina Silva Bandeira"
+  - name: "André Mourão Batista"
+  - name: "Benjamin Osebi Elegbe"
+  - name: "Eduardo C. Lima"
+  - name: "Breno Marques"
+  - name: "Herculano Martinho"
 categories: [Artigo]
 citation: 
   container-title: "Materials Science and Engineering: B"
-  volume: 327
+  volume: "327"
   doi: "10.1016/j.mseb.2026.119285"
 ---
 

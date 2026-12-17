@@ -2,35 +2,33 @@
 title: "Simultaneous profiling of dust aerosol mass concentration and optical properties with polarized high-spectral-resolution lidar"
 date: 2023-05-01
 author:
-  - name: Xiao, Da
-  - name: Wang, Nanchao
-  - name: Chen, Sijie
-  - name: Wu, Lingyun
-  - name: Müller, Detlef
-  - name: Veselovskii, Igor
-  - name: Li, Chengcai
-  - name: Landulfo, Eduardo
-  - name: Sivakumar, Venkataraman
-  - name: Li, Jing
-  - name: Che, Huizheng
-  - name: Fang, Jing
-  - name: Zhang, Kai
-  - name: Wang, Binyu
-  - name: Chen, Feitong
-  - name: Hu, Xianzhe
-  - name: Li, Xiaotao
-  - name: Li, Weize
-  - name: Tong, Yicheng
-  - name: Ke, Ju
-  - name: Wu, Lan
-  - name: Liu, Chong
-  - name: Liu, Dong
-abstract: > 
-  Resumo não disponível.
+  - name: "Da Xiao"
+  - name: "Nanchao Wang"
+  - name: "Sijie Chen"
+  - name: "Lingyun Wu"
+  - name: "Detlef Müller"
+  - name: "Igor Veselovskii"
+  - name: "Chengcai Li"
+  - name: "Eduardo Landulfo"
+  - name: "Venkataraman Sivakumar"
+  - name: "Jing Li"
+  - name: "Huizheng Che"
+  - name: "Jing Fang"
+  - name: "Kai Zhang"
+  - name: "Binyu Wang"
+  - name: "Feitong Chen"
+  - name: "Xianzhe Hu"
+  - name: "Xiaotao Li"
+  - name: "Weize Li"
+  - name: "Yicheng Tong"
+  - name: "Ju Ke"
+  - name: "Lan Wu"
+  - name: "Chong Liu"
+  - name: "Dong Liu"
 categories: [Artigo]
 citation: 
   container-title: "Science of The Total Environment"
-  volume: 872
+  volume: "872"
   doi: "10.1016/j.scitotenv.2023.162091"
 ---
 

@@ -11,15 +11,12 @@ about:
   template: jolla
   
   links:
-    - icon: link
-      text: Lattes
-      href: ""
-    - icon: mortarboard
-      text: scholar
-      href: ""
     - icon: bank
       text: Instituição
       href: "https://www.wisc.edu/"
+    - icon: person-badge
+      text: ORCID
+      href: "https://orcid.org/0000-0003-2003-2344"
 ---
 
 ```{=html}
@@ -46,3 +43,41 @@ about:
 ### Atuação no Projeto
 
 Fara a intercomparação da metodologia de dosimetria das nanoparticulas radioativas com a dosimetria utilizada para radioisótopos e radiofarmacos além de ser um consultor para auxiliar o desenvolvimento desta metodologia. Por ser o responsavel pelo Laboratório de Dosimetria da Universidade de Wisconsin, ele nos possibilitará intercomparar os nossos sistemas dosimétricos com os sistemas padrões utilizados neste laboratório.
+
+<!-- INTERAS:AUTO-START -->
+### Indicadores Bibliométricos (OpenAlex)
+
+- **Índice h:** 38 | **Índice i10:** 130 | **Citações:** 9401 | **Obras indexadas:** 389
+
+### Publicações no INTERAS (29)
+
+- **2026** — [Characterization and calibration of the iQID digital autoradiography system for direct quantitative imaging of beta‐emitters in tissue samples](/publicacoes/artigos/kwon_characterization_2026.qmd) (*Medical Physics*)
+- **2026** — [Development and Dosimetric Characterization of an In Vitro Benchtop Americium 241 Alpha Irradiator Platform](/publicacoes/artigos/jollota_development_2026.qmd) (*International Journal of Radiation Oncology*Biology*Physics*)
+- **2026** — [Yttrium-90 measurements with radionuclide calibrators: Comparison to Monte Carlo models and geometry effects](/publicacoes/artigos/broder_yttrium_2026.qmd) (*Applied Radiation and Isotopes*)
+- **2025** — [Dosimetric characterization of the Xoft Axxent electronic brachytherapy source: A Monte Carlo study](/publicacoes/artigos/khan_dosimetric_2025.qmd) (*Brachytherapy*)
+- **2025** — [An absorbed dose‐based source strength determination for diffusing alpha‐emitters radiation therapy (DaRT) brachytherapy seeds – Proof of concept](/publicacoes/artigos/jollota_absorbed_2025.qmd) (*Medical Physics*)
+- **2025** — [Experimental determination and Monte Carlo validation of 225 Ac absorbed dose](/publicacoes/artigos/jollota_experimental_2025.qmd) (*Metrologia*)
+- **2025** — [Spatial uniformity and resolution in inkjet-printed 241Am phantoms imaged by digital autoradiography](/publicacoes/artigos/jollota_spatial_2025.qmd) (*Applied Radiation and Isotopes*)
+- **2025** — [On the Necessity of Adopting Irradiation Protocols Recommended by the Compatibility in Irradiation Research Protocols Expert Roundtable (CIRPER) in Published Research and Why It Matters to Health Physicists](/publicacoes/artigos/stern_necessity_2025.qmd) (*Health Physics*)
+- **2025** — [Impact of Ra-224 progeny desorption on absorbed dose in diffusing alpha-emitters radiation therapy (DaRT)](/publicacoes/artigos/khan_impact_2025.qmd) (*Radiotherapy and Oncology*)
+- **2025** — [Accounting for TLD response to CBCT protocols in external beam radiotherapy dose monitoring](/publicacoes/artigos/white_accounting_2025.qmd) (*Journal of Applied Clinical Medical Physics*)
+- **2025** — [Determination of the sensitive volume of a spherical ion chamber as a potential primary standard instrument for higher energy photon beams](/publicacoes/artigos/dewerd_determination_2025.qmd) (*Radiation Measurements*)
+- **2025** — [Gravimetric Drop-on-Demand Inkjet Deposition for Imaging Phantoms with Traceable Activity](/publicacoes/artigos/jollota_gravimetric_2025.qmd) (*Applied Radiation and Isotopes*)
+- **2024** — [Development of novel ionization chambers for reference dosimetry in electron flash radiotherapy](/publicacoes/artigos/liu_development_2024.qmd) (*Medical Physics*)
+- **2024** — [Development of next-generation ion chambers for reference dosimetry in FLASH](/publicacoes/artigos/liu_development_2024_a.qmd) (*Radiotherapy and Oncology*)
+- **2024** — [Multi‐institution single geometry plan complexity characteristics based on IROC phantoms](/publicacoes/artigos/desai_multiinstitution_2024.qmd) (*Medical Physics*)
+- **2024** — [Thermoluminescent dosimeters (TLD-100) for absorbed dose measurements in alpha-emitting radionuclides](/publicacoes/artigos/white_thermoluminescent_2024.qmd) (*Applied Radiation and Isotopes*)
+- **2024** — [Beam quality correction factors for ionization chambers in a 0.35 T magnetic resonance (MR)-linac – A Monte Carlo study](/publicacoes/artigos/khan_beam_2024.qmd) (*Physica Medica*)
+- **2024** — [A diffusion‐leakage model coupled with dose point kernels (DPK) for dosimetry of diffusing alpha‐emitters radiation therapy (DaRT)](/publicacoes/artigos/khan_diffusionleakage_2024.qmd) (*Medical Physics*)
+- **2024** — [Achieving Consistent Reporting of Radiation Dosimetry by Adoption of Compatibility in Irradiation Research Protocols Expert Roundtable (CIRPER) Recommendations](/publicacoes/artigos/stern_achieving_2024.qmd) (*Radiation Research*)
+- **2024** — [Characterization of a segmented printed circuit board (PCB) as a standard for absorbed dose to water from alpha‐emitting radionuclides](/publicacoes/artigos/khan_characterization_2024.qmd) (*Medical Physics*)
+- **2023** — [Dose‐rate dependence and IMRT QA suitability of EBT3 radiochromic films for pulse reduced dose‐rate radiotherapy (PRDR) dosimetry](/publicacoes/artigos/khan_doserate_2023.qmd) (*Journal of Applied Clinical Medical Physics*)
+- **2023** — [Development and evaluation of a standard for absorbed dose to water from alpha-particle-emitting radionuclides](/publicacoes/artigos/khan_development_2023.qmd) (*Metrologia*)
+- **2023** — [Minimum reporting standards should be expected for preclinical radiobiology irradiators and dosimetry in the published literature](/publicacoes/artigos/trompier_minimum_2023.qmd) (*International Journal of Radiation Biology*)
+- **2023** — [Biological Characterization of the Effects of Filtration on the Xoft Axxent® Electronic Brachytherapy Source for Cervical Cancer Applications](/publicacoes/artigos/walter_biological_2023.qmd) (*Radiation Research*)
+- **2023** — [Determination of an air kerma-rate correction factor for the S7600 Xoft AxxentⓇ source model](/publicacoes/artigos/walter_determination_2023.qmd) (*Brachytherapy*)
+- **2023** — [Measurement of the modified TG43 parameters for the bare S7600 Xoft Axxent source model](/publicacoes/artigos/walter_measurement_2023.qmd) (*Brachytherapy*)
+- **2022** — [On the perturbation effect and LET dependence of beam quality correction factors in carbon ion beams](/publicacoes/artigos/khan_perturbation_2022.qmd) (*Medical Physics*)
+- **2022** — [A multi-institutional comparison of acceptance testing data for a 0.35 T MRI scanner](/publicacoes/artigos/khan_multi_2022.qmd) (*Physics in Medicine and Biology*)
+- **2022** — [Feasibility of implementing a megavoltage ionization chamber calibration service at the secondary standards level](/publicacoes/artigos/walter_feasibility_2022.qmd) (*Radiation Physics and Chemistry*)
+<!-- INTERAS:AUTO-END -->

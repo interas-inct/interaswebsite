@@ -2,21 +2,19 @@
 title: "Evaluation of epithelial-to-mesenchymal transition and Ki-67 index in aggressive papillary thyroid cancer"
 date: 2025-01-01
 author:
-  - name: Camilo, Luana Perrone
-  - name: Vianna, Paula
-  - name: Alves, Venancio Avancini Ferreira
-  - name: Cavalheiro, Beatriz Godoi
-  - name: Rossetti, Carlos Augusto
-  - name: Kowalski, Luiz Paulo
-  - name: Matos, Leandro Luongo
-  - name: Leite, Ana Kober Nogueira
-abstract: > 
-  Resumo não disponível.
+  - name: "Luana Perrone Camilo"
+  - name: "Paula Vianna"
+  - name: "Venancio Avancini Ferreira Alves"
+  - name: "Beatriz Godoi Cavalheiro"
+  - name: "Carlos Augusto Rossetti"
+  - name: "Luiz Paulo Kowalski"
+  - name: "Leandro Luongo Matos"
+  - name: "Ana Kober Nogueira Leite"
 categories: [Artigo]
 citation: 
   container-title: "Brazilian Journal of Otorhinolaryngology"
-  volume: 91
-  issue: 1
+  volume: "91"
+  issue: "1"
   doi: "10.1016/j.bjorl.2024.101510"
 ---
 

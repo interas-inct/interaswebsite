@@ -1,0 +1,25 @@
+---
+title: "Factors Influencing Interest in General Surgery Among Medical Students: The Role of Discouragement and Sex Differences"
+date: 2026-07-24
+author:
+  - name: "Natalia Elen Eira"
+  - name: "Sofia Almeida Leite"
+  - name: "Leandro Luongo Matos"
+  - name: "Ana Kober Nogueira Leite"
+categories: [Artigo]
+citation: 
+  container-title: "Journal of surgical education"
+  volume: "83"
+  issue: "9"
+  doi: "10.1016/j.jsurg.2026.104075"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Factors Influencing Interest in General Surgery Among Medical Students: The Role of Discouragement and Sex Differences</li>
+  </ol>
+</nav>
+```

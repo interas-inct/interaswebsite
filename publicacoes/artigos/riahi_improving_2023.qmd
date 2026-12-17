@@ -1,0 +1,27 @@
+---
+title: "Improving the Uniformity of Top Emitting Organic Light Emitting Diodes Using a Hybrid Electrode Structure"
+date: 2023-10-31
+author:
+  - name: "Mina Riahi"
+  - name: "Kou Yoshida"
+  - name: "Hassan Hafeez"
+  - name: "Ifor D. W. Samuel"
+abstract: >
+  Some applications of organic light‐emitting diodes (OLEDs) require large area, high light output, and high uniformity. It is difficult to achieve these attributes simultaneously because of voltage drops in the contacts, which cannot easily satisfy high optical transparency and electrical conductivity simultaneously. In large area OLEDs, thin electrodes with high sheet resistance induce voltage drops across the devices, leading to non‐uniform distribution of light. However, thick electrodes with low sheet resistance decrease the light output due to low transmittance. To overcome this trade‐off, a multilayer hybrid electrode based on Ag (20 nm)/WO3/Ag (20 nm)/WO3 is designed to obtain high electrical conductance with low optical loss. Compared to conventional devices using a single Ag (40 nm) top electrode, there is a considerable increase in the external quantum efficiency (EQE) of the device using this electrode (from 11.5% to 25.5% at 1000 cd m−2), while maintaining similar sheet resistance. In addition, a large area (≈57 cm2) OLED with the hybrid electrode demonstrates a luminance uniformity of 77% as compared to a device using single silver electrode with uniformity of 66%. Therefore, the proposed Ag/WO3/Ag/WO3 hybrid electrode is a promising choice for the fabrication of efficient and uniform large‐area OLEDs.
+categories: [Artigo]
+citation: 
+  container-title: "Advanced Electronic Materials"
+  volume: "10"
+  issue: "1"
+  doi: "10.1002/aelm.202300675"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Improving the Uniformity of Top Emitting Organic Light Emitting Diodes Using a Hybrid Electrode Structure</li>
+  </ol>
+</nav>
+```

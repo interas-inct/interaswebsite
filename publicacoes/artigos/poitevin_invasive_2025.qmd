@@ -1,0 +1,42 @@
+---
+title: "Non-Invasive molecular dengue virus 1 diagnosis in saliva is possible"
+date: 2025-05-31
+author:
+  - name: "Carolina Gracia Poitevin"
+  - name: "Carla Adriane Royer"
+  - name: "Ana Cláudia Bonatto"
+  - name: "Cristina de Oliveira Rodrigues"
+  - name: "Gabrielle Caroline Peiter"
+  - name: "Ana Paula Carneiro Brandalize"
+  - name: "Andreza Maria Macau Farias Rocha"
+  - name: "Christopher Brockmann"
+  - name: "Gabriela Bravim de Araujo"
+  - name: "Giovanna Lourenço Cavagnoli"
+  - name: "Ingrid Vitória Simardo"
+  - name: "Valentina Miotto Gasparim"
+  - name: "Regiane Stafim da Cunha"
+  - name: "Vinicius César Jardim Pereira"
+  - name: "Edneia Amancio de Souza Ramos"
+  - name: "Pedro Henrique Cardoso"
+  - name: "Mônica Barcellos Arruda"
+  - name: "Patrícia Alvarez da Silva Baptista"
+  - name: "Emanuel Maltempi de Souza"
+  - name: "Daniela Fiori Gradia"
+  - name: "Jaqueline Carvalho de Oliveira"
+categories: [Artigo]
+citation: 
+  container-title: "Diagnostic Microbiology and Infectious Disease"
+  volume: "113"
+  issue: "2"
+  doi: "10.1016/j.diagmicrobio.2025.116935"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Non-Invasive molecular dengue virus 1 diagnosis in saliva is possible</li>
+  </ol>
+</nav>
+```

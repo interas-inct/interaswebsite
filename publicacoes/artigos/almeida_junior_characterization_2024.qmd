@@ -2,15 +2,13 @@
 title: "Characterization of a 3D prototyping semi-automated filter holder system for RQR radiation qualities"
 date: 2024-10-01
 author:
-  - name: Almeida Junior, José Neres De
-  - name: Albuquerque Potiens, Maria Da Penha
-  - name: Rodrigues Junior, Orlando
-abstract: > 
-  Resumo não disponível.
+  - name: "José Neres De Almeida Junior"
+  - name: "Maria Da Penha Albuquerque Potiens"
+  - name: "Orlando Rodrigues Junior"
 categories: [Artigo]
 citation: 
   container-title: "Radiation Physics and Chemistry"
-  volume: 223
+  volume: "223"
   doi: "10.1016/j.radphyschem.2024.111897"
 ---
 

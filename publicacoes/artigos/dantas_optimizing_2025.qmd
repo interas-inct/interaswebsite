@@ -1,0 +1,27 @@
+---
+title: "350 - Optimizing Surgical Access and Tooth Movement: Multimodal Lasers for Orthodontic Traction of an Impacted Canine"
+date: 2025-12-01
+author:
+  - name: "Caroline Maria Gomes Dantas"
+  - name: "Carolina Lapaz Vivan"
+  - name: "Luciane Hiramatsu Azevedo"
+  - name: "Patrícia Moreira de Freitas"
+  - name: "Solange Mongelli de Fantini"
+  - name: "Gladys Cristina Dominguez"
+categories: [Artigo]
+citation: 
+  container-title: "Journal of the World Federation of Orthodontists"
+  volume: "14"
+  issue: "6"
+  doi: "10.1016/j.ejwf.2025.07.354"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">350 - Optimizing Surgical Access and Tooth Movement: Multimodal Lasers for Orthodontic Traction of an Impacted Canine</li>
+  </ol>
+</nav>
+```

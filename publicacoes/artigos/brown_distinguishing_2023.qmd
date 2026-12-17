@@ -1,0 +1,31 @@
+---
+title: "Distinguishing Electron Diffusion and Extraction in Methylammonium Lead Iodide"
+date: 2023-03-21
+author:
+  - name: "Paul E Brown"
+  - name: "Arvydas Ruseckas"
+  - name: "Lethy Krishnan Jagadamma"
+  - name: "Oskar Blaszczyk"
+  - name: "Jonathon R. Harwell"
+  - name: "Natalie A. Mica"
+  - name: "Eli Zysman‐Colman"
+  - name: "Ifor D. W. Samuel"
+abstract: >
+  Charge diffusion and extraction are crucial steps in the operation of solar cells. Here we show that time-resolved photoluminescence can be used to study electron diffusion in hybrid perovskite films and subsequent transfer to the adjacent electron extraction layer. As diffusion and transfer to the extraction layer are consecutive processes, they can be hard to distinguish, but by exciting from each side of the sample we can separate them and identify which process limits charge extraction. We find that the introduction of a fullerene monolayer between the methylammonium lead iodide (MAPbI3) and the electron-transporting SnO2 layers greatly increases the electron transfer velocity between them to the extent that electron diffusion limits the rate of electron extraction. Our results suggest that increasing the electron diffusion coefficient in MAPbI3 would further enhance the electron extraction rate, which could result in more efficient n-i-p type solar cells.
+categories: [Artigo]
+citation: 
+  container-title: "The Journal of Physical Chemistry Letters"
+  volume: "14"
+  issue: "12"
+  doi: "10.1021/acs.jpclett.3c00082"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Distinguishing Electron Diffusion and Extraction in Methylammonium Lead Iodide</li>
+  </ol>
+</nav>
+```

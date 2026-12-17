@@ -1,0 +1,26 @@
+---
+title: "Skin Simulations Modelling Using Color Map Guidance"
+date: 2026-12-10
+author:
+  - name: "Murilo Sanches Sampaio"
+  - name: "Akio K. T. Frazatto"
+  - name: "Jéssica T. S. Gonçalves"
+  - name: "Luismar B. Cruz Junior"
+  - name: "Luciano Bachmann"
+abstract: >
+  Light–tissue interaction simulations require more realistic models to accurately represent the complexity of human skin. In this study, we propose a framework for generating more realistic models for Monte Carlo simulations. The model was validated using MCX with different non-homogeneous biological structures.
+categories: [Artigo]
+citation: 
+  container-title: "Zenodo (CERN European Organization for Nuclear Research)"
+  doi: "10.5281/zenodo.25055463"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Skin Simulations Modelling Using Color Map Guidance</li>
+  </ol>
+</nav>
+```

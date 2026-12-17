@@ -1,0 +1,28 @@
+---
+title: "Effects of LSPR Tuning in Gold Nanorods on Laser Resonance and Heating Properties: Implications for Clinical Translation in Photothermal Therapy"
+date: 2026-11-26
+author:
+  - name: "Ioana Blein-Dezayes"
+  - name: "William H. Skinner"
+  - name: "Alexandra Vaideanu"
+  - name: "Benjamin Gardner"
+  - name: "Nicholas Stone"
+abstract: >
+  Despite many metallic nanoparticles being developed as nanoheaters for photothermal therapy, there is still a need for a standardized method to compare their heating performances for those nanoheaters. This is crucial for applications in cancer treatment, as only a small proportion of intravenously injected nanoparticles is expected to reach the tumor site, driving the need for nanoheaters achieving the temperature threshold required for cell death even at low concentrations, while also minimizing the amount of light needed to decrease the potential for side effects. Gold nanorods are widely recognized as promising nanoheater candidates but require further evaluation of their heating efficiencies for an optimized clinical translation. Here, we assessed gold nanorods using two different metrics, the photothermal conversion efficiency and the photothermal mass conversion efficiency, to highlight the relationship between the aspect ratio of gold nanorods and their heating efficiency. With this study, we showed that although the proportion of extinguished light converted into heat was not impacted by the aspect ratio, using gold nanorods resonant with the illumination wavelength should be preferred to reach the target temperature with the lowest amount of gold at the targeted site, as this allows for strong light extinction at the laser wavelength.
+categories: [Artigo]
+citation: 
+  container-title: "The Journal of Physical Chemistry C"
+  volume: "130"
+  issue: "49"
+  doi: "10.1021/acs.jpcc.6c04738"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Effects of LSPR Tuning in Gold Nanorods on Laser Resonance and Heating Properties: Implications for Clinical Translation in Photothermal Therapy</li>
+  </ol>
+</nav>
+```

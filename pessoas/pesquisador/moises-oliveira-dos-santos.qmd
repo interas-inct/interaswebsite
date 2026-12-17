@@ -20,6 +20,9 @@ about:
     - icon: bank
       text: Instituição
       href: "https://www.uea.edu.br/"
+    - icon: person-badge
+      text: ORCID
+      href: "https://orcid.org/0000-0003-0050-0876"
 ---
 
 ```{=html}
@@ -46,3 +49,14 @@ Física Geral, Física da Matéria Condensada, Ótica, Robótica, Mecatrônica e
 ### Atuação no Projeto
 
 Estudar e desenvolver (i) métodos e dispositivos de análise de imagem multiespectral que são capazes de recuperar dados de imagens hiperespectrais; (ii) desenvolver métodos de análise de imagens (classificação e diferenciação) hiperespectrais na faixa do infravermelho médio (espectroscopia vibracional) e na região do visível (microscopia óptica) de amostras de câncer de mama e outros tecidos biológicos. As análises serão baseadas em aprendizado de máquina, incluindo aprendizado profundo.
+
+<!-- INTERAS:AUTO-START -->
+### Indicadores Bibliométricos (OpenAlex)
+
+- **Índice h:** 6 | **Índice i10:** 3 | **Citações:** 128 | **Obras indexadas:** 21
+
+### Publicações no INTERAS (2)
+
+- **2024** — [ATR FTIR spectroscopy imaging of bone repair in mandibular laser‐osteotomy](/publicacoes/artigos/benetti_atr_2024.qmd) (*Journal of Biophotonics*)
+- **2023** — [Rapid identification of breast cancer subtypes using micro-FTIR and machine learning methods](/publicacoes/artigos/farooq_rapid_2023.qmd) (*Applied Optics*)
+<!-- INTERAS:AUTO-END -->

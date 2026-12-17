@@ -1,0 +1,27 @@
+---
+title: "In situ investigation of water-alcohol binary solutions in a PDMS microfluidic device by Raman microspectroscopy"
+date: 2025-06-06
+author:
+  - name: "André Mourão Batista"
+  - name: "Giovana Bonano Carlos"
+  - name: "Julián M. Rayo Alape"
+  - name: "Neila Machado"
+  - name: "Carla Carolina Silva Bandeira"
+  - name: "Juan José Nogueira"
+  - name: "Herculano da Silva Martinho"
+categories: [Artigo]
+citation: 
+  container-title: "Journal of Molecular Structure"
+  volume: "1343"
+  doi: "10.1016/j.molstruc.2025.142871"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">In situ investigation of water-alcohol binary solutions in a PDMS microfluidic device by Raman microspectroscopy</li>
+  </ol>
+</nav>
+```

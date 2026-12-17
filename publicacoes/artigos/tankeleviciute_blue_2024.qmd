@@ -1,0 +1,26 @@
+---
+title: "The Blue Problem: OLED Stability and Degradation Mechanisms"
+date: 2024-01-23
+author:
+  - name: "Eglė Tankelevičiūtė"
+  - name: "Ifor D. W. Samuel"
+  - name: "Eli Zysman‐Colman"
+abstract: >
+  OLED technology has revolutionized the display industry and is promising for lighting. Despite its maturity, there remain outstanding device and materials challenges to address. Particularly, achieving stable and highly efficient blue OLEDs is still proving to be difficult; the vast array of degradation mechanisms at play, coupled with the precise balance of device parameters needed for blue high-performance OLEDs, creates a unique set of challenges in the quest for a suitably stable yet high-performance device. Here, we discuss recent progress in the understanding of device degradation pathways and provide an overview of possible strategies to increase device lifetimes without a significant efficiency trade-off. Only careful consideration of all variables that go into OLED development, from the choice of materials to a deep understanding of which degradation mechanisms need to be suppressed for the particular structure, can lead to a meaningful positive change toward commercializable blue devices.
+categories: [Artigo]
+citation: 
+  container-title: "The Journal of Physical Chemistry Letters"
+  volume: "15"
+  issue: "4"
+  doi: "10.1021/acs.jpclett.3c03317"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">The Blue Problem: OLED Stability and Degradation Mechanisms</li>
+  </ol>
+</nav>
+```

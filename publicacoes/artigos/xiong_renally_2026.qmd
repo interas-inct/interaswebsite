@@ -1,0 +1,31 @@
+---
+title: "A Renally Excretable Gold Nanoparticle Oncology Platform Enabling Effective Photothermal Therapy and Chemotherapy Combination"
+date: 2026-01-07
+author:
+  - name: "Guojun Xiong"
+  - name: "Alexandra Vaideanu"
+  - name: "Ryan D. Mellor"
+  - name: "Chengwei Jiang"
+  - name: "Benjamin Gardner"
+  - name: "Nicholas Stone"
+  - name: "Andreas G. Schätzlein"
+  - name: "Ijeoma Florence Uchegbu"
+abstract: >
+  Combination therapies have largely replaced monotherapies in oncology. Thermal therapy has been developed as an adjunctive treatment owing to its safety and high compatibility with established theraypy options. However, bulky equipment and non-standardized protocols have limited its clinical use. The emergence of gold nanoparticle (AuNP)-based photothermal therapy (PTT) offers a simpler approach using injectable formulations and portable near-infrared (NIR) laser devices. However, poor excretion of AuNPs raises safety concerns and hinders translation. Here, we designed a gold nanoplatform that retains the photothermal capacity of AuNPs while enabling efficient excretion. Ultrasmall AuNPs (<6 nm) with a hydrophilic coating may be renally cleared, but clustering normally alters biodistribution and results in long-term hepatic deposition, prior to excretion. In this study, we employed p-methoxybenzenethiol (MBT) to stabilize ultrasmall AuNPs, clustered them with poly-(lactic-co-glycolic acid) (PLGA), and coated said clusters with acetylated human serum albumin (Ac-HSA). The resulting Ac-HSA-PLGA-AuNCs demonstrated reduced hepatic retention along with renal excretion of ultrasmall gold species. Intratumoral injection followed by 10 min NIR irradiation achieved efficient tumor ablation, outperforming conventional hyperthermia that usually requires hours of heating. Furthermore, combining Ac-HSA-PLGA-AuNC-based PTT with high-dose paclitaxel (160 mg/kg) was safe and yielded enhanced antitumor efficacy. This developed gold nanoplatform offers a promising strategy for translatable PTT-chemotherapy combinations.
+categories: [Artigo]
+citation: 
+  container-title: "ACS Nano Medicine"
+  volume: "1"
+  issue: "2"
+  doi: "10.1021/acsnanomed.5c00114"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">A Renally Excretable Gold Nanoparticle Oncology Platform Enabling Effective Photothermal Therapy and Chemotherapy Combination</li>
+  </ol>
+</nav>
+```

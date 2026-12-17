@@ -2,19 +2,17 @@
 title: "Different treatment modalities for advanced laryngeal cancer: improvement of oncological outcomes after tumor board implementation"
 date: 2025-01-01
 author:
-  - name: Rodrigues, Mariana Gonçalves
-  - name: Ramos, Daniel Marin
-  - name: De Matos, Leandro Luongo
-  - name: Lin, Chin Shien
-  - name: Takahashi, Jorge Tomio
-  - name: Chamel, Tiago Wanderley Diniz
-  - name: Kowalski, Luiz Paulo
-abstract: > 
-  Resumo não disponível.
+  - name: "Mariana Gonçalves Rodrigues"
+  - name: "Daniel Marin Ramos"
+  - name: "Leandro Luongo De Matos"
+  - name: "Chin Shien Lin"
+  - name: "Jorge Tomio Takahashi"
+  - name: "Tiago Wanderley Diniz Chamel"
+  - name: "Luiz Paulo Kowalski"
 categories: [Artigo]
 citation: 
   container-title: "Clinics"
-  volume: 80
+  volume: "80"
   doi: "10.1016/j.clinsp.2025.100836"
 ---
 

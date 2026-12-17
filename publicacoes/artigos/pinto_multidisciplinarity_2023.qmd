@@ -1,0 +1,26 @@
+---
+title: "THE MULTIDISCIPLINARITY IMPORTANCE IN REHABILITATION AFTER THE VERRUCOUS CARCINOMA DIAGNOSIS: A CASE REPORT"
+date: 2023-06-15
+author:
+  - name: "Henrique da Graça Pinto"
+  - name: "Cintia Baena Elchin"
+  - name: "Luciane Hiramatsu Azevedo"
+  - name: "Neide Pena Coto"
+  - name: "Reinaldo Brito e Dias"
+categories: [Artigo]
+citation: 
+  container-title: "Oral Surgery Oral Medicine Oral Pathology and Oral Radiology"
+  volume: "136"
+  issue: "1"
+  doi: "10.1016/j.oooo.2023.03.286"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">THE MULTIDISCIPLINARITY IMPORTANCE IN REHABILITATION AFTER THE VERRUCOUS CARCINOMA DIAGNOSIS: A CASE REPORT</li>
+  </ol>
+</nav>
+```

@@ -1,0 +1,41 @@
+---
+title: "Controlling Protein Immobilization over Poly(3-hydroxybutyrate) Microparticles Using Substrate Binding Domain from PHA Depolymerase"
+date: 2025-03-10
+author:
+  - name: "Isabela Pereira Dias"
+  - name: "Regiane Stafim da Cunha"
+  - name: "Ryu Masaki"
+  - name: "Maritza Araújo Todo Bom"
+  - name: "Edneia Amancio de Souza Ramos"
+  - name: "Giovanna Jardim Vieira P. dos Santos"
+  - name: "Giovanna Furman"
+  - name: "Julia Teixeira Lucena"
+  - name: "Isabella Gizzi Jiacomini"
+  - name: "Sze M. Lo"
+  - name: "Zelinda Schemczssen-Graeff"
+  - name: "Breno Castello Branco Beirão"
+  - name: "Sílvio Marques Zanata"
+  - name: "Luiz M. de L. Faria"
+  - name: "Edileusa C. M. Gerhardt"
+  - name: "Emanuel Maltempi de Souza"
+  - name: "Marcelo Müller‐Santos"
+  - name: "Guilherme Fadel Picheth"
+abstract: >
+  Biointerface decoration with ligands is a crucial requirement to modulate biodistribution, increase half-life, and provide navigation control for targeted micro- or nanostructured systems. To better control the process of ligand functionalization over three-dimensional (3D) polyester surfaces, we report the characterization of hybrid proteins developed to enhance the anchoring efficiency over polymeric surfaces and preserve optimal spatial orientation: sfGFP, mRFP1, and the RBD proteins were attached to a polyester substrate binding domain (SBD) formed by the C-terminus region of PHA depolymerase. The binding ability was evaluated over poly(3-hydroxybutyrate) (PHB) microparticles (MP) and two-dimensional (2D) surfaces. The PHB interfaces revealed a high affinity toward the proteins linked with SBD, displaying higher protein contents compared to untagged proteins. The MP decorated with RBD-SBD exhibited limited MRC5 internalization and cytotoxicity without a significant impact caused by the RBD protein, suggesting that the system might be adapted for targeted drug delivery and vaccine applications.
+categories: [Artigo]
+citation: 
+  container-title: "Biomacromolecules"
+  volume: "26"
+  issue: "4"
+  doi: "10.1021/acs.biomac.5c00010"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Controlling Protein Immobilization over Poly(3-hydroxybutyrate) Microparticles Using Substrate Binding Domain from PHA Depolymerase</li>
+  </ol>
+</nav>
+```

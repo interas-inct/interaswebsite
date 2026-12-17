@@ -1,0 +1,31 @@
+---
+title: "Prediction of post-treatment recurrence in early-stage breast cancer using deep-learning with mid-infrared chemical histopathological imaging"
+date: 2025-01-17
+author:
+  - name: "Abigail Keogan"
+  - name: "Thi Nguyet Que Nguyen"
+  - name: "Pascaline Bouzy"
+  - name: "Nicholas Stone"
+  - name: "Karin Jirström"
+  - name: "Arman Rahman"
+  - name: "William M. Gallagher"
+  - name: "Aidan D. Meade"
+abstract: >
+  Predicting long-term recurrence of disease in breast cancer (BC) patients remains a significant challenge for patients with early stage disease who are at low to intermediate risk of relapse as determined using current clinical tools. Prognostic assays which utilize bulk transcriptomics ignore the spatial context of the cellular material and are, therefore, of limited value in the development of mechanistic models. In this study, Fourier-transform infrared (FTIR) chemical images of BC tissue were used to train deep learning models to predict future disease recurrence. A number of deep learning models were employed, with champion models employing two-dimensional and two-dimensional-separable convolutional networks found to have predictive performance of a ROC AUC of approximately 0.64, which compares well to other clinically used prognostic assays in this space. All-digital chemical imaging may therefore provide a label-free platform for histopathological prognosis in breast cancer, opening new horizons for future deployment of these technologies.
+categories: [Artigo]
+citation: 
+  container-title: "npj Precision Oncology"
+  volume: "9"
+  issue: "1"
+  doi: "10.1038/s41698-024-00772-x"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Prediction of post-treatment recurrence in early-stage breast cancer using deep-learning with mid-infrared chemical histopathological imaging</li>
+  </ol>
+</nav>
+```

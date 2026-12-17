@@ -2,27 +2,25 @@
 title: "Transoral robotic thyroidectomy using Versius platform: a preclinical feasibility study in cadavers"
 date: 2025-07-25
 author:
-  - name: Agne, Guilherme Reimann
-  - name: Liberato, David Eduardo Zuluaga
-  - name: Ramos, Andressa Teruya
-  - name: Feitosa, Valdenor Neves
-  - name: Lira, Renan Bezerra
-  - name: Kulcsar, Marco Aurélio Vamondes
-  - name: Matos, Leandro Luongo
-  - name: Bento, Gustavo Nunes
-  - name: Bertelli, Antonio
-  - name: De Cicco, Rafael
-  - name: Debiasi, Gustavo Galvan
-  - name: Artifon, Everson Luiz Almeida
-  - name: Arora, Asit
-  - name: Kowalski, Luiz Paulo
-abstract: > 
-  Resumo não disponível.
+  - name: "Guilherme Reimann Agne"
+  - name: "David Eduardo Zuluaga Liberato"
+  - name: "Andressa Teruya Ramos"
+  - name: "Valdenor Neves Feitosa"
+  - name: "Renan Bezerra Lira"
+  - name: "Marco Aurélio Vamondes Kulcsar"
+  - name: "Leandro Luongo Matos"
+  - name: "Gustavo Nunes Bento"
+  - name: "Antonio Bertelli"
+  - name: "Rafael De Cicco"
+  - name: "Gustavo Galvan Debiasi"
+  - name: "Everson Luiz Almeida Artifon"
+  - name: "Asit Arora"
+  - name: "Luiz Paulo Kowalski"
 categories: [Artigo]
 citation: 
   container-title: "Journal of Robotic Surgery"
-  volume: 19
-  issue: 1
+  volume: "19"
+  issue: "1"
   doi: "10.1007/s11701-025-02546-4"
 ---
 

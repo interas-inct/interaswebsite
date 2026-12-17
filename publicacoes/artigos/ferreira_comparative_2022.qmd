@@ -1,0 +1,30 @@
+---
+title: "Comparative analysis between radioactive seed localization and wire-guided for non-palpable breast cancer surgery"
+date: 2022-12-04
+author:
+  - name: "Hortência De Jesus Ferreira"
+  - name: "Carlos Alberto Zeituni"
+  - name: "Maria Eduarda Zaganin Rigo"
+  - name: "Hamona Novaes dos Santos"
+  - name: "Wilmmer Alexander Arcos Rosero"
+  - name: "Guilherme Favato Alcantara"
+  - name: "Maria Elisa Chuery Martins Rostelato"
+abstract: >
+  The conservative surgery for impalpable breast cancer requires an intraoperative localization method that guides the identification and correct excision of the lesion. The aim of this study is to comparatively analyze two intraoperative breast localization technologies, wire guided localization (WGL) and radioactive seed localization (RSL), regarding their surgical efficacy through the outcomes of surgical margins, intraoperative re-excision, reoperation and recurrence. To this end, a systematic search was realized in databases for clinical trials that match with the study eligibility criteria. The selected studies were evaluated for their methodological quality; the data were then collected and quantitatively synthesized. The results comprised thirty-eight studies that match the eligibility criteria. The main outcomes reported demonstrating that the RSL is at least equivalent to the WGL in efficiency rates. These results confirm the method applicability for impalpable breast lesions surgery in an effective way, in addition to presenting organizational optimization of radiology and surgery services by allowing the surgery to be performed up to two months after seed implantation.
+categories: [Artigo]
+citation: 
+  container-title: "Brazilian Journal of Radiation Sciences"
+  volume: "10"
+  issue: "3B"
+  doi: "10.15392/2319-0612.2022.1909"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Comparative analysis between radioactive seed localization and wire-guided for non-palpable breast cancer surgery</li>
+  </ol>
+</nav>
+```

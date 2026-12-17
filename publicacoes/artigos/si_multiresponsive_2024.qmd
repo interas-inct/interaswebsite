@@ -1,0 +1,31 @@
+---
+title: "Multi‐Responsive Thermally Activated Delayed Fluorescence Materials: Optical ZnCl 2 Sensors and Efficient Green to Deep‐Red OLEDs"
+date: 2024-03-03
+author:
+  - name: "Changfeng Si"
+  - name: "Abhishek Kumar Gupta"
+  - name: "Biju Basumatary"
+  - name: "Aidan P. McKay"
+  - name: "David B. Cordes"
+  - name: "Alexandra M. Z. Slawin"
+  - name: "Ifor D. W. Samuel"
+  - name: "Eli Zysman‐Colman"
+abstract: >
+  Thermally activated delayed fluorescence (TADF) is an emission mechanism whereby both singlet and triplet excitons can be harvested to produce light. Significant attention is devoted to developing TADF materials for organic light‐emitting diodes (OLEDs), while their use in other organic electronics applications such as sensors, has lagged. A family of TADF emitters, TPAPyAP, TPAPyBP, and TPAPyBPN containing a triphenylamine (TPA) donor and differing nitrogen‐containing heterocyclic pyrazine‐based acceptors is developed and systematically studied. Depending on the acceptor strength, these three compounds emit with photoluminescence maxima (λ PL), of 516, 550, and 575 nm in toluene. Notably, all three compounds show a strong and selective spectral response to the presence of ZnCl 2, making them the first optical TADF sensors for this analyte. It is demonstrated that these three emitters can be used in vacuum‐deposited OLEDs, which show moderate efficiencies. Of note, the device with TPAPyBPN in 2,8‐bis(diphenyl‐phoshporyl)‐dibenzo[b,d]thiophene (PPT) host emits at 657 nm and shows a maximum external quantum efficiency (EQE max) of 12.5%. This electroluminescence is significantly red‐shifted yet shows comparable efficiency compared to a device fabricated in 4,4′‐bis(N ‐carbazolyl)‐1,1′‐biphenyl (CBP) host (λ EL = 596 nm, EQE max = 13.6%).
+categories: [Artigo]
+citation: 
+  container-title: "Advanced Functional Materials"
+  volume: "34"
+  issue: "27"
+  doi: "10.1002/adfm.202315935"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Multi‐Responsive Thermally Activated Delayed Fluorescence Materials: Optical ZnCl 2 Sensors and Efficient Green to Deep‐Red OLEDs</li>
+  </ol>
+</nav>
+```

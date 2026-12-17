@@ -2,20 +2,18 @@
 title: "Recurrence of laryngeal squamous cell carcinoma in patients undergoing organ preservation therapy: Are there symptoms associated with recurrence?"
 date: 2025-07-01
 author:
-  - name: Lisboa, Sonyara Rauedys
-  - name: Rocha, Daniel Abreu
-  - name: Mejia, Richard Godoy
-  - name: Sasaki, Adolfo Cotarelli
-  - name: Rosenfeld, Matheus Gerhard
-  - name: Matos, Leandro Luongo
-  - name: Ramos, Daniel Marin
-  - name: Kulcsar, Marco Aurélio Vamondes
-abstract: > 
-  Resumo não disponível.
+  - name: "Sonyara Rauedys Lisboa"
+  - name: "Daniel Abreu Rocha"
+  - name: "Richard Godoy Mejia"
+  - name: "Adolfo Cotarelli Sasaki"
+  - name: "Matheus Gerhard Rosenfeld"
+  - name: "Leandro Luongo Matos"
+  - name: "Daniel Marin Ramos"
+  - name: "Marco Aurélio Vamondes Kulcsar"
 categories: [Artigo]
 citation: 
   container-title: "Brazilian Journal of Otorhinolaryngology"
-  volume: 91
+  volume: "91"
   doi: "10.1016/j.bjorl.2025.101640"
 ---
 

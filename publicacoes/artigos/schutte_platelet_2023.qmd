@@ -1,0 +1,45 @@
+---
+title: "Platelet-Derived MicroRNAs Regulate Cardiac Remodeling After Myocardial Ischemia"
+date: 2023-03-09
+author:
+  - name: "Jan Philipp Schütte"
+  - name: "Mailin-Christin Manke"
+  - name: "Katherina Hemmen"
+  - name: "Patrick Münzer"
+  - name: "Barbara F. Schörg"
+  - name: "Gustavo Campos Ramos"
+  - name: "Michaela Pogoda"
+  - name: "Valerie Dicenta"
+  - name: "Sabrina H. L. Hoffmann"
+  - name: "Jürgen Pinnecker"
+  - name: "Ferdinand Kollotzek"
+  - name: "Monika Zdanytė"
+  - name: "Karin Anne Lydia Mueller"
+  - name: "Yogesh Singh"
+  - name: "Andreas F. Mack"
+  - name: "Bernd Jürgen Pichler"
+  - name: "Florian J.W. Lang"
+  - name: "Bernhard Nieswandt"
+  - name: "Meinrad Gawaz"
+  - name: "Katrin Gertrud Heinze"
+  - name: "Nicolas Casadei"
+  - name: "Oliver Borst"
+abstract: >
+  BACKGROUND: Platelets can infiltrate ischemic myocardium and are increasingly recognized as critical regulators of inflammatory processes during myocardial ischemia and reperfusion (I/R). Platelets contain a broad repertoire of microRNAs (miRNAs), which, under certain conditions such as myocardial ischemia, may be transferred to surrounding cells or released into the microenvironment. Recent studies could demonstrate that platelets contribute substantially to the circulating miRNA pool holding the potential for so far undiscovered regulatory functions. The present study aimed to determine the role of platelet-derived miRNAs in myocardial injury and repair following myocardial I/R. METHODS: In vivo model of myocardial I/R, multimodal in vivo and ex vivo imaging approaches (light-sheet fluorescence microscopy, positron emission tomography and magnetic resonance imaging, speckle-tracking echocardiography) of myocardial inflammation and remodeling, and next-generation deep sequencing analysis of platelet miRNA expression. RESULTS: In mice with a megakaryocyte/platelet-specific knockout of pre-miRNA processing ribonuclease Dicer, the present study discloses a key role of platelet-derived miRNAs in the tightly regulated cellular processes orchestrating left ventricular remodeling after myocardial I/R following transient left coronary artery ligation. Disruption of the miRNA processing machinery in platelets by deletion of Dicer resulted in increased myocardial inflammation, impaired angiogenesis, and accelerated development of cardiac fibrosis, culminating in an increased infarct size by d7 that persisted through d28 of myocardial I/R. Worsened cardiac remodeling after myocardial infarction in mice with a platelet-specific Dicer deletion resulted in an increased fibrotic scar formation and distinguishably increased perfusion defect of the apical and anterolateral wall at day 28 post-myocardial infarction. Altogether, these observations culminated in an impaired left ventricular function and hampered long-term cardiac recovery after experimental myocardial infarction and reperfusion therapy. Treatment with the P2Y12 (P2Y purinoceptor 12) antagonist ticagrelor completely reversed increased myocardial damage and adverse cardiac remodeling observed in DicerPf4∆/Pf4∆ mice. CONCLUSIONS: The present study discloses a critical role of platelet-derived miRNA in myocardial inflammation and structural remodeling processes following myocardial I/R.
+categories: [Artigo]
+citation: 
+  container-title: "Circulation Research"
+  volume: "132"
+  issue: "7"
+  doi: "10.1161/circresaha.122.322459"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Platelet-Derived MicroRNAs Regulate Cardiac Remodeling After Myocardial Ischemia</li>
+  </ol>
+</nav>
+```

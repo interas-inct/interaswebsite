@@ -1,0 +1,82 @@
+---
+title: "Roadmap for alleviating the manifestations of ageing in the cardiovascular system"
+date: 2025-02-19
+author:
+  - name: "Luca Liberale"
+  - name: "Simon Tual‐Chalot"
+  - name: "Simon Sedej"
+  - name: "Stefano Ministrini"
+  - name: "Georgios A. Georgiopoulos"
+  - name: "Myriam Grunewald"
+  - name: "Magnus Bäck"
+  - name: "Marie‐Luce Bochaton‐Piallat"
+  - name: "Reinier Abraham Boon"
+  - name: "Gustavo Campos Ramos"
+  - name: "Menno P.J. de Winther"
+  - name: "Konstantinos Drosatos"
+  - name: "Paul Charles Evans"
+  - name: "Jane F. Ferguson"
+  - name: "Sofia Kirke Forslund"
+  - name: "Claudia Goettsch"
+  - name: "Mauro Giacca"
+  - name: "Judith Haendeler"
+  - name: "Marinos Kallikourdis"
+  - name: "Daniel F.J. Ketelhuth"
+  - name: "Rory R. Koenen"
+  - name: "Patrick J. Lacolley"
+  - name: "Esther Lutgens"
+  - name: "Pasquale Maffia"
+  - name: "Satomi Miwa"
+  - name: "Claudia Monaco"
+  - name: "Fabrizio Montecucco"
+  - name: "Giuseppe Danilo Norata"
+  - name: "Elena Osto"
+  - name: "Gavin David Richardson"
+  - name: "Niels Peter Riksen"
+  - name: "Oliver Soehnlein"
+  - name: "Ioakim Spyridopoulos"
+  - name: "Sophie Van Linthout"
+  - name: "Gemma Vilahur"
+  - name: "Jolanda J. Wentzel"
+  - name: "Vicente Andrés"
+  - name: "Lina Badimón"
+  - name: "Athanase Bénétos"
+  - name: "Christoph J. Binder"
+  - name: "Ralf Peter Brandes"
+  - name: "Filippo Crea"
+  - name: "David Furman"
+  - name: "Vera A. Gorbunova"
+  - name: "Tomasz Jan Guzik"
+  - name: "Joseph A. Hill"
+  - name: "Thomas Felix Lüscher"
+  - name: "María Mittelbrunn"
+  - name: "Alessio Nencioni"
+  - name: "Mihai Gheorghe Netea"
+  - name: "João F. Passos"
+  - name: "Kimon S. Stamatelopoulos"
+  - name: "Nektarios Tavernarakis"
+  - name: "Zoltan I. Ungvari"
+  - name: "Joseph C. Wu"
+  - name: "James L. Kirkland"
+  - name: "Giovanni Guido Camici"
+  - name: "Stefanie Dimmeler"
+  - name: "Guido Kroemer"
+  - name: "Mahmoud Abdellatif"
+  - name: "Konstantinos Stellos"
+categories: [Artigo]
+citation: 
+  container-title: "Nature Reviews Cardiology"
+  volume: "22"
+  issue: "8"
+  doi: "10.1038/s41569-025-01130-5"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Roadmap for alleviating the manifestations of ageing in the cardiovascular system</li>
+  </ol>
+</nav>
+```

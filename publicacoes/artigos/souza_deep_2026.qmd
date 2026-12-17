@@ -1,0 +1,26 @@
+---
+title: "Deep learning-based detection of hematological elements in canine and feline blood smears using YOLOv8 and cross-validation analysis"
+date: 2026-12-11
+author:
+  - name: "Maria Clara Alvarenga de Souza"
+  - name: "Joao Victor de Carvalho Rangel"
+  - name: "Thiago Martini Pereira"
+  - name: "Henrique Alves de Amorim"
+  - name: "Fabio Henrique Miguel Jardini"
+  - name: "Matheus Cardoso Moraes"
+categories: [Artigo]
+citation: 
+  container-title: "Journal of Critical Care"
+  volume: "97"
+  doi: "10.1016/j.jcrc.2026.155781"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Deep learning-based detection of hematological elements in canine and feline blood smears using YOLOv8 and cross-validation analysis</li>
+  </ol>
+</nav>
+```

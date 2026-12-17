@@ -2,20 +2,18 @@
 title: "Renal ischemia and reperfusion impact the purinergic signaling in a vascular bed distant from the injured site"
 date: 2024-07-01
 author:
-  - name: Stabile, Jeferson
-  - name: Neres-Santos, Raquel Silva
-  - name: Molina Hernandes, Isabela Dorta
-  - name: Cruz Junho, Carolina Victória
-  - name: Alves, Geovane Felippe
-  - name: Silva, Isabella Cardoso
-  - name: Carneiro-Ramos, Marcela Sorelli
-  - name: Fürstenau, Cristina Ribas
-abstract: > 
-  Resumo não disponível.
+  - name: "Jeferson Stabile"
+  - name: "Raquel Silva Neres-Santos"
+  - name: "Isabela Dorta Molina Hernandes"
+  - name: "Carolina Victória Cruz Junho"
+  - name: "Geovane Felippe Alves"
+  - name: "Isabella Cardoso Silva"
+  - name: "Marcela Sorelli Carneiro-Ramos"
+  - name: "Cristina Ribas Fürstenau"
 categories: [Artigo]
 citation: 
   container-title: "Biochimie"
-  volume: 222
+  volume: "222"
   doi: "10.1016/j.biochi.2024.02.003"
 ---
 

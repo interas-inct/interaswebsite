@@ -1,0 +1,29 @@
+---
+title: "A systematic scoping review exploring variation in practice in specimen mammography for Intraoperative Margin Analysis in Breast Conserving Surgery and the role of artificial intelligence in optimising diagnostic accuracy"
+date: 2024-10-09
+author:
+  - name: "Thomas J. E. Hubbard"
+  - name: "Ola Shams"
+  - name: "Benjamin Gardner"
+  - name: "Finley J. Gibson"
+  - name: "Sareh Rowlands"
+  - name: "Tim J. Harries"
+  - name: "Nicholas Stone"
+abstract: >
+  PURPOSE: Specimen Mammography (SM) is commonly used in Breast Conserving Surgery (BCS) for intraoperative margin analysis. A systematic scoping review was conducted to identify sources of methodological variation in Specimen Mammography Interpretation (SMI) and assess the role of Artificial Intelligence (AI) techniques to optimise Diagnostic Accuracy (DA). METHODS: Embase, Pubmed, Cochrane and web of science databases were searched. Studies were included if SM was used for margin analysis for BCS with reported DA compared with pathological margin status and data extracted. RESULTS: 1242 unique studies were identified, of which 40 were included. 39/40 studies did not utilise AI for SMI, with 4 studies comparing 2 relevant techniques, giving 43 non-AI study arms for analysis. There was wide variation in SM techniques, including number of views and location of SM. Specialist performing SMI in usual clinical practice was surgeon (13/39 studies;33 %), radiologist(s) (16/39;41 %), surgeon and radiologist (3/39;8 %) or not stated (7/39;18 %) which differed from the study specialist in 15/39 (38 %) of studies. Diagnostic accuracy in studies ranged from sensitivity 19-91.7 % and specificity 25-100 %. CONCLUSIONS: There is marked variation in current techniques used for SM for intraoperative margin analysis with correspondingly disparate DA. Only 1 study applied AI to SMI, and we identify how AI could optimise SMI and a template for future work to apply AI techniques to SMI, reduce unwarranted variation and optimise DA.
+categories: [Artigo]
+citation: 
+  container-title: "European Journal of Radiology"
+  volume: "181"
+  doi: "10.1016/j.ejrad.2024.111777"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">A systematic scoping review exploring variation in practice in specimen mammography for Intraoperative Margin Analysis in Breast Conserving Surgery and the role of artificial intelligence in optimising diagnostic accuracy</li>
+  </ol>
+</nav>
+```

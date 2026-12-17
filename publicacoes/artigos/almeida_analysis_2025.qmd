@@ -2,19 +2,17 @@
 title: "Analysis of filters in the recovery of Cs, Co, U, and Th isotopes through chemical extraction"
 date: 2025-11-01
 author:
-  - name: Almeida, Matheus A. S.
-  - name: Silva, Paulo S. C.
-  - name: Raele, Marcus P.
-  - name: Vicente, Roberto
-  - name: Linhares, Horácio M. S. M. D.
-  - name: Neto, Miguel M.
-abstract: > 
-  Resumo não disponível.
+  - name: "Matheus A. S. Almeida"
+  - name: "Paulo S. C. Silva"
+  - name: "Marcus P. Raele"
+  - name: "Roberto Vicente"
+  - name: "Horácio M. S. M. D. Linhares"
+  - name: "Miguel M. Neto"
 categories: [Artigo]
 citation: 
   container-title: "Journal of Radioanalytical and Nuclear Chemistry"
-  volume: 334
-  issue: 11
+  volume: "334"
+  issue: "11"
   doi: "10.1007/s10967-025-10502-7"
 ---
 

@@ -2,15 +2,13 @@
 title: "LASERTERAPIA DIANTE DO CONTROLE DA DOR E DOS PROCESSOS INFLAMATÓRIOS"
 date: 2024-01-01
 author:
-  - name: da Rocha, Tatiana dos Santos
-  - name: Dias-Moraes, Marcia C
-abstract: > 
-  Resumo não disponível.
+  - name: "Tatiana dos Santos da Rocha"
+  - name: "Marcia C Dias-Moraes"
 categories: [Artigo]
 citation: 
   container-title: "Cadernos de Odontologia do UNIFESO"
-  volume: 6
-  issue: 2
+  volume: "6"
+  issue: "2"
 ---
 
 ```{=html}

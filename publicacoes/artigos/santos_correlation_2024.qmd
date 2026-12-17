@@ -1,0 +1,23 @@
+---
+title: "Correlation between zeta potential and electron paramagnetic resonance of thulium, europium co-doped yttria based suspensions"
+date: 2024-08-26
+author:
+  - name: "S.C. Santos"
+  - name: "Orlando Rodrigues"
+  - name: "Leticia Lucente Campos"
+categories: [Artigo]
+citation: 
+  container-title: "Journal of Physics and Chemistry of Solids"
+  volume: "195"
+  doi: "10.1016/j.jpcs.2024.112290"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Correlation between zeta potential and electron paramagnetic resonance of thulium, europium co-doped yttria based suspensions</li>
+  </ol>
+</nav>
+```

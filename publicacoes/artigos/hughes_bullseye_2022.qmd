@@ -1,0 +1,28 @@
+---
+title: "Bullseye Analysis: A Fluorescence Microscopy Technique to Detect Local Changes in Intracellular Reactive Oxygen Species (ROS) Production"
+date: 2022-12-22
+author:
+  - name: "Joshua G Hughes"
+  - name: "David R. Chisholm"
+  - name: "Andrew Whiting"
+  - name: "John M. Girkin"
+  - name: "Carrie A. Ambler"
+abstract: >
+  Reactive oxygen species (ROS) are naturally produced compounds that play important roles in cell signaling, gene regulation, and biological defense, including involvement in the oxidative burst that is central to the anti-microbial actions of macrophages. However, these highly reactive, short-lived radical species also stimulate cells to undergo programmed cell death at high concentrations, as well as causing detrimental effects such as oxidation of macromolecules at more moderate levels. Imaging ROS is highly challenging, with many researchers working on the challenge over the past 10-15 years without producing a definitive method. We report a new fluorescence microscopy-based technique, Bullseye Analysis. This methodology is based on concepts provided by the FRAP (Fluorescence Recovery after Photobleaching) technique and refined to evidence the spatiotemporal production of ROS, and the subsequent consequences, on a subcellular scale. To exemplify the technique, we have used the ROS-reporter dye, CellROX, and the ROS-inducing photosensitizer, LightOx58, a potent source of ROS compared with UV irradiation alone. Further validation of the technique was carried out using differing co-stains, notably Mitotracker and JC-1.
+categories: [Artigo]
+citation: 
+  container-title: "Microscopy and Microanalysis"
+  volume: "29"
+  issue: "2"
+  doi: "10.1093/micmic/ozac040"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Bullseye Analysis: A Fluorescence Microscopy Technique to Detect Local Changes in Intracellular Reactive Oxygen Species (ROS) Production</li>
+  </ol>
+</nav>
+```

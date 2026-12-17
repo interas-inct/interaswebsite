@@ -1,0 +1,30 @@
+---
+title: "Deep-red to NIR solution-processed OLEDs of donor-decorated quinoxaline-based TADF aggregates"
+date: 2025-01-01
+author:
+  - name: "Abhishek Kumar Gupta"
+  - name: "David B. Cordes"
+  - name: "Joydip De"
+  - name: "Alexandra M. Z. Slawin"
+  - name: "Stuart L. Warriner"
+  - name: "Ifor D. W. Samuel"
+  - name: "Eli Zysman‐Colman"
+abstract: >
+  Deep-red to near-infrared quinoxaline-containing donor–acceptor TADF emitters have been developed for solution-processed OLEDs.
+categories: [Artigo]
+citation: 
+  container-title: "Journal of Materials Chemistry C"
+  volume: "13"
+  issue: "12"
+  doi: "10.1039/d4tc05238b"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Deep-red to NIR solution-processed OLEDs of donor-decorated quinoxaline-based TADF aggregates</li>
+  </ol>
+</nav>
+```

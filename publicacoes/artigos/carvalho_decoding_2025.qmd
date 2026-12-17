@@ -2,24 +2,22 @@
 title: "Decoding E-Cigarette Secrets: Unveiling Saliva and E-Liquid Composition through Fourier-Transform Infrared Spectroscopy"
 date: 2025-04-01
 author:
-  - name: Carvalho, Bruna Fernandes Do Carmo
-  - name: Foiani, Letícia
-  - name: Zucco, Gabriela
-  - name: Faria, Natália De Carvalho
-  - name: Nepomuceno, Gabrielle
-  - name: Silva, Kethilyn Chris Sousa
-  - name: Borges, Roger
-  - name: Oliveira Alves, Mônica Ghislaine
-  - name: Pérez-Sayáns, Mário
-  - name: Martinho, Herculano Da Silva
-  - name: Almeida, Janete Dias
-abstract: > 
-  Resumo não disponível.
+  - name: "Bruna Fernandes Do Carmo Carvalho"
+  - name: "Letícia Foiani"
+  - name: "Gabriela Zucco"
+  - name: "Natália De Carvalho Faria"
+  - name: "Gabrielle Nepomuceno"
+  - name: "Kethilyn Chris Sousa Silva"
+  - name: "Roger Borges"
+  - name: "Mônica Ghislaine Oliveira Alves"
+  - name: "Mário Pérez-Sayáns"
+  - name: "Herculano Da Silva Martinho"
+  - name: "Janete Dias Almeida"
 categories: [Artigo]
 citation: 
   container-title: "ACS Omega"
-  volume: 10
-  issue: 12
+  volume: "10"
+  issue: "12"
   doi: "10.1021/acsomega.4c08648"
 ---
 

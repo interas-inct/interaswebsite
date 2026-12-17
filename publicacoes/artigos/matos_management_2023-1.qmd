@@ -2,17 +2,15 @@
 title: "Management of Stage III Oral Cavity Squamous Cell Carcinoma in Light of the New Staging System: a Critical Review"
 date: 2023-02-01
 author:
-  - name: Matos, Leandro Luongo
-  - name: Guimarães, Yasmin Laryssa Moura
-  - name: Leite, Ana Kober
-  - name: Cernea, Claudio Roberto
-abstract: > 
-  Resumo não disponível.
+  - name: "Leandro Luongo Matos"
+  - name: "Yasmin Laryssa Moura Guimarães"
+  - name: "Ana Kober Leite"
+  - name: "Claudio Roberto Cernea"
 categories: [Artigo]
 citation: 
   container-title: "Current Oncology Reports"
-  volume: 25
-  issue: 2
+  volume: "25"
+  issue: "2"
   doi: "10.1007/s11912-022-01353-6"
 ---
 

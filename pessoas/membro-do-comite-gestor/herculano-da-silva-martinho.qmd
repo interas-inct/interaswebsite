@@ -20,6 +20,9 @@ about:
     - icon: bank
       text: Instituição
       href: "http://www.ufabc.br"
+    - icon: person-badge
+      text: ORCID
+      href: "https://orcid.org/0000-0002-7690-014X"
 ---
 
 ```{=html}
@@ -46,3 +49,40 @@ Física da Matéria Condensada, Prop. Óticas e Espectrosc. da Mat. Condens; Out
 ### Atuação no Projeto
 
 Liderará experimentos envolvendo espectroscopia vibracional (espectroscopias Raman, Absorção no Infravermelho) em escalas macro (milímetros), micro (microns), e nano (200 nanômetros) de amostras de biofluidos (saliva, plasma, sangue) de pacientes acometidos por doenças ou situações clínicas onde inflamação ou hiperinflamação são fatores importantes ((por exemplo COVID-19, ¿Monkeypox¿). Os principais desafios científicos e tecnológicos que deverá superar envolvem, mas não limitam-se a, i) desenvolver metodologia adequada para a obtenção dos sinais espectrais; ii) liderar o desenvolvimento de métodos de análise dos dados espectrais, usando ferramentas de mineração de dados; iii) liderar a busca por possíveis correlações entre os achados espectrais e outras técnicas; iv) liderar o desenvolvimento de simulações computacionais de macromoléculas e tecidos a fim de subsidiar a interpretação dos dados.
+
+<!-- INTERAS:AUTO-START -->
+### Indicadores Bibliométricos (OpenAlex)
+
+- **Índice h:** 20 | **Índice i10:** 38 | **Citações:** 1355 | **Obras indexadas:** 127
+
+### Publicações no INTERAS (28)
+
+- **2026** — [From Lipid Composition to Electroporation: Mechanical Encoding of Barrier Resilience in Stratum Corneum Membranes](/publicacoes/artigos/machado_from_2026.qmd) (*ACS Omega*)
+- **2026** — [Insights into van der Waals correction effects on Raman vibrational spectra of L-cysteine I](/publicacoes/artigos/machado_insights_2026.qmd) (*Journal of Molecular Structure*)
+- **2026** — [Chemometric analysis of microplastics in tropical beach sediments of Bali, Indonesia: Distribution, polymer composition, and coastal processes](/publicacoes/artigos/manap_chemometric_2026.qmd) (*Regional Studies in Marine Science*)
+- **2026** — [Ordering of diphenylalanine micro/nanotubes prepared in PDMS microchannels with and without electric field](/publicacoes/artigos/carlos_ordering_2026.qmd) (*Materials Science and Engineering: B*)
+- **2026** — [The Comparison between Different Extracellular Vesicle Isolation Methods by AFM-IR Nanospectroscopy](/publicacoes/artigos/da_silva_comparison_2026.qmd) (*Analytical Chemistry*)
+- **2026** — [Advancing Biobehavioral Research: An Overview and Update from the University of São Paulo Twin Panel](/publicacoes/artigos/crosato_advancing_2026.qmd) (*Twin Research and Human Genetics*)
+- **2026** — [Vibrational and electronic spectral analysis of Hepcidin-25 hormone: Perspectives for hyperinflammation diagnosis](/publicacoes/artigos/alape_vibrational_2026.qmd) (*Spectrochimica Acta Part A: Molecular and Biomolecular Spectroscopy*)
+- **2025** — [Histine, carbohydrates/polysaccharides, and proteins with β -sheet conformation as promising staging markers for oral squamous cell carcinoma](/publicacoes/artigos/jimenez_histine_2025.qmd) (*Spectrochimica Acta Part A: Molecular and Biomolecular Spectroscopy*)
+- **2025** — [Identification of Aerobic Salivary Microorganisms in Patients With Oral Squamous Cell Carcinoma Using MALDI‐TOF MS: Preliminary Findings From a Pilot Study](/publicacoes/artigos/da_silvamoreira_identification_2025.qmd) (*Rapid Communications in Mass Spectrometry*)
+- **2025** — [Dataset of Fourier transform infrared (FTIR) spectra of a primary amine, selected aldehydes, and their Schiff bases acquired using the Invenio-R spectrometer](/publicacoes/artigos/manap_dataset_2025.qmd) (*Data in Brief*)
+- **2025** — [In situ investigation of water-alcohol binary solutions in a PDMS microfluidic device by Raman microspectroscopy](/publicacoes/artigos/batista_situ_2025.qmd) (*Journal of Molecular Structure*)
+- **2025** — [Enhanced transdermal permeation of caffeine through a skin model using electric field-induced lipid vesicles: a novel approach for drug transport](/publicacoes/artigos/machado_enhanced_2025.qmd) (*Physical Chemistry Chemical Physics*)
+- **2025** — [Decoding E-Cigarette Secrets: Unveiling Saliva and E-Liquid Composition through Fourier-Transform Infrared Spectroscopy](/publicacoes/artigos/carvalho_decoding_2025.qmd) (*ACS Omega*)
+- **2025** — [Machine learning combined with infrared spectroscopy for detection of hypertension pregnancy: towards newborn and pregnant blood analysis](/publicacoes/artigos/da_silva_machine_2025.qmd) (*BMC Pregnancy and Childbirth*)
+- **2025** — [Evaluation of Peri-Implantitis through Fourier-Transform Infrared Spectroscopy on Saliva](/publicacoes/artigos/parize_evaluation_2025.qmd) (*Journal of Proteome Research*)
+- **2025** — [IL-1β enhances susceptibility to atrial fibrillation in mice by acting through resident macrophages and promoting caspase-1 expression](/publicacoes/artigos/moreno-loaiza_il-1_2025.qmd) (*Nature Cardiovascular Research*)
+- **2025** — [Impact of crack cocaine on salivary nucleic acids, enzymes, esters, and lipids: A fourier-transform infrared spectroscopy study](/publicacoes/artigos/zucco_impact_2025.qmd) (*Heliyon*)
+- **2024** — [Evaluation of Peri-Implantitis through Fourier-Transform Infrared Spectroscopy on Saliva](/publicacoes/artigos/parize_evaluation_2024.qmd)
+- **2024** — [Infrared spectroscopy as a predictive tool for the severity of COVID-19 using patient's saliva: A strategy to avoid hyperinflammation](/publicacoes/artigos/borges_infrared_2024.qmd) (*Spectrochimica Acta Part A: Molecular and Biomolecular Spectroscopy*)
+- **2024** — [Oral Mucosa and Saliva Alterations Related to Vape](/publicacoes/artigos/carvalho_oral_2024.qmd) (*Clinical and Experimental Dental Research*)
+- **2024** — [Confined Water Dynamics in the Scaffolds of Polylactic Acid](/publicacoes/artigos/ishikawa_confined_2024.qmd) (*ACS Omega*)
+- **2024** — [Blood collection tube components interference on spectral signatures of chronic kidney disease probed by micro-reflectance Fourier-transform infrared spectroscopy on serum](/publicacoes/artigos/da_silva_blood_2024.qmd) (*Vibrational Spectroscopy*)
+- **2023** — [VAPING IS THE NEW SMOKING: CHANGES IN THE MUCOSA AND SALIVA RELATED TO VAPE](/publicacoes/artigos/do_carmo_carvalho_vaping_2023.qmd) (*Oral Surgery, Oral Medicine, Oral Pathology and Oral Radiology*)
+- **2023** — [Eco-friendly and effective antimicrobial Melaleuca alternifolia essential oil Pickering emulsions stabilized with cellulose nanofibrils against bacteria and SARS-CoV-2](/publicacoes/artigos/da_s_ferreira_eco-friendly_2023.qmd) (*International Journal of Biological Macromolecules*)
+- **2023** — [Periodontal disease in chronic kidney disease patients: salivomics by Fourier-transform infrared spectroscopy](/publicacoes/artigos/teodoro_nepomuceno_periodontal_2023.qmd) (*Journal of the Optical Society of America A*)
+- **2023** — [Vibrational spectra of human tissues: Experimental data and density functional theory calculations comparison](/publicacoes/artigos/machado_vibrational_2023.qmd) (*Vibrational Spectroscopy*)
+- **2023** — [Unlocking the secrets of saliva: the promising potential of salivary biomarkers for evaluating crack use](/publicacoes/artigos/marques_unlocking_2023.qmd) (*Brazilian Dental Science*)
+- **2023** — [Solvent-dependent formation kinetics of L,L-diphenylalanine micro/nanotubes](/publicacoes/artigos/bandeira_solvent-dependent_2023.qmd) (*Physical Chemistry Chemical Physics*)
+<!-- INTERAS:AUTO-END -->

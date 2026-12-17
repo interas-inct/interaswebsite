@@ -1,0 +1,30 @@
+---
+title: "Highly efficient organic light‐emitting diodes and light‐emitting electrochemical cells employing multiresonant thermally activated delayed fluorescent emitters with bulky donor or acceptor peripheral groups"
+date: 2024-05-03
+author:
+  - name: "Jingxiang Wang"
+  - name: "Hassan Hafeez"
+  - name: "Shi Tang"
+  - name: "Tomas Matulaitis"
+  - name: "Ludvig Edman"
+  - name: "Ifor D. W. Samuel"
+  - name: "Eli Zysman‐Colman"
+abstract: >
+  Multiresonant thermally activated delayed fluorescence (MR‐TADF) emitters have been the focus of extensive design efforts as they are recognized to show bright, narrowband emission, which makes them very appealing for display applications. However, the planar geometry and relatively large singlet–triplet energy gap lead to, respectively, severe aggregation‐caused quenching (ACQ) and slow reverse intersystem crossing (RISC). Here, a design strategy is proposed to address both issues. Two MR‐TADF emitters triphenylphosphine oxide (TPPO)‐tBu‐DiKTa and triphenylamine (TPA)‐tBu‐DiKTa have been synthesized. Twisted ortho ‐substituted groups help increase the intermolecular distance and largely suppress the ACQ. In addition, the contributions from intermolecular charge transfer states in the case of TPA‐tBu‐DiKTa help to accelerate RISC. The organic light‐emitting diodes (OLEDs) with TPPO‐tBu‐DiKTa and TPA‐tBu‐DiKTa exhibit high maximum external quantum efficiencies (EQE max) of 24.4% and 31.0%, respectively. Notably, the device with 25 wt% TPA‐tBu‐DiKTa showed both high EQE max of 28.0% and reduced efficiency roll‐off (19.9% EQE at 1000 cd m −2) compared to the device with 5 wt% emitter (31.0% EQE max and 11.0% EQE at 1000 cd m −2). The new emitters were also introduced into single‐layer light‐emitting electrochemical cells (LECs), equipped with air‐stable electrodes. The LEC containing TPA‐tBu‐DiKTa dispersed at 0.5 wt% in a matrix comprising a mobility‐balanced blend‐host and an ionic liquid electrolyte delivered blue luminance with an EQE max of 2.6% at 425 cd m −2. The high efficiencies of the OLEDs and LECs with TPA‐tBu‐DiKTa illustrate the potential for improving device performance when the DiKTa core is decorated with twisted bulky donors.
+categories: [Artigo]
+citation: 
+  container-title: "Aggregate"
+  volume: "5"
+  issue: "5"
+  doi: "10.1002/agt2.571"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Highly efficient organic light‐emitting diodes and light‐emitting electrochemical cells employing multiresonant thermally activated delayed fluorescent emitters with bulky donor or acceptor peripheral groups</li>
+  </ol>
+</nav>
+```

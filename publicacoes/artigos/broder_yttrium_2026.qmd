@@ -1,0 +1,27 @@
+---
+title: "Yttrium-90 measurements with radionuclide calibrators: Comparison to Monte Carlo models and geometry effects"
+date: 2026-06-04
+author:
+  - name: "Brittany A. Broder"
+  - name: "Alisha Patel"
+  - name: "Peyton Lalain"
+  - name: "Larry A. DeWerd"
+  - name: "Jeffrey T. Cessna"
+  - name: "Bert M. Coursey"
+  - name: "Denis E. Bergeron"
+categories: [Artigo]
+citation: 
+  container-title: "Applied Radiation and Isotopes"
+  volume: "236"
+  doi: "10.1016/j.apradiso.2026.112748"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Yttrium-90 measurements with radionuclide calibrators: Comparison to Monte Carlo models and geometry effects</li>
+  </ol>
+</nav>
+```

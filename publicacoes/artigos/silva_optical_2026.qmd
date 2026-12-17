@@ -1,0 +1,29 @@
+---
+title: "Optical Clearing Agents Outperform Mechanical Compression in Reducing Porcine Skin Attenuation"
+date: 2026-12-10
+author:
+  - name: "Camila Ramos Silva"
+  - name: "Tania Mateus Yoshimura"
+  - name: "Jailda Nonato dos Santos Oliveira"
+  - name: "Marcus Paulo Raele"
+  - name: "Marcos A. Hortellani"
+  - name: "Martha Ribeiro"
+  - name: "Denise Maria Zezéll"
+  - name: "Marcello Magri Amaral"
+abstract: >
+  Light scattering limits deep-tissue optical imaging. We compared topical optical clearing agents (OCAs) with mechanical compression (1.6–47 kPa) on reducing the attenuation coefficient (AC) using 840 nm OCT on porcine skin. PEG-400/oleic acid lowered AC by 23.8% and compression was ineffective, showing OCAs can better optimize light delivery.
+categories: [Artigo]
+citation: 
+  container-title: "Zenodo (CERN European Organization for Nuclear Research)"
+  doi: "10.5281/zenodo.25055455"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Optical Clearing Agents Outperform Mechanical Compression in Reducing Porcine Skin Attenuation</li>
+  </ol>
+</nav>
+```

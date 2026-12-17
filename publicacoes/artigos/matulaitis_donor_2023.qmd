@@ -1,0 +1,31 @@
+---
+title: "Donor Influence on the Optoelectronic Properties of N‐Substituted Tetraphenylimidazole Derivatives"
+date: 2023-02-28
+author:
+  - name: "Tomas Matulaitis"
+  - name: "Paloma L. dos Santos"
+  - name: "Youichi Tsuchiya"
+  - name: "David B. Cordes"
+  - name: "Alexandra M. Z. Slawin"
+  - name: "Chihaya Adachi"
+  - name: "Ifor D. W. Samuel"
+  - name: "Eli Zysman‐Colman"
+abstract: >
+  Three new 1,2,4,5‐tetraphenylimidazole derivatives, 9,9‐dimethyl‐10‐(4‐(2,4,5‐triphenyl‐1H‐imidazol‐1‐yl)phenyl)‐9,10‐dihydroacridine (DMAC ‐ TPI), 10‐(4‐(2,4,5‐triphenyl‐1H‐imidazol‐1‐yl)phenyl)‐10H‐phenoxazine (PXZ‐TPI), and 10‐(4‐(2,4,5‐triphenyl‐1H‐imidazol‐1‐yl)phenyl)‐10H‐phenothiazine (PTZ ‐ TPI), bearing different electron donors at the N1 position of the imidazole were synthesised and characterised. DMAC ‐ TPI and PXZ ‐ TPI showed narrow emission at λ PL of 388 and 418 nm in toluene, and in doped films in Zeonex polymer (1 wt.%) at λ PL 381 and 407 nm, respectively, with a full width at half maximum (FWHM) ranging 0.42‐0.44 eV. DMAC ‐ TPI and PXZ ‐ TPI are predicted to show very low oscillator strength for the low‐energy transitions, which aligns to the observed low photoluminescence quantum yields. Both molecules showed a singlet‐triplet energy gap (Δ E ST of around 1.2 eV) that is much too large to enable reverse intersystem crossing and thermally activated delayed fluorescence. Connecting a donor group to TPI at the N1 position can lead to room temperature phosphorescence (RTP), as the example of PTZ ‐ TPI showed.
+categories: [Artigo]
+citation: 
+  container-title: "ChemistrySelect"
+  volume: "8"
+  issue: "9"
+  doi: "10.1002/slct.202300274"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Donor Influence on the Optoelectronic Properties of N‐Substituted Tetraphenylimidazole Derivatives</li>
+  </ol>
+</nav>
+```

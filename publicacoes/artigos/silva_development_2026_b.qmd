@@ -1,0 +1,26 @@
+---
+title: "Development of a Graft Tumor Model of Glioblastoma in Mice"
+date: 2026-12-31
+author:
+  - name: "Fábio Fernando Alves da Silva"
+  - name: "Emerson Soares Bernardes"
+  - name: "Carmen Silvia Passos Lima"
+abstract: >
+  Glioblastoma (GB) is the most aggressive brain tumor [1], with a high recurrence rate and an overall survival of only 12 14 months.
+categories: [Artigo]
+citation: 
+  container-title: "Journal of Clinical Images"
+  volume: "9"
+  issue: "2"
+  doi: "10.52768/jclinimages/1175"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Development of a Graft Tumor Model of Glioblastoma in Mice</li>
+  </ol>
+</nav>
+```

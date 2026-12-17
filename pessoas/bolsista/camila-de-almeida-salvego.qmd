@@ -20,6 +20,9 @@ about:
     - icon: bank
       text: Instituição
       href: "http://www.cnen.gov.br"
+    - icon: person-badge
+      text: ORCID
+      href: "https://orcid.org/0000-0003-3573-8948"
 ---
 
 ```{=html}
@@ -46,3 +49,16 @@ Radiologia
 ### Atuação no Projeto
 
 Irá avaliar a eficácia de fotobioestimulação nos temas envolvidos no presente projeto.
+
+<!-- INTERAS:AUTO-START -->
+### Indicadores Bibliométricos (OpenAlex)
+
+- **Índice h:** 2 | **Índice i10:** 1 | **Citações:** 25 | **Obras indexadas:** 9
+
+### Publicações no INTERAS (4)
+
+- **2026** — [Tailoring Fusion Proteins for Interfacial Nanoparticle Functionalization: Toward Fluorescence-Guided Imaging](/publicacoes/artigos/masaki_tailoring_2026.qmd) (*ACS Omega*)
+- **2026** — [Advances in gold and silver nanoplatforms for photon therapies in breast cancer](/publicacoes/artigos/santos_advances_2026.qmd) (*Biophysical Reviews*)
+- **2026** — [A Biomimetic Breast Tumor‐On‐Chip Platform Reveals Mesenchymal Marker Upregulation Following Gold Nanorod Photothermal Therapy](/publicacoes/artigos/salvego_biomimetic_2026.qmd) (*Small*)
+- **2026** — [Intratumoral 198Au Nanobrachytherapy Reduces Tumor Growth and Metastasis in a Murine Model of Triple-Negative Breast Cancer](/publicacoes/artigos/pinto_intratumoral_2026.qmd) (*ACS Omega*)
+<!-- INTERAS:AUTO-END -->

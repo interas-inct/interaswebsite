@@ -2,29 +2,27 @@
 title: "Cardiac remodeling and inflammation detected by magnetic resonance imaging in COVID-19 survivors"
 date: 2024-10-01
 author:
-  - name: Schaustz, Eduardo B.
-  - name: Secco, José Carlos P.
-  - name: Barroso, Julia M.
-  - name: Ferreira, Juliana R.
-  - name: Tortelly, Mariana B.
-  - name: Pimentel, Adriana L.
-  - name: Figueiredo, Ana Cristina B.S.
-  - name: Albuquerque, Denilson C.
-  - name: Sales, Allan R. Kluser
-  - name: Rosado de-Castro, Paulo H.
-  - name: Pinheiro, Martha V.T.
-  - name: Souza, Olga F.
-  - name: Medei, Emiliano
-  - name: Luiz, Ronir R.
-  - name: Silvestre-Sousa, Andréa
-  - name: Camargo, Gabriel C.
-  - name: Moll-Bernardes, Renata
-abstract: > 
-  Resumo não disponível.
+  - name: "Eduardo B. Schaustz"
+  - name: "José Carlos P. Secco"
+  - name: "Julia M. Barroso"
+  - name: "Juliana R. Ferreira"
+  - name: "Mariana B. Tortelly"
+  - name: "Adriana L. Pimentel"
+  - name: "Ana Cristina B.S. Figueiredo"
+  - name: "Denilson C. Albuquerque"
+  - name: "Allan R. Kluser Sales"
+  - name: "Paulo H. Rosado de-Castro"
+  - name: "Martha V.T. Pinheiro"
+  - name: "Olga F. Souza"
+  - name: "Emiliano Medei"
+  - name: "Ronir R. Luiz"
+  - name: "Andréa Silvestre-Sousa"
+  - name: "Gabriel C. Camargo"
+  - name: "Renata Moll-Bernardes"
 categories: [Artigo]
 citation: 
   container-title: "IJC Heart & Vasculature"
-  volume: 54
+  volume: "54"
   doi: "10.1016/j.ijcha.2024.101499"
 ---
 

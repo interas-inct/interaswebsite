@@ -2,16 +2,14 @@
 title: "Evaluation of conventional IMRT and VMAT strategies for postmastectomy radiation therapy after immediate implant-based reconstruction using the new ESTRO-ACROP contouring guidelines"
 date: 2024-03-01
 author:
-  - name: Araujo, Andreyson S.
-  - name: Silva, Rogério M. V.
-  - name: Souza, Divanizia.N.
-abstract: > 
-  Resumo não disponível.
+  - name: "Andreyson S. Araujo"
+  - name: "Rogério M. V. Silva"
+  - name: "Divanizia.N. Souza"
 categories: [Artigo]
 citation: 
   container-title: "Radiation and Environmental Biophysics"
-  volume: 63
-  issue: 1
+  volume: "63"
+  issue: "1"
   doi: "10.1007/s00411-024-01059-2"
 ---
 

@@ -1,0 +1,37 @@
+---
+title: "Prognostic Value of Circulating Cytokines and NLRP3 Inflammasome Components in Oral Squamous Cell Carcinoma"
+date: 2026-11-30
+author:
+  - name: "Isabela Cristina de Souza"
+  - name: "Lucas Luiz Constantino"
+  - name: "Haniel Alves Araújo"
+  - name: "Felipe Heurre Vieira Neto"
+  - name: "Lívia de Oliveira Silva"
+  - name: "Fábio Albuquerque Marchi"
+  - name: "Luciana Rodrigues Carvalho Barros"
+  - name: "Leandro Luongo Matos"
+  - name: "Marco Aurélio Vamondes Kulcsar"
+  - name: "Luiz Paulo Kowalski"
+  - name: "Ana Maria da Cunha Mercante"
+  - name: "Evandro Sobroza de Mello"
+  - name: "Fátima Solange Pasini"
+  - name: "Gilberto de Castro"
+abstract: >
+  OBJECTIVE: The NOD-like receptor protein 3 (NLRP3) inflammasome, a multi-protein complex that drives inflammation via IL-1β and IL-18 cytokines, has been implicated in oral squamous cell carcinoma (OSCC) progression, but its prognostic value remains unclear. This study investigated its prognostic relevance in OSCC. MATERIAL AND METHODS: We conducted a retrospective study that enrolled 120 patients who underwent surgery with curative intent at Instituto do Câncer do Estado de São Paulo, Brazil. Preoperative plasma proteins associated with NLRP3 activation and T helper 1 (Th1) or T helper 2 (Th2) were assessed using multiplex assays. Immunohistochemistry (IHC) evaluated NLRP3 components in tissue microarray slides and selected samples for RNA sequencing (RNA-Seq). RESULTS: IL-6 preoperative plasma levels were higher in advanced stages, and disease recurrence was linked to higher CCL5 and lower IL-2, IL-6, IL-12, and IL-13 levels. The association between IL-12 levels and recurrence remained significant after Holm correction. Lower IL-12 was associated with poorer overall survival (OS) and disease-free survival (DFS), while higher CCL5 and CCL11 levels indicated a poorer prognosis. Variables significant by log-rank testing were included in multivariate Cox models, and IL-12 and perineural invasion were independently associated with OS, whereas only IL-12 was independently associated with DFS. Lower ASC expression was linked to worse prognosis. Transcriptome analysis identified five genes differentially expressed (RAB34, ATP2A1, CDH19, ENO3, PRKAA2), considering adjusted p value < 0.1; however, none were associated with survival in the TCGA-OSCC cohort. CONCLUSION: Our data suggest that higher expression of ASC, a component of the NLRP3 inflammasome, may be associated with more favorable survival in OSCC. Moreover, IL-12, which has a recognized antitumoral role, was associated with survival outcomes and warrants further investigation. However, these findings should be interpreted as exploratory and warrant validation in larger independent cohorts.
+categories: [Artigo]
+citation: 
+  container-title: "Clinical and Experimental Dental Research"
+  volume: "12"
+  issue: "6"
+  doi: "10.1002/cre2.70518"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Prognostic Value of Circulating Cytokines and NLRP3 Inflammasome Components in Oral Squamous Cell Carcinoma</li>
+  </ol>
+</nav>
+```

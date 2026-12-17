@@ -2,15 +2,13 @@
 title: "Effect of thulium on promotion of dose-response behaviour of yttria based rods by Electron Paramagnetic Resonance"
 date: 2024-10-01
 author:
-  - name: Santos, S.C.
-  - name: Rodrigues Jr, O.
-  - name: Campos, L.L.
-abstract: > 
-  Resumo não disponível.
+  - name: "S.C. Santos"
+  - name: "O. Rodrigues Jr"
+  - name: "L.L. Campos"
 categories: [Artigo]
 citation: 
   container-title: "Journal of Alloys and Compounds"
-  volume: 1003
+  volume: "1003"
   doi: "10.1016/j.jallcom.2024.175583"
 ---
 

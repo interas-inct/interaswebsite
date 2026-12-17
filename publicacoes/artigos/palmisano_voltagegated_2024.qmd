@@ -1,0 +1,27 @@
+---
+title: "Voltage‐Gated Ion Channels: Structure, Pharmacology and Photopharmacology"
+date: 2024-07-17
+author:
+  - name: "Vito F. Palmisano"
+  - name: "Nuria Anguita‐Ortiz"
+  - name: "Shirin Faraji"
+  - name: "Juan José Nogueira"
+abstract: >
+  Voltage-gated ion channels are transmembrane proteins responsible for the generation and propagation of action potentials in excitable cells. Over the last decade, advancements have enabled the elucidation of crystal structures of ion channels. This progress in structural understanding, particularly in identifying the binding sites of local anesthetics, opens avenues for the design of novel compounds capable of modulating ion conduction. However, many traditional drugs lack selectivity and come with adverse side effects. The emergence of photopharmacology has provided an orthogonal way of controlling the activity of compounds, enabling the regulation of ion conduction with light. In this review, we explore the central pore region of voltage-gated sodium and potassium channels, providing insights from both structural and pharmacological perspectives. We discuss the different binding modes of synthetic compounds that can physically occlude the pore and, therefore, block ion conduction. Moreover, we examine recent advances in the photopharmacology of voltage-gated ion channels, introducing molecular approaches aimed at controlling their activity by using photosensitive drugs.
+categories: [Artigo]
+citation: 
+  container-title: "ChemPhysChem"
+  volume: "25"
+  issue: "16"
+  doi: "10.1002/cphc.202400162"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Voltage‐Gated Ion Channels: Structure, Pharmacology and Photopharmacology</li>
+  </ol>
+</nav>
+```

@@ -1,0 +1,26 @@
+---
+title: "First-principles insights into the cation-dependent electronic and optical properties of Na2MSiO4 (M = Mg, Zn) compounds"
+date: 2026-08-04
+author:
+  - name: "Carlos H.P. Silva"
+  - name: "Marcelo F.S. Santos"
+  - name: "Joéslei L.O. Lucena"
+  - name: "Divanízia N. Souza"
+  - name: "Andréa de Lima Ferreira Novais"
+  - name: "Marcos V. dos S. Rezende"
+categories: [Artigo]
+citation: 
+  container-title: "Computational Condensed Matter"
+  volume: "48"
+  doi: "10.1016/j.cocom.2026.e01425"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">First-principles insights into the cation-dependent electronic and optical properties of Na2MSiO4 (M = Mg, Zn) compounds</li>
+  </ol>
+</nav>
+```

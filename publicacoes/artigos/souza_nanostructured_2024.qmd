@@ -1,0 +1,28 @@
+---
+title: "Nanostructured Lipid Carriers for oral treatment of leishmaniasis: Design and preclinical evaluation"
+date: 2024-04-30
+author:
+  - name: "Myla Lôbo de Souza"
+  - name: "Victor de Albuquerque Wanderley Sales"
+  - name: "Samilly Gabrielly dos Santos Sales"
+  - name: "Policarpo Ademar Sales"
+  - name: "Valéria Rêgo Alves Pereira"
+  - name: "Elvis Joacir de França"
+  - name: "Larissa Araújo Rolim"
+  - name: "Pedró José Rolim Neto"
+categories: [Artigo]
+citation: 
+  container-title: "Colloids and Surfaces A: Physicochemical and Engineering Aspects"
+  volume: "694"
+  doi: "10.1016/j.colsurfa.2024.134140"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Nanostructured Lipid Carriers for oral treatment of leishmaniasis: Design and preclinical evaluation</li>
+  </ol>
+</nav>
+```

@@ -1,0 +1,38 @@
+---
+title: "Biorefinery of Beach Cast Seaweed in Brazil: Renewable Energy and Sustainability"
+date: 2024-08-13
+author:
+  - name: "Fernando Pinto Coelho"
+  - name: "Rômulo Simões Cézar Menezes"
+  - name: "E. V. de S. B. Sampaio"
+  - name: "Márcio Gomes Barboza"
+  - name: "Emerson Carlos Soares"
+  - name: "Élica Amara Cecília Guedes"
+  - name: "Elvis Joacir de França"
+  - name: "Agnaldo José dos Santos"
+  - name: "Marcelo Felisberto de Lima"
+  - name: "Manoel Messias da Silva Costa"
+  - name: "Natache Gonçalves de Moura Ferrão"
+  - name: "Bruno Moreira Soares"
+  - name: "Diego Magalhães do Nascimento"
+  - name: "Victor Andrei Rodrigues Carneiro"
+  - name: "César Augusto Moraes de Abreu"
+abstract: >
+  Macroalgae are a natural oceanic resource of inexhaustible abundance for the biomass energy industry with growth rates that are three to four times greater than those of terrestrial plants. The objective of this study was to evaluate the sustainability of macroalgae as biomass for biorefining through two investigations. Firstly, the deposition of macroalgae was sampled through 28 collections on seven beaches in the city of Maceió, Brazil, over a two-year period using a zigzag sampling method, covering a deposition area of 135,000 m2. From this, it was estimated that daily collection would yield 5.03 t/ha of dry biomass. Secondly, the calorific values of macroalgal biomass energy and pellet compounds were calculated. The lower calorific value (8.82 MJ/kg) found from a compound of 13 species analyzed was similar to that of the main biomass used in Brazil to obtain energy, i.e., sugarcane bagasse, which has been evaluated as 8.91 MJ/kg. Macroalgal biomass in the form of condensed energy pellets was found to have a higher calorific value of 20.18 MJ/kg, i.e., 1.2% greater than the average for terrestrial biomass pellets. Based on the results obtained, it was observed that macroalgal biomass has the possibility of becoming a new renewable feedstock with potential for bioenergy. The estimates for the deposition of biomass show possibilities for producing biofuels from marine algal raw material, which provides scope for creating another sustainable alternative for global energy issues with a reduction in environmental problems.
+categories: [Artigo]
+citation: 
+  container-title: "Phycology"
+  volume: "4"
+  issue: "3"
+  doi: "10.3390/phycology4030022"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Biorefinery of Beach Cast Seaweed in Brazil: Renewable Energy and Sustainability</li>
+  </ol>
+</nav>
+```

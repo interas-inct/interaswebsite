@@ -2,15 +2,13 @@
 title: "Processing and EPR characterization of europium, thulium co-doped yttria (YET) powders for radiation dosimetry"
 date: 2025-10-01
 author:
-  - name: Santos, S.C.
-  - name: Rodrigues, Jr O.
-  - name: Caldas, L.V. E.
-abstract: > 
-  Resumo não disponível.
+  - name: "S.C. Santos"
+  - name: "Jr O. Rodrigues"
+  - name: "L.V. E. Caldas"
 categories: [Artigo]
 citation: 
   container-title: "Next Materials"
-  volume: 9
+  volume: "9"
   doi: "10.1016/j.nxmate.2025.101149"
 ---
 

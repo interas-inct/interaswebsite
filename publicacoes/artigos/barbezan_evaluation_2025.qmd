@@ -2,25 +2,23 @@
 title: "Evaluation of<sup>198</sup> Au Nanoparticles Coated with Gum Arabic for Prostate Cancer: A Contextual Comparison with BSA-Coated"
 date: 2025-07-22
 author:
-  - name: Barbezan, Angélica Bueno
-  - name: Rosero, Wilmmer Alexander Arcos
-  - name: Vieira, Daniel Perez
-  - name: Rigo, Maria Eduarda Zaganin
-  - name: Silva, Giovana Dias Da
-  - name: Rodrigues, Alex Alves
-  - name: Almeida, Luís Fernando De
-  - name: Da Silva, Fabio Fernando Alves
-  - name: González Rivera, Andy
-  - name: Silva, Natanael Gomes Da
-  - name: Soares Bernardes, Emerson
-  - name: Rostelato, Maria Elisa C. M.
-abstract: > 
-  Resumo não disponível.
+  - name: "Angélica Bueno Barbezan"
+  - name: "Wilmmer Alexander Arcos Rosero"
+  - name: "Daniel Perez Vieira"
+  - name: "Maria Eduarda Zaganin Rigo"
+  - name: "Giovana Dias Da Silva"
+  - name: "Alex Alves Rodrigues"
+  - name: "Luís Fernando De Almeida"
+  - name: "Fabio Fernando Alves Da Silva"
+  - name: "Andy González Rivera"
+  - name: "Natanael Gomes Da Silva"
+  - name: "Emerson Soares Bernardes"
+  - name: "Maria Elisa C. M. Rostelato"
 categories: [Artigo]
 citation: 
   container-title: "ACS Omega"
-  volume: 10
-  issue: 28
+  volume: "10"
+  issue: "28"
   doi: "10.1021/acsomega.5c01385"
 ---
 

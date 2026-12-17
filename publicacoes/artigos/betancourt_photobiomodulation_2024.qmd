@@ -1,0 +1,25 @@
+---
+title: "Photobiomodulation Therapy in the Delayed Treatment of Nerve Injury Secondary to Orthognathic Surgery. A Case Report"
+date: 2024-12-01
+author:
+  - name: "Pablo Betancourt"
+  - name: "Luciane Hiramatsu Azevedo"
+abstract: >
+  Orthognathic surgery can sometimes cause sensory disturbances in the orofacial region. The objective of this study was to evaluate effects of photobiomodulation therapy (PBMT) in a treatment of a 24-year-old female patient who experienced decreased chin and lower lip sensation following orthognathic surgery performed two years earlier.PBMT using a 808±10 nm diode laser was administered over nine clinical sessions. The dosimetry used consisted of power 0.1W of power, energy per point of 3J, exposure time/point of 30 seconds per spot in continuous mode and 69.76 J/cm 2 of energy density. The treatment protocol involved irradiation of the extraoral pathway of the inferior alveolar nerve. In addition, nine points were selected for the application of the laser on the chin and four points on the inner and outer surface of the lower lip. The patient reported a significant improvement in sensory perception, indicating an almost complete recovery of sensation in the affected area. This case highlights the potential efficacy of PBMT in restoring sensory function, even in cases where sensory deficits persist long after surgery.
+categories: [Artigo]
+citation: 
+  container-title: "International Journal of Morphology"
+  volume: "42"
+  issue: "6"
+  doi: "10.4067/s0717-95022024000601524"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Photobiomodulation Therapy in the Delayed Treatment of Nerve Injury Secondary to Orthognathic Surgery. A Case Report</li>
+  </ol>
+</nav>
+```

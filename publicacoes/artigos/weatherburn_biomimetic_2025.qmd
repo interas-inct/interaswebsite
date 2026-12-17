@@ -1,0 +1,31 @@
+---
+title: "Biomimetic polypropylene-carbon intra-ply hybrid 3D woven composite with enhanced impact resistance"
+date: 2025-04-23
+author:
+  - name: "Anna Weatherburn"
+  - name: "Callum Montgomery"
+  - name: "George Scott"
+  - name: "Calvin Ralph"
+  - name: "John M. Girkin"
+  - name: "Cormac McGarrigle"
+  - name: "Alistair McIlhagger"
+  - name: "Edward Archer"
+  - name: "Stefan Szyniszewski"
+abstract: >
+  In this study, a nacre-inspired carbon-polypropylene 3D woven composite is developed. The biomimetic ‘brick-and-mortar’ design is implemented by interlacing softer polypropylene yarns with brittle carbon fibres. This novel composite was benchmarked against a standard carbon fibre 3D woven composite with identical weave architecture, examining tensile properties , impact resistance, and shear strength . The comparative analysis was supported by micrographs and μ CT scans. Results showed that the hybrid composite absorbed 16% more impact energy in the weft direction than its purely carbon counterpart. The presence of polypropylene yarns increased crimp within the weave contributing to reduced tensile and shear properties. The study identifies the bulk factor of polypropylene yarns as critical in minimising crimp and structural flaws in the hybrid design. In summary, this work presents a nature-inspired hybrid composite, with an increased impact resistance but with trade-offs in tensile and shear properties.
+categories: [Artigo]
+citation: 
+  container-title: "Composite Structures"
+  volume: "366"
+  doi: "10.1016/j.compstruct.2025.119177"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Biomimetic polypropylene-carbon intra-ply hybrid 3D woven composite with enhanced impact resistance</li>
+  </ol>
+</nav>
+```

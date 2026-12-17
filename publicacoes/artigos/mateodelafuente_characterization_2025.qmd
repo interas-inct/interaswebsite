@@ -1,0 +1,25 @@
+---
+title: "Characterization of the Phenoale-Keto Oxyluciferin/Lucifrase Interactions in the S1 State by QM/MM Energy Decomposition Analysis"
+date: 2025-11-18
+author:
+  - name: "Henar Mateo‐delaFuente"
+  - name: "Nuria Anguita‐Ortiz"
+  - name: "Marcos Mandado"
+  - name: "Juan José Nogueira"
+abstract: >
+  The data associated to this publication can be found at https://doi.org/10.5281/zenodo.17638021
+categories: [Artigo]
+citation: 
+  container-title: "Zenodo (CERN European Organization for Nuclear Research)"
+  doi: "10.5281/zenodo.17638190"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Characterization of the Phenoale-Keto Oxyluciferin/Lucifrase Interactions in the S1 State by QM/MM Energy Decomposition Analysis</li>
+  </ol>
+</nav>
+```

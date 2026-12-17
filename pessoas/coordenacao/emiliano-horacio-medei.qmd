@@ -20,6 +20,9 @@ about:
     - icon: bank
       text: Instituição
       href: "http://www.ufrj.br"
+    - icon: person-badge
+      text: ORCID
+      href: "https://orcid.org/0000-0002-0044-1311"
 ---
 
 ```{=html}
@@ -46,3 +49,33 @@ Medicina, Fisiologia, Células tronco, Chagas, Eletrofisiologia Cardiaca, Arritm
 ### Atuação no Projeto
 
 Será responsável pela caracterização e análise dos resultados relativos à fisiopatologia da fibrilação atrial (FA) induzida em modelo animal. A FA é a arritmia cardíaca mais frequente, sendo importante fator de morbidade e mortalidade. Na última década vários trabalhos têm mostrado que as patologias cardiovasculares, de alta relevância para a saúde pública, apresentam como pontos em comum o estabelecimento de uma inflamação sistêmica/local. As análises funcionais serão realizadas através de registros de eletrocardiograma e registro de potencial de ação e transiente de cálcio ventricular em coração inteiro, exvivo. Ainda, a geometria e função atrial serão analisadas utilizando RMN-7T e Ultrassonografia de alta resolução. A Microscopia de Fluorescência no Campo Local (Pulsed Local Field Fluorescence Microscopy, PLFM) nos auxiliará a estudar de maneira holística os fenômenos elétricos e o manejo do cálcio no coração inteiro simultaneamente, sem necessidade de isolamento de células cardíacas.
+
+<!-- INTERAS:AUTO-START -->
+### Grupo de Pesquisa no INTERAS
+
+- [Laboratório de Cardioimunologia](/grupos/lab_cardioimunologia.qmd)
+
+### Indicadores Bibliométricos (OpenAlex)
+
+- **Índice h:** 24 | **Índice i10:** 42 | **Citações:** 2016 | **Obras indexadas:** 97
+
+### Publicações no INTERAS (17)
+
+- **2026** — [Cardiovascular Safety at the Heart of Cancer Care: a European Society of Cardiology-Cardiovascular Round Table Report](/publicacoes/artigos/lopezfernandez_cardiovascular_2026.qmd) (*European Heart Journal*)
+- **2026** — [Acute-phase biomarker correlation networks and myopericardial involvement on follow-up cardiac magnetic resonance imaging after COVID-19](/publicacoes/artigos/roma_acute_2026.qmd) (*Scientific Reports*)
+- **2026** — [Estudio comparativo de los efectos de la dronedarona y la amiodarona sobre el automatismo del nódulo sinusal del conejo](/publicacoes/artigos/celestino_estudio_2026.qmd) (*Revista Argentina de Cardiología*)
+- **2026** — [Inflammasome Activation by Neutrophil Extracellular Traps (NETs) in the MDA-MB-231 Human Breast Cancer Cell Line](/publicacoes/artigos/silva_inflammasome_2026.qmd) (*International Journal of Molecular Sciences*)
+- **2025** — [Burden of diffuse myocardial fibrosis assessed by cardiac magnetic resonance in repaired tetralogy of Fallot: A systematic review and meta-analysis](/publicacoes/artigos/secco_burden_2025.qmd) (*International Journal of Cardiology Congenital Heart Disease*)
+- **2025** — [Assessing liver disease in cyanotic CHD using multiparametric MRI: a call to prevent future burden](/publicacoes/artigos/povoa-correa_assessing_2025.qmd) (*Cardiology in the Young*)
+- **2025** — [Thyrotropin Modulates Calcium Handling and Contractility in Adult Cardiac Myocytes](/publicacoes/artigos/sepulveda_thyrotropin_2025.qmd) (*Heart, Lung and Circulation*)
+- **2025** — [IL-1β enhances susceptibility to atrial fibrillation in mice by acting through resident macrophages and promoting caspase-1 expression](/publicacoes/artigos/moreno-loaiza_il-1_2025.qmd) (*Nature Cardiovascular Research*)
+- **2024** — [Immune Profile and MRI-Detected Cardiac Fibrosis and Edema in Hypertensive and Non-Hypertensive Patients with COVID-19](/publicacoes/artigos/moll-bernardes_immune_2024.qmd) (*Journal of Clinical Medicine*)
+- **2024** — [Heart function enhancement by an Nrf2-activating antioxidant in acute Y-strain Chagas disease, but not in chronic Colombian or Y-strain](/publicacoes/artigos/mata-santos_heart_2024.qmd) (*PLOS Neglected Tropical Diseases*)
+- **2024** — [Cardiac remodeling and inflammation detected by magnetic resonance imaging in COVID-19 survivors](/publicacoes/artigos/schaustz_cardiac_2024.qmd) (*IJC Heart & Vasculature*)
+- **2024** — [Value of 123I-MIBG SPECT for the assessment of dysautonomia in patients with long COVID](/publicacoes/artigos/xavier_de_brito_value_2024.qmd) (*IJC Heart & Vasculature*)
+- **2024** — [Impact of the immune profiles of hypertensive patients with and without obesity on COVID-19 severity](/publicacoes/artigos/moll-bernardes_impact_2024.qmd) (*International Journal of Obesity*)
+- **2024** — [Falta de Uso de Anticoagulantes em Pacientes com Fibrilação Atrial e Risco Aumentado de Eventos Tromboembólicos de Acordo com o Sexo: Insights de um Estudo Multicêntrico Brasileiro](/publicacoes/artigos/medei_falta_2024.qmd) (*Arquivos Brasileiros de Cardiologia*)
+- **2023** — [New Insights on the Mechanisms of Myocardial Injury in Hypertensive Patients With COVID-19](/publicacoes/artigos/moll-bernardes_new_2023.qmd) (*Journal of Clinical Immunology*)
+- **2023** — [Early-life metabolic dysfunction impairs cognition and mitochondrial function in mice](/publicacoes/artigos/vilela_early-life_2023.qmd) (*The Journal of Nutritional Biochemistry*)
+- **2022** — [Action potential variability in human pluripotent stem cell-derived cardiomyocytes obtained from healthy donors](/publicacoes/artigos/carvalho_action_2022.qmd) (*Frontiers in Physiology*)
+<!-- INTERAS:AUTO-END -->

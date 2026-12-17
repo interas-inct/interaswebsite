@@ -2,19 +2,17 @@
 title: "DFT to study the structural, optoelectronic and mechanical properties of CuNiPd and Cu2PPd2 alloys"
 date: 2025-08-01
 author:
-  - name: Pereira Dos Santos, Caroline
-  - name: Prado Silva, Carlos Henrique
-  - name: Silva Santos, Marcelo Franklin Da
-  - name: Pereira De Novais, Érico Raimundo
-  - name: Nascimento Souza, Divanizia Do
-  - name: Santos Rezende, Marcos Vinicius Dos
-  - name: Lima Ferreira Novais, Andréa De
-abstract: > 
-  Resumo não disponível.
+  - name: "Caroline Pereira Dos Santos"
+  - name: "Carlos Henrique Prado Silva"
+  - name: "Marcelo Franklin Da Silva Santos"
+  - name: "Érico Raimundo Pereira De Novais"
+  - name: "Divanizia Do Nascimento Souza"
+  - name: "Marcos Vinicius Dos Santos Rezende"
+  - name: "Andréa De Lima Ferreira Novais"
 categories: [Artigo]
 citation: 
   container-title: "Journal of Alloys and Compounds"
-  volume: 1038
+  volume: "1038"
   doi: "10.1016/j.jallcom.2025.182830"
 ---
 

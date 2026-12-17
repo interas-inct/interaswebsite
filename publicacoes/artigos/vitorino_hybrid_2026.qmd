@@ -1,0 +1,23 @@
+---
+title: "A Hybrid Method for Generating Local Rule-Based Explanations for Skin Lesion Images Classification"
+date: 2026-10-19
+author:
+  - name: "Gabriel Vitorino"
+  - name: "Luciano Bachmann"
+  - name: "Renato Tinós"
+abstract: >
+  Machine Learning models such as Convolutional Neural Networks have demonstrated great performance on complex tasks but often lack interpretability, which is critical in domains such as medicine, where predictive models must be both accurate and trustworthy. Many methods in the field of eXplainable Artificial Intelligence (XAI) address this issue by providing human-understandable explanations for model predictions. This paper evaluates various XAI methods within the context of skin lesion classification. Using an EfficientNetB0 model trained on the HAM10000 dataset, we compare state-of-the-art techniques, such as Gradient-weighted Class Activation Mapping (Grad-CAM), Local Interpretable Model-agnostic Explanations (LIME) and variations of LOcal Rule-based Explanations (LORE). The resulting explanations are assessed quantitatively using the Area Over the Perturbation Curve as a faithfulness metric and surrogate accuracy as a fidelity measure for rule-based approaches, and qualitatively by examining how each method highlights relevant regions in a challenging misclassified case. Contrary to expectations, LORE variants with diversity-promoting mechanisms fail to consistently improve faithfulness when compared to the standard algorithm, a behavior we attribute to the constraints imposed by the required discrete, superpixel-based representations. To overcome this, we propose a hybrid strategy that integrates controlled local perturbations with an evolutionary search for generating the artificial neighborhood, yielding statistically significant performance gains. These results underscore the interactions between explanation methods and the structural properties of image-based data.
+categories: [Artigo]
+citation: 
+  container-title: "Anais da Brazilian Conference on Intelligent Systems (BRACIS)"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">A Hybrid Method for Generating Local Rule-Based Explanations for Skin Lesion Images Classification</li>
+  </ol>
+</nav>
+```

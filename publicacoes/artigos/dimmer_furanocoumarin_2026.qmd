@@ -1,0 +1,27 @@
+---
+title: "Furanocoumarin-rich extracts from Trichocline plicata as natural photosensitizers for the photodynamic inactivation of Leishmania amazonensis: Insights into ROS- and DNA-mediated mechanisms"
+date: 2026-04-28
+author:
+  - name: "Jesica Ayelen Dimmer"
+  - name: "Luciana P. Campagno"
+  - name: "Romina Comín"
+  - name: "Walter Rivarola"
+  - name: "Elisa M. Petenatti"
+  - name: "Tomás C. Tempesti"
+  - name: "Matías D. Funes"
+categories: [Artigo]
+citation: 
+  container-title: "Journal of Photochemistry and Photobiology B: Biology"
+  volume: "279"
+  doi: "10.1016/j.jphotobiol.2026.113453"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Furanocoumarin-rich extracts from Trichocline plicata as natural photosensitizers for the photodynamic inactivation of Leishmania amazonensis: Insights into ROS- and DNA-mediated mechanisms</li>
+  </ol>
+</nav>
+```

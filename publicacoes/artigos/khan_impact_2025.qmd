@@ -1,0 +1,25 @@
+---
+title: "Impact of Ra-224 progeny desorption on absorbed dose in diffusing alpha-emitters radiation therapy (DaRT)"
+date: 2025-05-01
+author:
+  - name: "Ahtesham Ullah Khan"
+  - name: "Sean Jollota"
+  - name: "Jeff Radtke"
+  - name: "Keith A. Kunugi"
+  - name: "Larry A. DeWerd"
+categories: [Artigo]
+citation: 
+  container-title: "Radiotherapy and Oncology"
+  volume: "206"
+  doi: "10.1016/s0167-8140(25)01078-3"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Impact of Ra-224 progeny desorption on absorbed dose in diffusing alpha-emitters radiation therapy (DaRT)</li>
+  </ol>
+</nav>
+```

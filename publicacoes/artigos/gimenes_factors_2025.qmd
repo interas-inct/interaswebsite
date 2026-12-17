@@ -2,17 +2,15 @@
 title: "Factors associated with post‑operative complications in oral carcinoma: Prospective study"
 date: 2025-07-01
 author:
-  - name: Gimenes, Paulo Victor Sola
-  - name: Rocha, Daniel Abreu
-  - name: Kulcsar, Marco Aurélio Vamondes
-  - name: Cernea, Claudio Roberto
-  - name: Matos, Leandro Luongo
-abstract: > 
-  Resumo não disponível.
+  - name: "Paulo Victor Sola Gimenes"
+  - name: "Daniel Abreu Rocha"
+  - name: "Marco Aurélio Vamondes Kulcsar"
+  - name: "Claudio Roberto Cernea"
+  - name: "Leandro Luongo Matos"
 categories: [Artigo]
 citation: 
   container-title: "Brazilian Journal of Otorhinolaryngology"
-  volume: 91
+  volume: "91"
   doi: "10.1016/j.bjorl.2025.101610"
 ---
 

@@ -1,0 +1,27 @@
+---
+title: "Application of density matrix Wigner transforms for ultrafast macromolecular and chemical x-ray crystallography"
+date: 2024-03-08
+author:
+  - name: "Samuel Perrett"
+  - name: "Viktoria Chatrchyan"
+  - name: "Tiago Buckup"
+  - name: "Jasper J. van Thor"
+abstract: >
+  Time-Resolved Serial Femtosecond Crystallography (TR-SFX) conducted at X-ray Free Electron Lasers (XFELs) has become a powerful tool for capturing macromolecular structural movies of light-initiated processes. As the capabilities of XFELs advance, we anticipate that a new range of coherent control and structural Raman measurements will become achievable. Shorter optical and x-ray pulse durations and increasingly more exotic pulse regimes are becoming available at free electron lasers. Moreover, with high repetition enabled by the superconducting technology of European XFEL (EuXFEL) and Linac Coherent Light Source (LCLS-II) , it will be possible to improve the signal-to-noise ratio of the light-induced differences, allowing for the observation of vibronic motion on the sub-Angstrom level. To predict and assign this coherent motion, which is measurable with a structural technique, new theoretical approaches must be developed. In this paper, we present a theoretical density matrix approach to model the various population and coherent dynamics of a system, which considers molecular system parameters and excitation conditions. We emphasize the use of the Wigner transform of the time-dependent density matrix, which provides a phase space representation that can be directly compared to the experimental positional displacements measured in a TR-SFX experiment. Here, we extend the results from simple models to include more realistic schemes that include large relaxation terms. We explore a variety of pulse schemes using multiple model systems using realistic parameters. An open-source software package is provided to perform the density matrix simulation and Wigner transformations. The open-source software allows us to define any arbitrary level schemes as well as any arbitrary electric field in the interaction Hamiltonian.
+categories: [Artigo]
+citation: 
+  container-title: "The Journal of Chemical Physics"
+  volume: "160"
+  issue: "10"
+  doi: "10.1063/5.0188888"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Application of density matrix Wigner transforms for ultrafast macromolecular and chemical x-ray crystallography</li>
+  </ol>
+</nav>
+```

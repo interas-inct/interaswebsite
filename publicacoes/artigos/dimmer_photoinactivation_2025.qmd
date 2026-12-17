@@ -1,0 +1,27 @@
+---
+title: "Photoinactivation of Leishmania amazonensis by Soranjidiol and white LED: Unraveling photodynamic and cell death mechanisms"
+date: 2025-09-13
+author:
+  - name: "Jesica Ayelen Dimmer"
+  - name: "Juliana Marioni"
+  - name: "Camila N. Barrionuevo"
+  - name: "Daniela A. Velázquez López"
+  - name: "María Silvina Lo Presti"
+  - name: "Héctor Walter Rivarola"
+  - name: "Susana Carolina Núñez Montoya"
+categories: [Artigo]
+citation: 
+  container-title: "Bioorganic Chemistry"
+  volume: "165"
+  doi: "10.1016/j.bioorg.2025.108983"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Photoinactivation of Leishmania amazonensis by Soranjidiol and white LED: Unraveling photodynamic and cell death mechanisms</li>
+  </ol>
+</nav>
+```

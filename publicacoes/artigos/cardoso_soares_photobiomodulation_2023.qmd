@@ -2,17 +2,15 @@
 title: "Photobiomodulation, Transmucosal Laser Irradiation of Blood, or B complex as alternatives to treat Covid-19 Related Long-Term Taste Impairment: double-blind randomized clinical trial"
 date: 2023-11-10
 author:
-  - name: Cardoso Soares, Pedro
-  - name: De Freitas, Patrícia Moreira
-  - name: Eduardo, Carlos De Paula
-  - name: Azevedo, Luciane Hiramatsu
-abstract: > 
-  Resumo não disponível.
+  - name: "Pedro Cardoso Soares"
+  - name: "Patrícia Moreira De Freitas"
+  - name: "Carlos De Paula Eduardo"
+  - name: "Luciane Hiramatsu Azevedo"
 categories: [Artigo]
 citation: 
   container-title: "Lasers in Medical Science"
-  volume: 38
-  issue: 1
+  volume: "38"
+  issue: "1"
   doi: "10.1007/s10103-023-03917-9"
 ---
 

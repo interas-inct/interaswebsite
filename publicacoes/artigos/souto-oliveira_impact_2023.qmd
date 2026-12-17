@@ -2,22 +2,20 @@
 title: "Impact of extreme wildfires from the Brazilian Forests and sugarcane burning on the air quality of the biggest megacity on South America"
 date: 2023-08-01
 author:
-  - name: Souto-Oliveira, Carlos E.
-  - name: Marques, Márcia T.A.
-  - name: Nogueira, Thiago
-  - name: Lopes, Fabio J.S.
-  - name: Medeiros, José A.G.
-  - name: Medeiros, Ilca M.M.A.
-  - name: Moreira, Gregori A.
-  - name: Da Silva Dias, Pedro Leite
-  - name: Landulfo, Eduardo
-  - name: Andrade, Maria De F.
-abstract: > 
-  Resumo não disponível.
+  - name: "Carlos E. Souto-Oliveira"
+  - name: "Márcia T.A. Marques"
+  - name: "Thiago Nogueira"
+  - name: "Fabio J.S. Lopes"
+  - name: "José A.G. Medeiros"
+  - name: "Ilca M.M.A. Medeiros"
+  - name: "Gregori A. Moreira"
+  - name: "Pedro Leite Da Silva Dias"
+  - name: "Eduardo Landulfo"
+  - name: "Maria De F. Andrade"
 categories: [Artigo]
 citation: 
   container-title: "Science of The Total Environment"
-  volume: 888
+  volume: "888"
   doi: "10.1016/j.scitotenv.2023.163439"
 ---
 

@@ -2,18 +2,16 @@
 title: "Computational investigation of the optical and electronic properties of europium-doped lead phosphate"
 date: 2025-09-10
 author:
-  - name: Rodrigues, Aldimar Machado
-  - name: Rodrigues, Jocelia Silva Machado
-  - name: De Novais, Érico Raimundo Pereira
-  - name: De Lima Ferreira Novais, Andréa
-  - name: Do Nascimento Souza, Divanizia
-abstract: > 
-  Resumo não disponível.
+  - name: "Aldimar Machado Rodrigues"
+  - name: "Jocelia Silva Machado Rodrigues"
+  - name: "Érico Raimundo Pereira De Novais"
+  - name: "Andréa De Lima Ferreira Novais"
+  - name: "Divanizia Do Nascimento Souza"
 categories: [Artigo]
 citation: 
   container-title: "Optical and Quantum Electronics"
-  volume: 57
-  issue: 9
+  volume: "57"
+  issue: "9"
   doi: "10.1007/s11082-025-08439-y"
 ---
 

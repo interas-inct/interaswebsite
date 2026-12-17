@@ -2,22 +2,20 @@
 title: "Recognizing microplastic deposits on sandy beaches by altimetric positioning, μ-Raman spectroscopy and multivariate statistical models"
 date: 2024-12-01
 author:
-  - name: Ferreira, Anderson Targino Da Silva
-  - name: Wetter, Niklaus Ursus
-  - name: Ribeiro, Maria Carolina Hernandez
-  - name: Esteves, Luciana Slomp
-  - name: Dias, António José Guerner
-  - name: Grohmann, Carlos Henrique
-  - name: Kuznetsova, Maria
-  - name: Freitas, Anderson Zanardi De
-  - name: Oliveira, Regina Célia De
-  - name: Siegle, Eduardo
-abstract: > 
-  Resumo não disponível.
+  - name: "Anderson Targino Da Silva Ferreira"
+  - name: "Niklaus Ursus Wetter"
+  - name: "Maria Carolina Hernandez Ribeiro"
+  - name: "Luciana Slomp Esteves"
+  - name: "António José Guerner Dias"
+  - name: "Carlos Henrique Grohmann"
+  - name: "Maria Kuznetsova"
+  - name: "Anderson Zanardi De Freitas"
+  - name: "Regina Célia De Oliveira"
+  - name: "Eduardo Siegle"
 categories: [Artigo]
 citation: 
   container-title: "Marine Pollution Bulletin"
-  volume: 209
+  volume: "209"
   doi: "10.1016/j.marpolbul.2024.117025"
 ---
 

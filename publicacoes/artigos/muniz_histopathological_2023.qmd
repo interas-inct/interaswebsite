@@ -2,17 +2,15 @@
 title: "Histopathological diagnosis of colon cancer using micro-FTIR hyperspectral imaging and deep learning"
 date: 2023-04-01
 author:
-  - name: Muniz, Frederico Barbosa
-  - name: Baffa, Matheus De Freitas Oliveira
-  - name: Garcia, Sergio Britto
-  - name: Bachmann, Luciano
-  - name: Felipe, Joaquim Cezar
-abstract: > 
-  Resumo não disponível.
+  - name: "Frederico Barbosa Muniz"
+  - name: "Matheus De Freitas Oliveira Baffa"
+  - name: "Sergio Britto Garcia"
+  - name: "Luciano Bachmann"
+  - name: "Joaquim Cezar Felipe"
 categories: [Artigo]
 citation: 
   container-title: "Computer Methods and Programs in Biomedicine"
-  volume: 231
+  volume: "231"
   doi: "10.1016/j.cmpb.2023.107388"
 ---
 

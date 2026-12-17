@@ -2,37 +2,35 @@
 title: "Evidence of the consequences of the prolonged fire season on air quality and public health from 2024 São Paulo (Brazil) data"
 date: 2025-08-04
 author:
-  - name: Moreira, Gregori De A.
-  - name: Carbone, Samara
-  - name: Guerrero-Rascado, Juan Luis
-  - name: Andrade, Izabel Da S.
-  - name: Cacheffo, Alexandre
-  - name: Vélez-Pereira, Andrés M.
-  - name: Zamora-Ledezma, Ezequiel
-  - name: Thielen, Dirk
-  - name: Gomes, Antonio A.
-  - name: Duarte, Ediclê De S. F.
-  - name: Landulfo, Eduardo
-  - name: Lopes, Fábio J. Da S.
-  - name: Aveiro, Henrique M. P.
-  - name: Da Silva, Jonatan J.
-  - name: Pallotta, Juan
-  - name: Pelicer, Laura S.
-  - name: Souza, Luiz G. E.
-  - name: Tames, Maria F.
-  - name: Costa, Maria J.
-  - name: Puig, Marlon M. C.
-  - name: Cárdenas, Mary Luz Puche
-  - name: Rosa, Náiade R.
-  - name: Cariñanos, Paloma
-  - name: Diaz, Thiago P.
-abstract: > 
-  Resumo não disponível.
+  - name: "Gregori De A. Moreira"
+  - name: "Samara Carbone"
+  - name: "Juan Luis Guerrero-Rascado"
+  - name: "Izabel Da S. Andrade"
+  - name: "Alexandre Cacheffo"
+  - name: "Andrés M. Vélez-Pereira"
+  - name: "Ezequiel Zamora-Ledezma"
+  - name: "Dirk Thielen"
+  - name: "Antonio A. Gomes"
+  - name: "Ediclê De S. F. Duarte"
+  - name: "Eduardo Landulfo"
+  - name: "Fábio J. Da S. Lopes"
+  - name: "Henrique M. P. Aveiro"
+  - name: "Jonatan J. Da Silva"
+  - name: "Juan Pallotta"
+  - name: "Laura S. Pelicer"
+  - name: "Luiz G. E. Souza"
+  - name: "Maria F. Tames"
+  - name: "Maria J. Costa"
+  - name: "Marlon M. C. Puig"
+  - name: "Mary Luz Puche Cárdenas"
+  - name: "Náiade R. Rosa"
+  - name: "Paloma Cariñanos"
+  - name: "Thiago P. Diaz"
 categories: [Artigo]
 citation: 
   container-title: "Scientific Reports"
-  volume: 15
-  issue: 1
+  volume: "15"
+  issue: "1"
   doi: "10.1038/s41598-025-08542-w"
 ---
 

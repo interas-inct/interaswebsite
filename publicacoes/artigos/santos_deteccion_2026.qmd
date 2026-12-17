@@ -1,0 +1,27 @@
+---
+title: "Detección Temprana del Cáncer Oral en América Latina: ¿Dónde Estamos y Hacia Dónde Vamos?"
+date: 2026-07-08
+author:
+  - name: "Aline Aparecida dos Santos"
+  - name: "Diego Iida Giraldes"
+  - name: "Stephanye Santos de Paula"
+  - name: "Leandro Luongo Matos"
+abstract: >
+  Introducción: El cáncer oral sigue siendo un problema relevante de salud pública global, con impacto significativo en América Latina y Brasil, donde la incidencia y la mortalidad permanecen elevadas. La detección precoz mejora el pronóstico, aunque la mayoría de los casos aún se diagnostica en estadios avanzados. Objetivo: Sintetizar y analizar críticamente las estrategias de detección precoz del cáncer oral en Brasil y otros países latinoamericanos, con énfasis en enfoques, limitaciones y perspectivas. Método: Revisión integradora de la literatura y de experiencias regionales sobre estrategias de detección precoz, incluyendo el análisis de prácticas actuales y desafíos estructurales. Resultados: Las estrategias se basan principalmente en el examen visual de la cavidad oral y en acciones puntuales de concienciación, con limitada incorporación de tecnologías auxiliares y baja focalización en grupos de alto riesgo. Barreras multisectoriales — como baja concienciación poblacional, capacitación insuficiente, deficiencias en la articulación asistencial y fragilidad de los sistemas de información — favorecen el diagnóstico tardío. Se observa heterogeneidad regional, con iniciativas más estructuradas en algunos países y acciones fragmentadas en otros. Conclusión: El avance de estas estrategias requiere modelos integrados que combinen el fortalecimiento de la atención primaria, protocolos claros, telesalud, inteligencia artificial y políticas efectivas de control del tabaco y el alcohol. La focalización en grupos de riesgo y el desarrollo de modelos predictivos pueden mejorar la eficiencia y reducir desigualdades.
+categories: [Artigo]
+citation: 
+  container-title: "Revista Brasileira de Cancerologia"
+  volume: "72"
+  issue: "3"
+  doi: "10.32635/2176-9745.rbc.2026v72n3.5641en"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Detección Temprana del Cáncer Oral en América Latina: ¿Dónde Estamos y Hacia Dónde Vamos?</li>
+  </ol>
+</nav>
+```

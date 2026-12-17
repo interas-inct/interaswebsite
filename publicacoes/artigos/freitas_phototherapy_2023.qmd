@@ -1,0 +1,28 @@
+---
+title: "Use of Phototherapy and Er-YAG Laser in the Management of Mandible Osteoradionecrosis: A Case Report"
+date: 2023-11-26
+author:
+  - name: "Larissa Couto de Freitas"
+  - name: "Elenice Lika Kawamoto"
+  - name: "Ana Maria Aparecida Souza"
+  - name: "Paulo Yataro Kawasakami"
+  - name: "Alyne Simões"
+  - name: "Luciane Hiramatsu Azevedo"
+abstract: >
+  Introduction: Osteoradionecrosis (ORN) is a secondary complication from radiotherapy, which is difficult to manage and significantly reduces the life quality of the affected patients. Case Report: A 59-year-old female patient, diagnosed with infiltration by squamous cell carcinoma in the left cervical region, underwent adjuvant cervical-facial radiotherapy with a total dose of 66.6 Gy of radiation. Eight years after the diagnosis, the patient underwent multiple extractions and, subsequently, the installation of osseointegrated implants, evolving to extensive intraoral bone exposure associated with oral cutaneous fistula. The patient was initially exposed to photobiomodulation therapy (PBMT), with a low-power laser at wavelengths of 660 nm and 808 nm, and thereafter to antimicrobial photodynamic therapy (aPDT). After an improvement in the clinical condition and resolution of the oral cutaneous fistula, a surgical procedure with the Er: YAG laser was performed to remove the remaining necrotic bone. Once the ORN condition was completely treated, the patient's oral rehabilitation was implemented by the installation of an upper mucous-supported total prosthesis and a lower implant-supported prosthesis. Conclusion: The patient is in a clinical follow-up and has no signs of bone necrosis recurrence, suggesting that low and high-power laser treatment can be an effective therapeutic alternative to resolve this condition.
+categories: [Artigo]
+citation: 
+  container-title: "Journal of lasers in medical sciences"
+  volume: "14"
+  doi: "10.34172/jlms.2023.58"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Use of Phototherapy and Er-YAG Laser in the Management of Mandible Osteoradionecrosis: A Case Report</li>
+  </ol>
+</nav>
+```

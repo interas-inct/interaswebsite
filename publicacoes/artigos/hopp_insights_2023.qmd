@@ -1,0 +1,37 @@
+---
+title: "Insights into the molecular basis and mechanism of heme‐triggered TLR4 signalling: The role of heme‐binding motifs in TLR4 and MD2"
+date: 2023-10-26
+author:
+  - name: "Marie-Thérèse Hopp"
+  - name: "Janine Holze"
+  - name: "Felicitas Lauber"
+  - name: "Laura Holtkamp"
+  - name: "Darshan Rathod"
+  - name: "Maria A. Miteva"
+  - name: "Elisa Beatriz Prestes"
+  - name: "Matthias Geyer"
+  - name: "Bénédicte Manoury"
+  - name: "Nicolas S. Merle"
+  - name: "Lubka T. Roumenina"
+  - name: "Marcelo Torres Bozza"
+  - name: "Günther Weindl"
+  - name: "Diana Imhof"
+abstract: >
+  Haemolytic disorders, such as sickle cell disease, are accompanied by the release of high amounts of labile heme into the intravascular compartment resulting in the induction of proinflammatory and prothrombotic complications in affected patients. In addition to the relevance of heme-regulated proteins from the complement and blood coagulation systems, activation of the TLR4 signalling pathway by heme was ascribed a crucial role in the progression of these pathological processes. Heme binding to the TLR4-MD2 complex has been proposed recently, however, essential mechanistic information of the processes at the molecular level, such as heme-binding kinetics, the heme-binding capacity and the respective heme-binding sites (HBMs) is still missing. We report the interaction of TLR4, MD2 and the TLR4-MD2 complex with heme and the consequences thereof by employing biochemical, spectroscopic, bioinformatic and physiologically relevant approaches. Heme binding occurs transiently through interaction with up to four HBMs in TLR4, two HBMs in MD2 and at least four HBMs in their complex. Functional studies highlight that mutations of individual HBMs in TLR4 preserve full receptor activation by heme, suggesting that heme interacts with TLR4 through different binding sites independently of MD2. Furthermore, we confirm and extend the major role of TLR4 for heme-mediated cytokine responses in human immune cells.
+categories: [Artigo]
+citation: 
+  container-title: "Immunology"
+  volume: "171"
+  issue: "2"
+  doi: "10.1111/imm.13708"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Insights into the molecular basis and mechanism of heme‐triggered TLR4 signalling: The role of heme‐binding motifs in TLR4 and MD2</li>
+  </ol>
+</nav>
+```

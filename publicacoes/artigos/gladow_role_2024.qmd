@@ -1,0 +1,36 @@
+---
+title: "Role of CD4+ T-cells for regulating splenic myelopoiesis and monocyte differentiation after experimental myocardial infarction"
+date: 2024-03-04
+author:
+  - name: "Nadine Gladow"
+  - name: "Claudia Hollmann"
+  - name: "Johannes Weirather"
+  - name: "Xin Ding"
+  - name: "Matthias Burkard"
+  - name: "Sabrina Uehlein"
+  - name: "Richa Bharti"
+  - name: "Konrad U. Förstner"
+  - name: "Thomas Kerkau"
+  - name: "Niklas Beyersdorf"
+  - name: "Stefan Frantz"
+  - name: "Gustavo Campos Ramos"
+  - name: "Ulrich Hofmann"
+abstract: >
+  Myocardial infarction (MI) induces the generation of proinflammatory Ly6Chigh monocytes in the spleen and the recruitment of these cells to the myocardium. CD4+ Foxp3+ CD25+ T-cells (Tregs) promote the healing process after myocardial infarction by engendering a pro-healing differentiation state in myocardial monocyte-derived macrophages. We aimed to study the effects of CD4+ T-cells on splenic myelopoiesis and monocyte differentiation. We instigated MI in mice and found that MI-induced splenic myelopoiesis is abrogated in CD4+ T-cell deficient animals. Conventional CD4+ T-cells promoted myelopoiesis in vitro by cell-cell-contact and paracrine mechanisms, including interferon-gamma (IFN-γ) signalling. Depletion of regulatory T-cells enhanced myelopoiesis in vivo, as evidenced by increases in progenitor cell numbers and proliferative activity in the spleen 5 days after MI. The frequency of CD4+ T-cells-producing factors that promote myelopoiesis increased within the spleen of Treg-depleted mice. Moreover, depletion of Tregs caused a proinflammatory bias in splenic Ly6Chigh monocytes, which showed predominantly upregulated expression of IFN-γ responsive genes after MI. Our results indicate that conventional CD4+ T-cells promote and Tregs attenuate splenic myelopoiesis and proinflammatory differentiation of monocytes.
+categories: [Artigo]
+citation: 
+  container-title: "Basic Research in Cardiology"
+  volume: "119"
+  issue: "2"
+  doi: "10.1007/s00395-024-01035-3"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Role of CD4+ T-cells for regulating splenic myelopoiesis and monocyte differentiation after experimental myocardial infarction</li>
+  </ol>
+</nav>
+```

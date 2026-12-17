@@ -2,21 +2,19 @@
 title: "TREATMENT OF ORAL VASCULAR MALFORMATIONS WITH ETHAMOLIN: A REPORT OF TWO CASES"
 date: 2023-01-01
 author:
-  - name: el ACHKAR, Vivian Narana Ribeiro
-  - name: Coelho, Maria Clara de Moura Santos
-  - name: de Sales Lima, Marco Vinícius
-  - name: Barreto, Anna Laura
-  - name: Kitakawa, Dárcio
-  - name: Peralta, Felipe
-  - name: e Silva, Luis Felipe das Chagas
-  - name: others
-abstract: > 
-  Resumo não disponível.
+  - name: "Vivian Narana Ribeiro el ACHKAR"
+  - name: "Maria Clara de Moura Santos Coelho"
+  - name: "Marco Vinícius de Sales Lima"
+  - name: "Anna Laura Barreto"
+  - name: "Dárcio Kitakawa"
+  - name: "Felipe Peralta"
+  - name: "Luis Felipe das Chagas e Silva"
+  - name: "others"
 categories: [Artigo]
 citation: 
   container-title: "Oral Surgery, Oral Medicine, Oral Pathology and Oral Radiology"
-  volume: 136
-  issue: 1
+  volume: "136"
+  issue: "1"
 ---
 
 ```{=html}

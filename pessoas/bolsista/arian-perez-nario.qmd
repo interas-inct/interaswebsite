@@ -14,12 +14,12 @@ about:
     - icon: link
       text: Lattes
       href: "http://lattes.cnpq.br/7209158426268929"
-    - icon: mortarboard
-      text: scholar
-      href: ""
     - icon: bank
       text: Instituição
       href: "http://www.ipen.br"
+    - icon: person-badge
+      text: ORCID
+      href: "https://orcid.org/0009-0001-0477-0673"
 ---
 
 ```{=html}
@@ -46,3 +46,13 @@ Química Orgânica, Radioquímica, Síntese Orgânica
 ### Atuação no Projeto
 
 Desenvolver sistemas microfluídicos para síntese de radiofármacos que usam flúor radioativo.
+
+<!-- INTERAS:AUTO-START -->
+### Publicações no INTERAS (5)
+
+- **2026** — [Experimental Determination of Ultrashort Laser Pulse Micromachining Parameters for Complex Geometries in BK7 Glass](/publicacoes/artigos/gomes_experimental_2026.qmd) (*Zenodo (CERN European Organization for Nuclear Research)*)
+- **2026** — [Post-column derivatization high-performance liquid chromatography-ultraviolet-ultraviolet (HPLC-UV) method for the detection of Kryptofix 2.2.2 content in Positron Emission Tomography (PET) tracers](/publicacoes/artigos/xu_post-column_2026.qmd) (*Nuclear Medicine and Biology*)
+- **2026** — [2-[¹³¹I]Iodomelatonin for Breast Cancer: Synthesis, Stability, Biodistribution, and Antitumor Activity in MCF-7 Xenografts](/publicacoes/artigos/carneiro_131i_2026.qmd) (*Journal of medical imaging and radiation sciences*)
+- **2025** — [High-efficiency [18F]fluoride pre-concentration using a laser-micromachined anion-exchange micro-cartridge](/publicacoes/artigos/gomes_high-efficiency_2025.qmd) (*EJNMMI Radiopharmacy and Chemistry*)
+- **2023** — [Comparison of three 18F-labeled 2-nitroimidazoles for imaging hypoxia in breast cancer xenografts: [18F]FBNA, [18F]FAZA and [18F]FMISO](/publicacoes/artigos/dos_santos_comparison_2023.qmd) (*Nuclear Medicine and Biology*)
+<!-- INTERAS:AUTO-END -->

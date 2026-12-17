@@ -14,9 +14,6 @@ about:
     - icon: link
       text: Lattes
       href: "http://lattes.cnpq.br/8308274929767367"
-    - icon: mortarboard
-      text: scholar
-      href: ""
     - icon: bank
       text: Instituição
       href: "http://www.cnen.gov.br"
@@ -46,3 +43,9 @@ Química Analítica, Química Orgânica, Biofotônica
 ### Atuação no Projeto
 
 Irá avaliar a eficácia de fotobioestimulação nos temas envolvidos no presente projeto.
+
+<!-- INTERAS:AUTO-START -->
+### Publicações no INTERAS (1)
+
+- **2026** — [Intratumoral 198Au Nanobrachytherapy Reduces Tumor Growth and Metastasis in a Murine Model of Triple-Negative Breast Cancer](/publicacoes/artigos/pinto_intratumoral_2026.qmd) (*ACS Omega*)
+<!-- INTERAS:AUTO-END -->

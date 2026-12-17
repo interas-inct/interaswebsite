@@ -2,19 +2,17 @@
 title: "Endoscopic and videofluoroscopic evaluations of swallowing for dysphagia: a systematic review"
 date: 2023-01-01
 author:
-  - name: de Castro, Mario Augusto Ferrari
-  - name: Dedivitis, Rogério Aparecido
-  - name: de Matos, Leandro Luongo
-  - name: Baraúna, José Carlos
-  - name: Kowalski, Luiz Paulo
-  - name: de Carvalho Moura, Kauê
-  - name: Partezani, Daniel Herman
-abstract: > 
-  Resumo não disponível.
+  - name: "Mario Augusto Ferrari de Castro"
+  - name: "Rogério Aparecido Dedivitis"
+  - name: "Leandro Luongo de Matos"
+  - name: "José Carlos Baraúna"
+  - name: "Luiz Paulo Kowalski"
+  - name: "Kauê de Carvalho Moura"
+  - name: "Daniel Herman Partezani"
 categories: [Artigo]
 citation: 
   container-title: "Archives of Head and Neck Surgery"
-  volume: 52
+  volume: "52"
 ---
 
 ```{=html}

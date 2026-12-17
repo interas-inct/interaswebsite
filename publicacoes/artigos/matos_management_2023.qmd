@@ -2,39 +2,37 @@
 title: "Management of Older Patients with Head and Neck Cancer: A Comprehensive Review"
 date: 2023-05-01
 author:
-  - name: Matos, Leandro L.
-  - name: Sanabria, Alvaro
-  - name: Robbins, K. Thomas
-  - name: Halmos, Gyorgy B.
-  - name: Strojan, Primož
-  - name: Ng, Wai Tong
-  - name: Takes, Robert P.
-  - name: Angelos, Peter
-  - name: Piazza, Cesare
-  - name: De Bree, Remco
-  - name: Ronen, Ohad
-  - name: Guntinas-Lichius, Orlando
-  - name: Eisbruch, Avraham
-  - name: Zafereo, Mark
-  - name: Mäkitie, Antti A.
-  - name: Shaha, Ashok R.
-  - name: Coca-Pelaz, Andres
-  - name: Rinaldo, Alessandra
-  - name: Saba, Nabil F.
-  - name: Cohen, Oded
-  - name: Lopez, Fernando
-  - name: Rodrigo, Juan P.
-  - name: Silver, Carl E.
-  - name: Strandberg, Timo E.
-  - name: Kowalski, Luiz Paulo
-  - name: Ferlito, Alfio
-abstract: > 
-  Resumo não disponível.
+  - name: "Leandro L. Matos"
+  - name: "Alvaro Sanabria"
+  - name: "K. Thomas Robbins"
+  - name: "Gyorgy B. Halmos"
+  - name: "Primož Strojan"
+  - name: "Wai Tong Ng"
+  - name: "Robert P. Takes"
+  - name: "Peter Angelos"
+  - name: "Cesare Piazza"
+  - name: "Remco De Bree"
+  - name: "Ohad Ronen"
+  - name: "Orlando Guntinas-Lichius"
+  - name: "Avraham Eisbruch"
+  - name: "Mark Zafereo"
+  - name: "Antti A. Mäkitie"
+  - name: "Ashok R. Shaha"
+  - name: "Andres Coca-Pelaz"
+  - name: "Alessandra Rinaldo"
+  - name: "Nabil F. Saba"
+  - name: "Oded Cohen"
+  - name: "Fernando Lopez"
+  - name: "Juan P. Rodrigo"
+  - name: "Carl E. Silver"
+  - name: "Timo E. Strandberg"
+  - name: "Luiz Paulo Kowalski"
+  - name: "Alfio Ferlito"
 categories: [Artigo]
 citation: 
   container-title: "Advances in Therapy"
-  volume: 40
-  issue: 5
+  volume: "40"
+  issue: "5"
   doi: "10.1007/s12325-023-02460-x"
 ---
 

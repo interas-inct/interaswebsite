@@ -2,24 +2,22 @@
 title: "Does the diameter of the thoracic inlet influence the formation of retrosternal goiter?"
 date: 2025-07-01
 author:
-  - name: Pasquel, Leonardo Daniel Manzano
-  - name: Rocha, Daniel Abreu
-  - name: Guimaraes, Yasmin Laryssa Moura
-  - name: De Alvarenga, Gustavo Fernandes
-  - name: Kase, Mauricio
-  - name: Magalhãnes, Júlia Scomparin
-  - name: Elia Gomes, Regina Lúcia
-  - name: Neto, Ledo Mazzei Massoni
-  - name: Mahmoud, Renata Lorencetti
-  - name: De Matos, Leandro Luongo
-  - name: De Araujo Filho, Vergilius José Furtado
-  - name: Cernea, Claudio Roberto
-abstract: > 
-  Resumo não disponível.
+  - name: "Leonardo Daniel Manzano Pasquel"
+  - name: "Daniel Abreu Rocha"
+  - name: "Yasmin Laryssa Moura Guimaraes"
+  - name: "Gustavo Fernandes De Alvarenga"
+  - name: "Mauricio Kase"
+  - name: "Júlia Scomparin Magalhãnes"
+  - name: "Regina Lúcia Elia Gomes"
+  - name: "Ledo Mazzei Massoni Neto"
+  - name: "Renata Lorencetti Mahmoud"
+  - name: "Leandro Luongo De Matos"
+  - name: "Vergilius José Furtado De Araujo Filho"
+  - name: "Claudio Roberto Cernea"
 categories: [Artigo]
 citation: 
   container-title: "Brazilian Journal of Otorhinolaryngology"
-  volume: 91
+  volume: "91"
   doi: "10.1016/j.bjorl.2025.101597"
 ---
 

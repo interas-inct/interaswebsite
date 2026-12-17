@@ -20,6 +20,9 @@ about:
     - icon: bank
       text: Instituição
       href: "http://www.ufabc.br"
+    - icon: person-badge
+      text: ORCID
+      href: "https://orcid.org/0000-0001-6378-6045"
 ---
 
 ```{=html}
@@ -46,3 +49,20 @@ Ciências Biológicas, Biologia Molecular, Bioinformática
 ### Atuação no Projeto
 
 A aluna irá realizar a técnica de FTIR para análise de biomarcadores na doença renal
+
+<!-- INTERAS:AUTO-START -->
+### Indicadores Bibliométricos (OpenAlex)
+
+- **Índice h:** 4 | **Índice i10:** 1 | **Citações:** 48 | **Obras indexadas:** 11
+
+### Publicações no INTERAS (8)
+
+- **2026** — [miR-1-3p downregulation drives tumor invasion in oral squamous cell carcinoma: insights from in vitro, in vivo, and ex vivo models](/publicacoes/artigos/silva_downregulation_2026.qmd) (*Molecular Biology Reports*)
+- **2026** — [The Comparison between Different Extracellular Vesicle Isolation Methods by AFM-IR Nanospectroscopy](/publicacoes/artigos/da_silva_comparison_2026.qmd) (*Analytical Chemistry*)
+- **2025** — [From AKI to CKD: Role of miRNAs in disease progression](/publicacoes/artigos/carneiro-ramos_aki_2025.qmd) (*Life Sciences*)
+- **2025** — [Prevalence of tonsillar human papillomavirus infection in low-risk individuals without cancer](/publicacoes/artigos/silva_prevalence_2025.qmd) (*einstein (São Paulo)*)
+- **2024** — [Role of uremic compound, indoxyl sulfate, in the cardiac alterations lead by the acute kidney injury](/publicacoes/artigos/fogaca_ruiz_role_2024.qmd) (*Nephrology Dialysis Transplantation*)
+- **2024** — [Blood collection tube components interference on spectral signatures of chronic kidney disease probed by micro-reflectance Fourier-transform infrared spectroscopy on serum](/publicacoes/artigos/da_silva_blood_2024.qmd) (*Vibrational Spectroscopy*)
+- **2023** — [Renocardiac Effects of p-Cresyl Sulfate Administration in Acute Kidney Injury Induced by Unilateral Ischemia and Reperfusion Injury In Vivo](/publicacoes/artigos/falconi_renocardiac_2023.qmd) (*Toxins*)
+- **2023** — [Progress and Challenges of Understanding Cardiorenal Syndrome Type 3](/publicacoes/artigos/neres-santos_progress_2023.qmd) (*Reviews in Cardiovascular Medicine*)
+<!-- INTERAS:AUTO-END -->

@@ -1,0 +1,30 @@
+---
+title: "Treatment of antibiotic-resistant bacteria colonizing diabetic foot ulcers by OLED induced antimicrobial photodynamic therapy"
+date: 2023-08-28
+author:
+  - name: "Marta Piksa"
+  - name: "Wojciech Fortuna"
+  - name: "Cheng Lian"
+  - name: "Małgorzata Gacka"
+  - name: "Ifor D. W. Samuel"
+  - name: "Katarzyna Matczyszyn"
+  - name: "Krzysztof Pawlik"
+abstract: >
+  We evaluate the efficacy of antimicrobial Photodynamic Therapy (APDT) for inactivating a variety of antibiotic-resistant clinical strains from diabetic foot ulcers. Here we are focused on APDT based on organic light-emitting diodes (OLED). The wound swabs from ten patients diagnosed with diabetic foot ulcers were collected and 32 clinical strains comprising 22 bacterial species were obtained. The isolated strains were identified with the use of mass spectrometry coupled with a protein profile database and tested for antibiotic susceptibility. 74% of isolated bacterial strains exhibited adaptive antibiotic resistance to at least one antibiotic. All strains were subjected to the APDT procedure using an OLED as a light source and 16 µM methylene blue as a photosensitizer. APDT using the OLED led to a large reduction in all cases. For pathogenic bacteria, the reduction ranged from 1.1-log to > 8 log (Klebsiella aerogenes, Enterobacter cloaca, Staphylococcus hominis) even for high antibiotic resistance (MRSA 5-log reduction). Opportunistic bacteria showed a range from 0.4-log reduction for Citrobacter koseri to > 8 log reduction for Kocuria rhizophila. These results show that OLED-driven APDT is effective against pathogens and opportunistic bacteria regardless of drug resistance.
+categories: [Artigo]
+citation: 
+  container-title: "Scientific Reports"
+  volume: "13"
+  issue: "1"
+  doi: "10.1038/s41598-023-39363-4"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Treatment of antibiotic-resistant bacteria colonizing diabetic foot ulcers by OLED induced antimicrobial photodynamic therapy</li>
+  </ol>
+</nav>
+```

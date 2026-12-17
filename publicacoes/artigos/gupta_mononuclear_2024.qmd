@@ -1,0 +1,31 @@
+---
+title: "A Mononuclear [PtCl(tpy)]PF6 Complex for a Yellow Emitting Solution-Processable Organic Light Emitting Diode"
+date: 2024-08-01
+author:
+  - name: "Abhishek Kumar Gupta"
+  - name: "Rahat Gupta"
+  - name: "Hannah C. Potter"
+  - name: "David B. Cordes"
+  - name: "Alexandra M. Z. Slawin"
+  - name: "Ifor D. W. Samuel"
+  - name: "Eli Zysman‐Colman"
+  - name: "Amlan K. Pal"
+abstract: >
+  We report square planar mononuclear Pt(II)-complexes of terpyridines in the form of [PtCl(L1/L2)]PF6 as phosphorescent emitters (where L1 = 4-(3-pyridine)2,2':6',2''-terpyridine and L2 = 4'-(3-pyridinyl)-4,4''-di(tert-butyl)-2,2':6'2''-terpyridine). Complex 2 showed emission at 534 nm in the DCM solution with photoluminescence quantum efficiency (ΦPL) = 14%, while in the mCBP host (5-wt % doped), the emission shifted to 584 nm with ΦPL = 37.8% and a phosphorescence lifetime (τphos) of 37.8 μs. Complex 2 in mCBP was used to fabricate a solution-processed phosphorescent organic light-emitting diode (PhOLED) which showed maximum external quantum efficiency (EQEmax) = 7.4% with yellow emission at λEL = 570 nm and exhibited a low efficiency roll-off with an EQE drop to 7.0% at 1000 cd/m2.
+categories: [Artigo]
+citation: 
+  container-title: "Inorganic Chemistry"
+  volume: "63"
+  issue: "32"
+  doi: "10.1021/acs.inorgchem.4c02486"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">A Mononuclear [PtCl(tpy)]PF6 Complex for a Yellow Emitting Solution-Processable Organic Light Emitting Diode</li>
+  </ol>
+</nav>
+```

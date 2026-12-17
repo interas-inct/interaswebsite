@@ -1,0 +1,30 @@
+---
+title: "Development and Characterization of Pharmaceutical Systems Containing Rifampicin"
+date: 2023-01-05
+author:
+  - name: "Antonella V. Dan Córdoba"
+  - name: "Virginia Aiassa"
+  - name: "Jesica Ayelen Dimmer"
+  - name: "Camila N. Barrionuevo"
+  - name: "Mario A. Quevedo"
+  - name: "Marcela R. Longhi"
+  - name: "Ariana Zoppi"
+abstract: >
+  Rifampicin is a potent antimicrobial drug with some suboptimal properties, such as poor stability, low solubility, and variable bioavailability. Therefore, in the current study, a multicomponent complex between rifampicin, γ-cyclodextrin, and arginine was prepared with the aim of improving drug properties. Solubility was evaluated by phase-solubility studies. The mechanism of interaction was established through proton nuclear magnetic resonance spectroscopy and molecular modeling. Physicochemical characterization was investigated using Fourier transform-infrared spectroscopy, powder X-ray diffraction, and scanning electron microscopy. The dissolution properties, antimicrobial activity (antibacterial, antibiofilm, and antileishmanial), and stability of the different samples were studied. The results obtained in this investigation demonstrate that multicomponent complexes can improve the water solubility and dissolution rate of rifampicin, as well as its antibacterial and antileishmanial action, and present suitable stability. In conclusion, rifampicin complexed with γ-cyclodextrin and arginine is an attractive approach for developing pharmaceutical dosage forms of rifampicin with increased antimicrobial activities.
+categories: [Artigo]
+citation: 
+  container-title: "Pharmaceutics"
+  volume: "15"
+  issue: "1"
+  doi: "10.3390/pharmaceutics15010198"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Development and Characterization of Pharmaceutical Systems Containing Rifampicin</li>
+  </ol>
+</nav>
+```

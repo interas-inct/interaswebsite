@@ -1,0 +1,38 @@
+---
+title: "Characterizing the immune response to myocardial infarction in pigs"
+date: 2024-03-15
+author:
+  - name: "Florian Schnitter"
+  - name: "Franziska Stangl"
+  - name: "Elisabeth Noeske"
+  - name: "Maya Bille"
+  - name: "Anja Stadtmüller"
+  - name: "Niklas Vogt"
+  - name: "Florian Sicklinger"
+  - name: "Florian Leuschner"
+  - name: "Anna Frey"
+  - name: "Wolfgang Schreiber"
+  - name: "Stefan Frantz"
+  - name: "Niklas Beyersdorf"
+  - name: "Gustavo Campos Ramos"
+  - name: "Nadine Gladow"
+  - name: "Ulrich Hofmann"
+abstract: >
+  Though myocardial infarction (MI) in pigs is a well-established translational large animal model, it has not yet been widely used for immunotherapy studies, and a comprehensive description of the immune response to MI in this species is lacking. We induced MI in Landrace pigs by balloon occlusion of the left anterior descending artery over 90 min. Within 14 days, the necrotic myocardium was progressively replaced by scar tissue with involvement of myofibroblasts. We characterized the immune response in the heart ex vivo by (immuno)histology, flow cytometry, and RNA sequencing of myocardial tissue on days 3, 7, and 14 after MI. Besides a clear predominance of myeloid cells among heart-infiltrating leukocytes, we detected activated T cells and an increasing proportion of CD4+ Foxp3+ regulatory T cells (Treg), especially in the infarct core-findings that closely mirror what has been observed in mice and humans after MI. Transcriptome data indicated inflammatory activity that was persistent but markedly changing in character over time and linked to extracellular matrix biology. Analysis of lymphocytes in heart-draining lymph nodes revealed significantly higher proliferation rates of T helper cell subsets, including Treg on day 7 after MI, compared to sham controls. Elevated frequencies of myeloid progenitors in the spleen suggest that it might be a site of emergency myelopoiesis after MI in pigs, as previously shown in mice. We thus provide a first description of the immune response to MI in pigs, and our results can aid future research using the species for preclinical immunotherapy studies.
+categories: [Artigo]
+citation: 
+  container-title: "Basic Research in Cardiology"
+  volume: "119"
+  issue: "3"
+  doi: "10.1007/s00395-024-01036-2"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Characterizing the immune response to myocardial infarction in pigs</li>
+  </ol>
+</nav>
+```

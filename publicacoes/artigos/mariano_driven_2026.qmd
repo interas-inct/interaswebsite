@@ -1,0 +1,28 @@
+---
+title: "Sn-driven (micro)structural evolution, electrical response and enhanced optical properties in lead-free Bi0.5Na0.5TiO3–K0.5Bi0.5TiO3 based ceramics"
+date: 2026-09-09
+author:
+  - name: "Marcos Mariano"
+  - name: "Adamo F. G. do Monte"
+  - name: "R. Guo"
+  - name: "A. S. Bhalla"
+  - name: "J. D. S. Guerra"
+abstract: >
+  (Na 0.85 K 0.15 ) 0.5 Bi 0.5 Ti 1– x Sn x O 3 ceramics (NKBTS_100 x , where x = 0, 0.05, 0.15 and 0.25) were synthesized by the conventional solid-state reaction sintering route to elucidate the coupling among average structure, local lattice dynamics, microstructure and optical response in NKBT-based perovskites, promoted by the isovalent Sn 4+ substitution. The coexistence of both rhombohedral (R3 c ) and tetragonal (P4 mm ) perovskite-type phases was confirmed from X-ray diffraction in all compositions, revealing a Sn-driven phase-stability shift characterized by a progressive stabilization of the R3 c component and strong suppression of the P4 mm phase at higher Sn contents. Raman spectroscopy corroborated the successful formation of the perovskite framework across the entire compositional range, results also revealed a systematic Sn-dependent phonon renormalization, including softening of A-site/tilt-related and octahedral bending modes together with a non-linear evolution of the BO 6 stretching band, consistent with modified Ti/Sn–O bonding and local heterogeneity. The ferroelectric character of the studied system was further supported by complementary electrical measurements, thought the P – E hysteresis loops and dielectric response. Scanning electron microscopy showed homogeneous microstructures and well-defined grains, with a decreasing trend up to NKBTS_15, followed by a grain coarsening at NKBTS_25, suggesting that grain-boundary mobility and transport-related effects may contribute to the observed microstructural evolution as the Sn content increases. The optical characterization has shown enhanced visible/near-IR absorbance with the inclusion of the Sn cation, together with a low-energy optical absorption onset around 1.47 eV and a slight minimum for the NKBTS_15 sample. These results highlight this ceramic composition as a particularly promising candidate for visible/near-IR light harvesting and potential photovoltaic exploration in polar oxides.
+categories: [Artigo]
+citation: 
+  container-title: "Ceramics International"
+  volume: "52"
+  issue: "27"
+  doi: "10.1016/j.ceramint.2026.09.109"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Sn-driven (micro)structural evolution, electrical response and enhanced optical properties in lead-free Bi0.5Na0.5TiO3–K0.5Bi0.5TiO3 based ceramics</li>
+  </ol>
+</nav>
+```

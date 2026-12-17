@@ -1,0 +1,37 @@
+---
+title: "G-quadruplex-driven molecular disassembly and type I-to-type II photophysical conversion of a heavy-atom-free photosensitizer for site-specific oxidative damage"
+date: 2025-07-21
+author:
+  - name: "Karolina Saczuk"
+  - name: "Maria Vittoria Cottini"
+  - name: "Marta Dudek"
+  - name: "Leszek Mateusz Mazur"
+  - name: "Darío Puchán Sánchez"
+  - name: "Lucía López‐Pacios"
+  - name: "Ahmad Kassem"
+  - name: "Katarzyna Matczyszyn"
+  - name: "Juan José Nogueira"
+  - name: "Cyrille Monnereau"
+  - name: "Lara Martínez‐Fernández"
+  - name: "Ján Jamroškovič"
+  - name: "Clément Cabanetos"
+  - name: "Marco Deiana"
+abstract: >
+  G-quadruplex (G4)-targeted photosensitizers (PSs) are advancing precision oncology by confining DNA damage to malignant cells while sparing healthy tissue. Yet, molecular-level studies on the mechanisms and dynamics of G4 structure damage under PSs light-activation are limited. Here, we introduce DBI-POE, an activatable, heavy-atom-free PS derived from the G4-specific sulfur-substituted dibenzothioxanthene imide (S-DBI) and modified with a hydrophilic, bio-compatible polyoxyethylene (POE) side chain. In aqueous solution, owing to its amphiphilic character, DBI-POE self-assembles into nanoaggregates that disassemble upon binding to G4 DNA. This disassembly switches its photophysical behavior 'turning on' its fluorescence while enabling two-photon near-infrared (NIR) excitation. Moreover, while DBI-POE follows a type I pathway in the aggregated state, producing superoxide anion (O2˙-) and hydroxyl (OH˙) radicals, it shifts to a type II mechanism that predominantly generates singlet oxygen (1O2) upon G4 binding. The generated 1O2 selectively oxidizes guanine residues, triggering G4 unfolding, a mechanism validated through biophysical experiments, dot blot assay and molecular dynamics (MD) simulations. Furthermore, biochemical experiments at single-base resolution reveal that photoactivated DBI-POE induces site-specific oxidative lesions at G4 sites, stalling DNA polymerase, while non-G4 regions remain unaffected. This combination of supramolecular disassembly, photophysical pathway switching, and G4-selective oxidative damage underscores the high specificity of DBI-POE, opening new avenues for the design of next-generation G4-targeted PSs for photodynamic cancer therapies.
+categories: [Artigo]
+citation: 
+  container-title: "Nanoscale Horizons"
+  volume: "10"
+  issue: "8"
+  doi: "10.1039/d5nh00237k"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">G-quadruplex-driven molecular disassembly and type I-to-type II photophysical conversion of a heavy-atom-free photosensitizer for site-specific oxidative damage</li>
+  </ol>
+</nav>
+```

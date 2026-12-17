@@ -1,0 +1,29 @@
+---
+title: "From Lipid Composition to Electroporation: Mechanical Encoding of Barrier Resilience in Stratum Corneum Membranes"
+date: 2026-09-01
+author:
+  - name: "Neila Machado"
+  - name: "Nicolás A. García"
+  - name: "Nuria Anguita‐Ortiz"
+  - name: "Lorena Ruano"
+  - name: "Juan José Nogueira"
+  - name: "Herculano da Silva Martinho"
+abstract: >
+  The permeability of the skin barrier is not fixed–it emerges from the molecular organization of its lipid matrix. In the stratum corneum, compositional alterations associated with dermatological conditions reshape this organization, yet how these changes influence electrically induced transport remains unclear. Here, we employ fully atomistic nonequilibrium molecular dynamics simulations to uncover how lipid composition is mechanically encoded into electroporation response in biomimetic SC lipid membranes. Eleven membrane models spanning ceramide-rich, cholesterol-rich, and physiologically balanced compositions were systematically investigated. We find that electroporation susceptibility is not dictated by individual lipid species but by the collective mechanical state encoded in membrane packing. Cholesterol-rich membranes exhibit rapid pore nucleation and form large conductive defects, whereas ceramide-dominated systems resist pore formation within the simulated time scale. Intermediate compositions display delayed nucleation and reduced pore sizes. The physiologically balanced SCbase membrane exhibits delayed pore formation and comparatively small conductive defects, consistent with a mechanically resilient yet not pore-immune regime. By linking pore nucleation events and time-resolved water transport to equilibrium structural descriptors, we show that bilayer thickness, interfacial cohesion, and lipid organization collectively define the effective barrier to defect formation. These results establish a predictive framework connecting compositional alterations–relevant to both healthy and compromised skin–to electrically induced permeability, providing molecular-level insights into barrier resilience and strategies for controlled transdermal transport.
+categories: [Artigo]
+citation: 
+  container-title: "ACS Omega"
+  volume: "11"
+  issue: "36"
+  doi: "10.1021/acsomega.6c04148"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">From Lipid Composition to Electroporation: Mechanical Encoding of Barrier Resilience in Stratum Corneum Membranes</li>
+  </ol>
+</nav>
+```

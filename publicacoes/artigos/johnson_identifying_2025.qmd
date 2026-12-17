@@ -1,0 +1,31 @@
+---
+title: "Identifying Pathoadaptation in Pseudomonas aeruginosa Using Glycopolymer Sensor Arrays"
+date: 2025-11-28
+author:
+  - name: "Callum Johnson"
+  - name: "Kathryn G. Leslie"
+  - name: "Sara Franco Ortega"
+  - name: "James W. B. MOIR"
+  - name: "John M. Girkin"
+  - name: "Helle Krogh Johansen"
+  - name: "Ville‐Petri Friman"
+  - name: "Clare S. Mahon"
+abstract: >
+  In-host bacterial evolution presents a major barrier to effective infection management, driving phenotypic adaptations such as antibiotic resistance and altered virulence. Pseudomonas aeruginosa, a key opportunistic pathogen, frequently undergoes rapid evolutionary changes during chronic lung infections, complicating diagnosis and treatment. Current strain typing via whole genome sequencing or selective culturing is costly and time-intensive, and the complex relationship between genetic variations and the resulting phenotype makes clinically relevant pathotypes difficult to identify. Here, we report a cross-reactive, glycopolymer-based fluorescent sensor array capable of directly identifying phenotypic changes related to in-host evolution in P. aeruginosa. The sensor array can accurately distinguish phenotypic variations arising from single-gene defects and discriminate clinical isolates with known differences in their evolutionary and pathoadaptive trajectories. Notably, our system is also capable of identifying P. aeruginosa isolates as distinct from other bacterial species commonly found in complex polymicrobial lung infections. Our modular platform presents an opportunity to develop sensor arrays that target carbohydrate recognition in a variety of pathogens, offering potential application as a rapid diagnostic tool to inform clinical treatment decisions based on the direct classification of phenotypic profiles.
+categories: [Artigo]
+citation: 
+  container-title: "ACS Sensors"
+  volume: "11"
+  issue: "1"
+  doi: "10.1021/acssensors.5c03694"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Identifying Pathoadaptation in Pseudomonas aeruginosa Using Glycopolymer Sensor Arrays</li>
+  </ol>
+</nav>
+```

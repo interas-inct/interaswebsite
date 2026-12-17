@@ -1,0 +1,30 @@
+---
+title: "A study of the oral bioavailability and biodistribution increase of Nanoencapsulation-driven Delivering radiolabeled anthocyanins"
+date: 2024-09-24
+author:
+  - name: "Thiécla Katiane Osvaldt Rosales"
+  - name: "Fábio Fernando Alves da Silva"
+  - name: "Andy González Rivera"
+  - name: "Sofia Nascimento dos Santos"
+  - name: "Daniel Bustos"
+  - name: "Luis Morales‐Quintana"
+  - name: "Hélder A. Santos"
+  - name: "Emerson Soares Bernardes"
+  - name: "João Paulo Fabi"
+categories: [Artigo]
+citation: 
+  container-title: "Food Research International"
+  volume: "197"
+  issue: "Pt 1"
+  doi: "10.1016/j.foodres.2024.115125"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">A study of the oral bioavailability and biodistribution increase of Nanoencapsulation-driven Delivering radiolabeled anthocyanins</li>
+  </ol>
+</nav>
+```

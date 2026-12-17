@@ -20,6 +20,9 @@ about:
     - icon: bank
       text: Instituição
       href: "http://www.ufabc.br"
+    - icon: person-badge
+      text: ORCID
+      href: "https://orcid.org/0000-0002-2337-9127"
 ---
 
 ```{=html}
@@ -46,3 +49,24 @@ Ciências Biológicas, Biologia Molecular, Fisiologia Cardiovascular, Histologia
 ### Atuação no Projeto
 
 The student will collaborate with the interpretation of FTIR spectra for the analysis of biomarkers Will perform in vitro tests to validate the biomarkers
+
+<!-- INTERAS:AUTO-START -->
+### Grupo de Pesquisa no INTERAS
+
+- [Laboratório de Imunologia Cardiovascular](/grupos/lab_imunologiacardio_ufabc.qmd)
+
+### Indicadores Bibliométricos (OpenAlex)
+
+- **Índice h:** 8 | **Índice i10:** 5 | **Citações:** 280 | **Obras indexadas:** 17
+
+### Publicações no INTERAS (8)
+
+- **2026** — [Deletion of SETD7 attenuates systemic inflammation triggered by renal ischemia–reperfusion injury](/publicacoes/artigos/honda_deletion_2026.qmd) (*Cytokine*)
+- **2026** — [The Comparison between Different Extracellular Vesicle Isolation Methods by AFM-IR Nanospectroscopy](/publicacoes/artigos/da_silva_comparison_2026.qmd) (*Analytical Chemistry*)
+- **2025** — [From AKI to CKD: Role of miRNAs in disease progression](/publicacoes/artigos/carneiro-ramos_aki_2025.qmd) (*Life Sciences*)
+- **2024** — [Renal ischemia and reperfusion impact the purinergic signaling in a vascular bed distant from the injured site](/publicacoes/artigos/stabile_renal_2024.qmd) (*Biochimie*)
+- **2023** — [Renocardiac Effects of p-Cresyl Sulfate Administration in Acute Kidney Injury Induced by Unilateral Ischemia and Reperfusion Injury In Vivo](/publicacoes/artigos/falconi_renocardiac_2023.qmd) (*Toxins*)
+- **2023** — [Periodontal disease in chronic kidney disease patients: salivomics by Fourier-transform infrared spectroscopy](/publicacoes/artigos/teodoro_nepomuceno_periodontal_2023.qmd) (*Journal of the Optical Society of America A*)
+- **2023** — [Immune Cells Are Differentially Modulated in the Heart and the Kidney during the Development of Cardiorenal Syndrome 3](/publicacoes/artigos/vernier_immune_2023.qmd) (*Cells*)
+- **2023** — [Progress and Challenges of Understanding Cardiorenal Syndrome Type 3](/publicacoes/artigos/neres-santos_progress_2023.qmd) (*Reviews in Cardiovascular Medicine*)
+<!-- INTERAS:AUTO-END -->

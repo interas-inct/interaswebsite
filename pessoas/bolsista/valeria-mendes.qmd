@@ -14,12 +14,12 @@ about:
     - icon: link
       text: Lattes
       href: "http://lattes.cnpq.br/1201956407413902"
-    - icon: mortarboard
-      text: scholar
-      href: ""
     - icon: bank
       text: Instituição
       href: "http://www.ipen.br"
+    - icon: person-badge
+      text: ORCID
+      href: "https://orcid.org/0000-0001-7852-3942"
 ---
 
 ```{=html}
@@ -46,3 +46,13 @@ Odontologia, ODONTOLOGIA PARA PACIENTES COM NECESSIDADES ESPECIAIS, GESTÃO DE S
 ### Atuação no Projeto
 
 Desenvolver e testar clinicamente a associação de lasers de érbio e neodímio, bao ablativos, para o tratamento de apneia do sono
+
+<!-- INTERAS:AUTO-START -->
+### Grupo de Pesquisa no INTERAS
+
+- [Laboratório de Biofotônica Aplicada](/grupos/lab_biofotonica.qmd)
+
+### Indicadores Bibliométricos (OpenAlex)
+
+- **Índice h:** 0 | **Índice i10:** 0 | **Citações:** 0 | **Obras indexadas:** 2
+<!-- INTERAS:AUTO-END -->

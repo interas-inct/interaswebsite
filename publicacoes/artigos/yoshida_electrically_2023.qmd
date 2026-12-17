@@ -1,0 +1,29 @@
+---
+title: "Electrically driven organic laser using integrated OLED pumping"
+date: 2023-09-27
+author:
+  - name: "Kou Yoshida"
+  - name: "Junyi Gong"
+  - name: "Alexander L. Kanibolotsky"
+  - name: "Peter J. Skabara"
+  - name: "Graham A. Turnbull"
+  - name: "Ifor D. W. Samuel"
+abstract: >
+  Organic semiconductors are carbon-based materials that combine optoelectronic properties with simple fabrication and the scope for tuning by changing their chemical structure1-3. They have been successfully used to make organic light-emitting diodes2,4,5 (OLEDs, now widely found in mobile phone displays and televisions), solar cells1, transistors6 and sensors7. However, making electrically driven organic semiconductor lasers is very challenging8,9. It is difficult because organic semiconductors typically support only low current densities, suffer substantial absorption from injected charges and triplets, and have additional losses due to contacts10,11. In short, injecting charges into the gain medium leads to intolerable losses. Here we take an alternative approach in which charge injection and lasing are spatially separated, thereby greatly reducing losses. We achieve this by developing an integrated device structure that efficiently couples an OLED, with exceptionally high internal-light generation, with a polymer distributed feedback laser. Under the electrical driving of the integrated structure, we observe a threshold in light output versus drive current, with a narrow emission spectrum and the formation of a beam above the threshold. These observations confirm lasing. Our results provide an organic electronic device that has not been previously demonstrated, and show that indirect electrical pumping by an OLED is a very effective way of realizing an electrically driven organic semiconductor laser. This provides an approach to visible lasers that could see applications in spectroscopy, metrology and sensing.
+categories: [Artigo]
+citation: 
+  container-title: "Nature"
+  volume: "621"
+  issue: "7980"
+  doi: "10.1038/s41586-023-06488-5"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Electrically driven organic laser using integrated OLED pumping</li>
+  </ol>
+</nav>
+```

@@ -1,0 +1,34 @@
+---
+title: "Anisotropy visualisation from X-ray diffraction of biological apatite in mixed phase calcified tissue samples"
+date: 2025-02-14
+author:
+  - name: "Robert Scott"
+  - name: "Iain Douglas Lyburn"
+  - name: "Eleanor J. Cornford"
+  - name: "Pascaline Bouzy"
+  - name: "Nicholas Stone"
+  - name: "Charlene Greenwood"
+  - name: "Sarah B. Gosling"
+  - name: "Emily L. Arnold"
+  - name: "Ihsanne Bouybayoune"
+  - name: "Sarah E. Pinder"
+  - name: "Keith D. Rogers"
+abstract: >
+  X-ray diffraction is widely used to characterise the mineral component of calcified tissue. Broadening of the diffraction peaks yields valuable information on the size of coherently diffracting domains, sometimes loosely described as crystallite size or crystallinity. These domains are markedly anisotropic, hence a single number describing their size is misleading. We present a novel variation on a method for visualising crystallographic anisotropy in X-ray diffraction data. This provides an intuitively interpretable depiction of crystalline domain size and anisotropy. The new method involves creating a polar plot of calculated domain thickness for peaks in a diffractogram versus crystallographic direction. Points with the least error are emphasised. Anisotropic domain dimensions are calculated by refining an ellipsoidal model in a whole pattern fit. These dimensions are then used to overlay an ellipse on the peak broadening plot. This is illustrated by application of the method to calcifications in breast tissue with suspected cancer, which frequently contain whitlockite as well as nanocrystalline apatite. Like most biogenic apatite, this exhibits markedly anisotropic peak broadening. The nature of this anisotropy offers potentially useful information on normal function and pathology of calcified tissue and is a frequently neglected crystallographic feature of these materials.
+categories: [Artigo]
+citation: 
+  container-title: "Scientific Reports"
+  volume: "15"
+  issue: "1"
+  doi: "10.1038/s41598-025-88940-2"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Anisotropy visualisation from X-ray diffraction of biological apatite in mixed phase calcified tissue samples</li>
+  </ol>
+</nav>
+```

@@ -1,0 +1,33 @@
+---
+title: "MoBioTools: A toolkit to setup quantum mechanics/molecular mechanics calculations"
+date: 2022-12-12
+author:
+  - name: "Gustavo Cárdenas"
+  - name: "Jesús Lucia‐Tamudo"
+  - name: "Henar Mateo‐delaFuente"
+  - name: "Vito F. Palmisano"
+  - name: "Nuria Anguita‐Ortiz"
+  - name: "Lorena Ruano"
+  - name: "Álvaro Pérez‐Barcia"
+  - name: "Sergio Díaz‐Tendero"
+  - name: "Marcos Mandado"
+  - name: "Juan José Nogueira"
+abstract: >
+  We present a toolkit that allows for the preparation of QM/MM input files from a conformational ensemble of molecular geometries. The package is currently compatible with trajectory and topology files in Amber, CHARMM, GROMACS and NAMD formats, and has the possibility to generate QM/MM input files for Gaussian (09 and 16), Orca (≥4.0), NWChem and (Open)Molcas. The toolkit can be used in command line, so that no programming experience is required, although it presents some features that can also be employed as a python application programming interface. We apply the toolkit in four situations in which different electronic-structure properties of organic molecules in the presence of a solvent or a complex biological environment are computed: the reduction potential of the nucleobases in acetonitrile, an energy decomposition analysis of tyrosine interacting with water, the absorption spectrum of an azobenzene derivative integrated into a voltage-gated ion channel, and the absorption and emission spectra of the luciferine/luciferase complex. These examples show that the toolkit can be employed in a manifold of situations for both the electronic ground state and electronically excited states. It also allows for the automatic correction of the active space in the case of CASSCF calculations on an ensemble of geometries, as it is shown for the azobenzene derivative photoswitch case.
+categories: [Artigo]
+citation: 
+  container-title: "Journal of Computational Chemistry"
+  volume: "44"
+  issue: "4"
+  doi: "10.1002/jcc.27018"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">MoBioTools: A toolkit to setup quantum mechanics/molecular mechanics calculations</li>
+  </ol>
+</nav>
+```

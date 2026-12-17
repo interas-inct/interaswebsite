@@ -2,20 +2,18 @@
 title: "Monitoring glucose levels in urine using FTIR spectroscopy combined with univariate and multivariate statistical methods"
 date: 2023-04-01
 author:
-  - name: Caixeta, Douglas Carvalho
-  - name: Lima, Cassio
-  - name: Xu, Yun
-  - name: Guevara-Vega, Marco
-  - name: Espindola, Foued Salmen
-  - name: Goodacre, Royston
-  - name: Zezell, Denise Maria
-  - name: Sabino-Silva, Robinson
-abstract: > 
-  Resumo não disponível.
+  - name: "Douglas Carvalho Caixeta"
+  - name: "Cassio Lima"
+  - name: "Yun Xu"
+  - name: "Marco Guevara-Vega"
+  - name: "Foued Salmen Espindola"
+  - name: "Royston Goodacre"
+  - name: "Denise Maria Zezell"
+  - name: "Robinson Sabino-Silva"
 categories: [Artigo]
 citation: 
   container-title: "Spectrochimica Acta Part A: Molecular and Biomolecular Spectroscopy"
-  volume: 290
+  volume: "290"
   doi: "10.1016/j.saa.2022.122259"
 ---
 

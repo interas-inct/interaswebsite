@@ -20,6 +20,9 @@ about:
     - icon: bank
       text: Instituição
       href: "http://www.ipen.br"
+    - icon: person-badge
+      text: ORCID
+      href: "https://orcid.org/0000-0002-4203-1134"
 ---
 
 ```{=html}
@@ -46,3 +49,44 @@ Terapia Óptica, Biofotônica, Radiologia e Fotobiologia
 ### Atuação no Projeto
 
 Desenvolver estratégias terapêuticas de vanguarda baseadas em radiações e sistemas nanoestruturados para combate ao câncer e doenças infecciosas resistentes, de modo a fornecer tecnologias de ponta para a melhora da qualidade de vida da população. Os principais desafios incluem: desenvolvimento de ensaios pré-clínicos de câncer de mama para investigar o efeito biológico da associação das radiações ionizante e não ionizante; desenvolvimento de modelos pré-clínicos de doenças infecciosas (bacterianas, fúngicas e parasitárias) para explorar o uso de compostos fotoativos e nanoestruturados; Desenvolver irradiadores dedicados baseados em LEDs, em parceria com uma startup, para tratamento de infecções resistentes a antimicrobianos convencionais bem como verificar a viabilidade do uso de OLEDs como curativo em infecções de pele; realização de ensaios clínicos para aumentar o nível de evidências na literatura científica do uso de tecnologias baseadas em luz, para tomada de decisões.
+
+<!-- INTERAS:AUTO-START -->
+### Indicadores Bibliométricos (OpenAlex)
+
+- **Índice h:** 51 | **Índice i10:** 124 | **Citações:** 9374 | **Obras indexadas:** 269
+
+### Publicações no INTERAS (32)
+
+- **2026** — [Optical Clearing Agents Outperform Mechanical Compression in Reducing Porcine Skin Attenuation](/publicacoes/artigos/silva_optical_2026.qmd) (*Zenodo (CERN European Organization for Nuclear Research)*)
+- **2026** — [Development and dosimetric characterization of a custom lead shielding device for localized X-ray irradiation of breast tumors in mice](/publicacoes/artigos/umisedo_development_2026.qmd) (*Radiation Physics and Chemistry*)
+- **2026** — [Advances in gold and silver nanoplatforms for photon therapies in breast cancer](/publicacoes/artigos/santos_advances_2026.qmd) (*Biophysical Reviews*)
+- **2026** — [Autofluorescence Imaging and Methylene Blue‐Mediated Photodynamic Therapy for Early Detection and Management of Subclinical Actinic Cheilitis](/publicacoes/artigos/araujo_autofluorescence_2026.qmd) (*Journal of Biophotonics*)
+- **2026** — [A Biomimetic Breast Tumor‐On‐Chip Platform Reveals Mesenchymal Marker Upregulation Following Gold Nanorod Photothermal Therapy](/publicacoes/artigos/salvego_biomimetic_2026.qmd) (*Small*)
+- **2026** — [Intratumoral 198Au Nanobrachytherapy Reduces Tumor Growth and Metastasis in a Murine Model of Triple-Negative Breast Cancer](/publicacoes/artigos/pinto_intratumoral_2026.qmd) (*ACS Omega*)
+- **2026** — [Lighting the way or casting new shadows? A One Health perspective on light-based technologies against clinically important antimicrobial-resistant bacteria](/publicacoes/artigos/sellera_lighting_2026.qmd) (*Frontiers in Cellular and Infection Microbiology*)
+- **2026** — [Comparing the Effects of Chemical Optical Clearing Agents and Mechanical Compression on the Optical Attenuation of Porcine Skin](/publicacoes/artigos/silva_comparing_2026.qmd) (*Journal of Biophotonics*)
+- **2026** — [Effect of photobiomodulation using red LED (630 nm) on the metabolism of human osteoblasts](/publicacoes/artigos/moreira_effect_2026.qmd) (*Photochemistry and Photobiology*)
+- **2026** — [Developing giant plasma membrane vesicles from <i>Leishmania</i> cells to investigate the role of membrane proteins in photodynamic inactivation](/publicacoes/artigos/de_souza_developing_2026.qmd) (*Photochemistry and Photobiology*)
+- **2026** — [CD39 regulates P2RX7-mediated lung necrotic lesions in severe experimental tuberculosis](/publicacoes/artigos/almeida-santos_cd39_2026.qmd) (*Mucosal Immunology*)
+- **2026** — [Long‐Term Control of Human Papillomavirus‐Related Focal Epithelial Hyperplasia in an Human Immunodeficiency Virus‐Positive Patient Using Methylene Blue‐Mediated Photodynamic Therapy. A Case Report](/publicacoes/artigos/araujo_longterm_2026.qmd) (*Lasers in Surgery and Medicine*)
+- **2026** — [Porphyrin-coated gold nanoparticles associated with X-rays and proton therapy in the treatment of triple-negative breast cancer](/publicacoes/artigos/silva_porphyrin-coated_2026.qmd) (*Nanoscale Advances*)
+- **2025** — [Photobiomodulation therapy and 5% minoxidil in female pattern hair loss: a case series focusing on hair growth phases over a shorter timeframe](/publicacoes/artigos/ferreira_rodrigues_photobiomodulation_2025.qmd) (*Lasers in Medical Science*)
+- **2025** — [Unveiling the Effect of Scanning Speed on the Corrosion and Tribological Performance of Electron Beam Melted (EBM) Ti-6Al-4V-ELI Alloy](/publicacoes/artigos/pieretti_unveiling_2025.qmd) (*Materials*)
+- **2025** — [Engineered Nanoparticles Enhance Photodynamic Inactivation Against the WHO Fungal Priority Pathogens. A Systematic Review](/publicacoes/artigos/da_silva_engineered_2025.qmd) (*BioNanoScience*)
+- **2025** — [The brightness of lectins conjugated to quantum dots](/publicacoes/artigos/lima_brightness_2025.qmd) (*Biophysical Reviews*)
+- **2025** — [Photodynamic therapy as a strategic ally in radiotherapy for triple-negative breast cancer: the importance of treatment order](/publicacoes/artigos/silva_photodynamic_2025.qmd) (*Breast Cancer Research and Treatment*)
+- **2025** — [Triboelectrochemical Performance of Electron Beam–Melted Ti‐6Al‐4V‐ELI for Biomedical Applications](/publicacoes/artigos/pieretti_triboelectrochemical_2025.qmd) (*Advances in Materials Science and Engineering*)
+- **2025** — [Targeting effective treatment to cutaneous Leishmaniasis: A preclinical investigation on photodynamic therapy mediated by the water-soluble Zn(II) porphyrin, ZnTnHex-2-PyP4+](/publicacoes/artigos/souza_targeting_2025.qmd) (*Journal of Photochemistry and Photobiology B: Biology*)
+- **2024** — [The Radioactive Seed localization For Impalpable Breast Cancer Conservative Surgery: Meta-Analysis](/publicacoes/artigos/ferreira_radioactive_2024_a.qmd) (*Jornal de Assistência Farmacêutica e Farmacoeconomia*)
+- **2024** — [Photodynamic therapy offers a novel approach to managing miltefosine-resistant cutaneous leishmaniasis](/publicacoes/artigos/cabral_photodynamic_2024.qmd) (*Biomedicine & Pharmacotherapy*)
+- **2024** — [Radioactive Seed Localization for Nonpalpable Breast Lesions: Systematic Review and Meta-Analysis](/publicacoes/artigos/ferreira_radioactive_2024.qmd) (*Diagnostics*)
+- **2023** — [New insights in photodynamic inactivation of Leishmania amazonensis: A focus on lipidomics and resistance](/publicacoes/artigos/cabral_new_2023.qmd) (*PLOS ONE*)
+- **2023** — [Noninvasive Red Laser Intervention before Radiotherapy of Triple-negative Breast Cancer in a Murine Model](/publicacoes/artigos/silva_noninvasive_2023.qmd) (*Radiation Research*)
+- **2023** — [Strengthening collaborations at the Biology-Physics interface: trends in antimicrobial photodynamic therapy](/publicacoes/artigos/cabral_strengthening_2023.qmd) (*Biophysical Reviews*)
+- **2023** — [Pluronic F-127 Hydrogels Containing Copper Oxide Nanoparticles and a Nitric Oxide Donor to Treat Skin Cancer](/publicacoes/artigos/cabral_pluronic_2023.qmd) (*Pharmaceutics*)
+- **2023** — [New Insights in Phenothiazinium-Mediated Photodynamic Inactivation of Candida Auris](/publicacoes/artigos/silva_new_2023.qmd) (*Journal of Fungi*)
+- **2023** — [Towards effective natural anthraquinones to mediate antimicrobial photodynamic therapy of cutaneous leishmaniasis](/publicacoes/artigos/dimmer_towards_2023.qmd) (*Photodiagnosis and Photodynamic Therapy*)
+- **2023** — [A Novel Strategy Based on Zn(II) Porphyrins and Silver Nanoparticles to Photoinactivate Candida albicans](/publicacoes/artigos/raposo_novel_2023.qmd) (*International Journal of Nanomedicine*)
+- **2023** — [Photodynamic therapy mediated by a red LED and methylene blue inactivates resistant Leishmania amazonensis](/publicacoes/artigos/cabral_photodynamic_2023.qmd) (*Journal of the Optical Society of America A*)
+- **2023** — [New Insights into the Bacterial Targets of Antimicrobial Blue Light](/publicacoes/artigos/dos_anjos_new_2023.qmd) (*Microbiology Spectrum*)
+<!-- INTERAS:AUTO-END -->

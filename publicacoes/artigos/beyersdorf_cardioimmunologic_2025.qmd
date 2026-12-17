@@ -1,0 +1,43 @@
+---
+title: "Cardioimmunologic Response Patterns After an Acute Heart Failure Event: Design and First Results of AHF-ImmunoCS"
+date: 2025-10-30
+author:
+  - name: "Niklas Beyersdorf"
+  - name: "Boshra Afshar"
+  - name: "Dora Pelin"
+  - name: "Maximilian Bauser"
+  - name: "Elisa Kaiser"
+  - name: "Janna Lamers"
+  - name: "Jannika Pätkau"
+  - name: "Mairin Heil"
+  - name: "Dennis Göpfert"
+  - name: "Hanna Hepp"
+  - name: "Wafaa Al Hassan"
+  - name: "Thomas Kerkau"
+  - name: "Fabian Kerwagen"
+  - name: "Roland Jahns"
+  - name: "Valérie Boivin‐Jahns"
+  - name: "Stefan Frantz"
+  - name: "Gustavo Campos Ramos"
+  - name: "Ulrich Hofmann"
+  - name: "Stefan Störk"
+  - name: "Caroline Morbach"
+abstract: >
+  AIMS: We have previously shown that patients who develop heart-reactive antibodies (HRAs) de novo after a heart failure (HF) hospitalization are at increased risk of adverse outcomes, lending weight to the hypothesis that B cells may play a pivotal role in HF progression. We therefore aim to further elucidate the adaptive immune response to an acute HF event, with a particular focus on the factors that lead to incident HRAs and their relation to worsening cardiac function and prognosis. METHODS AND RESULTS: The Acute Heart Failure Immunomonitoring Cohort Study (AHF-ImmunoCS) is a prospective monocentric cohort study. Patients are enrolled consecutively during hospitalization for AHF and undergo detailed phenotyping at baseline and at 6-week, 6-, 12- and 18-month follow-up visits. Patient sera are screened for HRAs by immunofluorescence testing (IFT) as well as by using defined cardiac antigens immobilized on beads. By 31 December 2023, we had included 259: 38% women, mean age 72 (SD 13) years, 37% de novo HF, median left ventricular ejection fraction 50 (quartiles 35, 56) %. Preliminary data of the first 59 patients (42% women, mean 72 (14) years) showed that 80% of patients exhibiting seroconversion had done so within 6 weeks. CONCLUSION: AHF-ImmunoCS is enrolling a representative cohort of HF patients. Our preliminary data confirm that seroconversion to HRAs occurs early after hospitalization for HF in a subgroup of patients. The full study can be expected to clarify how changes in HRA profiles relate to prognosis and may pave the way for novel immunotherapeutic approaches to acute heart failure.
+categories: [Artigo]
+citation: 
+  container-title: "ESC Heart Failure"
+  volume: "12"
+  issue: "6"
+  doi: "10.1002/ehf2.70005"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Cardioimmunologic Response Patterns After an Acute Heart Failure Event: Design and First Results of AHF-ImmunoCS</li>
+  </ol>
+</nav>
+```

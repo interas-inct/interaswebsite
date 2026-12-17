@@ -2,26 +2,24 @@
 title: "Radioactive gold nanoparticles coated with BSA: A promising approach for prostate cancer treatment"
 date: 2024-01-01
 author:
-  - name: Barbezan, Angélica Bueno
-  - name: Rosero, Wilmmer Alexander Arcos
-  - name: Perez, Daniel Vieira
-  - name: Rigo, Maria Eduarda Zaganin
-  - name: Da Silva, Giovana Dias
-  - name: Rodrigues, Alex Alves
-  - name: De Almeida, Luís Fernando
-  - name: Da Silva, Fábio Fernando Alves
-  - name: Rivera, Andy González
-  - name: Da Silva, Natanael Gomes
-  - name: Bernardes, Emerson S.
-  - name: Zeituni, Carlos Alberto
-  - name: Rostelato, Maria Elisa C. M.
-abstract: > 
-  Resumo não disponível.
+  - name: "Angélica Bueno Barbezan"
+  - name: "Wilmmer Alexander Arcos Rosero"
+  - name: "Daniel Vieira Perez"
+  - name: "Maria Eduarda Zaganin Rigo"
+  - name: "Giovana Dias Da Silva"
+  - name: "Alex Alves Rodrigues"
+  - name: "Luís Fernando De Almeida"
+  - name: "Fábio Fernando Alves Da Silva"
+  - name: "Andy González Rivera"
+  - name: "Natanael Gomes Da Silva"
+  - name: "Emerson S. Bernardes"
+  - name: "Carlos Alberto Zeituni"
+  - name: "Maria Elisa C. M. Rostelato"
 categories: [Artigo]
 citation: 
   container-title: "Nanotheranostics"
-  volume: 8
-  issue: 1
+  volume: "8"
+  issue: "1"
   doi: "10.7150/ntno.91507"
 ---
 

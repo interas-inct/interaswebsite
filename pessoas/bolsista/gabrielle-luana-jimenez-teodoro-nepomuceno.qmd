@@ -20,6 +20,9 @@ about:
     - icon: bank
       text: Instituição
       href: "http://www.ufabc.br"
+    - icon: person-badge
+      text: ORCID
+      href: "https://orcid.org/0009-0007-2093-3501"
 ---
 
 ```{=html}
@@ -46,3 +49,19 @@ Ciências Ambientais, Biologia Molecular, Biofísica, Análise Multivariada
 ### Atuação no Projeto
 
 Irá desenvolver metodologia para avaliação espectral de micro gotas de biofluidos de pacientes envolvidos neste projeto.
+
+<!-- INTERAS:AUTO-START -->
+### Indicadores Bibliométricos (OpenAlex)
+
+- **Índice h:** 5 | **Índice i10:** 4 | **Citações:** 133 | **Obras indexadas:** 22
+
+### Publicações no INTERAS (7)
+
+- **2025** — [Identification of Aerobic Salivary Microorganisms in Patients With Oral Squamous Cell Carcinoma Using MALDI‐TOF MS: Preliminary Findings From a Pilot Study](/publicacoes/artigos/da_silvamoreira_identification_2025.qmd) (*Rapid Communications in Mass Spectrometry*)
+- **2025** — [Decoding E-Cigarette Secrets: Unveiling Saliva and E-Liquid Composition through Fourier-Transform Infrared Spectroscopy](/publicacoes/artigos/carvalho_decoding_2025.qmd) (*ACS Omega*)
+- **2025** — [Impact of crack cocaine on salivary nucleic acids, enzymes, esters, and lipids: A fourier-transform infrared spectroscopy study](/publicacoes/artigos/zucco_impact_2025.qmd) (*Heliyon*)
+- **2024** — [Oral Mucosa and Saliva Alterations Related to Vape](/publicacoes/artigos/carvalho_oral_2024.qmd) (*Clinical and Experimental Dental Research*)
+- **2024** — [Blood collection tube components interference on spectral signatures of chronic kidney disease probed by micro-reflectance Fourier-transform infrared spectroscopy on serum](/publicacoes/artigos/da_silva_blood_2024.qmd) (*Vibrational Spectroscopy*)
+- **2023** — [VAPING IS THE NEW SMOKING: CHANGES IN THE MUCOSA AND SALIVA RELATED TO VAPE](/publicacoes/artigos/do_carmo_carvalho_vaping_2023.qmd) (*Oral Surgery, Oral Medicine, Oral Pathology and Oral Radiology*)
+- **2023** — [Periodontal disease in chronic kidney disease patients: salivomics by Fourier-transform infrared spectroscopy](/publicacoes/artigos/teodoro_nepomuceno_periodontal_2023.qmd) (*Journal of the Optical Society of America A*)
+<!-- INTERAS:AUTO-END -->

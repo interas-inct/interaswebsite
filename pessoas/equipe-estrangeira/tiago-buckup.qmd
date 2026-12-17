@@ -11,15 +11,15 @@ about:
   template: jolla
   
   links:
-    - icon: link
-      text: Lattes
-      href: ""
     - icon: mortarboard
       text: scholar
       href: "https://scholar.google.com/citations?hl=en&user=wB58FDEAAAAJ"
     - icon: bank
       text: Instituição
       href: "https://www.uni-heidelberg.de/en"
+    - icon: person-badge
+      text: ORCID
+      href: "https://orcid.org/0000-0002-1194-0837"
 ---
 
 ```{=html}
@@ -46,3 +46,26 @@ about:
 ### Atuação no Projeto
 
 Empregará técnicas de espectroscopia ultra-rápida (femtosegundos) para elucidação de mecanismos de reação e processos dinâmicos ocorrendo em biofluidos.
+
+<!-- INTERAS:AUTO-START -->
+### Indicadores Bibliométricos (OpenAlex)
+
+- **Índice h:** 36 | **Índice i10:** 88 | **Citações:** 3678 | **Obras indexadas:** 216
+
+### Publicações no INTERAS (14)
+
+- **2026** — [High Sensitivity Transient Holographic Full-Polarization Microscopy](/publicacoes/artigos/gessner_high_2026.qmd) (*Optics Express*)
+- **2026** — [On the Molecular Origin of Photoinduced Dimerization of 3‐ and 4‐Phenylcoumarin](/publicacoes/artigos/kolesnichenko_molecular_2026.qmd) (*ChemPhotoChem*)
+- **2026** — [Disentangling Direct Coupling from Charge-Transfer-Mediated Coupling in Singlet Fission of Weakly Interacting Dimers](/publicacoes/artigos/kefer_disentangling_2026.qmd) (*Journal of the American Chemical Society*)
+- **2025** — [FRET‐Enhanced Singlet Fission in Pentacene Derivatives](/publicacoes/artigos/kefer_fretenhanced_2025.qmd) (*Advanced Optical Materials*)
+- **2025** — [Dark Excitons and Hot Electrons Modulate Exciton-Photon Strong Coupling in Metal–Organic Optical Microcavities](/publicacoes/artigos/kolesnichenko_dark_2025.qmd) (*ACS Photonics*)
+- **2025** — [Transient absorption and anisotropy studies of a push–pull azo derivative with an isomerization path-selective local minimum in the ground state](/publicacoes/artigos/garcia_transient_2025.qmd) (*The Journal of Chemical Physics*)
+- **2025** — [Photochemistry upon Charge Separation in Triphenylamine Derivatives from fs to μs](/publicacoes/artigos/brockmann_photochemistry_2025.qmd) (*The Journal of Physical Chemistry B*)
+- **2024** — [Retroactive correction for white-light dispersion as an edge-detection problem in ultrafast spectroscopies](/publicacoes/artigos/kefer_retroactive_2024.qmd) (*Applied Optics*)
+- **2024** — [Control of Photoinduced Charge Transfer Through Selective Cyanation of Spirofluorene‐Bridged N‐Heterotriangulenes](/publicacoes/artigos/jocic_control_2024.qmd) (*Advanced Optical Materials*)
+- **2024** — [Application of density matrix Wigner transforms for ultrafast macromolecular and chemical x-ray crystallography](/publicacoes/artigos/perrett_application_2024.qmd) (*The Journal of Chemical Physics*)
+- **2024** — [Two-dimensional coherent electronic spectrometer with switchable multi-color configurations](/publicacoes/artigos/kefer_dimensional_2024.qmd) (*Review of Scientific Instruments*)
+- **2024** — [Charge-Transfer States at Metal–Organic Interface Limit Singlet Fission Yields: A Photonically Enhanced Pump–Probe Study](/publicacoes/artigos/kolesnichenko_charge_2024.qmd) (*The Journal of Physical Chemistry C*)
+- **2023** — [Optical control of ultrafast structural dynamics in a fluorescent protein](/publicacoes/artigos/hutchison_optical_2023.qmd) (*Nature Chemistry*)
+- **2023** — [Efficient Intramolecular Singlet Fission in Spiro-Linked Heterodimers](/publicacoes/artigos/kefer_efficient_2023.qmd) (*Journal of the American Chemical Society*)
+<!-- INTERAS:AUTO-END -->

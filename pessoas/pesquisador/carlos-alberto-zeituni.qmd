@@ -20,6 +20,9 @@ about:
     - icon: bank
       text: Instituição
       href: "http://www.ipen.br"
+    - icon: person-badge
+      text: ORCID
+      href: "https://orcid.org/0000-0002-7303-6720"
 ---
 
 ```{=html}
@@ -46,3 +49,24 @@ Exames Pós Irradiação, Aplicações Industriais de Radioisótopos, Administra
 ### Atuação no Projeto
 
 Responsável pela produçao de novas fontes radioativas para o desenvolvimento de novas tecnologias para tratamento de câncer. Irradiar as nanoparticulas no reator nuclear IEA-R1 desenvolvendo previamente a tecnologia para que não ocorra a aglutinação das mesmas durante o tempo da irradiação. Além disso será responsável pela manipulação das nanopartículas radioativas na hot-cell do CETER (Centro de Tecnologia das Radiações do IPENCNEN) de forma que durante a funcionalização das nanos com o material carreador químico, todo o processo ocorra de maneira segura e que garanta a minimização de dose dos operadores/pesquisadores nesta etapa do projeto.
+
+<!-- INTERAS:AUTO-START -->
+### Indicadores Bibliométricos (OpenAlex)
+
+- **Índice h:** 10 | **Índice i10:** 10 | **Citações:** 333 | **Obras indexadas:** 99
+
+### Publicações no INTERAS (12)
+
+- **2026** — [Dosimetry with LIF:Mg,Ti (TLD-100) for locating non-paubable breast cancer using Iodine-125 seeds](/publicacoes/artigos/santos_dosimetry_2026.qmd) (*Physica Medica*)
+- **2026** — [Monte Carlo simulations to evaluate geometric variations of a new Iodine-125 seed](/publicacoes/artigos/de_chico_monte_2026.qmd) (*Biomedical Physics & Engineering Express*)
+- **2026** — [Analysis of iodine-126 contamination in the production of iodine-125 at the IEA-R1 reactor for brachytherapy applications](/publicacoes/artigos/medeiros_analysis_2026.qmd) (*Journal of Radioanalytical and Nuclear Chemistry*)
+- **2025** — [In silico dosimetry for a prostate cancer treatment using <sup>198</sup> Au nanoparticles](/publicacoes/artigos/angelocci_silico_2025.qmd) (*Biomedical Physics & Engineering Express*)
+- **2024** — [Using a Monte Carlo simulation to analyze the ideal activity for a phosphorus-32 polymeric brachytherapy source for paraspinal tumors](/publicacoes/artigos/hajj_using_2024.qmd) (*Radiation Physics and Chemistry*)
+- **2024** — [Investigation for Monte Carlo simulation with geometric simplification of the GammaCell 220 irradiator with experimental measurements using Fricke xylenol gel (FXG)](/publicacoes/artigos/rodrigues_investigation_2024.qmd) (*Radiation Physics and Chemistry*)
+- **2024** — [2120: Dosimetric impact on fiducial array distortion for tracking in robotic radiosurgery: a phantom study](/publicacoes/artigos/picioli_2120_2024.qmd) (*Radiotherapy and Oncology*)
+- **2024** — [Radioactive gold nanoparticles coated with BSA: A promising approach for prostate cancer treatment](/publicacoes/artigos/barbezan_radioactive_2024.qmd) (*Nanotheranostics*)
+- **2023** — [Mensuração da radiação secundária na tireoide e primária em cristalino em exames de tomografia computadorizada de crânio](/publicacoes/artigos/santos_mensuracao_2023.qmd) (*E-Acadêmica*)
+- **2023** — [Noninvasive Red Laser Intervention before Radiotherapy of Triple-negative Breast Cancer in a Murine Model](/publicacoes/artigos/silva_noninvasive_2023.qmd) (*Radiation Research*)
+- **2023** — [Experimental assessment of impedance-based structural health monitoring in radioactive environment](/publicacoes/artigos/campos_experimental_2023.qmd) (*Measurement Science and Technology*)
+- **2022** — [Comparative analysis between radioactive seed localization and wire-guided for non-palpable breast cancer surgery](/publicacoes/artigos/ferreira_comparative_2022.qmd) (*Brazilian Journal of Radiation Sciences*)
+<!-- INTERAS:AUTO-END -->

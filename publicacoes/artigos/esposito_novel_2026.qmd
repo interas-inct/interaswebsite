@@ -1,0 +1,28 @@
+---
+title: "A novel acute microphysiological model of endothelial dysfunction rescued by green laser photobiomodulation treatment"
+date: 2026-08-02
+author:
+  - name: "Lara Maria Bataglia Espósito"
+  - name: "Mahmud Amin"
+  - name: "Ridham Varsani"
+  - name: "Daniela Maria Cerqueira Leite"
+  - name: "Cleber Ferraresi"
+  - name: "Praveen Ravindra Arany"
+abstract: >
+  Introduction Cardiovascular diseases (CVDs) remain a leading cause of mortality, fundamentally associated with endothelial dysfunction. Photobiomodulation (PBM) has been shown to modulate endothelial functions, but a lack of precise mechanisms has prevented robust clinical protocols that motivated the current study. Methods Endothelial progenitor cells were grown and subjected to a dose-dependent Angiotensin II and centrifugation-induced shear-related mechanical stress. PBM treatments were carried out using five wavelengths: 449 (blue), 532 (green), 588 (yellow), 660 (red), and 802 (infrared) nm at low, moderate and high doses. Harmonized PBM using wavelength specific photon energy (photonic fluence) and Einstein dosing were employed at constant target surface irradiance of 10 mW/cm 2 and varying treatment times. Cell metabolic viability with AlamarBlue assay, reactive oxygen species (ROS – H 2 O 2 ) generation with Amplex Red assay, Nitric Oxide (NO) production with Griess assay were assessed. Data was analyzed using one-way or two-way ANOVA according to the experimental designs (p < 0.05). Results Endothelial dysfunction induced by a combination of 10 µM Ang-II and centrifugation significantly reduced cell metabolic viability (n=4, p=0.0018, 95% CI = 8,359,451 – 41,778,754), decreased ROS (H 2 O 2 ) levels (n = 4, p = 0.0178, 95% CI = 30,462 – 286,175) and reduced NO (n = 4, p = 0.0123, 95% CI = 0.0530 – 0.2636) compared to controls. PBM treatments (green, 532 nm, 10 mW/cm 2 , 225 s, 1.10 ɇ) most prominently (n = 4, p = 0.0012) improved endothelial metabolic viability. PBM treatment also significantly (n = 4, p = 0.0119, 95% CI = -406,297 – -57,963) elevated ROS (H 2 O 2 ) levels within 15 min and recovered NO expression significantly (n = 4, p = 0.0446, 95% CI = -0.2144 – 0.0038) compared to controls. Conclusion PBM treatments successfully improved acute endothelial dysfunction markers, suggesting a mechanistically rationalized clinical protocol is feasible. Further mechanistic, in vivo and clinical studies could establish PBM as a non-pharmacological adjunctive therapeutic approach in safe and effective CVD management.
+categories: [Artigo]
+citation: 
+  container-title: "Journal of Photochemistry and Photobiology"
+  volume: "35"
+  doi: "10.1016/j.jpap.2026.100308"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">A novel acute microphysiological model of endothelial dysfunction rescued by green laser photobiomodulation treatment</li>
+  </ol>
+</nav>
+```

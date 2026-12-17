@@ -1,0 +1,25 @@
+---
+title: "Effect of 1064 nm Nd:YAG laser or 15% calcium sodium phosphosilicate prophy paste on dentin hypersensitivity over six months: a double-blind randomized clinical trial"
+date: 2025-12-10
+author:
+  - name: "Vinícius Maximiano"
+  - name: "Mirian Lumi Yoshida"
+  - name: "Cláudio Mendes Pannuti"
+  - name: "Ana Cecília Corrêa Aranha"
+categories: [Artigo]
+citation: 
+  container-title: "Lasers in Medical Science"
+  volume: "40"
+  issue: "1"
+  doi: "10.1007/s10103-024-04223-8"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Effect of 1064 nm Nd:YAG laser or 15% calcium sodium phosphosilicate prophy paste on dentin hypersensitivity over six months: a double-blind randomized clinical trial</li>
+  </ol>
+</nav>
+```

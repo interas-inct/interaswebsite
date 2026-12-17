@@ -1,0 +1,25 @@
+---
+title: "INTEGRAÇÃO DO CIRURGIÃO DENTISTA EM AMBIENTE HOSPITALAR: IMPORTÂNCIA DA IMPLEMENTAÇÃO DE UM PROTOCOLO DE HIGIENE ORAL PADRONIZADO EM UTI/CTI"
+date: 2025-01-01
+author:
+  - name: "Taynan Cordeiro"
+  - name: "Márcia Cristina Dias de Moraes"
+abstract: >
+  Este trabalho abordou, por meio de uma revisão narrativa de literatura, a importância da integração do cirurgião-dentista (CD) em ambiente hospitalar, com foco na relevância da implementação de um protocolo padronizado de higiene oral, especialmente nas Unidades de Terapia Intensiva (UTIs) e Centros de Tratamento Intensivo (CTIs). O CD desempenha um papel crucial na eliminação de focos de infecção, na tomada de decisões da equipe multiprofissional e no treinamento das equipes de enfermagem para a correta execução da higiene oral. A revisão de literatura evidenciou que a saúde bucal está diretamente relacionada à prevenção de infecções respiratórias, especialmente pneumonia nosocomial e associada à ventilação mecânica (PAVM). A adoção de protocolos padronizados mostrou-se eficaz na redução da incidência de pneumonia e na melhoria da qualidade de vida dos pacientes, mas para isso é fundamental que a equipe de enfermagem seja capacitada pela equipe de odontologia hospitalar (OH). Concluiu-se que a presença do cirurgião-dentista nas UTIs é fundamental para a promoção da saúde e prevenção de complicações sistêmicas, mas ainda há desafios na implementação dessa prática em todo o Brasil.
+categories: [Artigo]
+citation: 
+  container-title: "Cadernos de Odontologia do Unifeso"
+  volume: "7"
+  issue: "1"
+  doi: "10.29327/2715939.7.1-5"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">INTEGRAÇÃO DO CIRURGIÃO DENTISTA EM AMBIENTE HOSPITALAR: IMPORTÂNCIA DA IMPLEMENTAÇÃO DE UM PROTOCOLO DE HIGIENE ORAL PADRONIZADO EM UTI/CTI</li>
+  </ol>
+</nav>
+```

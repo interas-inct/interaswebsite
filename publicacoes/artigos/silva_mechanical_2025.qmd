@@ -1,0 +1,30 @@
+---
+title: "Mechanical behavior, numerical simulation, and cytotoxicity assessment of silicon nitride for dental application"
+date: 2025-12-16
+author:
+  - name: "P. C. Silva"
+  - name: "Pedro Araújo da Costa Ward"
+  - name: "Patrick de Lima Gomes"
+  - name: "Thaís Silva"
+  - name: "Flávio Machado de Souza Carvalho"
+  - name: "Daniel Perez Vieira"
+  - name: "Dolores Ribeiro Ricci Lazar"
+  - name: "Claudinei dos Santos"
+  - name: "Cecilia Chaves Guedes-Silva"
+categories: [Artigo]
+citation: 
+  container-title: "Ceramics International"
+  volume: "52"
+  issue: "4"
+  doi: "10.1016/j.ceramint.2025.12.177"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Mechanical behavior, numerical simulation, and cytotoxicity assessment of silicon nitride for dental application</li>
+  </ol>
+</nav>
+```

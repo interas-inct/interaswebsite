@@ -2,21 +2,19 @@
 title: "Optical coherence tomography (OCT) for the analysis of zirconia crystalline phase transformation"
 date: 2023-08-01
 author:
-  - name: Arata Found, Anelyse
-  - name: De Pretto, L.R.
-  - name: Ussui, V.
-  - name: Lima, N.B.
-  - name: De Souza, G.M.
-  - name: Machado, J.P.B.
-  - name: Tango, R.N.
-  - name: Freitas, A.Z.
-  - name: Lazar, D.R.R.
-abstract: > 
-  Resumo não disponível.
+  - name: "Anelyse Arata Found"
+  - name: "L.R. De Pretto"
+  - name: "V. Ussui"
+  - name: "N.B. Lima"
+  - name: "G.M. De Souza"
+  - name: "J.P.B. Machado"
+  - name: "R.N. Tango"
+  - name: "A.Z. Freitas"
+  - name: "D.R.R. Lazar"
 categories: [Artigo]
 citation: 
   container-title: "Materialia"
-  volume: 30
+  volume: "30"
   doi: "10.1016/j.mtla.2023.101825"
 ---
 

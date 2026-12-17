@@ -2,20 +2,18 @@
 title: "VAPING IS THE NEW SMOKING: CHANGES IN THE MUCOSA AND SALIVA RELATED TO VAPE"
 date: 2023-07-01
 author:
-  - name: Do Carmo Carvalho, Bruna Fernandes
-  - name: Faria, Natália De Carvalho
-  - name: Cavalcanti, Desirée Rosa
-  - name: Nepomuceno, Gabrielle Luana Jimenez Teodoro
-  - name: Martinho, Herculano Da Silva
-  - name: Garcia, Mário Pérez-Sayáns
-  - name: Almeida, Janete Dias
-abstract: > 
-  Resumo não disponível.
+  - name: "Bruna Fernandes Do Carmo Carvalho"
+  - name: "Natália De Carvalho Faria"
+  - name: "Desirée Rosa Cavalcanti"
+  - name: "Gabrielle Luana Jimenez Teodoro Nepomuceno"
+  - name: "Herculano Da Silva Martinho"
+  - name: "Mário Pérez-Sayáns Garcia"
+  - name: "Janete Dias Almeida"
 categories: [Artigo]
 citation: 
   container-title: "Oral Surgery, Oral Medicine, Oral Pathology and Oral Radiology"
-  volume: 136
-  issue: 1
+  volume: "136"
+  issue: "1"
   doi: "10.1016/j.oooo.2023.03.012"
 ---
 

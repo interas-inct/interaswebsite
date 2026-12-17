@@ -14,12 +14,12 @@ about:
     - icon: link
       text: Lattes
       href: "http://lattes.cnpq.br/0342570439234299"
-    - icon: mortarboard
-      text: scholar
-      href: ""
     - icon: bank
       text: Instituição
       href: "http://www.ipen.br"
+    - icon: person-badge
+      text: ORCID
+      href: "https://orcid.org/0000-0003-3760-5516"
 ---
 
 ```{=html}
@@ -46,3 +46,15 @@ Materiais Magnéticos e Propriedades Magnéticas, Biologia Molecular, LASER Alea
 ### Atuação no Projeto
 
 Responsável pela aquisição das imagens hiperespectrais de tumores orais e pele e cálculos de remoção de vapor de agua e parafina
+
+<!-- INTERAS:AUTO-START -->
+### Indicadores Bibliométricos (OpenAlex)
+
+- **Índice h:** 3 | **Índice i10:** 2 | **Citações:** 41 | **Obras indexadas:** 16
+
+### Publicações no INTERAS (3)
+
+- **2026** — [In Vitro Evaluation of Temperature Variation in Dental Tissues During Er:YAG Laser-Assisted Ceramic Veneer Removal](/publicacoes/artigos/leite_vitro_2026.qmd) (*Photobiomodulation Photomedicine and Laser Surgery*)
+- **2023** — [Impact of SiO2 nanoparticle morphology on scattering efficiency for random lasers](/publicacoes/artigos/machado_impact_2023.qmd) (*Optical Materials*)
+- **2023** — [Caries Preventive Action of Nd:YAG and Fluoride in Three Different pH Conditions: FTIR Spectroscopy and SEM Evaluation](/publicacoes/artigos/caramel-juvino_caries_2023.qmd) (*Photonics*)
+<!-- INTERAS:AUTO-END -->

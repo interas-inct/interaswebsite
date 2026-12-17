@@ -1,0 +1,28 @@
+---
+title: "Experimental Determination of Ultrashort Laser Pulse Micromachining Parameters for Complex Geometries in BK7 Glass"
+date: 2026-12-10
+author:
+  - name: "Antonio Arleques Gomes"
+  - name: "Arian P. Nario"
+  - name: "Jhonatha Ricardo dos Santos"
+  - name: "Ricardo Elgul Samad"
+  - name: "E. Drigo da Silva"
+  - name: "Emerson Soares Bernardes"
+  - name: "Wagner Rossi"
+abstract: >
+  Experimental investigations were conducted to determine the optimal ultrashort laser pulse micromachining parameters for the fabrication of microfluidic mixers with complex geometries in BK7 glass, targeting high sidewall verticality, dimensional accuracy, and process reproducibility.
+categories: [Artigo]
+citation: 
+  container-title: "Zenodo (CERN European Organization for Nuclear Research)"
+  doi: "10.5281/zenodo.25055412"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Experimental Determination of Ultrashort Laser Pulse Micromachining Parameters for Complex Geometries in BK7 Glass</li>
+  </ol>
+</nav>
+```

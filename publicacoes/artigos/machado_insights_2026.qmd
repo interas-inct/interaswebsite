@@ -1,0 +1,27 @@
+---
+title: "Insights into van der Waals correction effects on Raman vibrational spectra of L-cysteine I"
+date: 2026-08-25
+author:
+  - name: "Neila Cristina Fonseca Machado"
+  - name: "Erika Sato"
+  - name: "Thamires Andrade Lima"
+  - name: "Julián M. Rayo Alape"
+  - name: "Herculano Silva Martinho"
+abstract: >
+  Understanding the vibrational properties of biologically relevant molecular crystals remains a challenging task, as their spectra arise from the concerted motion of multiple molecular units, analogous to an orchestra in which individual vibrations combine to produce a collective response. In this context, crystalline L-cysteine I represents an ideal model system, since its vibrational behavior arises from the interplay between strong hydrogen-bonding interactions and long-range dispersion (van der Waals) forces, as well as possible hydration effects associated with hydrogen-bonded species. Raman spectroscopy is employed as a sensitive probe of thiol-containing amino acids, while Car-Parrinello molecular dynamics simulations within density functional theory are used to calculate harmonic vibrational frequencies under periodic boundary conditions. Empirical van der Waals corrections are incorporated into the DFT-BLYP framework to improve the description of dispersion interactions and hydrogen-bond networks. By systematically comparing dry and hydrated computational models and providing detailed vibrational assignments, we reveal a pronounced, region-dependent influence of dispersion interactions and hydration effects on the Raman spectra. Low-frequency collective lattice modes and mid-frequency intramolecular vibrations are particularly sensitive to these interactions, leading to improved agreement between simulated and experimental spectra. Overall, this study delivers a comprehensive vibrational characterization of crystalline L-cysteine I and offers molecular-level insight into how intermolecular interactions, including possible hydrogen-bonded water species, influence vibrational signatures in biologically relevant molecular solids.
+categories: [Artigo]
+citation: 
+  container-title: "Journal of Molecular Structure"
+  volume: "1380"
+  doi: "10.1016/j.molstruc.2026.147447"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Insights into van der Waals correction effects on Raman vibrational spectra of L-cysteine I</li>
+  </ol>
+</nav>
+```

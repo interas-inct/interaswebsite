@@ -1,0 +1,25 @@
+---
+title: "Infrared Laser Therapy Effectiveness Evaluation in Temporomandibular Disorders Using Electromyography - A Preliminary Study"
+date: 2023-06-21
+author:
+  - name: "Fernando Antônio de A Arnaud"
+  - name: "Pedro Cardoso Soares"
+  - name: "Martha M.F. Vieira"
+  - name: "Luciane Hiramatsu Azevedo"
+abstract: >
+  Introduction: Temporomandibular disorders (TMD) are a collective term embracing a number of clinical problems involving masticatory musculature, temporomandibular joint (TMJ) and associated structures, or both. These disorders can be serious illnesses that can reduce the individual’s quality of life. Aim of the Study: The aim of this study was to evaluate the effectiveness of photobiomodulation in temporomandibular disorders (TMD) treatment. Materials and Methods: Twelve patients selected for the experiments were randomly distributed in two groups. The Craniomandibular Index, proposed by Friction, was used in order to provide standardization in patient’s selection. Patients in the first group were submitted to laser irradiation procedure using an AlGaAs laser - emission at 808 nm, 100 mW of output power, in punctual and contact mode, spot of 0.0028 cm2 and energy of 2.8 J/point. Patients in the second group, control group, were submitted to an interocclusal device (orthotic plate) and photobiomodulation was performed only for simulation with the equipment turned off. The evaluation of laser radiation effectiveness on the muscular tissue was made through electromyography surface and electrodes. The electromyography was obtained before and after laser irradiation (15 and 30 minutes after irradiation). Results: The statistical analysis showed laser therapy effectiveness. The procedure reduced the muscular electric activity, providing muscular relaxation; as also was responsible for a reduction of pain and of the inflammatory condition. Conclusion: It was verified the effectiveness of the laser as an auxiliary treatment for TMD.
+categories: [Artigo]
+citation: 
+  container-title: "Zenodo (CERN European Organization for Nuclear Research)"
+  doi: "10.5281/zenodo.8067346"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Infrared Laser Therapy Effectiveness Evaluation in Temporomandibular Disorders Using Electromyography - A Preliminary Study</li>
+  </ol>
+</nav>
+```

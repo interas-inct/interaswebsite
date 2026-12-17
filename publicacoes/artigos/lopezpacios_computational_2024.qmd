@@ -1,0 +1,26 @@
+---
+title: "Computational Characterization of the DAD Photoisomerization: Functionalization, Protonation, and Solvation Effects"
+date: 2024-11-16
+author:
+  - name: "Lucía López‐Pacios"
+  - name: "Juan José Nogueira"
+  - name: "Lara Martínez‐Fernández"
+abstract: >
+  Photoswitches are becoming increasingly popular in pharmacology due to the possibility of modifying their activity with light. Hence, it is crucial to understand the photophysics of these compounds to identify promising light-activated drugs. We focused our study on DAD, an azobenzene derivative that, according to a previous experimental investigation, can restore visual function in blind mice due to trans-cis photoisomerization upon light absorption. With the present computational study, we aim to characterize the absorption spectrum of DAD, and to understand its photoisomerization mechanism by means of conformational search analysis, quantum mechanical (QM) and hybrid QM/continuum calculations, and classical molecular dynamics simulations. Moreover, we explored the effect of the derivation (DAD vs azobenzene), the protonation (DAD vs DADH22+, the two possible protonation states) and the solvation (vacuum vs water) on the photoisomerization. Similarly to azobenzene, we showed that the photoisomerization of both protonation states of DAD begin with the population of the bright S2 state. Then, it crosses to the S1 surface and relaxes along the rotation of the azo dihedral to a S1/S0 crossing point. The latter is close to a transition state that connects the trans and cis geometries on the ground state. Finally, our results suggested that amino derivation, nonprotonation and water solvation could improve the quantum yield of the photoisomerization.
+categories: [Artigo]
+citation: 
+  container-title: "The Journal of Physical Chemistry B"
+  volume: "128"
+  issue: "47"
+  doi: "10.1021/acs.jpcb.4c05179"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Computational Characterization of the DAD Photoisomerization: Functionalization, Protonation, and Solvation Effects</li>
+  </ol>
+</nav>
+```

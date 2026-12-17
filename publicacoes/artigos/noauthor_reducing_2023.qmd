@@ -2,14 +2,12 @@
 title: "Reducing the environmental impact of surgery on a global scale: systematic review and co-prioritization with healthcare workers in 132 countries"
 date: 2023-01-01
 author:
-  - name: Autor Desconhecido
-abstract: > 
-  Resumo não disponível.
+  - name: "Autor Desconhecido"
 categories: [Artigo]
 citation: 
   container-title: "British Journal of Surgery"
-  volume: 110
-  issue: 7
+  volume: "110"
+  issue: "7"
 ---
 
 ```{=html}

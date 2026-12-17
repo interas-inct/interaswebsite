@@ -20,6 +20,9 @@ about:
     - icon: bank
       text: Instituição
       href: "http://www.ipen.br"
+    - icon: person-badge
+      text: ORCID
+      href: "https://orcid.org/0009-0004-6352-1855"
 ---
 
 ```{=html}
@@ -46,3 +49,16 @@ Laserterapia
 ### Atuação no Projeto
 
 Desenvolver protocolo seguro de descolamento de facetas cerâmicas com lasers, em dentes irradiados por radiação gama.
+
+<!-- INTERAS:AUTO-START -->
+### Indicadores Bibliométricos (OpenAlex)
+
+- **Índice h:** 1 | **Índice i10:** 0 | **Citações:** 3 | **Obras indexadas:** 5
+
+### Publicações no INTERAS (4)
+
+- **2026** — [Influence of Ionizing Radiation and Laser Power on Veneer Debonding: Chemical Evaluation of Light-Cured Versus Dual-Cured Resin Cements](/publicacoes/artigos/leite_influence_2026.qmd) (*Zenodo (CERN European Organization for Nuclear Research)*)
+- **2026** — [Thermal, Morphological, and Optical Analysis in the Removal of Ceramic Veneers with Er:YAG Laser](/publicacoes/artigos/windlin_thermal_2026.qmd) (*Photobiomodulation Photomedicine and Laser Surgery*)
+- **2026** — [A novel acute microphysiological model of endothelial dysfunction rescued by green laser photobiomodulation treatment](/publicacoes/artigos/esposito_novel_2026.qmd) (*Journal of Photochemistry and Photobiology*)
+- **2026** — [In Vitro Evaluation of Temperature Variation in Dental Tissues During Er:YAG Laser-Assisted Ceramic Veneer Removal](/publicacoes/artigos/leite_vitro_2026.qmd) (*Photobiomodulation Photomedicine and Laser Surgery*)
+<!-- INTERAS:AUTO-END -->

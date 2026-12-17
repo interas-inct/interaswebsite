@@ -1,0 +1,27 @@
+---
+title: "A multi-institutional comparison of acceptance testing data for a 0.35 T MRI scanner"
+date: 2022-12-05
+author:
+  - name: "Ahtesham Ullah Khan"
+  - name: "Larry A. DeWerd"
+  - name: "Indra J. Das"
+  - name: "Poonam Yadav"
+abstract: >
+  Objective. To present and quantify the variability in the acceptance testing data for the imaging component of the 0.35 T magnetic resonance-linear accelerator (MR-linac). Approach. The current acceptance testing protocol by the MR-linac vendor was described along with the equipment and scanner parameters utilized throughout the process. TheBofield homogeneity, SNR/uniformity of the combined and individual receiver coils, American College of Radiology (ACR) image quality testing, and spatial integrity of the imaging data were collected from twelve different institutions. The variability in the results was accentuated and the ramifications of the results were discussed in the context of MR-guided radiation therapy. Main Results. TheBofield homogeneity was found to have a large gantry dependence with the median values being <4 ppm for all gantry angles. The SNR and uniformity were found to be well above the vendor-specified thresholds with a relatively small institutional-dependence. All institutions passed the ACR image uniformity tests. The largest institutional variability was noted to be for the slice positional accuracy test. The spatial fidelity was calculated to be <1.0 and <2.1 mm within a 100 and a 175 mm radius from the isocenter.Significance.The results from this study can be used to set the tolerances and formal guidelines for MR-linacs imaging quality assurance. Additionally, the multi-institutional data reported in this work will aid in future MR-linac acceptance and commissioning.
+categories: [Artigo]
+citation: 
+  container-title: "Physics in Medicine and Biology"
+  volume: "67"
+  issue: "23"
+  doi: "10.1088/1361-6560/aca3f7"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">A multi-institutional comparison of acceptance testing data for a 0.35 T MRI scanner</li>
+  </ol>
+</nav>
+```

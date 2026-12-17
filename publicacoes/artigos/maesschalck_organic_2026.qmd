@@ -1,0 +1,27 @@
+---
+title: "Organic light-emitting diode-based photodynamic therapy treats bacterial infection in a preclinical ex vivo burn wound model"
+date: 2026-01-06
+author:
+  - name: "Vincent De Maesschalck"
+  - name: "Mina Riahi"
+  - name: "Rob Lavigne"
+  - name: "Greetje Vande Velde"
+  - name: "Ifor D. W. Samuel"
+abstract: >
+  sponsorship: G.V.V. and R.L. are supported by a C3 grant of KU Leuven (LRD-C32/18/010). I.D.W.S. acknowledges support from the Engineering and Physical Sciences Research Council of the UK (grant EP/R035164/1) and M.R. acknowledges support from the University of St Andrews. (KU Leuven|LRD-C32/18/010, University of St Andrews, Engineering and Physical Sciences Research Council of the UK|EP/R035164/1)
+categories: [Artigo]
+citation: 
+  container-title: "Burns & Trauma"
+  volume: "14"
+  doi: "10.1093/burnst/tkag024"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Organic light-emitting diode-based photodynamic therapy treats bacterial infection in a preclinical ex vivo burn wound model</li>
+  </ol>
+</nav>
+```

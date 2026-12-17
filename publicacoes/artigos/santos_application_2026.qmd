@@ -1,0 +1,25 @@
+---
+title: "Application of CRDS for Monitoring Gaseous Fission Products in Research Reactors"
+date: 2026-12-10
+author:
+  - name: "Priscila Matos dos Santos"
+  - name: "Leonardo Trindade"
+  - name: "Eduardo Landulfo"
+  - name: "Marcus Paulo Raele"
+abstract: >
+  This work presents the development of a Cavity Ring-Down Spectroscopy (CRDS) system targeting the 631.8nm electronic transition of Xenon. Aimed at early detection of fuel cladding failures in research reactors like the IEA-R1, we describe the optical alignment and the initial baseline measurements.
+categories: [Artigo]
+citation: 
+  container-title: "Zenodo (CERN European Organization for Nuclear Research)"
+  doi: "10.5281/zenodo.25055437"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Application of CRDS for Monitoring Gaseous Fission Products in Research Reactors</li>
+  </ol>
+</nav>
+```

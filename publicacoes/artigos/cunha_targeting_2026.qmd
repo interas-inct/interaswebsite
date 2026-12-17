@@ -1,0 +1,28 @@
+---
+title: "Targeting Uremic Toxins in Chronic Kidney Disease: Current Challenges and Emerging Therapeutic Strategies"
+date: 2026-07-17
+author:
+  - name: "Regiane Stafim da Cunha"
+  - name: "Paulo Cézar Gregório"
+  - name: "Amanda Carina Coelho de Morais"
+  - name: "Fellype Carvalho Barreto"
+  - name: "Andréa Emília Marques Stinghen"
+abstract: >
+  Chronic kidney disease (CKD) represents a significant public health problem. Patients with CKD have high morbidity and mortality, mainly due to cardiovascular diseases. As CKD progresses, impaired renal clearance leads to the progressive accumulation of uremic toxins, culminating in deleterious effects on multiple organ systems. Uremic toxins contribute to cardiovascular disease by inducing inflammation, oxidative stress, and endothelial barrier dysfunction, thereby promoting atherosclerotic processes. They are also potentially implicated in neurological impairment, bone disorders, and sarcopenia. Some uremic toxins originate from dietary components and gut microbiota metabolism, which are key mechanisms and pathways in uremic toxicity. Current dialysis therapies only partially mitigate uremic toxicity, highlighting the need for strategies that reduce uremic toxin generation as well as more efficient dialysis modalities. Given the importance of uremic toxins in CKD progression, this review provides a comprehensive overview of uremic toxicity, focusing on its pathophysiological mechanisms, its relationship with the gut microbiota, and emerging interventions to mitigate its deleterious effects.
+categories: [Artigo]
+citation: 
+  container-title: "Toxins"
+  volume: "18"
+  issue: "7"
+  doi: "10.3390/toxins18070311"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Targeting Uremic Toxins in Chronic Kidney Disease: Current Challenges and Emerging Therapeutic Strategies</li>
+  </ol>
+</nav>
+```

@@ -14,12 +14,12 @@ about:
     - icon: link
       text: Lattes
       href: "http://lattes.cnpq.br/6371655865302362"
-    - icon: mortarboard
-      text: scholar
-      href: ""
     - icon: bank
       text: Instituição
       href: "http://www.ufabc.br"
+    - icon: person-badge
+      text: ORCID
+      href: "https://orcid.org/0000-0001-7450-8139"
 ---
 
 ```{=html}
@@ -46,3 +46,17 @@ Química
 ### Atuação no Projeto
 
 Irá desenvolver experimentos de microfluidica sondados por espectroscopia Raman para analisar amostras no contexto deste projeto.
+
+<!-- INTERAS:AUTO-START -->
+### Indicadores Bibliométricos (OpenAlex)
+
+- **Índice h:** 4 | **Índice i10:** 3 | **Citações:** 110 | **Obras indexadas:** 15
+
+### Publicações no INTERAS (5)
+
+- **2026** — [Molecular Raman signatures of fiber types in mouse soleus muscle](/publicacoes/artigos/batista_molecular_2026.qmd) (*Spectrochimica Acta Part A Molecular and Biomolecular Spectroscopy*)
+- **2026** — [Ordering of diphenylalanine micro/nanotubes prepared in PDMS microchannels with and without electric field](/publicacoes/artigos/carlos_ordering_2026.qmd) (*Materials Science and Engineering: B*)
+- **2026** — [Microplastic contamination in tadpoles (Anura) in the Brazilian Amazon](/publicacoes/artigos/araujo_microplastic_2026.qmd) (*Scientific Reports*)
+- **2025** — [In situ investigation of water-alcohol binary solutions in a PDMS microfluidic device by Raman microspectroscopy](/publicacoes/artigos/batista_situ_2025.qmd) (*Journal of Molecular Structure*)
+- **2024** — [Blood collection tube components interference on spectral signatures of chronic kidney disease probed by micro-reflectance Fourier-transform infrared spectroscopy on serum](/publicacoes/artigos/da_silva_blood_2024.qmd) (*Vibrational Spectroscopy*)
+<!-- INTERAS:AUTO-END -->

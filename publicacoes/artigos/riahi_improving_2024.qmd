@@ -1,0 +1,26 @@
+---
+title: "Improving the air stability of flexible top-emitting organic light-emitting diodes"
+date: 2024-08-24
+author:
+  - name: "Mina Riahi"
+  - name: "Kou Yoshida"
+  - name: "Ifor D. W. Samuel"
+abstract: >
+  Flexible organic light-emitting diodes (OLEDs) are promising light sources for biomedical applications. However, the use of these flexible devices has been restricted by their short shelf lifetimes due to poor ambient stability. Here, the fabrication of a long-lived flexible OLED is reported by replacing air-sensitive metals such as aluminum, and alkali metals used as n dopants, with silver. In addition, to achieve stable and efficient flexible OLEDs we tuned the optical cavity length to the second-order interference maximum. The device design has simple encapsulation and leads to an improvement in the air stability of flexible OLEDs which show a shelf lifetime of greater than 130 days whereas the conventional structure exhibits degradation after only 12 days. The proposed design for making flexible OLEDs demonstrates a great potential for using the devices for wearable bioelectronic applications.
+categories: [Artigo]
+citation: 
+  container-title: "npj Flexible Electronics"
+  volume: "8"
+  issue: "1"
+  doi: "10.1038/s41528-024-00338-8"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Improving the air stability of flexible top-emitting organic light-emitting diodes</li>
+  </ol>
+</nav>
+```

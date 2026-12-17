@@ -1,0 +1,36 @@
+---
+title: "Malignant Salivary Gland Tumors in Brazil: A Population-Based Study of Epidemiology, Treatment Patterns, and Survival Outcomes"
+date: 2026-03-01
+author:
+  - name: "Aline Lauda Freitas Chaves"
+  - name: "William Nassib William"
+  - name: "Patrícia Klarmann Ziegelmann"
+  - name: "Lígia Traldi Macedo"
+  - name: "Alan Roger Santos‐Silva"
+  - name: "Gustavo Nader Marta"
+  - name: "Luiz Paulo Kowalski"
+  - name: "Cintia Scala"
+  - name: "Thiago Bueno de Oliveira"
+  - name: "Milena Perez Mak"
+  - name: "Gilberto de Castro Junior"
+  - name: "Pedro Rafael Martins De Marchi"
+  - name: "Carmen Silva Passos Lima"
+  - name: "Guilherme Harada"
+  - name: "Marcos Magalhaes"
+  - name: "Leandro Luongo Matos"
+categories: [Artigo]
+citation: 
+  container-title: "Radiotherapy and Oncology"
+  volume: "216"
+  doi: "10.1016/s0167-8140(26)00292-6"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Malignant Salivary Gland Tumors in Brazil: A Population-Based Study of Epidemiology, Treatment Patterns, and Survival Outcomes</li>
+  </ol>
+</nav>
+```

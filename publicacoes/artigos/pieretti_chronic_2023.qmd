@@ -2,19 +2,17 @@
 title: "Chronic exposure to nitric oxide sensitizes prostate cancer cells and improved ZnO/CisPt NPs cytotoxicity and selectivity"
 date: 2023-06-01
 author:
-  - name: Pieretti, Joana Claudio
-  - name: Freire, Bruna Moreira
-  - name: Armentano, Giovana Marchini
-  - name: Santana, Bianca De Melo
-  - name: Batista, Bruno Lemos
-  - name: Carneiro-Ramos, Marcela Sorelli
-  - name: Seabra, Amedea Barozzi
-abstract: > 
-  Resumo não disponível.
+  - name: "Joana Claudio Pieretti"
+  - name: "Bruna Moreira Freire"
+  - name: "Giovana Marchini Armentano"
+  - name: "Bianca De Melo Santana"
+  - name: "Bruno Lemos Batista"
+  - name: "Marcela Sorelli Carneiro-Ramos"
+  - name: "Amedea Barozzi Seabra"
 categories: [Artigo]
 citation: 
   container-title: "International Journal of Pharmaceutics"
-  volume: 640
+  volume: "640"
   doi: "10.1016/j.ijpharm.2023.122998"
 ---
 

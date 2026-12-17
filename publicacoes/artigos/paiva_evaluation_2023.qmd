@@ -2,22 +2,20 @@
 title: "Evaluation of the Microbiota and Integrity of Respirators Reused by Health Professionals in a Hospital Environment"
 date: 2023-01-01
 author:
-  - name: Paiva, José D.
-  - name: Neves, Giselda
-  - name: Neto, Paulo C.
-  - name: Portugal, Wanuska
-  - name: Ferreira, Douglas
-  - name: Lundgren, Fernando
-  - name: Cambuim, Idalina
-  - name: Paiva, Ana C.
-  - name: França, Elvis
-abstract: > 
-  Resumo não disponível.
+  - name: "José D. Paiva"
+  - name: "Giselda Neves"
+  - name: "Paulo C. Neto"
+  - name: "Wanuska Portugal"
+  - name: "Douglas Ferreira"
+  - name: "Fernando Lundgren"
+  - name: "Idalina Cambuim"
+  - name: "Ana C. Paiva"
+  - name: "Elvis França"
 categories: [Artigo]
 citation: 
   container-title: "Aerosol and Air Quality Research"
-  volume: 23
-  issue: 4
+  volume: "23"
+  issue: "4"
   doi: "10.4209/aaqr.220057"
 ---
 

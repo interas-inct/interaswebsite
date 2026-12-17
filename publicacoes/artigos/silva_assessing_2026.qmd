@@ -1,0 +1,26 @@
+---
+title: "Assessing the dosimetric properties of CaSO4:Ce,Mn phosphors synthesized by different techniques: From beta irradiation to radiation processing dosimetry"
+date: 2026-04-11
+author:
+  - name: "Anderson M.B. Silva"
+  - name: "Patrícia L. Antonio"
+  - name: "C.C. Bueno"
+  - name: "Josemary A.C. Gonçalves"
+  - name: "Divanízia N. Souza"
+  - name: "Linda V.E. Caldas"
+categories: [Artigo]
+citation: 
+  container-title: "Radiation Measurements"
+  volume: "195"
+  doi: "10.1016/j.radmeas.2026.107701"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Assessing the dosimetric properties of CaSO4:Ce,Mn phosphors synthesized by different techniques: From beta irradiation to radiation processing dosimetry</li>
+  </ol>
+</nav>
+```

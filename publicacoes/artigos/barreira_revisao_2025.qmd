@@ -1,0 +1,62 @@
+---
+title: "Revisão técnica da SBCO e SBCCP sobre a codificação hierarquizada na cirurgia de tireoide"
+date: 2025-01-01
+author:
+  - name: "Carlos Eduardo Santa Ritta Barreira"
+  - name: "Fernando Luiz Dias"
+  - name: "Terence Pires de Farias"
+  - name: "Luiz Paulo Kowalski"
+  - name: "Izabella Costa Santos"
+  - name: "José Guilherme Vartanian"
+  - name: "André Maurício Ferrari Beltrão"
+  - name: "Ullyanov Bezerra Toscano de Mendonça"
+  - name: "Bruno Simaan França"
+  - name: "Carlos Takahiro Chone"
+  - name: "Antonio Vitor Martins Priante"
+  - name: "Guilherme de Souza Silva"
+  - name: "Peterson Fasolo Bilhar"
+  - name: "P.A.G. Pedruzzi"
+  - name: "Rafael De Cicco"
+  - name: "S Santos"
+  - name: "Dorival de Carlucci"
+  - name: "Aline de Oliveira Ribeiro Viana"
+  - name: "Christiana Maria Ribeiro Salles Vanni"
+  - name: "Marina Azzi Quintanilha"
+  - name: "ADDILIS FONTE NETO"
+  - name: "RICARDO MAI ROCHA"
+  - name: "André Póvoa Miranda"
+  - name: "MARCELO CAVASSANI"
+  - name: "ERNANDES NAKAMURA"
+  - name: "Renato de Castro Capuzzo"
+  - name: "Murilo Catafesta das Neves"
+  - name: "PEDRO MAIA FILHO"
+  - name: "Klécius Leite Fernandes"
+  - name: "MARIO AUGUSTO DE CASTRO"
+  - name: "Marianne Yumi Nakai"
+  - name: "Leandro Luongo Matos"
+  - name: "FLAVIO CARNEIRO HOJAIJ"
+  - name: "Fábio de Aquino Capelli"
+  - name: "Giulianno Molina de Melo"
+  - name: "Lúcio Noleto"
+  - name: "Heládio Feitosa e Castro Neto"
+  - name: "Fátima Cristina Mendes de Matos"
+  - name: "Alexandre Ferreira Oliveira"
+  - name: "Rodrigo Nascimento Pinheiro"
+abstract: >
+  The Brazilian Society of Surgical Oncology and the Brazilian Society of Head and Neck Surgery developed a technical consensus on hierarchical coding in thyroid surgery, considering the role of the Brazilian Hierarchical Classification of Medical Procedures in determining appropriate codes. A panel of 40 specialists - recognized academic and clinical leaders from across Brazil - assessed the applicability of procedure codes for common thyroid surgeries and prepared the current consensus. Deliberations were conducted via electronic voting among 37 participants, and consensus was defined as agreement by at least 80%. Scenarios included total thyroidectomy for benign and malignant disease and resection of substernal goiter. The analysis covered codes for laryngeal nerve exploration, neurophysiological monitoring, carotid artery branch ligation, biopsy, parathyroid reimplantation, lymphadenectomy, and neck dissection. Consensus supported the use of the following codes: nerve exploration (83.3%), neurophysiological monitoring (97.3%), biopsy and parathyroid reimplantation (89.2%), cervical lymphadenectomy (89.2%), and unilateral or bilateral neck dissections (97.3% and 94.6%, respectively). No consensus was reached on including carotid artery branch ligation or adding a partial thyroidectomy code for unilateral substernal goiter; therefore, these codes were not validated. The current consensus provides clear, objective guidance on hierarchical coding for thyroid surgery based on technical, scientific, and ethical criteria. It is intended to support attending physicians and auditors by promoting consistency, transparency, and reduced conflict in clinical and administrative settings.
+categories: [Artigo]
+citation: 
+  container-title: "Revista do Colégio Brasileiro de Cirurgiões"
+  volume: "52"
+  doi: "10.1590/0100-6991e-20250024"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Revisão técnica da SBCO e SBCCP sobre a codificação hierarquizada na cirurgia de tireoide</li>
+  </ol>
+</nav>
+```

@@ -2,26 +2,24 @@
 title: "Impact of crack cocaine on salivary nucleic acids, enzymes, esters, and lipids: A fourier-transform infrared spectroscopy study"
 date: 2025-01-01
 author:
-  - name: Zucco, Gabriela Ribeiro
-  - name: Cardoso De Oliveira, Taís Maria
-  - name: Pereira Da Silva, Thaís Xavier
-  - name: Marques, Sandra Silva
-  - name: Sabbag, Fernando
-  - name: Ribeiro De Araújo, Marcelo
-  - name: Zerbinati, Rodrigo Melim
-  - name: Braz-Silva, Paulo Henrique
-  - name: Lindoso, José Ângelo
-  - name: Jimenez Teodoro Nepomuceno, Gabrielle Luana
-  - name: Foiani, Letícia
-  - name: Da Silva Martinho, Herculano
-  - name: Almeida, Janete Dias
-abstract: > 
-  Resumo não disponível.
+  - name: "Gabriela Ribeiro Zucco"
+  - name: "Taís Maria Cardoso De Oliveira"
+  - name: "Thaís Xavier Pereira Da Silva"
+  - name: "Sandra Silva Marques"
+  - name: "Fernando Sabbag"
+  - name: "Marcelo Ribeiro De Araújo"
+  - name: "Rodrigo Melim Zerbinati"
+  - name: "Paulo Henrique Braz-Silva"
+  - name: "José Ângelo Lindoso"
+  - name: "Gabrielle Luana Jimenez Teodoro Nepomuceno"
+  - name: "Letícia Foiani"
+  - name: "Herculano Da Silva Martinho"
+  - name: "Janete Dias Almeida"
 categories: [Artigo]
 citation: 
   container-title: "Heliyon"
-  volume: 11
-  issue: 1
+  volume: "11"
+  issue: "1"
   doi: "10.1016/j.heliyon.2024.e41381"
 ---
 

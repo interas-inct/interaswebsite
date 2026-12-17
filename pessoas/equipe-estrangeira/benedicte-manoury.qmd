@@ -11,15 +11,15 @@ about:
   template: jolla
   
   links:
-    - icon: link
-      text: Lattes
-      href: ""
     - icon: mortarboard
       text: scholar
       href: "https://scholar.google.com/citations?hl=en&user=B7VzBSMAAAAJ"
     - icon: bank
       text: Instituição
       href: "https://www.petitsprinces.com/"
+    - icon: person-badge
+      text: ORCID
+      href: "https://orcid.org/0000-0002-4827-4110"
 ---
 
 ```{=html}
@@ -46,3 +46,23 @@ about:
 ### Atuação no Projeto
 
 Em seu grupo no Hôpital Necker-Enfants Malades (Paris França) irá realizar experimentos de cardioimunologia principalmente FACS, citometria de fluxo, e outras técnicas de imunologia.
+
+<!-- INTERAS:AUTO-START -->
+### Indicadores Bibliométricos (OpenAlex)
+
+- **Índice h:** 35 | **Índice i10:** 56 | **Citações:** 4734 | **Obras indexadas:** 105
+
+### Publicações no INTERAS (11)
+
+- **2026** — [Store-operated calcium signaling modulators improve a dendritic cell-based vaccine against melanoma](/publicacoes/artigos/cobo_store_2026.qmd) (*OncoImmunology*)
+- **2025** — [Deep Immunophenotyping and Clustering Identifies Biomarkers Predictive of Lymphoma in Primary Sjögren Disease](/publicacoes/artigos/marques_deep_2025.qmd) (*Arthritis & Rheumatology*)
+- **2024** — [Une nouvelle cause de lupus monogénique: Des mutations de la protéine UNC93B1](/publicacoes/artigos/david_nouvelle_2024.qmd) (*médecine/sciences*)
+- **2024** — [Gain-of-function human UNC93B1 variants cause systemic lupus erythematosus and chilblain lupus](/publicacoes/artigos/david_gain_2024.qmd) (*The Journal of Experimental Medicine*)
+- **2023** — [FLT3L-dependent dendritic cells control tumor immunity by modulating Treg and NK cell homeostasis](/publicacoes/artigos/regnier_flt3l_2023.qmd) (*Cell Reports Medicine*)
+- **2023** — [Identification de deux populations lymphocytaires comme biomarqueurs prédictifs de lymphome dans le syndrome de Sjögren primaire par immunophénotypage approfondi et analyse en clusters](/publicacoes/artigos/marques_identification_2023.qmd) (*La Revue de Médecine Interne*)
+- **2023** — [Insights into the molecular basis and mechanism of heme‐triggered TLR4 signalling: The role of heme‐binding motifs in TLR4 and MD2](/publicacoes/artigos/hopp_insights_2023.qmd) (*Immunology*)
+- **2023** — [The role of the antigen processing machinery in the regulation and trafficking of intracellular -Toll-like receptor molecules](/publicacoes/artigos/lavergne_role_2023.qmd) (*Current Opinion in Immunology*)
+- **2023** — [Microglial P2X4 receptors promote ApoE degradation and contribute to memory deficits in Alzheimer’s disease](/publicacoes/artigos/hua_microglial_2023.qmd) (*Cellular and Molecular Life Sciences*)
+- **2023** — [Hemopexin and albumin inhibit heme-induced macrophage activation while also enabling heme-LPS synergistic promotion of TNF production](/publicacoes/artigos/silva_hemopexin_2023.qmd) (*Advances in Redox Research*)
+- **2023** — [Major histocompatibility class I antigenic peptides derived from translation of pre-mRNAs generate immune tolerance](/publicacoes/artigos/sroka_major_2023.qmd) (*Proceedings of the National Academy of Sciences*)
+<!-- INTERAS:AUTO-END -->

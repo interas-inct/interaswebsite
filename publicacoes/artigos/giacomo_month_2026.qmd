@@ -1,0 +1,30 @@
+---
+title: "14-month-old boy with a rapidly enlarging mass in the right buccal space"
+date: 2026-12-10
+author:
+  - name: "Giovanni Di Giacomo"
+  - name: "Lidice B Tavares"
+  - name: "Suheyla Pollyana Pereira Ribeiro"
+  - name: "Renee Zon Filipi"
+  - name: "Gabriele Zamperlini–Netto"
+  - name: "Carolina Sgarioni Camargo Vince"
+  - name: "Cláudio Roberto Cernea"
+  - name: "Leandro Luongo Matos"
+abstract: >
+  A previously healthy 14-month-old boy was referred for a second opinion after a mass in his right cheek progressively enlarged over 40 days. At another facility, findings from ultrasonography, magnetic resonance imaging, and fine-needle aspiration suggested nodular fasciitis. His father was undergoing treatment for locally aggressive dermatofibrosarcoma protuberans. 14-month-old boy with a rapidly enlarging mass in the right buccal space
+categories: [Artigo]
+citation: 
+  container-title: "Einstein (São Paulo)"
+  volume: "24"
+  doi: "10.31744/einstein_journal/2026rc3058"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">14-month-old boy with a rapidly enlarging mass in the right buccal space</li>
+  </ol>
+</nav>
+```

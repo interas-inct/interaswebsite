@@ -2,18 +2,18 @@
 title: "Structural changes in the crystal lattice in enamel under Er,Cr:YSGG laser irradiation and oven heated by Rietveld analysis"
 date: 2024-01-01
 author:
-  - name: Rabelo Neto, J S
-  - name: Da Ana, P A
-  - name: Mazzocchi, V L
-  - name: Valério, M E G
-  - name: Zezell, D M
-abstract: > 
+  - name: "J S Rabelo Neto"
+  - name: "P A Da Ana"
+  - name: "V L Mazzocchi"
+  - name: "M E G Valério"
+  - name: "D M Zezell"
+abstract: >
   Abstract Changes in the crystal lattices and compositions of the dental enamel powders were evaluated after oven or Er,Cr:YSGG laser irradiation. A decrease in the Ca/P ratio to levels close to the ideal theoretical value of laser irradiation caused a considerable decrease in the hydroxyapatite crystallite size but without changes in the crystallographic phase. These changes alter the material, can affect the demineralization process, and are useful for the prevention of caries and dental erosion.
 categories: [Artigo]
 citation: 
   container-title: "Laser Physics"
-  volume: 34
-  issue: 1
+  volume: "34"
+  issue: "1"
   doi: "10.1088/1555-6611/ad0cb2"
 ---
 

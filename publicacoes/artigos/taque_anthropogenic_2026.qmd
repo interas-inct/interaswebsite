@@ -1,0 +1,33 @@
+---
+title: "Anthropogenic Contaminants in Commercial Fish from Brazil and Mozambique: µ-Raman Characterization and Market-Associated Distribution Patterns"
+date: 2026-11-23
+author:
+  - name: "Manuel Taque"
+  - name: "Roberto Greco"
+  - name: "Lucrêncio Silvestre Macarringue"
+  - name: "Isabel Cossa"
+  - name: "Maria Carolina Hernandez Ribeiro"
+  - name: "Eduardo Siegle"
+  - name: "Ana Caroline Moura da Silva"
+  - name: "Anderson Zanardi de Freitas"
+  - name: "Anderson Targino da Silva Ferreira"
+  - name: "Niklaus Ursus Wetter"
+abstract: >
+  Contaminants in commercially important fish provide relevant information on environmental exposure in coastal urban systems. This study investigated materials detected in the gastrointestinal tracts of croaker (Micropogonias furnieri) and horse mackerel (Trachurus trachurus) marketed in Santos, Brazil, and Maputo, Mozambique, integrating microscopy combined with Raman spectroscopy (µ-Raman), frequency analysis, and correspondence analysis with market categories and market-associated socioeconomic profiles. µ-Raman analysis included 68 spectral acquisitions, yielding 124 component assignments, including carbonaceous materials, synthetic polymers, cellulosic materials, pigments, dyes, and other chemical signatures. Carbon and graphite were the most frequent components, while polyethylene terephthalate (PET) and polyester-related materials predominated among synthetic polymers. Both study areas showed comparable spectral-occurrence patterns, particularly for PET, graphite, and cellulosic materials. Global chi-square tests showed no statistically significant dependence between material occurrence and either market categories or socioeconomic profiles. However, adjusted standardized residuals and correspondence analysis revealed localized distributional patterns involving specific materials and market categories, which should be interpreted as exploratory rather than causal relationships. Integrating µ-Raman spectroscopy and multivariate analysis provides a useful framework for characterizing chemically diverse materials associated with gastrointestinal exposure in commercially important fish. Nevertheless, their occurrence in gastrointestinal tissues provides evidence of environmental exposure and may be relevant to ecological risk, which requires dedicated toxicological assessment. Because we analyzed only gastrointestinal tissues, the findings do not demonstrate contamination of edible muscle tissues, human dietary exposure, or health risk.
+categories: [Artigo]
+citation: 
+  container-title: "Microplastics"
+  volume: "5"
+  issue: "4"
+  doi: "10.3390/microplastics5040238"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Anthropogenic Contaminants in Commercial Fish from Brazil and Mozambique: µ-Raman Characterization and Market-Associated Distribution Patterns</li>
+  </ol>
+</nav>
+```

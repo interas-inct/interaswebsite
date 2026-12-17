@@ -2,16 +2,14 @@
 title: "Effect of gamma radiation on the crack pattern of a styrene-acrylic emulsion dry droplet"
 date: 2024-11-01
 author:
-  - name: Da Silva, Fabrício R.
-  - name: Benevides, Clayton A.
-  - name: De França, Elvis J.
-  - name: Tenório, Rômulo P.
-abstract: > 
-  Resumo não disponível.
+  - name: "Fabrício R. Da Silva"
+  - name: "Clayton A. Benevides"
+  - name: "Elvis J. De França"
+  - name: "Rômulo P. Tenório"
 categories: [Artigo]
 citation: 
   container-title: "Radiation Physics and Chemistry"
-  volume: 224
+  volume: "224"
   doi: "10.1016/j.radphyschem.2024.112083"
 ---
 

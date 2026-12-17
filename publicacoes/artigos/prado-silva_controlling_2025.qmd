@@ -2,18 +2,16 @@
 title: "Controlling Alicyclobacillus acidoterrestris spores contamination on orange surfaces using different photosensitizers and light sources"
 date: 2025-01-01
 author:
-  - name: Prado-Silva, Leonardo Do
-  - name: Brancini, Guilherme Thomaz Pereira
-  - name: Bachmann, Luciano
-  - name: Oliveira, Kleber Thiago De
-  - name: Braga, Gilberto Úbida Leite
-  - name: Sant’Ana, Anderson S.
-abstract: > 
-  Resumo não disponível.
+  - name: "Leonardo Do Prado-Silva"
+  - name: "Guilherme Thomaz Pereira Brancini"
+  - name: "Luciano Bachmann"
+  - name: "Kleber Thiago De Oliveira"
+  - name: "Gilberto Úbida Leite Braga"
+  - name: "Anderson S. Sant’Ana"
 categories: [Artigo]
 citation: 
   container-title: "Food Control"
-  volume: 167
+  volume: "167"
   doi: "10.1016/j.foodcont.2024.110798"
 ---
 

@@ -11,15 +11,15 @@ about:
   template: jolla
   
   links:
-    - icon: link
-      text: Lattes
-      href: ""
     - icon: mortarboard
       text: scholar
       href: "https://scholar.google.com/citations?user=le_XeKEAAAAJ&hl=en&oi=ao"
     - icon: bank
       text: Instituição
       href: "https://www.ucmerced.edu/"
+    - icon: person-badge
+      text: ORCID
+      href: "https://orcid.org/0000-0003-1705-9546"
 ---
 
 ```{=html}
@@ -46,3 +46,13 @@ about:
 ### Atuação no Projeto
 
 Em seu grupo na University of California ¿Merced¿ USA irá conduzir estudos eletrofisiológicos e medidas de transiente de cálcio em coração inteiro.
+
+<!-- INTERAS:AUTO-START -->
+### Indicadores Bibliométricos (OpenAlex)
+
+- **Índice h:** 26 | **Índice i10:** 40 | **Citações:** 1973 | **Obras indexadas:** 84
+
+### Publicações no INTERAS (1)
+
+- **2025** — [IL-1β enhances susceptibility to atrial fibrillation in mice by acting through resident macrophages and promoting caspase-1 expression](/publicacoes/artigos/moreno-loaiza_il-1_2025.qmd) (*Nature Cardiovascular Research*)
+<!-- INTERAS:AUTO-END -->

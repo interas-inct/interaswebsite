@@ -1,0 +1,71 @@
+---
+title: "Optical control of ultrafast structural dynamics in a fluorescent protein"
+date: 2023-08-10
+author:
+  - name: "Christopher D. M. Hutchison"
+  - name: "James M. Baxter"
+  - name: "Ann E. Fitzpatrick"
+  - name: "Gabriel Dorlhiac"
+  - name: "Alisia Fadini"
+  - name: "Samuel Perrett"
+  - name: "Karim Maghlaoui"
+  - name: "Salomé Bodet-Lefèvre"
+  - name: "Violeta Cordón-Preciado"
+  - name: "Josie L. Ferreira"
+  - name: "Volha U. Chukhutsina"
+  - name: "Douglas Garratt"
+  - name: "Jonathan C. T. Barnard"
+  - name: "Gediminas Galinis"
+  - name: "Flo Glencross"
+  - name: "Rhodri M. L. Morgan"
+  - name: "Sian Stockton"
+  - name: "Ben Taylor"
+  - name: "Letong Yuan"
+  - name: "Matthew G. Romei"
+  - name: "Chi‐Yun Lin"
+  - name: "J. P. Marangos"
+  - name: "Marius Schmidt"
+  - name: "Viktoria Chatrchyan"
+  - name: "Tiago Buckup"
+  - name: "Dmitry I. Morozov"
+  - name: "Jaehyun Park"
+  - name: "Sehan Park"
+  - name: "Intae Eom"
+  - name: "Minseok Kim"
+  - name: "Dogeun Jang"
+  - name: "Hyeongi Choi"
+  - name: "H.J. Hyun"
+  - name: "Gisu Park"
+  - name: "Eriko Nango"
+  - name: "Rie Tanaka"
+  - name: "Shigeki Owada"
+  - name: "Kensuke Tono"
+  - name: "Daniel P. DePonte"
+  - name: "Sergio Carbajo"
+  - name: "Matthew Seaberg"
+  - name: "Andrew Aquila"
+  - name: "Sébastien Boutet"
+  - name: "Anton Barty"
+  - name: "So Iwata"
+  - name: "Steven G. Boxer"
+  - name: "Gerrit Groenhof"
+  - name: "Jasper J. van Thor"
+abstract: >
+  The photoisomerization reaction of a fluorescent protein chromophore occurs on the ultrafast timescale. The structural dynamics that result from femtosecond optical excitation have contributions from vibrational and electronic processes and from reaction dynamics that involve the crossing through a conical intersection. The creation and progression of the ultrafast structural dynamics strongly depends on optical and molecular parameters. When using X-ray crystallography as a probe of ultrafast dynamics, the origin of the observed nuclear motions is not known. Now, high-resolution pump-probe X-ray crystallography reveals complex sub-ångström, ultrafast motions and hydrogen-bonding rearrangements in the active site of a fluorescent protein. However, we demonstrate that the measured motions are not part of the photoisomerization reaction but instead arise from impulsively driven coherent vibrational processes in the electronic ground state. A coherent-control experiment using a two-colour and two-pulse optical excitation strongly amplifies the X-ray crystallographic difference density, while it fully depletes the photoisomerization process. A coherent control mechanism was tested and confirmed the wave packets assignment.
+categories: [Artigo]
+citation: 
+  container-title: "Nature Chemistry"
+  volume: "15"
+  issue: "11"
+  doi: "10.1038/s41557-023-01275-1"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Optical control of ultrafast structural dynamics in a fluorescent protein</li>
+  </ol>
+</nav>
+```

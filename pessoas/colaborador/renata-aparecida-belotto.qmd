@@ -14,12 +14,6 @@ about:
     - icon: link
       text: Lattes
       href: "http://lattes.cnpq.br/2852522195279294"
-    - icon: mortarboard
-      text: scholar
-      href: ""
-    - icon: bank
-      text: Instituição
-      href: ""
 ---
 
 ```{=html}

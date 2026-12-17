@@ -1,0 +1,28 @@
+---
+title: "Red algae acclimate to low light by modifying phycobilisome composition to maintain efficient light harvesting"
+date: 2022-12-27
+author:
+  - name: "Sofie E. Voerman"
+  - name: "Arvydas Ruseckas"
+  - name: "Graham A. Turnbull"
+  - name: "Ifor D. W. Samuel"
+  - name: "Heidi L. Burdett"
+abstract: >
+  BACKGROUND: Despite a global prevalence of photosynthetic organisms in the ocean's mesophotic zone (30-200+ m depth), the mechanisms that enable photosynthesis to proceed in this low light environment are poorly defined. Red coralline algae are the deepest known marine benthic macroalgae - here we investigated the light harvesting mechanism and mesophotic acclimatory response of the red coralline alga Lithothamnion glaciale. RESULTS: Following initial absorption by phycourobilin and phycoerythrobilin in phycoerythrin, energy was transferred from the phycobilisome to photosystems I and II within 120 ps. This enabled delivery of 94% of excitations to reaction centres. Low light intensity, and to a lesser extent a mesophotic spectrum, caused significant acclimatory change in chromophores and biliproteins, including a 10% increase in phycoerythrin light harvesting capacity and a 20% reduction in chlorophyll-a concentration and photon requirements for photosystems I and II. The rate of energy transfer remained consistent across experimental treatments, indicating an acclimatory response that maintains energy transfer. CONCLUSIONS: Our results demonstrate that responsive light harvesting by phycobilisomes and photosystem functional acclimation are key to red algal success in the mesophotic zone.
+categories: [Artigo]
+citation: 
+  container-title: "BMC Biology"
+  volume: "20"
+  issue: "1"
+  doi: "10.1186/s12915-022-01480-3"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Red algae acclimate to low light by modifying phycobilisome composition to maintain efficient light harvesting</li>
+  </ol>
+</nav>
+```

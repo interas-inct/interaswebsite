@@ -20,6 +20,9 @@ about:
     - icon: bank
       text: Instituição
       href: "https://www.gov.br/crcnne/pt-br"
+    - icon: person-badge
+      text: ORCID
+      href: "https://orcid.org/0000-0003-0194-3310"
 ---
 
 ```{=html}
@@ -46,3 +49,16 @@ Química de Produtos Naturais., Engenharia Ambiental, Engenharia de Segurança d
 ### Atuação no Projeto
 
 Desenvolvimento de radiomarcacao de moléculas; imageamento molecular por Micro-PET/CT
+
+<!-- INTERAS:AUTO-START -->
+### Indicadores Bibliométricos (OpenAlex)
+
+- **Índice h:** 4 | **Índice i10:** 0 | **Citações:** 32 | **Obras indexadas:** 21
+
+### Publicações no INTERAS (4)
+
+- **2026** — [Micro-CT phantom-based optimization and [18F]FDG feasibility for molecular imaging of small herbaceous plants using a preclinical PET/CT system](/publicacoes/artigos/costa_micro_2026.qmd) (*Journal of Radioanalytical and Nuclear Chemistry*)
+- **2025** — [Phytochemical Analysis and Antioxidant Activity Assessment of Croton linearifolius Stem Extracts](/publicacoes/artigos/franca_phytochemical_2025.qmd) (*Semina: Ciências Exatas e Tecnológicas*)
+- **2024** — [Accessing the Health Risk of Ingestion of Surface Water from Lucrécia and Parelhas Dams in Northeast Brazil Using the Sentinel Organism Drosophila melanogaster](/publicacoes/artigos/do_nascimento-silva_accessing_2024.qmd) (*Bulletin of Environmental Contamination and Toxicology*)
+- **2023** — [Natural radioisotopes and chemical elements causing carcinogenic risks in soils of urban green spaces in the Metropolitan Region of Recife, Pernambuco, Brazil?](/publicacoes/artigos/de_franca_natural_2023.qmd) (*Journal of Radioanalytical and Nuclear Chemistry*)
+<!-- INTERAS:AUTO-END -->

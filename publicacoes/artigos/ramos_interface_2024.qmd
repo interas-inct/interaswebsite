@@ -1,0 +1,27 @@
+---
+title: "Interface Between Cardioimmunology, Myocardial Health, and Disease: A Compendium"
+date: 2024-06-06
+author:
+  - name: "Gustavo Campos Ramos"
+  - name: "Daniela Čiháková"
+  - name: "Christoph Maack"
+  - name: "Sumanth D. Prabhu"
+abstract: >
+  Myocardial biology and disease have been revisited from an immunological perspective [1][2][3][4][5][6] .Recent conceptual developments and methodological breakthroughs have provided a more nuanced understanding of heart biology and enabled an unprecedented appreciation of immunological mechanisms underlying myocardial diseases. Yet, cardiology and immunology have historically been segregated disciplines with minimal overlap, and the challenges of bridging this fragmented knowledge cannot be overstated. The necessity to promote interdisciplinary discussions has inspired us to organize this compendium on 'the interface between cardioimmunology, myocardial health, and disease'. Our initiative builds on other recent developments, such as the first International Cardioimmunology Symposia in Ittingen, Swizerland (2022); Bar Harbor, USA, (2023); and the upcoming symposium near Würzburg, Germany (2024). The enthusiasm with which these pioneering events were received by a growing cardioimmunology community inspired us to organize this compendium, whose structure is intended to reflect the atmosphere of these events. Prof. Douglas Mann opens this compendium with a discussion on the pillars of cardioimmunology, providing a firsthand historical account of the development of key conceptual insights and breakthroughs that shaped the field, followed by a compilation of clinical trials aimed at targeting immune-inflammatory mechanisms in heart failure (HF).7 From the early anti-cytokine trials to more recent cell-specific immunomodulatory Disclosures GCR, DC, SDP: None CM:
+categories: [Artigo]
+citation: 
+  container-title: "Circulation Research"
+  volume: "134"
+  issue: "12"
+  doi: "10.1161/circresaha.124.324871"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Interface Between Cardioimmunology, Myocardial Health, and Disease: A Compendium</li>
+  </ol>
+</nav>
+```

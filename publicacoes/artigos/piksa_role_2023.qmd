@@ -1,0 +1,29 @@
+---
+title: "The role of the light source in antimicrobial photodynamic therapy"
+date: 2023-03-06
+author:
+  - name: "Marta Piksa"
+  - name: "Cheng Lian"
+  - name: "Imogen C. Samuel"
+  - name: "Krzysztof Pawlik"
+  - name: "Ifor D. W. Samuel"
+  - name: "Katarzyna Matczyszyn"
+abstract: >
+  Antimicrobial photodynamic therapy (APDT) is a promising approach to fight the growing problem of antimicrobial resistance that threatens health care, food security and agriculture. APDT uses light to excite a light-activated chemical (photosensitiser), leading to the generation of reactive oxygen species (ROS). Many APDT studies confirm its efficacy in vitro and in vivo against bacteria, fungi, viruses and parasites. However, the development of the field is focused on exploring potential targets and developing new photosensitisers. The role of light, a crucial element for ROS production, has been neglected. What are the main parameters essential for effective photosensitiser activation? Does an optimal light radiant exposure exist? And finally, which light source is best? Many reports have described the promising antibacterial effects of APDT in vitro, however, its application in vivo, especially in clinical settings remains very limited. The restricted availability may partially be due to a lack of standard conditions or protocols, arising from the diversity of selected photosensitising agents (PS), variable testing conditions including light sources used for PS activation and methods of measuring anti-bacterial activity and their effectiveness in treating bacterial infections. We thus sought to systematically review and examine the evidence from existing studies on APDT associated with the light source used. We show how the reduction of pathogens depends on the light source applied, radiant exposure and irradiance of light used, and type of pathogen, and so critically appraise the current state of development of APDT and areas to be addressed in future studies. We anticipate that further standardisation of the experimental conditions will help the field advance, and suggest key optical and biological parameters that should be reported in all APDT studies. More in vivo and clinical studies are needed and are expected to be facilitated by advances in light sources, leading to APDT becoming a sustainable, alternative therapeutic option for bacterial and other microbial infections in the future.
+categories: [Artigo]
+citation: 
+  container-title: "Chemical Society Reviews"
+  volume: "52"
+  issue: "5"
+  doi: "10.1039/d0cs01051k"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">The role of the light source in antimicrobial photodynamic therapy</li>
+  </ol>
+</nav>
+```

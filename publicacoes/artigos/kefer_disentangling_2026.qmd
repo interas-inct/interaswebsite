@@ -1,0 +1,30 @@
+---
+title: "Disentangling Direct Coupling from Charge-Transfer-Mediated Coupling in Singlet Fission of Weakly Interacting Dimers"
+date: 2026-09-22
+author:
+  - name: "Oskar Kefer"
+  - name: "Pavel V. Kolesnichenko"
+  - name: "Lukas Ahrens"
+  - name: "Andreas Dreuw"
+  - name: "Jan Freudenberg"
+  - name: "Uwe H. F. Bunz"
+  - name: "Tiago Buckup"
+abstract: >
+  The efficiency of the excitation energy transfer between molecules is driven by the coupling of their excited states. However, experimental details about such excitonic coupling often remain elusive, partly because of the involvement of dark states, limiting its characterization. This is most apparent within singlet fission (SF), where a bright singlet state transforms into two triplet states, mediated by dark states: the correlated triplet-pair and charge-transfer (CT) states. We address this lack of direct experimental characterization of excitonic coupling in intramolecular SF (i-SF) by applying transient two-dimensional electronic spectroscopy to spiro-conjugated dimers. Specific modification of the dihedral arrangements of the monomeric units affects i-SF dynamics, resulting from alterations in the excitonic coupling strengths. Our findings support a primarily direct i-SF mechanism, facilitated by weak, yet direct excitonic coupling between singlet- and triplet-pair states, that decreases with increasing dihedral angle, while superexchange coupling via the dark CT states increases. Through these insights, we provide experimental access to the interaction between bright singlet and dark intermediate states, which has previously been characterized primarily through theory.
+categories: [Artigo]
+citation: 
+  container-title: "Journal of the American Chemical Society"
+  volume: "148"
+  issue: "39"
+  doi: "10.1021/jacs.6c11730"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Disentangling Direct Coupling from Charge-Transfer-Mediated Coupling in Singlet Fission of Weakly Interacting Dimers</li>
+  </ol>
+</nav>
+```

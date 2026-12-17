@@ -2,26 +2,24 @@
 title: "Investigation for Monte Carlo simulation with geometric simplification of the GammaCell 220 irradiator with experimental measurements using Fricke xylenol gel (FXG)"
 date: 2024-11-01
 author:
-  - name: Rodrigues, P.S.
-  - name: Burin, A.L.
-  - name: Talacimon, C.F.
-  - name: Medeiros, I.M.M.A.
-  - name: Pereira, J.J.N.
-  - name: Teodoro, L.E.H.
-  - name: Rigo, M.E.Z.
-  - name: Gesserame, M.M.F.
-  - name: Tavares, P.V.S.
-  - name: Martins, A.C.
-  - name: Souza, C.D.
-  - name: Zeituni, C.A.
-  - name: Rodrigues, O.
-  - name: Rostelato, M.E.C.M.
-abstract: > 
-  Resumo não disponível.
+  - name: "P.S. Rodrigues"
+  - name: "A.L. Burin"
+  - name: "C.F. Talacimon"
+  - name: "I.M.M.A. Medeiros"
+  - name: "J.J.N. Pereira"
+  - name: "L.E.H. Teodoro"
+  - name: "M.E.Z. Rigo"
+  - name: "M.M.F. Gesserame"
+  - name: "P.V.S. Tavares"
+  - name: "A.C. Martins"
+  - name: "C.D. Souza"
+  - name: "C.A. Zeituni"
+  - name: "O. Rodrigues"
+  - name: "M.E.C.M. Rostelato"
 categories: [Artigo]
 citation: 
   container-title: "Radiation Physics and Chemistry"
-  volume: 224
+  volume: "224"
   doi: "10.1016/j.radphyschem.2024.112000"
 ---
 

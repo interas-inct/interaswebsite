@@ -2,12 +2,10 @@
 title: "Photodynamic therapy as a strategic ally in radiotherapy for triple-negative breast cancer: the importance of treatment order"
 date: 2025-01-08
 author:
-  - name: Silva, Camila Ramos
-  - name: Vieira, Daniel Perez
-  - name: De Freitas, Anderson Zanardi
-  - name: Ribeiro, Martha Simões
-abstract: > 
-  Resumo não disponível.
+  - name: "Camila Ramos Silva"
+  - name: "Daniel Perez Vieira"
+  - name: "Anderson Zanardi De Freitas"
+  - name: "Martha Simões Ribeiro"
 categories: [Artigo]
 citation: 
   container-title: "Breast Cancer Research and Treatment"

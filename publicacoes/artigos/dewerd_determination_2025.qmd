@@ -1,0 +1,27 @@
+---
+title: "Determination of the sensitive volume of a spherical ion chamber as a potential primary standard instrument for higher energy photon beams"
+date: 2025-03-05
+author:
+  - name: "Larry A. DeWerd"
+  - name: "Carlos Eduardo de Almeida"
+  - name: "Olga Maria Oliveira de Araújo"
+  - name: "Karen Rex Pius Vincent"
+  - name: "Ahtesham Ullah Khan"
+  - name: "Leo Franco"
+  - name: "Ricardo Tadeu Lopes"
+categories: [Artigo]
+citation: 
+  container-title: "Radiation Measurements"
+  volume: "183"
+  doi: "10.1016/j.radmeas.2025.107416"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Determination of the sensitive volume of a spherical ion chamber as a potential primary standard instrument for higher energy photon beams</li>
+  </ol>
+</nav>
+```

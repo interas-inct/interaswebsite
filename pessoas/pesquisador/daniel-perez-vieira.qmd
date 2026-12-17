@@ -20,6 +20,9 @@ about:
     - icon: bank
       text: Instituição
       href: "http://www.ipen.br"
+    - icon: person-badge
+      text: ORCID
+      href: "https://orcid.org/0000-0002-0007-534X"
 ---
 
 ```{=html}
@@ -46,3 +49,22 @@ Radiologia e Fotobiologia, Biologia Molecular, Hematologia, Protozoologia Parasi
 ### Atuação no Projeto
 
 Planejamento, execução e apoio para ensaios de citotoxicidade, genotoxicidade e microscopia óptica de fluorescência para avaliação dos efeitos de radiofármacos ou de novos compostos em modelos in vitro estruturados em duas ou três dimensões. Poderão ser utilizados modelos tumorais ou não-tumorais, majoritariamente na forma de esferoides de linhagem celular única.
+
+<!-- INTERAS:AUTO-START -->
+### Indicadores Bibliométricos (OpenAlex)
+
+- **Índice h:** 11 | **Índice i10:** 12 | **Citações:** 354 | **Obras indexadas:** 64
+
+### Publicações no INTERAS (10)
+
+- **2026** — [Amine-PEG functionalized graphene oxide enhances the mechanical performance and biocompatibility of bovine pericardium for cardiovascular applications](/publicacoes/artigos/soares_amine_2026.qmd) (*Nanomedicine Nanotechnology Biology and Medicine*)
+- **2026** — [The use of irradiation for production of oligochitosan conjugated with graphene oxide](/publicacoes/artigos/de_oliveira_goncalves_use_2026.qmd) (*Journal of Radioanalytical and Nuclear Chemistry*)
+- **2026** — [Development of Spheroid in Co-Culture of Prostate Tumor with Human Fibroblast, using the Hanging Drop Technique with Plate Inversion for Analysis of GammaCell220 Irradiation in Co-60](/publicacoes/artigos/monteiro_development_2026.qmd) (*Brazilian Journal of Radiation Sciences*)
+- **2025** — [Mechanical behavior, numerical simulation, and cytotoxicity assessment of silicon nitride for dental application](/publicacoes/artigos/silva_mechanical_2025.qmd) (*Ceramics International*)
+- **2025** — [Evaluation of<sup>198</sup> Au Nanoparticles Coated with Gum Arabic for Prostate Cancer: A Contextual Comparison with BSA-Coated](/publicacoes/artigos/barbezan_evaluation_2025.qmd) (*ACS Omega*)
+- **2025** — [One Strain Many Compounds Approach for Anti- <i>Trypanosoma cruzi</i> Compounds: Empowering the Marine Bacterium <i>Metabacillus indicus</i>](/publicacoes/artigos/andrade_one_2025.qmd) (*ACS Omega*)
+- **2025** — [Photodynamic therapy as a strategic ally in radiotherapy for triple-negative breast cancer: the importance of treatment order](/publicacoes/artigos/silva_photodynamic_2025.qmd) (*Breast Cancer Research and Treatment*)
+- **2024** — [Evaluation of low-kV energy X-ray radiation effect on breast cancer cells incubated with gold nanoparticles capped with aminolevulinic acid, methyl aminolevulinate, and gamma-aminobutyric acid](/publicacoes/artigos/lopes_evaluation_2024.qmd) (*Radiation Physics and Chemistry*)
+- **2024** — [Synergizing Immune Balance: Curcumin Gold Nanoparticles and Ultrasound Irradiation for Macrophage Down-Regulation](/publicacoes/artigos/teixeira_synergizing_2024.qmd) (*AppliedChem*)
+- **2024** — [Radioactive gold nanoparticles coated with BSA: A promising approach for prostate cancer treatment](/publicacoes/artigos/barbezan_radioactive_2024.qmd) (*Nanotheranostics*)
+<!-- INTERAS:AUTO-END -->

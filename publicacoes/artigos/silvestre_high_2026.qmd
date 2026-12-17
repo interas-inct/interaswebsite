@@ -1,0 +1,30 @@
+---
+title: "High-power diode laser-assisted reintervention for recurrent fibrotic ankyloglossia following two scalpel frenectomies: a case report with 23-month follow-up"
+date: 2026-11-24
+author:
+  - name: "Giovanna Gabrieli SILVESTRE"
+  - name: "Rodrigo Ricco Teixeira Barbosa de Araújo"
+  - name: "Lukas Garcia Ribeiro Braz"
+  - name: "Luciana Côrrea"
+  - name: "Cristine Miron Stefani"
+  - name: "Denise Maria Zezéll"
+  - name: "Luciane Hiramatsu Azevedo"
+abstract: >
+  Background Recurrent functional tongue restriction after previous lingual frenectomies presents a clinical challenge, particularly when earlier surgical records are unavailable. Case presentation A 22-year-old woman reported two previous scalpel frenectomies followed by recurrent restriction of tongue mobility. Before reintervention, maximum mouth opening was 51 mm, whereas opening with the tongue tip touching the incisive papilla was 16 mm (31.37%). Management comprised surgical release with a 980-nm high-power diode laser, histopathological examination of the excised tissue, perioperative photobiomodulation (808 nm before surgery and 660 nm afterward), and postoperative orofacial myofunctional therapy. Histopathology showed collagen-rich tissue consistent with fibrosis but could not establish its cause. Tongue-to-papilla opening increased to 29 mm immediately after surgery and measured 27 mm at eight months, an 11-mm improvement relative to baseline. At approximately 23 months, clinical examination showed a healed surgical site without clinically evident anterior frenulum reattachment; the patient reported satisfactory oral function without perceived recurrent tongue restriction. No standardized quantitative tongue-mobility measurement was obtained at this later visit. Conclusion This case documents favorable clinical and patient-reported findings after a multimodal reintervention. The individual contributions of laser surgery, photobiomodulation, and myofunctional therapy cannot be determined from a single case.
+categories: [Artigo]
+citation: 
+  container-title: "Lasers in Dental Science"
+  volume: "10"
+  issue: "1"
+  doi: "10.1007/s41547-026-00366-9"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">High-power diode laser-assisted reintervention for recurrent fibrotic ankyloglossia following two scalpel frenectomies: a case report with 23-month follow-up</li>
+  </ol>
+</nav>
+```

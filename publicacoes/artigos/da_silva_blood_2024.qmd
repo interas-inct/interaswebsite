@@ -2,19 +2,17 @@
 title: "Blood collection tube components interference on spectral signatures of chronic kidney disease probed by micro-reflectance Fourier-transform infrared spectroscopy on serum"
 date: 2024-05-01
 author:
-  - name: Da Silva, Jéssica Verônica
-  - name: Nepomuceno, Gabrielle Teodoro
-  - name: Batista, André Mourão
-  - name: Da Veiga, Glaucia Raquel Luciano
-  - name: Fonseca, Fernando Luiz Affonso
-  - name: Carneiro-Ramos, Marcela Sorelli
-  - name: Da Silva Martinho, Herculano
-abstract: > 
-  Resumo não disponível.
+  - name: "Jéssica Verônica Da Silva"
+  - name: "Gabrielle Teodoro Nepomuceno"
+  - name: "André Mourão Batista"
+  - name: "Glaucia Raquel Luciano Da Veiga"
+  - name: "Fernando Luiz Affonso Fonseca"
+  - name: "Marcela Sorelli Carneiro-Ramos"
+  - name: "Herculano Da Silva Martinho"
 categories: [Artigo]
 citation: 
   container-title: "Vibrational Spectroscopy"
-  volume: 132
+  volume: "132"
   doi: "10.1016/j.vibspec.2024.103665"
 ---
 

@@ -2,15 +2,13 @@
 title: "Providing potential solutions by using FT-IR spectroscopy for biofluid analysis: Clinical impact of optical screening and diagnostic tests"
 date: 2023-12-01
 author:
-  - name: Das Chagas E Silva De Carvalho, Luis Felipe
-  - name: De Lima Morais, Thayná Melo
-  - name: Nogueira, Marcelo Saito
-abstract: > 
-  Resumo não disponível.
+  - name: "Luis Felipe Das Chagas E Silva De Carvalho"
+  - name: "Thayná Melo De Lima Morais"
+  - name: "Marcelo Saito Nogueira"
 categories: [Artigo]
 citation: 
   container-title: "Photodiagnosis and Photodynamic Therapy"
-  volume: 44
+  volume: "44"
   doi: "10.1016/j.pdpdt.2023.103753"
 ---
 

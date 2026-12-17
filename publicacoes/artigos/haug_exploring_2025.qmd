@@ -1,0 +1,35 @@
+---
+title: "Exploring the Impact of the Presence of 9,9′‐Spirobifluorene Moieties on the Performance of Carbonyl‐Based Multiresonant Thermally Activated Delayed Fluorescence Organic Light‐Emitting Diodes"
+date: 2025-11-14
+author:
+  - name: "Janine Haug"
+  - name: "Sen Wu"
+  - name: "Hassan Hafeez"
+  - name: "Maximilian Schustek"
+  - name: "Mahni Fatahi"
+  - name: "Yannik T. Woordes"
+  - name: "Martin Nieger"
+  - name: "Olaf Fuhr"
+  - name: "Burkhard Luy"
+  - name: "Ifor D. W. Samuel"
+  - name: "Stefan Braese"
+  - name: "Eli Zysman‐Colman"
+abstract: >
+  The impact of the decoration of the multiresonant thermally activated delayed fluorescence (MR‐TADF) core DiKTa with 9,9′‐spirobifluorene (SBF) groups is investigated with respect to the impact of number, position, and incorporation‐type of the SBF unit on the photophysical and optoelectronic properties. This approach allows for the development of narrowband, high‐efficiency organic light emitting diodes (OLEDs) with moderate efficiency roll‐off. The MR‐TADF emitters DiKTaSBF, 3‐SBF‐DiKTa, 7‐SBF‐DiKTa, and 7‐SBF‐DiKTaSBF, differ in the number, position, and incorporation‐type of the SBF unit. Sky‐blue OLEDs with DiKTaSBF and 3‐SBF‐DiKTa show superior performance with maximal external quantum efficiencies (EQE max) of 26.1 and 27.0%, respectively, while all four families of OLEDs show a moderate efficiency roll‐off. Narrowband emissions with full‐width at half maximum (FWHM) of 32 and 35 nm are observed for 7‐modified emitters, whereas for the devices with emitters containing SBF groups at the 3‐position show a broadened emission, with FWHM of ≈50 nm. These findings highlight the effect of the regiochemistry of the SBF group on the optoelectronic properties and the corresponding impact on the performance of the OLEDs.
+categories: [Artigo]
+citation: 
+  container-title: "Advanced Optical Materials"
+  volume: "13"
+  issue: "36"
+  doi: "10.1002/adom.202502118"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Exploring the Impact of the Presence of 9,9′‐Spirobifluorene Moieties on the Performance of Carbonyl‐Based Multiresonant Thermally Activated Delayed Fluorescence Organic Light‐Emitting Diodes</li>
+  </ol>
+</nav>
+```

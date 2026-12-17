@@ -20,6 +20,9 @@ about:
     - icon: bank
       text: Instituição
       href: "http://www.ipen.br"
+    - icon: person-badge
+      text: ORCID
+      href: "https://orcid.org/0000-0003-0813-5527"
 ---
 
 ```{=html}
@@ -46,3 +49,21 @@ about:
 ### Atuação no Projeto
 
 Responsável pelas medidas de espectros raman e análise de dados para caracterização de processos de desmineralização em esmalte dental e dentina
+
+<!-- INTERAS:AUTO-START -->
+### Indicadores Bibliométricos (OpenAlex)
+
+- **Índice h:** 8 | **Índice i10:** 7 | **Citações:** 164 | **Obras indexadas:** 34
+
+### Publicações no INTERAS (9)
+
+- **2026** — [Effect of Brewster window placement on polarization, beam quality, and output power in a diode-side-pumped ring Nd:YAG/KTP green laser](/publicacoes/artigos/daneshvarpour_effect_2026.qmd) (*Scientific Reports*)
+- **2026** — [Novel chemometric Raman approach for spatially resolved quantification of graft distribution in anion exchange membranes](/publicacoes/artigos/bereczki_novel_2026.qmd) (*Spectrochimica Acta Part A: Molecular and Biomolecular Spectroscopy*)
+- **2025** — [Design and construction of a high-efficiency linearly polarized Nd:YAG laser at 1064 nm using diode side-pumping in a coupled ring-linear cavity](/publicacoes/artigos/daneshvarpour_design_2025.qmd) (*Optics Express*)
+- **2025** — [Corrigendum to “Microplastics in Santos São Vicente estuarine – Hotspot in sediments caused by low energy hydrodynamic events in strongly populated areas” [Mar. Pollut. Bull. (2024) 117286]](/publicacoes/artigos/parra_corrigendum_2025.qmd) (*Marine Pollution Bulletin*)
+- **2025** — [Microplastics in Santos São Vicente estuarine – Hotspot in sediments caused by low energy hydrodynamic events in strongly populated areas](/publicacoes/artigos/parra_microplastics_2025.qmd) (*Marine Pollution Bulletin*)
+- **2024** — [Combination of Micro‐Raman and Infrared Spectroscopy to Identify Intriguing Case of Aged Microplastics of Estuarine Sediments](/publicacoes/artigos/dos_santos_combination_2024.qmd) (*Macromolecular Symposia*)
+- **2024** — [High-performance plasmonics nanostructures in gas sensing: a comprehensive review](/publicacoes/artigos/farooq_high_2024.qmd) (*Medical Gas Research*)
+- **2023** — [Sub-10 nm Nanoparticle Detection Using Multi-Technique-Based Micro-Raman Spectroscopy](/publicacoes/artigos/bereczki_sub-10_2023.qmd) (*Polymers*)
+- **2023** — [Dynamic stable ring resonator for high-power continuous single-frequency lasers: conditions for a compact resonator](/publicacoes/artigos/bereczki_dynamic_2023.qmd) (*Applied Optics*)
+<!-- INTERAS:AUTO-END -->

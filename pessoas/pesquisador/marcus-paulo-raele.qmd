@@ -20,6 +20,9 @@ about:
     - icon: bank
       text: Instituição
       href: "http://www.ipen.br"
+    - icon: person-badge
+      text: ORCID
+      href: "https://orcid.org/0000-0002-6461-6766"
 ---
 
 ```{=html}
@@ -46,3 +49,22 @@ about:
 ### Atuação no Projeto
 
 Propor, executar e auxiliar na análise de características ópticas de tecidos biológicos via espectroscopia de absorção visando um melhor entendimento da aplicação de radiação não ionizante transcraniana em camundongos neonatos (em parceria com Profa Dra Ilka Tiemy Kato Prates, UFABC). Produzir, via ablação de laser de femtosegundos nanopartículas de ouro para aplicação em nano braquiterapia (em parceria com a Profa Dra Elisa Rostelato e Prof Dr. Wagner de Rossi IPEN).
+
+<!-- INTERAS:AUTO-START -->
+### Indicadores Bibliométricos (OpenAlex)
+
+- **Índice h:** 11 | **Índice i10:** 11 | **Citações:** 386 | **Obras indexadas:** 58
+
+### Publicações no INTERAS (10)
+
+- **2026** — [Optical Clearing Agents Outperform Mechanical Compression in Reducing Porcine Skin Attenuation](/publicacoes/artigos/silva_optical_2026.qmd) (*Zenodo (CERN European Organization for Nuclear Research)*)
+- **2026** — [Application of CRDS for Monitoring Gaseous Fission Products in Research Reactors](/publicacoes/artigos/santos_application_2026.qmd) (*Zenodo (CERN European Organization for Nuclear Research)*)
+- **2026** — [Laser decontamination of radioactive surfaces: scoping review](/publicacoes/artigos/raele_laser_2026.qmd) (*Journal of Radioanalytical and Nuclear Chemistry*)
+- **2026** — [Comparing the Effects of Chemical Optical Clearing Agents and Mechanical Compression on the Optical Attenuation of Porcine Skin](/publicacoes/artigos/silva_comparing_2026.qmd) (*Journal of Biophotonics*)
+- **2025** — [Analysis of filters in the recovery of Cs, Co, U, and Th isotopes through chemical extraction](/publicacoes/artigos/almeida_analysis_2025.qmd) (*Journal of Radioanalytical and Nuclear Chemistry*)
+- **2025** — [Development and performance of a low-cost, solid-state, thermal neutron sensor with a 10B converter](/publicacoes/artigos/costa_development_2025.qmd) (*Journal of Radioanalytical and Nuclear Chemistry*)
+- **2025** — [Green synthesis of silica-coated gold nanoparticles employing femtosecond laser, solid targets, and water](/publicacoes/artigos/machado_green_2025.qmd) (*Discover Nano*)
+- **2024** — [Autocorrelation Optical Coherence Tomography (Au-OCT) of Complex Morphologies and Moving Samples](/publicacoes/artigos/raele_autocorrelation_2024.qmd) (*Brazilian Journal of Physics*)
+- **2024** — [Development of a pulsed laser deposition system suitable for radioactive thin films growth](/publicacoes/artigos/machado_development_2024.qmd) (*Brazilian Journal of Radiation Sciences*)
+- **2023** — [Surface contaminants’ incorporation after nanosecond laser ablation](/publicacoes/artigos/stipp_surface_2023.qmd) (*Journal of Radioanalytical and Nuclear Chemistry*)
+<!-- INTERAS:AUTO-END -->

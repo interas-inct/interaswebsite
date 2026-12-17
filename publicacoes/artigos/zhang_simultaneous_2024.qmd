@@ -2,41 +2,39 @@
 title: "Simultaneous Retrieval Algorithm of Water Cloud Optical and Microphysical Properties by High-Spectral-Resolution Lidar"
 date: 2024-01-01
 author:
-  - name: Zhang, Kai
-  - name: Wu, Lingyun
-  - name: Rosenfeld, Daniel
-  - name: Müller, Detlef
-  - name: Li, Chengcai
-  - name: Zhao, Chuanfeng
-  - name: Landulfo, Eduardo
-  - name: Jimenez, Cristofer
-  - name: Wang, Shuaibo
-  - name: Hu, Xianzhe
-  - name: Li, Weize
-  - name: Li, Xiaotao
-  - name: Sun, Yao
-  - name: Liu, Sihan
-  - name: Wu, Lan
-  - name: Wan, Xueping
-  - name: Chen, Wentai
-  - name: Liu, Chong
-  - name: Bai, Jian
-  - name: Li, Jing
-  - name: Sun, Wenbo
-  - name: Venkataraman, Sivakumar
-  - name: Zhou, Yudi
-  - name: Deng, Zhiji
-  - name: Liu, Ming
-  - name: Cheng, Miao
-  - name: Fu, Zhewei
-  - name: Pan, Weilin
-  - name: Liu, Dong
-abstract: > 
-  Resumo não disponível.
+  - name: "Kai Zhang"
+  - name: "Lingyun Wu"
+  - name: "Daniel Rosenfeld"
+  - name: "Detlef Müller"
+  - name: "Chengcai Li"
+  - name: "Chuanfeng Zhao"
+  - name: "Eduardo Landulfo"
+  - name: "Cristofer Jimenez"
+  - name: "Shuaibo Wang"
+  - name: "Xianzhe Hu"
+  - name: "Weize Li"
+  - name: "Xiaotao Li"
+  - name: "Yao Sun"
+  - name: "Sihan Liu"
+  - name: "Lan Wu"
+  - name: "Xueping Wan"
+  - name: "Wentai Chen"
+  - name: "Chong Liu"
+  - name: "Jian Bai"
+  - name: "Jing Li"
+  - name: "Wenbo Sun"
+  - name: "Sivakumar Venkataraman"
+  - name: "Yudi Zhou"
+  - name: "Zhiji Deng"
+  - name: "Ming Liu"
+  - name: "Miao Cheng"
+  - name: "Zhewei Fu"
+  - name: "Weilin Pan"
+  - name: "Dong Liu"
 categories: [Artigo]
 citation: 
   container-title: "IEEE Transactions on Geoscience and Remote Sensing"
-  volume: 62
+  volume: "62"
   doi: "10.1109/TGRS.2024.3416493"
 ---
 

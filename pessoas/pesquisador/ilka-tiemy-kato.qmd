@@ -20,6 +20,9 @@ about:
     - icon: bank
       text: Instituição
       href: "http://www.ufabc.br"
+    - icon: person-badge
+      text: ORCID
+      href: "https://orcid.org/0000-0003-4365-965X"
 ---
 
 ```{=html}
@@ -46,3 +49,18 @@ ESTOMATOLOGIA, Terapia Fotodinâmica, Modelagem de Sistemas Biológicos, Laser e
 ### Atuação no Projeto
 
 Empregar a biofotônica para estudar a interação da radiação não ionizante com os tecidos do sistema nervoso central e desenvolver estratégias terapêuticas que empregam tecnologias baseadas em luz no tratamento das sequelas causadas pela asfixia perinatal. Os principais desafios a serem superados: desenvolver metodologias de análise para avaliar a penetração da radiação nas estruturas do encéfalo de animais neonatos; desenvolver e aprimorar estratégias terapêuticas para evitar ou minimizar as sequelas causadas pela privação de oxigênio nos tecidos cerebrais.
+
+<!-- INTERAS:AUTO-START -->
+### Indicadores Bibliométricos (OpenAlex)
+
+- **Índice h:** 20 | **Índice i10:** 25 | **Citações:** 1244 | **Obras indexadas:** 56
+
+### Publicações no INTERAS (6)
+
+- **2026** — [Photobiomodulation therapy and the regulation of excitation–inhibition balance in neurological and psychiatric disorders: Mechanistic and translational perspectives](/publicacoes/artigos/bersotti_photobiomodulation_2026.qmd) (*Neuroscience*)
+- **2026** — [Antimicrobial photodynamic therapy mediated by phenothiazine photosensitizers against Candida albicans and Candida auris: a systematic review](/publicacoes/artigos/fontgalland_ferreira_antimicrobial_2026.qmd) (*Lasers in Medical Science*)
+- **2026** — [Evaluation of antimicrobial photodynamic therapy with Butyl toluidine blue O for inactivation of Aggregatibacter actinomycetemcomitans biofilm](/publicacoes/artigos/tortamano_evaluation_2026.qmd) (*Photochemical & Photobiological Sciences*)
+- **2025** — [Evaluation of antimicrobial photodynamic therapy with erythrosine and blue light emitting diode for inactivation of Aggregatibacter actinomycetemcomitans](/publicacoes/artigos/latorre_evaluation_2025.qmd) (*Lasers in Medical Science*)
+- **2023** — [Antimicrobial photodynamic therapy mediated by methylene blue in surfactant vehicle as adjuvant to periodontal treatment. Randomized, controlled, double-blind clinical trial](/publicacoes/artigos/kassa_antimicrobial_2023.qmd) (*Photodiagnosis and Photodynamic Therapy*)
+- **2022** — [Supercritical CO2 Impregnation of Clove Extract in Polycarbonate: Effects of Operational Conditions on the Loading and Composition](/publicacoes/artigos/jordao_supercritical_2022.qmd) (*Processes*)
+<!-- INTERAS:AUTO-END -->

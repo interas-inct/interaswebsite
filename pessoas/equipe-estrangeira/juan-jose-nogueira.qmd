@@ -11,15 +11,15 @@ about:
   template: jolla
   
   links:
-    - icon: link
-      text: Lattes
-      href: ""
     - icon: mortarboard
       text: scholar
       href: "https://scholar.google.com/citations?hl=en&user=LmV8Z6cAAAAJ"
     - icon: bank
       text: Instituição
       href: "http://www.uam.es"
+    - icon: person-badge
+      text: ORCID
+      href: "https://orcid.org/0000-0001-7419-5670"
 ---
 
 ```{=html}
@@ -46,3 +46,50 @@ about:
 ### Atuação no Projeto
 
 Lidera o grupo de dinâmica molecular, que irá contribuir desenvolvendo métodos de simulação computacional visando desvendar mecanismos e processos relacionados ao desenvolvimento de novos fármacos.
+
+<!-- INTERAS:AUTO-START -->
+### Indicadores Bibliométricos (OpenAlex)
+
+- **Índice h:** 22 | **Índice i10:** 48 | **Citações:** 1709 | **Obras indexadas:** 95
+
+### Publicações no INTERAS (38)
+
+- **2026** — [Molecular Basis of Isomer-Dependent Odorant Binding to the Human Olfactory Receptor OR1A1](/publicacoes/artigos/beatriz_molecular_2026.qmd) (*Zenodo (CERN European Organization for Nuclear Research)*)
+- **2026** — [Function-preserving photooxidation of AS1411 aptamer by a G-quadruplex-guided photosensitizer](/publicacoes/artigos/cottini_function_2026.qmd) (*Chemical Science*)
+- **2026** — [Ensemble-Based Descriptor Analysis of Flexible Odorants: Conformational Landscapes of Geraniol, Nerol, and Linalool](/publicacoes/artigos/beatriz_ensemble_2026.qmd) (*The Journal of Physical Chemistry A*)
+- **2026** — [From Lipid Composition to Electroporation: Mechanical Encoding of Barrier Resilience in Stratum Corneum Membranes](/publicacoes/artigos/machado_from_2026.qmd) (*ACS Omega*)
+- **2026** — [Electrochemical, spectroelectrochemical and molecular dynamics investigation of doxorubicin interactions with nucleolipid-containing floating lipid bilayer on gold electrodes](/publicacoes/artigos/ruano_electrochemical_2026.qmd) (*Bioelectrochemistry*)
+- **2026** — [Setting the Bases of the Photogenotoxicity of p -Aminobenzoic Acid](/publicacoes/artigos/arnanz_setting_2026.qmd) (*Journal of Chemical Information and Modeling*)
+- **2026** — [Characterization of the phenolate-keto oxyluciferin/luciferase interactions in the S1 state by QM/MM energy decomposition analysis](/publicacoes/artigos/mateodelafuente_characterization_2026.qmd) (*Computational Biology and Chemistry*)
+- **2026** — [Rewiring Receptor Activation: Mechanistic Insights into Toggle Switch Modulation by 25CN-NBx Compounds](/publicacoes/artigos/palmisano_rewiring_2026.qmd) (*ACS Chemical Neuroscience*)
+- **2026** — [Unravelling the Role Played by Non-covalent Interactions in the Action Mechanism of PCDDs within Cells](/publicacoes/artigos/ruano_unravelling_2026.qmd) (*Journal of Chemical Information and Modeling*)
+- **2026** — [Vibrational and electronic spectral analysis of Hepcidin-25 hormone: Perspectives for hyperinflammation diagnosis](/publicacoes/artigos/alape_vibrational_2026.qmd) (*Spectrochimica Acta Part A: Molecular and Biomolecular Spectroscopy*)
+- **2025** — [Characterization of the Phenoale-Keto Oxyluciferin/Lucifrase Interactions in the S1 State by QM/MM Energy Decomposition Analysis](/publicacoes/artigos/mateodelafuente_characterization_2025.qmd) (*Zenodo (CERN European Organization for Nuclear Research)*)
+- **2025** — [Computational design of an improved photoswitchable psychedelic based on light absorption, membrane permeation and protein binding](/publicacoes/artigos/palmisano_computational_2025.qmd) (*Physical Chemistry Chemical Physics*)
+- **2025** — [G-quadruplex-driven molecular disassembly and type I-to-type II photophysical conversion of a heavy-atom-free photosensitizer for site-specific oxidative damage](/publicacoes/artigos/saczuk_quadruplex_2025.qmd) (*Nanoscale Horizons*)
+- **2025** — [In situ investigation of water-alcohol binary solutions in a PDMS microfluidic device by Raman microspectroscopy](/publicacoes/artigos/batista_situ_2025.qmd) (*Journal of Molecular Structure*)
+- **2025** — [Unveiling the Interactions of Doxorubicin with the Lipid Components of Liposomes for Its Delivery](/publicacoes/artigos/alvarez_malmagro_unveiling_2025.qmd) (*The Journal of Physical Chemistry B*)
+- **2025** — [Enhanced transdermal permeation of caffeine through a skin model using electric field-induced lipid vesicles: a novel approach for drug transport](/publicacoes/artigos/machado_enhanced_2025.qmd) (*Physical Chemistry Chemical Physics*)
+- **2025** — [Exploring the broad-spectrum activity of carbohydrate-based Iberin analogues: From anticancer effect to antioxidant properties](/publicacoes/artigos/prieto_exploring_2025.qmd) (*European Journal of Medicinal Chemistry*)
+- **2024** — [Role of Hydration and Amino Acid Interactions on the Ion Permeation Mechanism in the hNaV1.5 Channel](/publicacoes/artigos/anguitaortiz_role_2024.qmd) (*Biochemistry*)
+- **2024** — [Computational Characterization of the DAD Photoisomerization: Functionalization, Protonation, and Solvation Effects](/publicacoes/artigos/lopezpacios_computational_2024.qmd) (*The Journal of Physical Chemistry B*)
+- **2024** — [OLUFF: a novel set of ground and excited state force field parameters of the emitting oxyluciferin species](/publicacoes/artigos/mateodelafuente_oluff_2024.qmd) (*Photochemical & Photobiological Sciences*)
+- **2024** — [A Rationally Designed Azobenzene Photoswitch for DNA G‐Quadruplex Regulation in Live Cells](/publicacoes/artigos/dudek_rationally_2024.qmd) (*Angewandte Chemie International Edition*)
+- **2024** — [Effect of weak intermolecular interactions on the ionization of benzene derivatives dimers](/publicacoes/artigos/luciatamudo_effect_2024.qmd) (*The Journal of Chemical Physics*)
+- **2024** — [Attosecond impulsive stimulated X-ray Raman scattering in liquid water](/publicacoes/artigos/alexander_attosecond_2024.qmd) (*Science Advances*)
+- **2024** — [Harnessing Light for G-Quadruplex Modulation: Dual Isomeric Effects of an Ortho-Fluoroazobenzene Derivative](/publicacoes/artigos/dudek_harnessing_2024.qmd) (*The Journal of Physical Chemistry Letters*)
+- **2024** — [Voltage‐Gated Ion Channels: Structure, Pharmacology and Photopharmacology](/publicacoes/artigos/palmisano_voltagegated_2024.qmd) (*ChemPhysChem*)
+- **2024** — [Charge Transfer Mechanism in Guanine-Based Self-Assembled Monolayers on a Gold Surface](/publicacoes/artigos/luciatamudo_charge_2024.qmd) (*Langmuir*)
+- **2024** — [Modeling One-Electron Oxidation Potentials and Hole Delocalization in Double-Stranded DNA by Multilayer and Dynamic Approaches](/publicacoes/artigos/luciatamudo_modeling_2024.qmd) (*Journal of Chemical Information and Modeling*)
+- **2024** — [Membrane Permeation of Psychedelic Tryptamines by Dynamic Simulations](/publicacoes/artigos/palmisano_membrane_2024.qmd) (*Biochemistry*)
+- **2023** — [One-Electron Oxidation Potentials and Hole Delocalization in Heterogeneous Single-Stranded DNA](/publicacoes/artigos/luciatamudo_electron_2023.qmd) (*Biochemistry*)
+- **2023** — [In silico investigation of the photoisomerization mechanism of push-push azoderivatives](/publicacoes/artigos/arnanz_silico_2023.qmd) (*Dyes and Pigments*)
+- **2023** — [The protein environment restricts the intramolecular charge transfer character of the luciferine/luciferase complex](/publicacoes/artigos/mateodelafuente_protein_2023.qmd) (*Physical Chemistry Chemical Physics*)
+- **2023** — [Intramolecular and intermolecular hole delocalization rules the reducer character of isolated nucleobases and homogeneous single-stranded DNA](/publicacoes/artigos/luciatamudo_intramolecular_2023.qmd) (*Physical Chemistry Chemical Physics*)
+- **2023** — [Automatic characterization of drug/amino acid interactions by energy decomposition analysis](/publicacoes/artigos/ruano_automatic_2023.qmd) (*Theoretical Chemistry Accounts*)
+- **2023** — [Effect of stacking interactions on charge transfer states in photoswitches interacting with ion channels](/publicacoes/artigos/palmisano_effect_2023.qmd) (*Physical Chemistry Chemical Physics*)
+- **2023** — [An Efficient Multilayer Approach to Model DNA-Based Nanobiosensors](/publicacoes/artigos/luciatamudo_efficient_2023.qmd) (*The Journal of Physical Chemistry B*)
+- **2023** — [Effect of the QM Size, Basis Set, and Polarization on QM/MM Interaction Energy Decomposition Analysis](/publicacoes/artigos/perezbarcia_effect_2023.qmd) (*Journal of Chemical Information and Modeling*)
+- **2022** — [On the Permeation of Polychlorinated Dibenzodioxins and Dibenzofurans through Lipid Membranes: Classical MD and Hybrid QM/MM-EDA Analysis](/publicacoes/artigos/alvarado_permeation_2022.qmd) (*Membranes*)
+- **2022** — [MoBioTools: A toolkit to setup quantum mechanics/molecular mechanics calculations](/publicacoes/artigos/cardenas_mobiotools_2022.qmd) (*Journal of Computational Chemistry*)
+<!-- INTERAS:AUTO-END -->

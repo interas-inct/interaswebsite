@@ -1,0 +1,34 @@
+---
+title: "Analysis and control of untemplated DNA polymerase activity for guided synthesis of kilobase-scale DNA sequences"
+date: 2026-02-26
+author:
+  - name: "Simeon D. Castle"
+  - name: "Thea C T Irvine"
+  - name: "Adrian Woolfson"
+  - name: "Gregory Linshiz"
+  - name: "Blake T. Riley"
+  - name: "Ifor D. W. Samuel"
+  - name: "Loren Picco"
+  - name: "Philipp Holliger"
+  - name: "Lauren M. Oldfield"
+  - name: "Andrew Hessel"
+  - name: "Thomas E. Gorochowski"
+abstract: >
+  DNA polymerases are complex molecular machines capable of replicating genetic material using a template-driven process. While the copying function of these enzymes is well established, their ability to perform untemplated DNA synthesis is less well characterized. Here, we explore the ability of DNA polymerases to synthesize DNA fragments in the absence of a template. We use long-read nanopore sequencing, real-time fluorescence assays, and atomic force microscopy to observe the synthesis and physical structure of pools of DNA products derived from a diverse set of natural and engineered DNA polymerases across varying temperatures and buffer compositions. We detail the features of the DNA fragments generated, enrichment of select sequence motifs, and demonstrate that the sequence composition of the synthesized DNA can be altered by modifying environmental conditions. This work provides extensive data to better discern the process of untemplated DNA polymerase activity and may support its potential repurposing as a technology for the guided synthesis of DNA sequences on the kilobase-scale and beyond.
+categories: [Artigo]
+citation: 
+  container-title: "Nature Communications"
+  volume: "17"
+  issue: "1"
+  doi: "10.1038/s41467-026-69915-x"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Analysis and control of untemplated DNA polymerase activity for guided synthesis of kilobase-scale DNA sequences</li>
+  </ol>
+</nav>
+```

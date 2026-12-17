@@ -1,0 +1,36 @@
+---
+title: "Identification de deux populations lymphocytaires comme biomarqueurs prédictifs de lymphome dans le syndrome de Sjögren primaire par immunophénotypage approfondi et analyse en clusters"
+date: 2023-11-27
+author:
+  - name: "Cindy Marques"
+  - name: "Paul Régnier"
+  - name: "Anna Maciejewski‐Duval"
+  - name: "C. Richard de Vesvrotte"
+  - name: "Thomas Vazquez"
+  - name: "Camille Montardi"
+  - name: "Bénédicte Manoury"
+  - name: "Karim Dorgham"
+  - name: "Margaret D Goodall"
+  - name: "C. Cormarmond"
+  - name: "Arsène MEKINIAN"
+  - name: "Jacques‐Eric Gottenberg"
+  - name: "Michèlle Rosenzwajg"
+  - name: "David Klatzmann"
+  - name: "P. Cacoub"
+  - name: "David Saadoun"
+categories: [Artigo]
+citation: 
+  container-title: "La Revue de Médecine Interne"
+  volume: "44"
+  doi: "10.1016/j.revmed.2023.10.039"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Identification de deux populations lymphocytaires comme biomarqueurs prédictifs de lymphome dans le syndrome de Sjögren primaire par immunophénotypage approfondi et analyse en clusters</li>
+  </ol>
+</nav>
+```

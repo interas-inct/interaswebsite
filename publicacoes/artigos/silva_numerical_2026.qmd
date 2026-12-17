@@ -1,0 +1,25 @@
+---
+title: "Numerical modeling of deposition kinetics in the MCVD process for silica-based optical fibers"
+date: 2026-02-18
+author:
+  - name: "Rubens Cavalcante da Silva"
+  - name: "Davi Pontes Nacaratti"
+  - name: "Elbis Santos Cardoso"
+  - name: "Paulo Jorge Duda De Morais"
+  - name: "Wagner de Rossi"
+categories: [Artigo]
+citation: 
+  container-title: "International Journal of Thermal Sciences"
+  volume: "225"
+  doi: "10.1016/j.ijthermalsci.2026.110785"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Numerical modeling of deposition kinetics in the MCVD process for silica-based optical fibers</li>
+  </ol>
+</nav>
+```

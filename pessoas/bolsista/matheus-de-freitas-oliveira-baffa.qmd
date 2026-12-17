@@ -14,12 +14,12 @@ about:
     - icon: link
       text: Lattes
       href: "http://lattes.cnpq.br/1593854719397003"
-    - icon: mortarboard
-      text: scholar
-      href: ""
     - icon: bank
       text: Instituição
       href: "http://www.usp.br"
+    - icon: person-badge
+      text: ORCID
+      href: "https://orcid.org/0000-0003-0335-7358"
 ---
 
 ```{=html}
@@ -46,3 +46,16 @@ Visão Computacional, Aprendizagem de Máquina, Processamento e Análise de Imag
 ### Atuação no Projeto
 
 Desenvolvimento de técnicas de analise de imagem de cortes patológicos em HE, por técnicas de aprendizado de maquina profundo.
+
+<!-- INTERAS:AUTO-START -->
+### Indicadores Bibliométricos (OpenAlex)
+
+- **Índice h:** 8 | **Índice i10:** 5 | **Citações:** 261 | **Obras indexadas:** 40
+
+### Publicações no INTERAS (4)
+
+- **2026** — [Exploratory Study on Mastitis Identification in Bovine Udders Using Thermography](/publicacoes/artigos/louzada_exploratory_2026.qmd) (*Electronic System of Publishing Periodicals (Federal University of Rio Grande do Sul)*)
+- **2025** — [A comparative analysis of deep learning architectures for thyroid tissue classification with hyperspectral imaging](/publicacoes/artigos/baffa_comparative_2025.qmd) (*Scientific Reports*)
+- **2024** — [Deep neural networks can differentiate thyroid pathologies on infrared hyperspectral images](/publicacoes/artigos/baffa_deep_2024.qmd) (*Computer Methods and Programs in Biomedicine*)
+- **2023** — [Histopathological diagnosis of colon cancer using micro-FTIR hyperspectral imaging and deep learning](/publicacoes/artigos/muniz_histopathological_2023.qmd) (*Computer Methods and Programs in Biomedicine*)
+<!-- INTERAS:AUTO-END -->

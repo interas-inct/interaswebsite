@@ -2,26 +2,24 @@
 title: "Thyrotropin Modulates Calcium Handling and Contractility in Adult Cardiac Myocytes"
 date: 2025-11-01
 author:
-  - name: Sepúlveda, Marisa
-  - name: Racioppi, Florencia
-  - name: Burgos, Juan Ignacio
-  - name: Murillo, Alexandra
-  - name: Fernandez-Ruocco, Julieta
-  - name: Gonano, Luis
-  - name: Neiman, Gabriel
-  - name: Miriuka, Santiago
-  - name: Fellet, Andrea
-  - name: Casis, Oscar
-  - name: Medei, Emiliano
-  - name: Colareda, German
-  - name: Vila Petroff, Martín
-abstract: > 
-  Resumo não disponível.
+  - name: "Marisa Sepúlveda"
+  - name: "Florencia Racioppi"
+  - name: "Juan Ignacio Burgos"
+  - name: "Alexandra Murillo"
+  - name: "Julieta Fernandez-Ruocco"
+  - name: "Luis Gonano"
+  - name: "Gabriel Neiman"
+  - name: "Santiago Miriuka"
+  - name: "Andrea Fellet"
+  - name: "Oscar Casis"
+  - name: "Emiliano Medei"
+  - name: "German Colareda"
+  - name: "Martín Vila Petroff"
 categories: [Artigo]
 citation: 
   container-title: "Heart, Lung and Circulation"
-  volume: 34
-  issue: 11
+  volume: "34"
+  issue: "11"
   doi: "10.1016/j.hlc.2025.07.009"
 ---
 

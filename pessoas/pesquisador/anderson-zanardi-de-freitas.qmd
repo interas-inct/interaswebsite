@@ -20,6 +20,9 @@ about:
     - icon: bank
       text: Instituição
       href: "http://www.ipen.br"
+    - icon: person-badge
+      text: ORCID
+      href: "https://orcid.org/0000-0002-5018-9126"
 ---
 
 ```{=html}
@@ -46,3 +49,43 @@ Médotos de Diagnóstico Ópticos, Prop. Óticas e Espectrosc. da Mat. Condens; 
 ### Atuação no Projeto
 
 Gerenciar os experimentos envolvendo a técnica de tomografia por coerência óptica para realização de caracterizações morfológicas e funcionais (microfluxo) de tecidos biológicos (biópsia óptica), envolvendo as técnicas de fluxometria doppler e laser speckle. Coordenar os experimentos no IPEN, envolvendo caracterização espectral de tecidos biológicos por meio de espalhamento Raman em escala micrométrica e nanométrica com a utilização das técnicas TERS (Tip Enhanced Raman Spectroscopy) e SNOM.
+
+<!-- INTERAS:AUTO-START -->
+### Indicadores Bibliométricos (OpenAlex)
+
+- **Índice h:** 26 | **Índice i10:** 55 | **Citações:** 2434 | **Obras indexadas:** 175
+
+### Publicações no INTERAS (31)
+
+- **2026** — [Anthropogenic Contaminants in Commercial Fish from Brazil and Mozambique: µ-Raman Characterization and Market-Associated Distribution Patterns](/publicacoes/artigos/taque_anthropogenic_2026.qmd) (*Microplastics*)
+- **2026** — [Spatial mapping of defensive toxins in the cutaneous glands of toad (Rhinella icterica) using optical coherence tomography and Raman microspectroscopy](/publicacoes/artigos/ribeiro_spatial_2026.qmd) (*Scientific Reports*)
+- **2026** — [Microplastic distribution and potential ecological risk in the Amazon River estuary: No detectable differences in composition among environmental compartments in a mesotidal, high-discharge system](/publicacoes/artigos/guimaraes_microplastic_2026.qmd) (*Regional Studies in Marine Science*)
+- **2026** — [Microplastics in the sediment of the Amazonian fluvio-estuarine system: Possible influences of sediment characteristics on microplastics composition](/publicacoes/artigos/costa_microplastics_2026.qmd) (*Regional Studies in Marine Science*)
+- **2026** — [Microplastic Occurrence in Foragers of Two Neotropical Bee Species (Apidae: Meliponini) from the Eastern Amazon](/publicacoes/artigos/lopes_microplastic_2026.qmd) (*Water Air & Soil Pollution*)
+- **2026** — [Short-term depuration reduces the levels of microplastics of a commercial mussel from Eastern Amazon](/publicacoes/artigos/rodrigues_short_2026.qmd) (*Environmental Science and Pollution Research*)
+- **2026** — [Molecular Raman signatures of fiber types in mouse soleus muscle](/publicacoes/artigos/batista_molecular_2026.qmd) (*Spectrochimica Acta Part A Molecular and Biomolecular Spectroscopy*)
+- **2026** — [Surface mechanisms governing long-term stability of GEM detectors in CO2-based gaseous mixtures](/publicacoes/artigos/silva_surface_2026.qmd) (*Nuclear Instruments and Methods in Physics Research Section A Accelerators Spectrometers Detectors and Associated Equipment*)
+- **2026** — [Microplastic contamination in tadpoles (Anura) in the Brazilian Amazon](/publicacoes/artigos/araujo_microplastic_2026.qmd) (*Scientific Reports*)
+- **2026** — [Revealing microplastic and anthropogenic microparticles contamination in tidal blue carbon ecosystems from eastern Brazil](/publicacoes/artigos/zanetti_revealing_2026.qmd) (*Marine Pollution Bulletin*)
+- **2026** — [Microplastics and POPs on the Southwestern Atlantic deep-sea floor: a study of megafauna and sediments](/publicacoes/artigos/stefanelli-silva_microplastics_2026.qmd) (*Marine Pollution Bulletin*)
+- **2026** — [Urban River Microplastics as Vectors for Pharmaceutical Contaminants in a Savannah Region (Caatinga Biome)](/publicacoes/artigos/santos_urban_2026.qmd) (*Microplastics*)
+- **2025** — [The effect of gamma-irradiated recycled polyolefins as asphalt binder modifiers](/publicacoes/artigos/pinheiro_effect_2025.qmd) (*Road Materials and Pavement Design*)
+- **2025** — [Microplastic Deposits Prediction on Urban Sandy Beaches: Integrating Remote Sensing, GNSS Positioning, µ-Raman Spectroscopy, and Machine Learning Models](/publicacoes/artigos/ferreira_microplastic_2025.qmd) (*Microplastics*)
+- **2025** — [First record of microplastic contamination in adult endemic amazonian anuran species](/publicacoes/artigos/e_souza-ferreira_first_2025.qmd) (*Scientific Reports*)
+- **2025** — [Photodynamic therapy as a strategic ally in radiotherapy for triple-negative breast cancer: the importance of treatment order](/publicacoes/artigos/silva_photodynamic_2025.qmd) (*Breast Cancer Research and Treatment*)
+- **2025** — [Forensic determination of adhesive vinyl microplastics in urban soils](/publicacoes/artigos/sebastiao_forensic_2025.qmd) (*Journal of Environmental Management*)
+- **2024** — [Recognizing microplastic deposits on sandy beaches by altimetric positioning, μ-Raman spectroscopy and multivariate statistical models](/publicacoes/artigos/ferreira_recognizing_2024.qmd) (*Marine Pollution Bulletin*)
+- **2024** — [Morphodynamics drive the transport and accumulation of anthropogenic microparticles in tropical coastal depositional systems in southeastern Brazil](/publicacoes/artigos/furlan_morphodynamics_2024.qmd) (*Science of The Total Environment*)
+- **2024** — [Combination of Micro‐Raman and Infrared Spectroscopy to Identify Intriguing Case of Aged Microplastics of Estuarine Sediments](/publicacoes/artigos/dos_santos_combination_2024.qmd) (*Macromolecular Symposia*)
+- **2024** — [Autocorrelation Optical Coherence Tomography (Au-OCT) of Complex Morphologies and Moving Samples](/publicacoes/artigos/raele_autocorrelation_2024.qmd) (*Brazilian Journal of Physics*)
+- **2024** — [Improved relative gain in Nd3+doped GeO2-PbO glass with double waveguides irradiated by femtosecond laser micromachining and decorated with Au nanoparticles](/publicacoes/artigos/bordon_improved_2024.qmd) (*Journal of Luminescence*)
+- **2024** — [Strong Raman enhancement in structured colloids: localization of light](/publicacoes/artigos/dipold_strong_2024.qmd) (*Journal of the Optical Society of America B*)
+- **2024** — [Comparison of biofilm models for producing artificial active white spot lesions](/publicacoes/artigos/araujo_comparison_2024.qmd) (*Journal of Applied Oral Science*)
+- **2023** — [Sub-10 nm Nanoparticle Detection Using Multi-Technique-Based Micro-Raman Spectroscopy](/publicacoes/artigos/bereczki_sub-10_2023.qmd) (*Polymers*)
+- **2023** — [(U)SAXS characterization of porous microstructure of chert: insights into organic matter preservation](/publicacoes/artigos/munoz_usaxs_2023.qmd) (*Journal of Applied Crystallography*)
+- **2023** — [Noninvasive Red Laser Intervention before Radiotherapy of Triple-negative Breast Cancer in a Murine Model](/publicacoes/artigos/silva_noninvasive_2023.qmd) (*Radiation Research*)
+- **2023** — [Optical coherence tomography (OCT) for the analysis of zirconia crystalline phase transformation](/publicacoes/artigos/arata_found_optical_2023.qmd) (*Materialia*)
+- **2023** — [New Insights in Phenothiazinium-Mediated Photodynamic Inactivation of Candida Auris](/publicacoes/artigos/silva_new_2023.qmd) (*Journal of Fungi*)
+- **2023** — [Effect of Silver Nanoparticles on the Optical Properties of Double Line Waveguides Written by fs Laser in Nd3+-Doped GeO2-PbO Glasses](/publicacoes/artigos/bordon_effect_2023.qmd) (*Nanomaterials*)
+- **2023** — [Princípios fisicos básicos do exame de tomografia de coerência óptica](/publicacoes/artigos/santos_martins_principios_2023.qmd) (*Revista Brasileira de Ensino de Física*)
+<!-- INTERAS:AUTO-END -->

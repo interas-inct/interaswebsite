@@ -1,0 +1,29 @@
+---
+title: "Avaliação da ação antioxidante e citotoxicológica do extrato etanólico de Hamelia patens Jacq. em células NIH 3T3"
+date: 2023-10-20
+author:
+  - name: "Gabriela Rodrigues Oliveira"
+  - name: "Vinícius Bednarczuk de Oliveira"
+  - name: "Regiane Stafim da Cunha"
+  - name: "Edson José Mazarotto"
+  - name: "Paulo Cézar Gregório"
+  - name: "Giane Favretto"
+abstract: >
+  A Hamelia patens Jacq (H. patens), espécie de planta medicinal pertencente à família Rubiaceae, é conhecida pelo seu crescimento fácil em diversos tipos de solos, suas propriedades curativas para muitas patologias, desde feridas expostas até tumores e diabetes. Por ser uma planta muito versátil, utilizada para diversos fins, já foram realizados muitos testes comprovando sua eficácia em tratamentos importantes, utilizando todas as suas partes, como raiz, folhas e flor. O objetivo deste estudo foi avaliar a capacidade antioxidante in vitro e os efeitos citotóxicos do extrato etanólico de H. patens em células NIH/3T3. A análise dos compostos fitoquímicos da planta foi realizada por CLAE (Cromatografia Líquida de Alta Performance). A viabilidade celular foi avaliada pelo ensaio de MTT. A proliferação celular foi realizada com o método de cristal violeta. A atividade antioxidante foi avaliada pelo método de sequestro de radicais livres (DPPH). Os espectros de ultravioleta obtidos por CLAE apresentaram características de flavonoides. A viabilidade celular reduziu significativamente em células tratadas com extrato etanólico de H. patens (EEHP) na concentração de 100 µg/mL, 500 µg/mL e 1000 µg/mL. A proliferação celular demonstrou um aumento significativo em células tratadas com 10 µg/mL. Nossos resultados demonstram que o EEHP possui compostos flavônicos, baixa citotoxicidade nas concentrações de 10 µg/mL e 50 µg/mL, e um significativo poder proliferativo, o que sugere ter propriedades cicatrizantes e poder antioxidante. Além disso, nossos resultados contribuem para a pesquisa de novos alvos terapêuticos, e estudos futuros relacionados a esta espécie.
+categories: [Artigo]
+citation: 
+  container-title: "Brazilian Journal of Implantology and Health Sciences"
+  volume: "5"
+  issue: "5"
+  doi: "10.36557/2674-8169.2023v5n5p1407-1422"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Avaliação da ação antioxidante e citotoxicológica do extrato etanólico de Hamelia patens Jacq. em células NIH 3T3</li>
+  </ol>
+</nav>
+```

@@ -2,20 +2,18 @@
 title: "The brightness of lectins conjugated to quantum dots"
 date: 2025-04-01
 author:
-  - name: Lima, João V. A.
-  - name: Oliveira, Weslley F.
-  - name: Silva, Abdênego R.
-  - name: Melo, Francisco P. T.
-  - name: Ribeiro, Martha S.
-  - name: Cabral Filho, Paulo E.
-  - name: Fontes, Adriana
-abstract: > 
-  Resumo não disponível.
+  - name: "João V. A. Lima"
+  - name: "Weslley F. Oliveira"
+  - name: "Abdênego R. Silva"
+  - name: "Francisco P. T. Melo"
+  - name: "Martha S. Ribeiro"
+  - name: "Paulo E. Cabral Filho"
+  - name: "Adriana Fontes"
 categories: [Artigo]
 citation: 
   container-title: "Biophysical Reviews"
-  volume: 17
-  issue: 2
+  volume: "17"
+  issue: "2"
   doi: "10.1007/s12551-025-01283-0"
 ---
 

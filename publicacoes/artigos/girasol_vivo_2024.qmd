@@ -2,20 +2,18 @@
 title: "In vivo attenuation profile of 660 nm and 830 nm wavelengths on human elbow skin and calcaneus tendon of different phototypes"
 date: 2024-01-09
 author:
-  - name: Girasol, Carlos Eduardo
-  - name: Moraes, José Miguel Andrade Ferraz
-  - name: Bachmann, Luciano
-  - name: Alfredo, Damião Miranda Ngonga
-  - name: Barbosa, Rafael Inácio
-  - name: De Oliveira Guirro, Elaine Caldeira
-  - name: De Jesus Guirro, Rinaldo Roberto
-abstract: > 
-  Resumo não disponível.
+  - name: "Carlos Eduardo Girasol"
+  - name: "José Miguel Andrade Ferraz Moraes"
+  - name: "Luciano Bachmann"
+  - name: "Damião Miranda Ngonga Alfredo"
+  - name: "Rafael Inácio Barbosa"
+  - name: "Elaine Caldeira De Oliveira Guirro"
+  - name: "Rinaldo Roberto De Jesus Guirro"
 categories: [Artigo]
 citation: 
   container-title: "Lasers in Medical Science"
-  volume: 39
-  issue: 1
+  volume: "39"
+  issue: "1"
   doi: "10.1007/s10103-023-03955-3"
 ---
 

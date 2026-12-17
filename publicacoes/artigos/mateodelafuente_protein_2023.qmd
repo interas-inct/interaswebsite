@@ -1,0 +1,27 @@
+---
+title: "The protein environment restricts the intramolecular charge transfer character of the luciferine/luciferase complex"
+date: 2023-06-21
+author:
+  - name: "Henar Mateo‐delaFuente"
+  - name: "Davide Avagliano"
+  - name: "Marco Garavelli"
+  - name: "Juan José Nogueira"
+abstract: >
+  The electronic characterization of the luciferine/luciferase complex is fundamental to tune its photophysical properties and develop more efficient devices based on this luminiscent system. Here, we apply molecular dynamics simulations, hybrid quantum mechanics/molecular mechanics (QM/MM) calculations and transition density analysis to compute the absorption and emission spectra of luciferine/luciferase and analyze the nature of the relevant electronic state and its behaviour with the intramolecular and intermolecular degrees of freedom. It is found that the torsional motion of the chromophore is hampered by the presence of the enzyme, reducing the intramolecular charge transfer nature of the absorbing and emitting state. In addition, such a reduced charge transfer character does not correlate in a strong way neither with the intramolecular motion of the chromophore nor with the chromophore/amino-acid distances. However, the presence of a polar environment around the oxygen atom of the thiazole ring of the oxyluciferin, coming from both the protein and the solvent, enhances the charge transfer character of the emitting state.
+categories: [Artigo]
+citation: 
+  container-title: "Physical Chemistry Chemical Physics"
+  volume: "25"
+  issue: "24"
+  doi: "10.1039/d3cp01387a"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">The protein environment restricts the intramolecular charge transfer character of the luciferine/luciferase complex</li>
+  </ol>
+</nav>
+```

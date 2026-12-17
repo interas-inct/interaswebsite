@@ -1,0 +1,28 @@
+---
+title: "Intramolecular through-space heavy-atom effect in multiresonant thermally activated delayed fluorescence emitters with [2.2]paracyclophane"
+date: 2026-03-10
+author:
+  - name: "Yan Xu"
+  - name: "Hassan Hafeez"
+  - name: "Wenrui Wang"
+  - name: "Ifor D. W. Samuel"
+  - name: "Eli Zysman‐Colman"
+abstract: >
+  Intramolecular through-space heavy-atom effect enabled by bromine accelerates reverse intersystem crossing in multiresonant thermally activated delayed fluorescence emitters.
+categories: [Artigo]
+citation: 
+  container-title: "Organic Chemistry Frontiers"
+  volume: "13"
+  issue: "13"
+  doi: "10.1039/d6qo00318d"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Intramolecular through-space heavy-atom effect in multiresonant thermally activated delayed fluorescence emitters with [2.2]paracyclophane</li>
+  </ol>
+</nav>
+```

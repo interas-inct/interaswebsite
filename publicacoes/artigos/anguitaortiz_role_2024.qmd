@@ -1,0 +1,25 @@
+---
+title: "Role of Hydration and Amino Acid Interactions on the Ion Permeation Mechanism in the hNaV1.5 Channel"
+date: 2024-12-17
+author:
+  - name: "Nuria Anguita‐Ortiz"
+  - name: "Juan José Nogueira"
+abstract: >
+  This study explores the ion selectivity and conduction mechanisms of the hNaV1.5 sodium channel using classical molecular dynamics simulations under an externally applied electric field. Our findings reveal distinct conduction mechanisms for Na+ and K+, primarily driven by differences in their hydration states when they diffuse close to the channel's selective filter (DEKA) and extracellular ring (EEDD). The Na+ ions undergo partial dehydration in the EEDD region, followed by a rehydration step in the DEKA ring, resulting in longer retention times and a deeper free energy minimum compared to K+. Conversely, the K+ ions exhibit a continuous dehydration process, facilitating a smoother passage through these key regions. These results indicate that ion selectivity and conductance are primarily governed by solvation dynamics, which, in turn, depend on the interactions with key charged residues within the channel. Additionally, we show that the delicate energetic balance between the interactions of the ions with the protein residues and with their solvation shells during the dehydration and rehydration processes is not properly captured by the force field. As a consequence, the selectivity of the channel is not well described, indicating that more accurate computational models must be applied to simulate ion conduction through eukaryotic NaV channels.
+categories: [Artigo]
+citation: 
+  container-title: "Biochemistry"
+  volume: "64"
+  issue: "1"
+  doi: "10.1021/acs.biochem.4c00664"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Role of Hydration and Amino Acid Interactions on the Ion Permeation Mechanism in the hNaV1.5 Channel</li>
+  </ol>
+</nav>
+```

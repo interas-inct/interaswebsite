@@ -1,0 +1,32 @@
+---
+title: "Immune responses following myocardial infarction in aged mice"
+date: 2026-09-28
+author:
+  - name: "Ebram Tharwat Melika"
+  - name: "DiyaaElDin Ashour"
+  - name: "Marc Appel"
+  - name: "Daphne Steder"
+  - name: "Panagiota Arampatzi"
+  - name: "Thorsten Bischler"
+  - name: "Lisa Popiolkowski"
+  - name: "Ulrich Hofmann"
+  - name: "Stefan Frantz"
+  - name: "Gustavo Campos Ramos"
+abstract: >
+  Aging is a major risk factor for cardiovascular diseases and is often accompanied by systemic alterations of the immune system, such as the accumulation of terminally differentiated T cells, clonal hematopoiesis of intermediate potential, and dysregulated production of pro-inflammatory cytokines. However, how the aging immune system impacts post-myocardial infarction (MI) repair remains poorly understood. In the present study, we compared the post-MI inflammatory responses in 2- and 18-month-old C57BL/6J mice of both sexes and monitored the distribution of interferon-gamma (IFN-γ) producing cells in these conditions using Ifng-eYFP reporter mice. Our results show a conserved IFN-γ production signature both in mice and humans during physiological aging. In mice, the aging myocardium exhibited increased pro-inflammatory gene expression signature with increased recruitment of IFN-γ-expressing T cells following MI. Moreover, while this age-related inflammation had little impact in the acute post-MI responses, a persistent IFN-γ-production signature observed in elderly mice was associated with an aggravation of chronic adverse cardiac remodeling. Taken together, our results indicate that age-related smoldering inflammation may fuel the long-term progression of ischemic heart failure.
+categories: [Artigo]
+citation: 
+  container-title: "Journal of Molecular and Cellular Cardiology"
+  volume: "220"
+  doi: "10.1016/j.yjmcc.2026.09.008"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Immune responses following myocardial infarction in aged mice</li>
+  </ol>
+</nav>
+```

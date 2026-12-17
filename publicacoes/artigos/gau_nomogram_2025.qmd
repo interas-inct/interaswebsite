@@ -1,0 +1,45 @@
+---
+title: "Nomogram for estimation of the locoregional control and survival benefit following post-operative radiation therapy for pN0 oral cavity cancer."
+date: 2025-05-01
+author:
+  - name: "Max Gau"
+  - name: "Jie Su"
+  - name: "Shao Hui Huang"
+  - name: "Fatimah A. Alfaraj"
+  - name: "Robert Oslon"
+  - name: "Gustavo Nader Marta"
+  - name: "Luiz Paulo Kowalski"
+  - name: "Hugo Fontan Köhler"
+  - name: "Leandro Luongo Matos"
+  - name: "Fábio Ynoe de Moraes"
+  - name: "Wei Xu"
+  - name: "Enrique Sanz‐García"
+  - name: "Ezra Hahn"
+  - name: "John J. Kim"
+  - name: "Andrew J. McPartlin"
+  - name: "Brian O’Sullivan"
+  - name: "Chiaojung Jillian Tsai"
+  - name: "John N. Waldron"
+  - name: "Eitan Prisman"
+  - name: "Jonathan C. Irish"
+  - name: "Christopher M. K. L. Yao"
+  - name: "John R. de Almeida"
+  - name: "David Goldstein"
+  - name: "Andrew J. Hope"
+  - name: "Ali Hosni"
+categories: [Artigo]
+citation: 
+  container-title: "Radiotherapy and Oncology"
+  volume: "206"
+  doi: "10.1016/s0167-8140(25)00598-5"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Nomogram for estimation of the locoregional control and survival benefit following post-operative radiation therapy for pN0 oral cavity cancer.</li>
+  </ol>
+</nav>
+```

@@ -20,6 +20,9 @@ about:
     - icon: bank
       text: Instituição
       href: "http://www.ufu.br"
+    - icon: person-badge
+      text: ORCID
+      href: "https://orcid.org/0000-0003-3438-3735"
 ---
 
 ```{=html}
@@ -46,3 +49,17 @@ Prop. Óticas e Espectrosc. da Mat. Condens; Outras Inter. da Mat. com Rad. e Pa
 ### Atuação no Projeto
 
 Obter protocolos clínicos com resultado terapêutico in-vivo baseado no conhecimento da localização e concentração de cromóforos no tecido cutâneo (oxi-hemoglobina, deoxi-hemoglobina, água, melanina e lipídios). Desenvolvemos método inovador no Brasil in-vivo não-invasivo para determinar a concentração desses cromóforos e sua distribuição espacial, por meio da reconstituição da imagem óptica difusa utilizando redes neurais artificiais para o mapeamento e diagnóstico de tumores e lesões de tecidos. Detectar quantitativa e não-invasiva da absorção óptica e do espalhamento em tecidos. A técnica de imagem no domínio da frequência espacial (SFDI) irá funcionar como um dispositivo aplicado à Medicina, promovendo grande impacto com o desenvolvimento de estudos ligados ao diagnóstico óptico precoce de tecidos e também mapeamento de tumores cutâneos in-vivo. Na área tecnológica, a também será utilizada para realizar tomografía óptica de tecidos.
+
+<!-- INTERAS:AUTO-START -->
+### Indicadores Bibliométricos (OpenAlex)
+
+- **Índice h:** 15 | **Índice i10:** 25 | **Citações:** 780 | **Obras indexadas:** 89
+
+### Publicações no INTERAS (5)
+
+- **2026** — [Sn-driven (micro)structural evolution, electrical response and enhanced optical properties in lead-free Bi0.5Na0.5TiO3–K0.5Bi0.5TiO3 based ceramics](/publicacoes/artigos/mariano_driven_2026.qmd) (*Ceramics International*)
+- **2026** — [Portable spatial frequency Domain imaging using Open-source tools](/publicacoes/artigos/sampaio_portable_2026.qmd) (*Instrumentation Science & Technology*)
+- **2024** — [Comparison of 2 methods for sterilization of filtering facepiece respirators worn for extended periods during the COVID-19 pandemic: An experimental laboratory study](/publicacoes/artigos/costa_comparison_2024.qmd) (*American Journal of Infection Control*)
+- **2024** — [Avaliação do teor de gordura no leite utilizando métodos ópticos](/publicacoes/artigos/paiva_avaliacao_2024.qmd) (*OBSERVATÓRIO DE LA ECONOMÍA LATINOAMERICANA*)
+- **2024** — [Innovative methodology for noninvasive spatial mapping of gold nanoparticle distribution in tissues: potential applications in biomedical imaging and therapy](/publicacoes/artigos/mendes_innovative_2024.qmd) (*Journal of the Optical Society of America A*)
+<!-- INTERAS:AUTO-END -->

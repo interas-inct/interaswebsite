@@ -14,9 +14,6 @@ about:
     - icon: link
       text: Lattes
       href: "http://lattes.cnpq.br/2871356997376739"
-    - icon: mortarboard
-      text: scholar
-      href: ""
     - icon: bank
       text: Instituição
       href: "https://biof.ufrj.br/"
@@ -46,3 +43,10 @@ Imunologia Celular, Biologia Molecular
 ### Atuação no Projeto
 
 Irá realizar experimentos de eletrofisiologia no contexto do presente projeto.
+
+<!-- INTERAS:AUTO-START -->
+### Publicações no INTERAS (2)
+
+- **2025** — [IL-1β enhances susceptibility to atrial fibrillation in mice by acting through resident macrophages and promoting caspase-1 expression](/publicacoes/artigos/moreno-loaiza_il-1_2025.qmd) (*Nature Cardiovascular Research*)
+- **2023** — [Congenital Midline Cervical Cleft and Thyroglossal Duct Fibrous Cord-Like, is There a Mixed Presentation?](/publicacoes/artigos/kruschewsky_congenital_2023.qmd) (*Journal of Craniofacial Surgery*)
+<!-- INTERAS:AUTO-END -->

@@ -2,22 +2,20 @@
 title: "Unraveling the structural, optoelectronic, and mechanical properties of calcium sulfate"
 date: 2026-04-01
 author:
-  - name: Santos, Marcelo F.S.
-  - name: Silva, Carlos H.P.
-  - name: Cavalcanti, Ivana M.G.A.
-  - name: Junot, Danilo O.
-  - name: Silva, Anderson M.B.
-  - name: Rezende, Marcos V.S.
-  - name: Novais, Érico R.P.
-  - name: Caldas, Linda V.E.
-  - name: Novais, Andréa L.F.
-  - name: Souza, Divanizia N.
-abstract: > 
-  Resumo não disponível.
+  - name: "Marcelo F.S. Santos"
+  - name: "Carlos H.P. Silva"
+  - name: "Ivana M.G.A. Cavalcanti"
+  - name: "Danilo O. Junot"
+  - name: "Anderson M.B. Silva"
+  - name: "Marcos V.S. Rezende"
+  - name: "Érico R.P. Novais"
+  - name: "Linda V.E. Caldas"
+  - name: "Andréa L.F. Novais"
+  - name: "Divanizia N. Souza"
 categories: [Artigo]
 citation: 
   container-title: "Computational Condensed Matter"
-  volume: 46
+  volume: "46"
   doi: "10.1016/j.cocom.2025.e01181"
 ---
 

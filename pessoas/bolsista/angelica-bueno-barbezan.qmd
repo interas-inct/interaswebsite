@@ -14,12 +14,12 @@ about:
     - icon: link
       text: Lattes
       href: "http://lattes.cnpq.br/4235669025751681"
-    - icon: mortarboard
-      text: scholar
-      href: ""
     - icon: bank
       text: Instituição
       href: "http://www.ipen.br"
+    - icon: person-badge
+      text: ORCID
+      href: "https://orcid.org/0000-0001-7615-9091"
 ---
 
 ```{=html}
@@ -46,3 +46,15 @@ Nanobraquiterapia, Radiofármacos, Irradiação de Alimentos, Análises Clínica
 ### Atuação no Projeto
 
 Ensaios de citotoxicidade in vitro; ensaios em modelo animal de tumor de próstata; associação da Terapia com Laser de Baixa Potência (TLBP) à nanobraquiterapia in vivo; desenvolvimento de ensaios pré-clínicos de câncer de próstata para investigar o efeito biológico da associação das radiações ionizante e não ionizante.
+
+<!-- INTERAS:AUTO-START -->
+### Indicadores Bibliométricos (OpenAlex)
+
+- **Índice h:** 6 | **Índice i10:** 4 | **Citações:** 275 | **Obras indexadas:** 20
+
+### Publicações no INTERAS (3)
+
+- **2025** — [Evaluation of<sup>198</sup> Au Nanoparticles Coated with Gum Arabic for Prostate Cancer: A Contextual Comparison with BSA-Coated](/publicacoes/artigos/barbezan_evaluation_2025.qmd) (*ACS Omega*)
+- **2024** — [Review of Advances in Coating and Functionalization of Gold Nanoparticles: From Theory to Biomedical Application](/publicacoes/artigos/arcos_rosero_review_2024.qmd) (*Pharmaceutics*)
+- **2024** — [Radioactive gold nanoparticles coated with BSA: A promising approach for prostate cancer treatment](/publicacoes/artigos/barbezan_radioactive_2024.qmd) (*Nanotheranostics*)
+<!-- INTERAS:AUTO-END -->

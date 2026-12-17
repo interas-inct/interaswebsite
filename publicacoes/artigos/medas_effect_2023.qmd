@@ -2,512 +2,510 @@
 title: "Effect of the COVID-19 pandemic on surgery for indeterminate thyroid nodules (THYCOVID): a retrospective, international, multicentre, cross-sectional study"
 date: 2023-06-01
 author:
-  - name: Medas, Fabio
-  - name: Dobrinja, Chiara
-  - name: Al-Suhaimi, Ebtesam Abdullah
-  - name: Altmeier, Julia
-  - name: Anajar, Said
-  - name: Arikan, Akif Enes
-  - name: Azaryan, Irina
-  - name: Bains, Lovenish
-  - name: Basili, Giancarlo
-  - name: Bolukbasi, Hakan
-  - name: Bononi, Marco
-  - name: Borumandi, Farzad
-  - name: Bozan, Mehmet Buğra
-  - name: Brenta, Gabriela
-  - name: Brunaud, Laurent
-  - name: Brunner, Maximilian
-  - name: Buemi, Antoine
-  - name: Canu, Gian Luigi
-  - name: Cappellacci, Federico
-  - name: Cartwright, Sara Burchfield
-  - name: Castells Fusté, Ignasi
-  - name: Cavalheiro, Beatriz
-  - name: Cavallaro, Giuseppe
-  - name: Chala, Andres
-  - name: Chan, Shun Yan Bryant
-  - name: Chaplin, John
-  - name: Cheema, Mustafa Sajjad
-  - name: Chiapponi, Costanza
-  - name: Chiofalo, Maria Grazia
-  - name: Chrysos, Emmanuel
-  - name: D'Amore, Annamaria
-  - name: De Cillia, Michael
-  - name: De Crea, Carmela
-  - name: De Manzini, Nicolò
-  - name: De Matos, Leandro Luongo
-  - name: De Pasquale, Loredana
-  - name: Del Rio, Paolo
-  - name: Demarchi, Marco Stefano
-  - name: Dhiwakar, Muthuswamy
-  - name: Donatini, Gianluca
-  - name: Dora, Jose Miguel
-  - name: D'Orazi, Valerio
-  - name: Doulatram Gamgaram, Viyey Kishore
-  - name: Eismontas, Vitalijus
-  - name: Kabiri, El Hassane
-  - name: El Malki, Hadj Omar
-  - name: Elzahaby, Islam
-  - name: Enciu, Octavian
-  - name: Eskander, Antoine
-  - name: Feroci, Francesco
-  - name: Figueroa-Bohorquez, David
-  - name: Filis, Dimitrios
-  - name: Gorostidi, François
-  - name: Frías-Fernández, Pedro
-  - name: Gamboa-Dominguez, Armando
-  - name: Genc, Volkan
-  - name: Giordano, Davide
-  - name: Gómez-Pedraza, Antonio
-  - name: Graceffa, Giuseppa
-  - name: Griffin, James
-  - name: Guerreiro, Sofia Cuco
-  - name: Gupta, Karan
-  - name: Gupta, Keshav Kumar
-  - name: Gurrado, Angela
-  - name: Hajiioannou, Jiannis
-  - name: Hakala, Tommi
-  - name: Harahap, Wirsma Arif
-  - name: Hargitai, Lindsay
-  - name: Hartl, Dana
-  - name: Hellmann, Andrzej
-  - name: Hlozek, Jiri
-  - name: Hoang, Van Trung
-  - name: Iacobone, Maurizio
-  - name: Innaro, Nadia
-  - name: Ioannidis, Orestis
-  - name: Jang, J H Isabelle
-  - name: Xavier-Junior, Jose Candido
-  - name: Jovanovic, Milan
-  - name: Kaderli, Reto Martin
-  - name: Kakamad, Fahmi
-  - name: Kaliszewski, Krzysztof
-  - name: Karamanliev, Martin
-  - name: Katoh, Hiroshi
-  - name: Košec, Andro
-  - name: Kovacevic, Bozidar
-  - name: Kowalski, Luiz Paulo
-  - name: Králik, Robert
-  - name: Yadav, Sanjay Kumar
-  - name: Kumorová, Adriána
-  - name: Lampridis, Savvas
-  - name: Lasithiotakis, Konstantinos
-  - name: Leclere, Jean-Christophe
-  - name: Leong, Eugene Kwong Fei
-  - name: Leow, Melvin Khee-Shing
-  - name: Lim, James Y
-  - name: Lino-Silva, Leonardo S
-  - name: Liu, Shirley Yuk Wah
-  - name: Llorach, Núria Perucho
-  - name: Lombardi, Celestino Pio
-  - name: López-Gómez, Javier
-  - name: Lori, Eleonora
-  - name: Quintanilla-Dieck, Lourdes
-  - name: Lucchini, Roberta
-  - name: Madani, Amin
-  - name: Manatakis, Dimitrios
-  - name: Markovic, Ivan
-  - name: Materazzi, Gabriele
-  - name: Mazeh, Haggi
-  - name: Mercante, Giuseppe
-  - name: Meyer-Rochow, Goswin Yason
-  - name: Mihaljevic, Olgica
-  - name: Miller, Julie A
-  - name: Minuto, Michele
-  - name: Monacelli, Massimo
-  - name: Mulita, Francesk
-  - name: Mullineris, Barbara
-  - name: Muñoz-de-Nova, José Luis
-  - name: Muradás Girardi, Fábio
-  - name: Nader, Saki
-  - name: Napadon, Tangjaturonrasme
-  - name: Nastos, Constantinos
-  - name: Offi, Chiara
-  - name: Ronen, Ohad
-  - name: Oragano, Luigi
-  - name: Orois, Aida
-  - name: Pan, Yongqin
-  - name: Panagiotidis, Emmanouil
-  - name: Panchangam, Ramakanth Bhargav
-  - name: Papavramidis, Theodosios
-  - name: Parida, Pradipta Kumar
-  - name: Paspala, Anna
-  - name: Pérez, Òscar Vidal
-  - name: Petrovic, Sabrina
-  - name: Raffaelli, Marco
-  - name: Ramacciotti, Constanza Fernanda
-  - name: Ratia Gimenez, Tomas
-  - name: Rivo Vázquez, Ángel
-  - name: Roh, Jong-Lyel
-  - name: Rossi, Leonardo
-  - name: Sanabria, Alvaro
-  - name: Santeerapharp, Alena
-  - name: Semenov, Arseny
-  - name: Seneviratne, Sanjeewa
-  - name: Serdar, Altinay
-  - name: Sheahan, Patrick
-  - name: Sheppard, Sean C
-  - name: Slotcavage, Rachel L
-  - name: Smaxwil, Constantin
-  - name: Kim, Soo Young
-  - name: Sorrenti, Salvatore
-  - name: Spartalis, Eleftherios
-  - name: Sriphrapradang, Chutintorn
-  - name: Testini, Mario
-  - name: Turk, Yigit
-  - name: Tzikos, George
-  - name: Vabalayte, Kristina
-  - name: Vargas-Osorio, Kelly
-  - name: Vázquez Rentería, Rafael Sebastián
-  - name: Velázquez-Fernández, David
-  - name: Vithana, Sanura Malinda Pallegoda
-  - name: Yücel, Levent
-  - name: Yulian, Erwin Danil
-  - name: Zahradnikova, Petra
-  - name: Zarogoulidis, Paul
-  - name: Ziablitskaia, Evgeniia
-  - name: Zolotoukho, Anna
-  - name: Calò, Pietro Giorgio
-  - name: Abdallah, A
-  - name: Abentroth, Al
-  - name: Acheimastos, V
-  - name: Agunaoun, M
-  - name: Al Bisher, Hm
-  - name: Al Ghuzlan, A
-  - name: Alakus, H
-  - name: Alkan, M
-  - name: Almaraz Almaraz, Mc
-  - name: Amram, K
-  - name: Anesidis, S
-  - name: Anestiadou, E
-  - name: Angelucci, D
-  - name: Ansaldo, Gl
-  - name: Antonopoulou, Mi
-  - name: Arciniegas, M
-  - name: Armellin, C
-  - name: Arredondo Saldaña, G
-  - name: Astl, J
-  - name: Athanasakis, E
-  - name: Avenia, S
-  - name: Aydın, H
-  - name: Baba, B
-  - name: Babala, J
-  - name: Banús, Mv
-  - name: Barba-Valadez, La
-  - name: Barcons, Sv
-  - name: Battafarano, F
-  - name: Bayat, A
-  - name: Bella, Rmc
-  - name: Benariba, F
-  - name: Bernardi, S
-  - name: Bignami, Eg
-  - name: Bitenc, M
-  - name: Bitsianis, S
-  - name: Bolaños De La Torre, Jdd
-  - name: Bonati, E
-  - name: Bonetti, T
-  - name: Borges, Fa
-  - name: Bouchagier, K
-  - name: Boudina, M
-  - name: Bourial, A
-  - name: Breuskin, I
-  - name: Brock, P
-  - name: Bruns, C
-  - name: Burlacu, Mc
-  - name: Burton, T
-  - name: Buta, M
-  - name: Buzanakov, D
-  - name: Caliseo, C
-  - name: Callanan, D
-  - name: Calu, V
-  - name: Cameselle-Teijeiro, Jm
-  - name: Camilo-Junior, Dj
-  - name: Canberk, S
-  - name: Candalise, V
-  - name: Candanedo-Gonzalez, F
-  - name: Carrillo Lizarazo, Lj
-  - name: Carvalho, Gb
-  - name: Casallas, D
-  - name: Casolino, C
-  - name: Castellani, L
-  - name: Castillo Morales, C
-  - name: Chambon, G
-  - name: Chatzipavlidou, V
-  - name: Chernikov, R
-  - name: Chorti, A
-  - name: Chow, Tcm
-  - name: Chrisoulidou, A
-  - name: Chrysos, E
-  - name: Conrado-Neto, S
-  - name: Cordova García, D
-  - name: Corigliano, A
-  - name: Crocco, A
-  - name: Cuesta, A
-  - name: Čukman, M
-  - name: Curto, Ls
-  - name: Damilano, Ra
-  - name: D'Anna, R
-  - name: De, M
-  - name: De Virgilio, A
-  - name: Dellaportas, D
-  - name: Demarquet, L
-  - name: Devresse, A
-  - name: Di Meo, G
-  - name: Diaz Pedrero, R
-  - name: Dimitrov, D
-  - name: Dmitry, Z
-  - name: Domínguez Garijo, P
-  - name: Dulgeroglu, O
-  - name: Dural, Ac
-  - name: Eksi, A
-  - name: El Hammoumi, M
-  - name: El Kaoui, H
-  - name: Eleni, G
-  - name: Elliyanti, A
-  - name: Ersöz, Ş
-  - name: Escobar-Jiménez, M
-  - name: Fedorova, L
-  - name: Feeley, L
-  - name: Fernández Rodríguez, E
-  - name: Ferreli, F
-  - name: Filoia, A
-  - name: Fingeret, A
-  - name: Francescato, A
-  - name: Gaino, F
-  - name: Galiandro, F
-  - name: Gallegos-Hernández, Jf
-  - name: Garas, G
-  - name: García Lorenzo, F
-  - name: García-Chávez, Jp
-  - name: Gaudiello, M
-  - name: Gay, S
-  - name: Gerasimos, S
-  - name: Gerek, M
-  - name: Gervasi, R
-  - name: Giordano, A
-  - name: Gjeloshi, B
-  - name: Gocký, L
-  - name: Golubinskaya, E
-  - name: González Romero, S
-  - name: González-Mínguez, C
-  - name: Goran, M
-  - name: Gosman, A
-  - name: Granados Garcia, M
-  - name: Greco, E
-  - name: Grünbart, M
-  - name: Grützmann, R
-  - name: Guerlain, J
-  - name: Guirao, Xg
-  - name: Guzey, D
-  - name: Hajjij, A
-  - name: Hamdy, O
-  - name: Hameed, Ms
-  - name: Hauth, La
-  - name: Hernández-Acevedo, Jd
-  - name: Hernandez-Carrillo, Jf
-  - name: Hevilla Sánchez, F
-  - name: Hoi, H
-  - name: Hongkwon, K
-  - name: Hu Zhu, R
-  - name: Huang, E
-  - name: Hyeung Kyoo, K
-  - name: Ignjatovic, V
-  - name: Ioannidis, A
-  - name: Iossa, A
-  - name: Işık, A
-  - name: James, D
-  - name: Jung Hoon, L
-  - name: Kara, H
-  - name: Karajovic, J
-  - name: Kartini, D
-  - name: Khambri, D
-  - name: Kholová, I
-  - name: Kisiel, M
-  - name: Knežević, M
-  - name: Koh, Yq
-  - name: Konca, C
-  - name: Kosmidis, C
-  - name: Kotsovolis, G
-  - name: Kowalski, Lp
-  - name: Kralik, R
-  - name: Kuczma, P
-  - name: Kuravi, Bg
-  - name: Kurnia, A
-  - name: Kyriaki, V
-  - name: Lai, Cm
-  - name: Lallemant, B
-  - name: Lardhi, Aa
-  - name: Leboulleux, S
-  - name: Lee, Jw
-  - name: Lelli, G
-  - name: Leutner, M
-  - name: Lim, My
-  - name: Lim, Cm
-  - name: Llanos, A
-  - name: Lo, X
-  - name: Loderer, T
-  - name: López-Corrales, Ma
-  - name: Ludwig, M
-  - name: Magnabosco, Ff
-  - name: Maheo, C
-  - name: Maia, Al
-  - name: Makay, O
-  - name: Maksimova, P
-  - name: Mallick, S
-  - name: Mallouk, C
-  - name: Mamani, Z
-  - name: Mandal, S
-  - name: Manyalich Blasi, M
-  - name: Marincola, G
-  - name: Marulanda, M
-  - name: Mavromati, M
-  - name: Mayilvaganan, S
-  - name: Metso, S
-  - name: Micalizzi, A
-  - name: Michalopoulos, A
-  - name: Min-Su, K
-  - name: Miron, A
-  - name: Mishra, Ak
-  - name: Misso, C
-  - name: Mittermair, C
-  - name: Morosán Allo, Y
-  - name: Mourad, M
-  - name: Moysidis, M
-  - name: Nabhan, F
-  - name: Nasiri, R
-  - name: Nastos, C
-  - name: Ngiam, Ky
-  - name: Nomine-Criqui, C
-  - name: Ntziovara, Am
-  - name: Nuño Vázquez-Garza, Jm
-  - name: Nutautiene, V
-  - name: Obtulovičová, K
-  - name: O'Keeffe, L
-  - name: Okudur, No
-  - name: Ossola, P
-  - name: Ovejero Merino, E
-  - name: Ozdemir, M
-  - name: Pangonis, A
-  - name: Panigoro, Ss
-  - name: Panuzi, A
-  - name: Papaconstantinou, D
-  - name: Pardo Matamoros, N
-  - name: Paschou, S
-  - name: Pasculli, A
-  - name: Paterakis, K
-  - name: Peiris, K
-  - name: Pennestrì, F
-  - name: Peppa, M
-  - name: Perdikaris, P
-  - name: Perdikaris, I
-  - name: Pérez-Soto, Rh
-  - name: Piana, S
-  - name: Piccoli, M
-  - name: Pietrasanta, D
-  - name: Placentino, G
-  - name: Pliakos, I
-  - name: Polistena, A
-  - name: Pongtippan, A
-  - name: Potard, G
-  - name: Quinn, V
-  - name: Rahul, P
-  - name: Ramos, T
-  - name: Rankin, A
-  - name: Ratnayake, P
-  - name: Reuto-Castillo, J
-  - name: Ridolfo, A
-  - name: Rios-Valencia, J
-  - name: Riss, P
-  - name: Rival, E
-  - name: Rivillas, J
-  - name: Roi, D
-  - name: Rollo, Em
-  - name: Romanchishen, A
-  - name: Romito, M
-  - name: Rotnagl, J
-  - name: Rovcanin, B
-  - name: Russo, G
-  - name: Sabol, M
-  - name: Saki, S
-  - name: Saleh, S
-  - name: Salih, A
-  - name: Saltiki, A
-  - name: Salvador-Camarmo, G
-  - name: Samal, Dk
-  - name: Sánchez-Flores, S
-  - name: Sapalidis, K
-  - name: Sarin, D
-  - name: Sarin, H
-  - name: Savkovic, N
-  - name: Scheffel, Rs
-  - name: Scheinpflug, Al
-  - name: Scheuba, C
-  - name: Scheyer, N
-  - name: Schmidt, M
-  - name: Senashova, O
-  - name: Serafini, E
-  - name: Serrano Arévalo, Ml
-  - name: Shank, J
-  - name: Shindo, Ml
-  - name: Shoshkova, M
-  - name: Shvan, M
-  - name: Sičák, M
-  - name: Silva, Tg
-  - name: Simó Guerrero, O
-  - name: Skuletic, V
-  - name: Slijepcevic, N
-  - name: Slovic, Z
-  - name: Soares, P
-  - name: Somova, A
-  - name: Soto, S
-  - name: Spiezia, S
-  - name: Stankovic, V
-  - name: Stephenson, Kj
-  - name: Straub, E
-  - name: Summa, M
-  - name: Surani, S
-  - name: Syed, Aa
-  - name: Symeonidis, S
-  - name: Taciak, A
-  - name: Tarallo, M
-  - name: Tarle, A
-  - name: Tasis, N
-  - name: Tausanovic, K
-  - name: Tchabashvili, L
-  - name: Thierry, M
-  - name: Tokarczyk, U
-  - name: Toma, Ea
-  - name: Topuz, S
-  - name: Torresan, F
-  - name: Uras, C
-  - name: Vaccaro, C
-  - name: Valdés De Anca, Á
-  - name: Valentini, M
-  - name: Varaldo, E
-  - name: Vartanian, Jg
-  - name: Verras, Gi
-  - name: Vithanage, A
-  - name: Wijayalathge, H
-  - name: Wiriyaamornchai, P
-  - name: Wong, Ylc
-  - name: Wongwattana, P
-  - name: Xenaki, S
-  - name: Xie, S
-  - name: Xu, M
-  - name: Yang, W
-  - name: Yilmaz, S
-  - name: Yılmaz, Yf
-  - name: Yotsov, T
-  - name: Zahid, Mt
-  - name: Zielke, A
-abstract: > 
-  Resumo não disponível.
+  - name: "Fabio Medas"
+  - name: "Chiara Dobrinja"
+  - name: "Ebtesam Abdullah Al-Suhaimi"
+  - name: "Julia Altmeier"
+  - name: "Said Anajar"
+  - name: "Akif Enes Arikan"
+  - name: "Irina Azaryan"
+  - name: "Lovenish Bains"
+  - name: "Giancarlo Basili"
+  - name: "Hakan Bolukbasi"
+  - name: "Marco Bononi"
+  - name: "Farzad Borumandi"
+  - name: "Mehmet Buğra Bozan"
+  - name: "Gabriela Brenta"
+  - name: "Laurent Brunaud"
+  - name: "Maximilian Brunner"
+  - name: "Antoine Buemi"
+  - name: "Gian Luigi Canu"
+  - name: "Federico Cappellacci"
+  - name: "Sara Burchfield Cartwright"
+  - name: "Ignasi Castells Fusté"
+  - name: "Beatriz Cavalheiro"
+  - name: "Giuseppe Cavallaro"
+  - name: "Andres Chala"
+  - name: "Shun Yan Bryant Chan"
+  - name: "John Chaplin"
+  - name: "Mustafa Sajjad Cheema"
+  - name: "Costanza Chiapponi"
+  - name: "Maria Grazia Chiofalo"
+  - name: "Emmanuel Chrysos"
+  - name: "Annamaria D'Amore"
+  - name: "Michael De Cillia"
+  - name: "Carmela De Crea"
+  - name: "Nicolò De Manzini"
+  - name: "Leandro Luongo De Matos"
+  - name: "Loredana De Pasquale"
+  - name: "Paolo Del Rio"
+  - name: "Marco Stefano Demarchi"
+  - name: "Muthuswamy Dhiwakar"
+  - name: "Gianluca Donatini"
+  - name: "Jose Miguel Dora"
+  - name: "Valerio D'Orazi"
+  - name: "Viyey Kishore Doulatram Gamgaram"
+  - name: "Vitalijus Eismontas"
+  - name: "El Hassane Kabiri"
+  - name: "Hadj Omar El Malki"
+  - name: "Islam Elzahaby"
+  - name: "Octavian Enciu"
+  - name: "Antoine Eskander"
+  - name: "Francesco Feroci"
+  - name: "David Figueroa-Bohorquez"
+  - name: "Dimitrios Filis"
+  - name: "François Gorostidi"
+  - name: "Pedro Frías-Fernández"
+  - name: "Armando Gamboa-Dominguez"
+  - name: "Volkan Genc"
+  - name: "Davide Giordano"
+  - name: "Antonio Gómez-Pedraza"
+  - name: "Giuseppa Graceffa"
+  - name: "James Griffin"
+  - name: "Sofia Cuco Guerreiro"
+  - name: "Karan Gupta"
+  - name: "Keshav Kumar Gupta"
+  - name: "Angela Gurrado"
+  - name: "Jiannis Hajiioannou"
+  - name: "Tommi Hakala"
+  - name: "Wirsma Arif Harahap"
+  - name: "Lindsay Hargitai"
+  - name: "Dana Hartl"
+  - name: "Andrzej Hellmann"
+  - name: "Jiri Hlozek"
+  - name: "Van Trung Hoang"
+  - name: "Maurizio Iacobone"
+  - name: "Nadia Innaro"
+  - name: "Orestis Ioannidis"
+  - name: "J H Isabelle Jang"
+  - name: "Jose Candido Xavier-Junior"
+  - name: "Milan Jovanovic"
+  - name: "Reto Martin Kaderli"
+  - name: "Fahmi Kakamad"
+  - name: "Krzysztof Kaliszewski"
+  - name: "Martin Karamanliev"
+  - name: "Hiroshi Katoh"
+  - name: "Andro Košec"
+  - name: "Bozidar Kovacevic"
+  - name: "Luiz Paulo Kowalski"
+  - name: "Robert Králik"
+  - name: "Sanjay Kumar Yadav"
+  - name: "Adriána Kumorová"
+  - name: "Savvas Lampridis"
+  - name: "Konstantinos Lasithiotakis"
+  - name: "Jean-Christophe Leclere"
+  - name: "Eugene Kwong Fei Leong"
+  - name: "Melvin Khee-Shing Leow"
+  - name: "James Y Lim"
+  - name: "Leonardo S Lino-Silva"
+  - name: "Shirley Yuk Wah Liu"
+  - name: "Núria Perucho Llorach"
+  - name: "Celestino Pio Lombardi"
+  - name: "Javier López-Gómez"
+  - name: "Eleonora Lori"
+  - name: "Lourdes Quintanilla-Dieck"
+  - name: "Roberta Lucchini"
+  - name: "Amin Madani"
+  - name: "Dimitrios Manatakis"
+  - name: "Ivan Markovic"
+  - name: "Gabriele Materazzi"
+  - name: "Haggi Mazeh"
+  - name: "Giuseppe Mercante"
+  - name: "Goswin Yason Meyer-Rochow"
+  - name: "Olgica Mihaljevic"
+  - name: "Julie A Miller"
+  - name: "Michele Minuto"
+  - name: "Massimo Monacelli"
+  - name: "Francesk Mulita"
+  - name: "Barbara Mullineris"
+  - name: "José Luis Muñoz-de-Nova"
+  - name: "Fábio Muradás Girardi"
+  - name: "Saki Nader"
+  - name: "Tangjaturonrasme Napadon"
+  - name: "Constantinos Nastos"
+  - name: "Chiara Offi"
+  - name: "Ohad Ronen"
+  - name: "Luigi Oragano"
+  - name: "Aida Orois"
+  - name: "Yongqin Pan"
+  - name: "Emmanouil Panagiotidis"
+  - name: "Ramakanth Bhargav Panchangam"
+  - name: "Theodosios Papavramidis"
+  - name: "Pradipta Kumar Parida"
+  - name: "Anna Paspala"
+  - name: "Òscar Vidal Pérez"
+  - name: "Sabrina Petrovic"
+  - name: "Marco Raffaelli"
+  - name: "Constanza Fernanda Ramacciotti"
+  - name: "Tomas Ratia Gimenez"
+  - name: "Ángel Rivo Vázquez"
+  - name: "Jong-Lyel Roh"
+  - name: "Leonardo Rossi"
+  - name: "Alvaro Sanabria"
+  - name: "Alena Santeerapharp"
+  - name: "Arseny Semenov"
+  - name: "Sanjeewa Seneviratne"
+  - name: "Altinay Serdar"
+  - name: "Patrick Sheahan"
+  - name: "Sean C Sheppard"
+  - name: "Rachel L Slotcavage"
+  - name: "Constantin Smaxwil"
+  - name: "Soo Young Kim"
+  - name: "Salvatore Sorrenti"
+  - name: "Eleftherios Spartalis"
+  - name: "Chutintorn Sriphrapradang"
+  - name: "Mario Testini"
+  - name: "Yigit Turk"
+  - name: "George Tzikos"
+  - name: "Kristina Vabalayte"
+  - name: "Kelly Vargas-Osorio"
+  - name: "Rafael Sebastián Vázquez Rentería"
+  - name: "David Velázquez-Fernández"
+  - name: "Sanura Malinda Pallegoda Vithana"
+  - name: "Levent Yücel"
+  - name: "Erwin Danil Yulian"
+  - name: "Petra Zahradnikova"
+  - name: "Paul Zarogoulidis"
+  - name: "Evgeniia Ziablitskaia"
+  - name: "Anna Zolotoukho"
+  - name: "Pietro Giorgio Calò"
+  - name: "A Abdallah"
+  - name: "Al Abentroth"
+  - name: "V Acheimastos"
+  - name: "M Agunaoun"
+  - name: "Hm Al Bisher"
+  - name: "A Al Ghuzlan"
+  - name: "H Alakus"
+  - name: "M Alkan"
+  - name: "Mc Almaraz Almaraz"
+  - name: "K Amram"
+  - name: "S Anesidis"
+  - name: "E Anestiadou"
+  - name: "D Angelucci"
+  - name: "Gl Ansaldo"
+  - name: "Mi Antonopoulou"
+  - name: "M Arciniegas"
+  - name: "C Armellin"
+  - name: "G Arredondo Saldaña"
+  - name: "J Astl"
+  - name: "E Athanasakis"
+  - name: "S Avenia"
+  - name: "H Aydın"
+  - name: "B Baba"
+  - name: "J Babala"
+  - name: "Mv Banús"
+  - name: "La Barba-Valadez"
+  - name: "Sv Barcons"
+  - name: "F Battafarano"
+  - name: "A Bayat"
+  - name: "Rmc Bella"
+  - name: "F Benariba"
+  - name: "S Bernardi"
+  - name: "Eg Bignami"
+  - name: "M Bitenc"
+  - name: "S Bitsianis"
+  - name: "Jdd Bolaños De La Torre"
+  - name: "E Bonati"
+  - name: "T Bonetti"
+  - name: "Fa Borges"
+  - name: "K Bouchagier"
+  - name: "M Boudina"
+  - name: "A Bourial"
+  - name: "I Breuskin"
+  - name: "P Brock"
+  - name: "C Bruns"
+  - name: "Mc Burlacu"
+  - name: "T Burton"
+  - name: "M Buta"
+  - name: "D Buzanakov"
+  - name: "C Caliseo"
+  - name: "D Callanan"
+  - name: "V Calu"
+  - name: "Jm Cameselle-Teijeiro"
+  - name: "Dj Camilo-Junior"
+  - name: "S Canberk"
+  - name: "V Candalise"
+  - name: "F Candanedo-Gonzalez"
+  - name: "Lj Carrillo Lizarazo"
+  - name: "Gb Carvalho"
+  - name: "D Casallas"
+  - name: "C Casolino"
+  - name: "L Castellani"
+  - name: "C Castillo Morales"
+  - name: "G Chambon"
+  - name: "V Chatzipavlidou"
+  - name: "R Chernikov"
+  - name: "A Chorti"
+  - name: "Tcm Chow"
+  - name: "A Chrisoulidou"
+  - name: "E Chrysos"
+  - name: "S Conrado-Neto"
+  - name: "D Cordova García"
+  - name: "A Corigliano"
+  - name: "A Crocco"
+  - name: "A Cuesta"
+  - name: "M Čukman"
+  - name: "Ls Curto"
+  - name: "Ra Damilano"
+  - name: "R D'Anna"
+  - name: "M De"
+  - name: "A De Virgilio"
+  - name: "D Dellaportas"
+  - name: "L Demarquet"
+  - name: "A Devresse"
+  - name: "G Di Meo"
+  - name: "R Diaz Pedrero"
+  - name: "D Dimitrov"
+  - name: "Z Dmitry"
+  - name: "P Domínguez Garijo"
+  - name: "O Dulgeroglu"
+  - name: "Ac Dural"
+  - name: "A Eksi"
+  - name: "M El Hammoumi"
+  - name: "H El Kaoui"
+  - name: "G Eleni"
+  - name: "A Elliyanti"
+  - name: "Ş Ersöz"
+  - name: "M Escobar-Jiménez"
+  - name: "L Fedorova"
+  - name: "L Feeley"
+  - name: "E Fernández Rodríguez"
+  - name: "F Ferreli"
+  - name: "A Filoia"
+  - name: "A Fingeret"
+  - name: "A Francescato"
+  - name: "F Gaino"
+  - name: "F Galiandro"
+  - name: "Jf Gallegos-Hernández"
+  - name: "G Garas"
+  - name: "F García Lorenzo"
+  - name: "Jp García-Chávez"
+  - name: "M Gaudiello"
+  - name: "S Gay"
+  - name: "S Gerasimos"
+  - name: "M Gerek"
+  - name: "R Gervasi"
+  - name: "A Giordano"
+  - name: "B Gjeloshi"
+  - name: "L Gocký"
+  - name: "E Golubinskaya"
+  - name: "S González Romero"
+  - name: "C González-Mínguez"
+  - name: "M Goran"
+  - name: "A Gosman"
+  - name: "M Granados Garcia"
+  - name: "E Greco"
+  - name: "M Grünbart"
+  - name: "R Grützmann"
+  - name: "J Guerlain"
+  - name: "Xg Guirao"
+  - name: "D Guzey"
+  - name: "A Hajjij"
+  - name: "O Hamdy"
+  - name: "Ms Hameed"
+  - name: "La Hauth"
+  - name: "Jd Hernández-Acevedo"
+  - name: "Jf Hernandez-Carrillo"
+  - name: "F Hevilla Sánchez"
+  - name: "H Hoi"
+  - name: "K Hongkwon"
+  - name: "R Hu Zhu"
+  - name: "E Huang"
+  - name: "K Hyeung Kyoo"
+  - name: "V Ignjatovic"
+  - name: "A Ioannidis"
+  - name: "A Iossa"
+  - name: "A Işık"
+  - name: "D James"
+  - name: "L Jung Hoon"
+  - name: "H Kara"
+  - name: "J Karajovic"
+  - name: "D Kartini"
+  - name: "D Khambri"
+  - name: "I Kholová"
+  - name: "M Kisiel"
+  - name: "M Knežević"
+  - name: "Yq Koh"
+  - name: "C Konca"
+  - name: "C Kosmidis"
+  - name: "G Kotsovolis"
+  - name: "Lp Kowalski"
+  - name: "R Kralik"
+  - name: "P Kuczma"
+  - name: "Bg Kuravi"
+  - name: "A Kurnia"
+  - name: "V Kyriaki"
+  - name: "Cm Lai"
+  - name: "B Lallemant"
+  - name: "Aa Lardhi"
+  - name: "S Leboulleux"
+  - name: "Jw Lee"
+  - name: "G Lelli"
+  - name: "M Leutner"
+  - name: "My Lim"
+  - name: "Cm Lim"
+  - name: "A Llanos"
+  - name: "X Lo"
+  - name: "T Loderer"
+  - name: "Ma López-Corrales"
+  - name: "M Ludwig"
+  - name: "Ff Magnabosco"
+  - name: "C Maheo"
+  - name: "Al Maia"
+  - name: "O Makay"
+  - name: "P Maksimova"
+  - name: "S Mallick"
+  - name: "C Mallouk"
+  - name: "Z Mamani"
+  - name: "S Mandal"
+  - name: "M Manyalich Blasi"
+  - name: "G Marincola"
+  - name: "M Marulanda"
+  - name: "M Mavromati"
+  - name: "S Mayilvaganan"
+  - name: "S Metso"
+  - name: "A Micalizzi"
+  - name: "A Michalopoulos"
+  - name: "K Min-Su"
+  - name: "A Miron"
+  - name: "Ak Mishra"
+  - name: "C Misso"
+  - name: "C Mittermair"
+  - name: "Y Morosán Allo"
+  - name: "M Mourad"
+  - name: "M Moysidis"
+  - name: "F Nabhan"
+  - name: "R Nasiri"
+  - name: "C Nastos"
+  - name: "Ky Ngiam"
+  - name: "C Nomine-Criqui"
+  - name: "Am Ntziovara"
+  - name: "Jm Nuño Vázquez-Garza"
+  - name: "V Nutautiene"
+  - name: "K Obtulovičová"
+  - name: "L O'Keeffe"
+  - name: "No Okudur"
+  - name: "P Ossola"
+  - name: "E Ovejero Merino"
+  - name: "M Ozdemir"
+  - name: "A Pangonis"
+  - name: "Ss Panigoro"
+  - name: "A Panuzi"
+  - name: "D Papaconstantinou"
+  - name: "N Pardo Matamoros"
+  - name: "S Paschou"
+  - name: "A Pasculli"
+  - name: "K Paterakis"
+  - name: "K Peiris"
+  - name: "F Pennestrì"
+  - name: "M Peppa"
+  - name: "P Perdikaris"
+  - name: "I Perdikaris"
+  - name: "Rh Pérez-Soto"
+  - name: "S Piana"
+  - name: "M Piccoli"
+  - name: "D Pietrasanta"
+  - name: "G Placentino"
+  - name: "I Pliakos"
+  - name: "A Polistena"
+  - name: "A Pongtippan"
+  - name: "G Potard"
+  - name: "V Quinn"
+  - name: "P Rahul"
+  - name: "T Ramos"
+  - name: "A Rankin"
+  - name: "P Ratnayake"
+  - name: "J Reuto-Castillo"
+  - name: "A Ridolfo"
+  - name: "J Rios-Valencia"
+  - name: "P Riss"
+  - name: "E Rival"
+  - name: "J Rivillas"
+  - name: "D Roi"
+  - name: "Em Rollo"
+  - name: "A Romanchishen"
+  - name: "M Romito"
+  - name: "J Rotnagl"
+  - name: "B Rovcanin"
+  - name: "G Russo"
+  - name: "M Sabol"
+  - name: "S Saki"
+  - name: "S Saleh"
+  - name: "A Salih"
+  - name: "A Saltiki"
+  - name: "G Salvador-Camarmo"
+  - name: "Dk Samal"
+  - name: "S Sánchez-Flores"
+  - name: "K Sapalidis"
+  - name: "D Sarin"
+  - name: "H Sarin"
+  - name: "N Savkovic"
+  - name: "Rs Scheffel"
+  - name: "Al Scheinpflug"
+  - name: "C Scheuba"
+  - name: "N Scheyer"
+  - name: "M Schmidt"
+  - name: "O Senashova"
+  - name: "E Serafini"
+  - name: "Ml Serrano Arévalo"
+  - name: "J Shank"
+  - name: "Ml Shindo"
+  - name: "M Shoshkova"
+  - name: "M Shvan"
+  - name: "M Sičák"
+  - name: "Tg Silva"
+  - name: "O Simó Guerrero"
+  - name: "V Skuletic"
+  - name: "N Slijepcevic"
+  - name: "Z Slovic"
+  - name: "P Soares"
+  - name: "A Somova"
+  - name: "S Soto"
+  - name: "S Spiezia"
+  - name: "V Stankovic"
+  - name: "Kj Stephenson"
+  - name: "E Straub"
+  - name: "M Summa"
+  - name: "S Surani"
+  - name: "Aa Syed"
+  - name: "S Symeonidis"
+  - name: "A Taciak"
+  - name: "M Tarallo"
+  - name: "A Tarle"
+  - name: "N Tasis"
+  - name: "K Tausanovic"
+  - name: "L Tchabashvili"
+  - name: "M Thierry"
+  - name: "U Tokarczyk"
+  - name: "Ea Toma"
+  - name: "S Topuz"
+  - name: "F Torresan"
+  - name: "C Uras"
+  - name: "C Vaccaro"
+  - name: "Á Valdés De Anca"
+  - name: "M Valentini"
+  - name: "E Varaldo"
+  - name: "Jg Vartanian"
+  - name: "Gi Verras"
+  - name: "A Vithanage"
+  - name: "H Wijayalathge"
+  - name: "P Wiriyaamornchai"
+  - name: "Ylc Wong"
+  - name: "P Wongwattana"
+  - name: "S Xenaki"
+  - name: "S Xie"
+  - name: "M Xu"
+  - name: "W Yang"
+  - name: "S Yilmaz"
+  - name: "Yf Yılmaz"
+  - name: "T Yotsov"
+  - name: "Mt Zahid"
+  - name: "A Zielke"
 categories: [Artigo]
 citation: 
   container-title: "The Lancet Diabetes & Endocrinology"
-  volume: 11
-  issue: 6
+  volume: "11"
+  issue: "6"
   doi: "10.1016/S2213-8587(23)00094-3"
 ---
 

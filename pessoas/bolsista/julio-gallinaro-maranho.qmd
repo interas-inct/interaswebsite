@@ -14,9 +14,6 @@ about:
     - icon: link
       text: Lattes
       href: "http://lattes.cnpq.br/2423728110551755"
-    - icon: mortarboard
-      text: scholar
-      href: ""
     - icon: bank
       text: Instituição
       href: "http://www.ufabc.br"

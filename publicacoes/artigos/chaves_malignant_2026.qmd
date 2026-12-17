@@ -1,0 +1,38 @@
+---
+title: "Malignant salivary gland tumors in Brazil: epidemiology, treatment patterns, and survival outcomes in public Brazilian population"
+date: 2026-04-01
+author:
+  - name: "Aline Lauda Freitas Chaves"
+  - name: "Leandro Luongo Matos"
+  - name: "Patrícia Klarmann Ziegelmann"
+  - name: "Gustavo Nader Marta"
+  - name: "Gilberto de Castro Junior"
+  - name: "Guilherme Harada"
+  - name: "Carmen Sílvia Passos Lima"
+  - name: "Lígia Traldi Macedo"
+  - name: "Marcos Aurelio Fonseca Magalhaes Filho"
+  - name: "Milena Perez Mak"
+  - name: "Pedro De Marchi"
+  - name: "Thiago Bueno de Oliveira"
+  - name: "Alan Roger Santos‐Silva"
+  - name: "Luiz Paulo Kowalski"
+  - name: "William Nassib William"
+abstract: >
+  Background: Malignant salivary gland tumors are rare and heterogeneous neoplasms, and population-based data from low- and middle-income countries remain scarce. This study aimed to describe the epidemiology, treatment patterns, overall survival (OS), and prognostic factors of salivary gland cancers in Brazil. Methods: A cross-sectional study using national-level data obtained from the Brazilian Hospital Cancer Registry Integrator describes epidemiological aspects while a retrospective longitudinal study was performed to assess OS using data from the São Paulo State Cancer Registry [Fundação Oncocentro de São Paulo (FOSP)]. Histologies were grouped into five categories: acinic cell carcinoma, adenocarcinoma/ductal carcinomas, biphasic tumors, mucoepidermoid carcinoma, and not otherwise specified (NOS). Results: A total of 4,283 patients were identified in the national cohort and 1,238 in the FOSP cohort between 2005 and 2018. The parotid gland was the most frequent primary site, and surgery with or without radiotherapy was the predominant treatment modality. Median follow-up in the FOSP cohort was 8.4 years. Five-year OS varied across histologies, ranging from 35% in NOS tumors to 88% in acinic cell carcinoma. In multivariable analyses, advanced age, male sex, advanced clinical stage, and histological subtype were independently associated with poorer prognosis. Conclusions: We demonstrated significant variability in survival by histology and identified associations between social and healthcare inequities in univariable analyses, although these were not retained as independent prognostic factors after multivariable adjustment. These findings provide the first large-scale evidence on malignant salivary gland tumors in Brazil, offering critical insights to inform cancer control strategies in similar upper-middle-income country settings.
+categories: [Artigo]
+citation: 
+  container-title: "Gland Surgery"
+  volume: "15"
+  issue: "4"
+  doi: "10.21037/gs-2025-1-553"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Malignant salivary gland tumors in Brazil: epidemiology, treatment patterns, and survival outcomes in public Brazilian population</li>
+  </ol>
+</nav>
+```

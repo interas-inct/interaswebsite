@@ -20,6 +20,9 @@ about:
     - icon: bank
       text: Instituição
       href: "http://www.ufabc.br"
+    - icon: person-badge
+      text: ORCID
+      href: "https://orcid.org/0000-0002-7925-7698"
 ---
 
 ```{=html}
@@ -46,3 +49,30 @@ Patologia, Educação, Bioquímica, Biologia Geral
 ### Atuação no Projeto
 
 A aluna irá realizar ensaios de de FTIR a partir do dialisato peritoneal de pacientes com doença renal crônica
+
+<!-- INTERAS:AUTO-START -->
+### Indicadores Bibliométricos (OpenAlex)
+
+- **Índice h:** 14 | **Índice i10:** 16 | **Citações:** 702 | **Obras indexadas:** 66
+
+### Publicações no INTERAS (18)
+
+- **2027** — [Das toxinas urêmicas ao ecossistema urêmico: repensando a uremia na era da nefrologia de precisão](/publicacoes/artigos/miniskiskosky_toxinas_2027.qmd) (*Brazilian Journal of Nephrology*)
+- **2026** — [Extracellular Vesicle-Associated miR-126-3p and miR-144-3p Reflect Vascular Injury in CKD](/publicacoes/artigos/cunha_extracellular_2026.qmd) (*Journal of the American Society of Nephrology*)
+- **2026** — [Potential anti-inflammatory effect of L-carvone in endothelial dysfunction triggered by uremia related to chronic kidney disease](/publicacoes/artigos/miniskiskosky_potential_2026.qmd) (*Molecular Biology Reports*)
+- **2026** — [Uncovering Immune Cell–Specific lncRNAs as Anti-PD-1 Response-Associated Markers in Breast Cancer](/publicacoes/artigos/voidelo_uncovering_2026.qmd) (*International Journal of Molecular Sciences*)
+- **2026** — [Persistence of Wolbachia DNA in Dirofilaria immitis-infected canines after doxycycline-only treatment in Rio de Janeiro State, Brazil](/publicacoes/artigos/carithers_persistence_2026.qmd) (*Parasites & Vectors*)
+- **2026** — [Targeting Uremic Toxins in Chronic Kidney Disease: Current Challenges and Emerging Therapeutic Strategies](/publicacoes/artigos/cunha_targeting_2026.qmd) (*Toxins*)
+- **2026** — [Epigenetic and microRNA-mediated regulation of pulmonary fibrosis and immune dysregulation in fatal COVID-19](/publicacoes/artigos/cardoso_epigenetic_2026.qmd) (*Molecular Medicine*)
+- **2026** — [Trimethylamine N-oxide (TMAO) disrupts endothelial junction integrity through VE-cadherin Tyr658 phosphorylation in vitro](/publicacoes/artigos/azevedo_trimethylamine_2026.qmd) (*Archives of Toxicology*)
+- **2025** — [Effect of an oral antidiabetic, sitagliptin, a DPP-4 inhibitor, on bone remodeling: study in ovariectomized rats](/publicacoes/artigos/pechmann_effect_2025.qmd) (*Saúde (Santa Maria)*)
+- **2025** — [MicroRNAs and vascular damage in chronic kidney disease: advances and clinical implications](/publicacoes/artigos/cunha_micrornas_2025.qmd) (*Brazilian Journal of Nephrology*)
+- **2025** — [Non-Invasive molecular dengue virus 1 diagnosis in saliva is possible](/publicacoes/artigos/poitevin_invasive_2025.qmd) (*Diagnostic Microbiology and Infectious Disease*)
+- **2025** — [Controlling Protein Immobilization over Poly(3-hydroxybutyrate) Microparticles Using Substrate Binding Domain from PHA Depolymerase](/publicacoes/artigos/dias_controlling_2025.qmd) (*Biomacromolecules*)
+- **2024** — [Trimethylamine N-oxide Can Trigger Cardiovascular Disease by Affecting Endothelial Cell-to-Cell Junctions through ZO-1 Expression Decreasing](/publicacoes/artigos/azevedo_trimethylamine_2024.qmd) (*Journal of the American Society of Nephrology*)
+- **2024** — [MMP1 Levels in Kidney Tissue May Be Related to Kidney Interstitial Fibrosis in Fabry Disease](/publicacoes/artigos/santana_mmp1_2024.qmd) (*Journal of the American Society of Nephrology*)
+- **2024** — [Fabry disease: integrative aspects from diagnosis to treatment](/publicacoes/artigos/gregorio_fabry_2024.qmd) (*Brazilian Journal of Health Review*)
+- **2024** — [Digital methylation-specific PCR: New applications for liquid biopsy](/publicacoes/artigos/cardoso_digital_2024.qmd) (*BioMolecular Concepts*)
+- **2023** — [The Role of α3β1 Integrin Modulation on Fabry Disease Podocyte Injury and Kidney Impairment](/publicacoes/artigos/bosquetti_role_2023.qmd) (*Toxins*)
+- **2023** — [Avaliação da ação antioxidante e citotoxicológica do extrato etanólico de Hamelia patens Jacq. em células NIH 3T3](/publicacoes/artigos/oliveira_avaliacao_2023.qmd) (*Brazilian Journal of Implantology and Health Sciences*)
+<!-- INTERAS:AUTO-END -->

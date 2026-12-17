@@ -1,0 +1,27 @@
+---
+title: "Development of high-sensitivity CaSO4:Tm,Mn detectors for thermoluminescent and optically stimulated luminescent dosimetry"
+date: 2026-09-29
+author:
+  - name: "Anderson M.B. Silva"
+  - name: "Marcelo F.S. Santos"
+  - name: "Danilo Oliveira Junot"
+  - name: "Orlando Rodrigues"
+  - name: "Neilo Marcos Trindade"
+  - name: "Linda V.E. Caldas"
+  - name: "Divanízia N. Souza"
+categories: [Artigo]
+citation: 
+  container-title: "Applied Radiation and Isotopes"
+  volume: "238"
+  doi: "10.1016/j.apradiso.2026.112969"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Development of high-sensitivity CaSO4:Tm,Mn detectors for thermoluminescent and optically stimulated luminescent dosimetry</li>
+  </ol>
+</nav>
+```

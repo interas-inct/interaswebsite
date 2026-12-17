@@ -2,20 +2,18 @@
 title: "Sialendoscopy for treatment of major salivary glands diseases: a comprehensive analysis of published systematic reviews and meta-analyses"
 date: 2023-09-01
 author:
-  - name: Kallas-Silva, Lucas
-  - name: Azevedo, Maria Fernanda Dias
-  - name: De Matos, Fátima Cristina Mendes
-  - name: Petrarrolha, Silvia Picado
-  - name: Dedivitis, Rogério Aparecido
-  - name: Kulcsar, Marco Aurélio Vamondes
-  - name: Matos, Leandro Luongo
-abstract: > 
-  Resumo não disponível.
+  - name: "Lucas Kallas-Silva"
+  - name: "Maria Fernanda Dias Azevedo"
+  - name: "Fátima Cristina Mendes De Matos"
+  - name: "Silvia Picado Petrarrolha"
+  - name: "Rogério Aparecido Dedivitis"
+  - name: "Marco Aurélio Vamondes Kulcsar"
+  - name: "Leandro Luongo Matos"
 categories: [Artigo]
 citation: 
   container-title: "Brazilian Journal of Otorhinolaryngology"
-  volume: 89
-  issue: 5
+  volume: "89"
+  issue: "5"
   doi: "10.1016/j.bjorl.2023.101293"
 ---
 

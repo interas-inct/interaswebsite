@@ -1,0 +1,29 @@
+---
+title: "Detection and transport of the Australian bushfire plume over Brazil in January 2020: A multi-sensor analysis with emphasis on stratospheric transport"
+date: 2026-09-18
+author:
+  - name: "P Lopes"
+  - name: "Hassan Benchérif"
+  - name: "Gregori de Arruda Moreira"
+  - name: "Luisa D’Antola de Mello"
+  - name: "Nelson Bègue"
+  - name: "Fábio Lopes"
+  - name: "Eduardo Landulfo"
+abstract: >
+  Wildfires have emerged as one of the most severe natural hazards of the 21st century, with increasing frequency and intensity due to climate change. These events not only devastate ecosystems and human health locally but also inject vast amounts of smoke into the atmosphere, where plumes can persist and travel intercontinentally. This study investigates the long-range transport of smoke from the 2019–2020 Australian bushfires to South America, particularly Brazil. Using a multi-sensor approach—including OMPS satellite data, LIDAR observations, radiosondes, AERONET measurements, and HYSPLIT back trajectories—we detected and characterized the arrival of the smoke plume over São Paulo during January 2020. Observations suggest that aerosols were injected into the stratosphere and transported intercontinentally, reaching altitudes between 15 and 18 km, consistent with previous evidence of persistent stratospheric smoke plumes reported by Bègue et al. (2024). The findings demonstrate the critical importance of integrated monitoring systems for understanding extreme atmospheric events and their hemispheric impacts.
+categories: [Artigo]
+citation: 
+  container-title: "Remote Sensing Applications: Society and Environment"
+  volume: "44"
+  doi: "10.1016/j.rsase.2026.102233"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Detection and transport of the Australian bushfire plume over Brazil in January 2020: A multi-sensor analysis with emphasis on stratospheric transport</li>
+  </ol>
+</nav>
+```

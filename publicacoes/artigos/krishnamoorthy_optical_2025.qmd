@@ -1,0 +1,46 @@
+---
+title: "Optical Wireless Communications: Enabling the Next-Generation Network of Networks"
+date: 2025-05-01
+author:
+  - name: "Aravindh Krishnamoorthy"
+  - name: "Hossein Safi"
+  - name: "Othman Isam Younus"
+  - name: "Hossein Kazemi"
+  - name: "Isaac N. O. Osahon"
+  - name: "Mingqing Liu"
+  - name: "Yi Liu"
+  - name: "Sina Babadi"
+  - name: "Rizwana Ahmad"
+  - name: "Asim Ihsan"
+  - name: "Behnaz Majlesein"
+  - name: "Yifan Huang"
+  - name: "Johannes Herrnsdorf"
+  - name: "Sujan Rajbhandari"
+  - name: "Jonathan J. D. McKendry"
+  - name: "Iman Tavakkolnia"
+  - name: "Hümeyra Çağlayan"
+  - name: "Henning Helmers"
+  - name: "Graham A. Turnbull"
+  - name: "Ifor D. W. Samuel"
+  - name: "Martin David Dawson"
+  - name: "Robert Schober"
+  - name: "Harald Haas"
+abstract: >
+  Optical wireless communication (OWC) is a promising technology anticipated to play a key role in the next-generation network of networks (NoNs), especially as a complementary technology to traditional radio-frequency (RF) communications, for enhancing networking capabilities beyond conventional terrestrial networks. OWC is already a mature technology with diverse usage scenarios and can enable integrated applications via wireless access and backhaul networks, dynamic drone and satellite networks, underwater networks, inter- and intrasystem interconnecting networks, and vehicular communication networks. Furthermore, novel and emerging technological opportunities such as photovoltaic cells, orbital angular momentum-based modulation, optical reconfigurable intelligent surfaces, organic light-emitting and photo diodes, and recent advances in ultraviolet communications can help to enhance future OWC capabilities even further. Moreover, OWC networks can also support value-added services such as enhanced positioning and gesture recognition. Hence, OWC provides unique functionalities that can play a crucial role in building convergent and resilient future NoNs alongside RF and optical fiber technologies.
+categories: [Artigo]
+citation: 
+  container-title: "IEEE Vehicular Technology Magazine"
+  volume: "20"
+  issue: "2"
+  doi: "10.1109/mvt.2025.3555366"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Optical Wireless Communications: Enabling the Next-Generation Network of Networks</li>
+  </ol>
+</nav>
+```

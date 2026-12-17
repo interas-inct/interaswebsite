@@ -2,19 +2,17 @@
 title: "Forensic determination of adhesive vinyl microplastics in urban soils"
 date: 2025-01-01
 author:
-  - name: Sebastião, Glaucia I.A.
-  - name: Rani-Borges, Bárbara
-  - name: Dipold, Jessica
-  - name: Freitas, Anderson Z.
-  - name: Wetter, Niklaus U.
-  - name: Ando, Romulo A.
-  - name: Waldman, Walter R.
-abstract: > 
-  Resumo não disponível.
+  - name: "Glaucia I.A. Sebastião"
+  - name: "Bárbara Rani-Borges"
+  - name: "Jessica Dipold"
+  - name: "Anderson Z. Freitas"
+  - name: "Niklaus U. Wetter"
+  - name: "Romulo A. Ando"
+  - name: "Walter R. Waldman"
 categories: [Artigo]
 citation: 
   container-title: "Journal of Environmental Management"
-  volume: 373
+  volume: "373"
   doi: "10.1016/j.jenvman.2024.123498"
 ---
 

@@ -1,0 +1,36 @@
+---
+title: "Action potential variability in human pluripotent stem cell-derived cardiomyocytes obtained from healthy donors"
+date: 2022-12-16
+author:
+  - name: "Adriana Bastos Carvalho"
+  - name: "Keyla Cristiny da Silva Coutinho"
+  - name: "Raiana Andrade Quintanilha Barbosa"
+  - name: "Dilza Balteiro Pereira de Campos"
+  - name: "Isabela de Carvalho Leitão"
+  - name: "Rafael Serafim Pinto"
+  - name: "Danúbia Silva dos Santos"
+  - name: "Bruna Farjun"
+  - name: "Dayana S. Araujo"
+  - name: "Fernanda Mesquita"
+  - name: "Gustavo Monnerat"
+  - name: "Emiliano Horacio Medei"
+  - name: "Taís Hanae Kasai-Brunswick"
+  - name: "Antônio Carlos Campos de Carvalho"
+abstract: >
+  Human pluripotent stem cells (PSC) have been used for disease modelling, after differentiation into the desired cell type. Electrophysiologic properties of cardiomyocytes derived from pluripotent stem cells are extensively used to model cardiac arrhythmias, in cardiomyopathies and channelopathies. This requires strict control of the multiple variables that can influence the electrical properties of these cells. In this article, we report the action potential variability of 780 cardiomyocytes derived from pluripotent stem cells obtained from six healthy donors. We analyze the overall distribution of action potential (AP) data, the distribution of action potential data per cell line, per differentiation protocol and batch. This analysis indicates that even using the same cell line and differentiation protocol, the differentiation batch still affects the results. This variability has important implications in modeling arrhythmias and imputing pathogenicity to variants encountered in patients with arrhythmic diseases. We conclude that even when using isogenic cell lines to ascertain pathogenicity to variants associated to arrythmias one should use cardiomyocytes derived from pluripotent stem cells using the same differentiation protocol and batch and pace the cells or use only cells that have very similar spontaneous beat rates. Otherwise, one may find phenotypic variability that is not attributable to pathogenic variants.
+categories: [Artigo]
+citation: 
+  container-title: "Frontiers in Physiology"
+  volume: "13"
+  doi: "10.3389/fphys.2022.1077069"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Action potential variability in human pluripotent stem cell-derived cardiomyocytes obtained from healthy donors</li>
+  </ol>
+</nav>
+```

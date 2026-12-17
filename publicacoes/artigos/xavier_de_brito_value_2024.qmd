@@ -2,29 +2,27 @@
 title: "Value of 123I-MIBG SPECT for the assessment of dysautonomia in patients with long COVID"
 date: 2024-06-01
 author:
-  - name: Xavier De Brito, Adriana S.
-  - name: Bronchtein, Ana Inês
-  - name: Schaustz, Eduardo B.
-  - name: Glavam, Adriana P.
-  - name: Pinheiro, Martha Valéria T.
-  - name: Secco, José Carlos P.
-  - name: Camargo, Gabriel C.
-  - name: Almeida, Sergio A.
-  - name: Quintella, Tayene A.
-  - name: Albuquerque, Denilson C.
-  - name: Luiz, Ronir R.
-  - name: Medei, Emiliano
-  - name: Souza, Olga F.
-  - name: Sales, Allan Robson K.
-  - name: Sousa, Andrea S.
-  - name: Rosado-de-Castro, Paulo Henrique
-  - name: Moll-Bernardes, Renata J.
-abstract: > 
-  Resumo não disponível.
+  - name: "Adriana S. Xavier De Brito"
+  - name: "Ana Inês Bronchtein"
+  - name: "Eduardo B. Schaustz"
+  - name: "Adriana P. Glavam"
+  - name: "Martha Valéria T. Pinheiro"
+  - name: "José Carlos P. Secco"
+  - name: "Gabriel C. Camargo"
+  - name: "Sergio A. Almeida"
+  - name: "Tayene A. Quintella"
+  - name: "Denilson C. Albuquerque"
+  - name: "Ronir R. Luiz"
+  - name: "Emiliano Medei"
+  - name: "Olga F. Souza"
+  - name: "Allan Robson K. Sales"
+  - name: "Andrea S. Sousa"
+  - name: "Paulo Henrique Rosado-de-Castro"
+  - name: "Renata J. Moll-Bernardes"
 categories: [Artigo]
 citation: 
   container-title: "IJC Heart & Vasculature"
-  volume: 52
+  volume: "52"
   doi: "10.1016/j.ijcha.2024.101413"
 ---
 

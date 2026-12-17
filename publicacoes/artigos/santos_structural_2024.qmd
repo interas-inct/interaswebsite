@@ -2,17 +2,15 @@
 title: "Structural, vibrational, and luminescent properties of pure and Ce-doped magnesium lithium aluminoborate glass"
 date: 2024-12-01
 author:
-  - name: Santos, Allan W.S.
-  - name: Silveira, Iury S.
-  - name: Meira-Belo, Luiz C.
-  - name: Novais, Andrea L.F.
-  - name: Souza, Divanizia N.
-abstract: > 
-  Resumo não disponível.
+  - name: "Allan W.S. Santos"
+  - name: "Iury S. Silveira"
+  - name: "Luiz C. Meira-Belo"
+  - name: "Andrea L.F. Novais"
+  - name: "Divanizia N. Souza"
 categories: [Artigo]
 citation: 
   container-title: "Applied Radiation and Isotopes"
-  volume: 214
+  volume: "214"
   doi: "10.1016/j.apradiso.2024.111548"
 ---
 

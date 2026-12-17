@@ -26,6 +26,7 @@ p, li {
   border-radius: 6px;
   max-height: 44px;
   width: auto;
+  margin-right: 0.45rem;
 }
 
 @media (max-width: 576px) {
@@ -111,6 +112,11 @@ p, li {
 
 .hero-content {
   text-align: center;
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(6px);
+  border-radius: 0.75rem;
+  padding: 1.5rem 2rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
 }
 
 .hero-actions {

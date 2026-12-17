@@ -2,14 +2,12 @@
 title: "Response on the comment: Comment on 'Infrared spectroscopy for fast screening of diabetes and periodontitis' authored by Ivan Bratchenko and Lyudmila Bracthenko"
 date: 2025-12-01
 author:
-  - name: Nogueira, Marcelo Saito
-  - name: Carvalho, Luis Felipe Das Chagas E Silva De
-abstract: > 
-  Resumo não disponível.
+  - name: "Marcelo Saito Nogueira"
+  - name: "Luis Felipe Das Chagas E Silva De Carvalho"
 categories: [Artigo]
 citation: 
   container-title: "Photodiagnosis and Photodynamic Therapy"
-  volume: 56
+  volume: "56"
   doi: "10.1016/j.pdpdt.2025.105252"
 ---
 

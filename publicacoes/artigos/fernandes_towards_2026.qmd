@@ -2,16 +2,14 @@
 title: "Towards Integrated Photonics: a review of femtosecond laser-written double-line waveguides in GeO2-PbO glasses"
 date: 2026-06-01
 author:
-  - name: Fernandes, Thiago Vecchi
-  - name: Wetter, Niklaus Ursus
-  - name: De Rossi, Wagner
-  - name: Kassab, Luciana Reyes Pires
-abstract: > 
-  Resumo não disponível.
+  - name: "Thiago Vecchi Fernandes"
+  - name: "Niklaus Ursus Wetter"
+  - name: "Wagner De Rossi"
+  - name: "Luciana Reyes Pires Kassab"
 categories: [Artigo]
 citation: 
   container-title: "Optical Materials"
-  volume: 174
+  volume: "174"
   doi: "10.1016/j.optmat.2026.118013"
 ---
 

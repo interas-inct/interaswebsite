@@ -1,0 +1,34 @@
+---
+title: "In vivo genotoxicity and water quality assessment reveal urban influences on the Capibaribe River, Northeastern Brazil"
+date: 2026-01-23
+author:
+  - name: "Tyago Henrique Alves Saraiva Cipriano"
+  - name: "Jaqueline dos Santos Silva"
+  - name: "Lívia Caroline Alexandre de Araújo"
+  - name: "Iago José Santos da Silva"
+  - name: "Aleson Aparecido da Silva"
+  - name: "Érima Maria de Amorim"
+  - name: "Maria Gislaine Pereira"
+  - name: "Lizandra Ferraz da Silva"
+  - name: "Eduardo Henrique da Silva Melo"
+  - name: "Amanda Alves De Araújo"
+  - name: "Anadeje Celerino dos Santos Silva"
+  - name: "Elvis Joacir de França"
+  - name: "Maria Betânia Melo de Oliveira"
+  - name: "Cláudia Rohde"
+categories: [Artigo]
+citation: 
+  container-title: "Mutation Research/Genetic Toxicology and Environmental Mutagenesis"
+  volume: "910"
+  doi: "10.1016/j.mrgentox.2026.503922"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">In vivo genotoxicity and water quality assessment reveal urban influences on the Capibaribe River, Northeastern Brazil</li>
+  </ol>
+</nav>
+```

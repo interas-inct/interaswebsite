@@ -2,14 +2,12 @@
 title: "Editorial: Technological innovations for improved prevention and diagnosis of oral disease"
 date: 2024-09-16
 author:
-  - name: Carvalho, Luis Felipe Das Chagas E Silva De
-  - name: Zanatta, Rayssa Ferreira
-abstract: > 
-  Resumo não disponível.
+  - name: "Luis Felipe Das Chagas E Silva De Carvalho"
+  - name: "Rayssa Ferreira Zanatta"
 categories: [Artigo]
 citation: 
   container-title: "Frontiers in Oral Health"
-  volume: 5
+  volume: "5"
   doi: "10.3389/froh.2024.1481890"
 ---
 

@@ -1,0 +1,34 @@
+---
+title: "An interferon gamma response signature links myocardial aging and immunosenescence"
+date: 2023-05-04
+author:
+  - name: "DiyaaElDin Ashour"
+  - name: "Sabine Rebs"
+  - name: "Panagiota Arampatzi"
+  - name: "Antoine‐Emmanuel Saliba"
+  - name: "Jan Dudek"
+  - name: "Richard Schulz"
+  - name: "Ulrich Hofmann"
+  - name: "Stefan Frantz"
+  - name: "Clément Cochain"
+  - name: "Katrin Streckfuß‐Bömeke"
+  - name: "Gustavo Campos Ramos"
+abstract: >
+  AIMS: Aging entails profound immunological transformations that can impact myocardial homeostasis and predispose to heart failure. However, preclinical research in the immune-cardiology field is mostly conducted in young healthy animals, which potentially weakens its translational relevance. Herein, we sought to investigate how the aging T-cell compartment associates with changes in myocardial cell biology in aged mice. METHODS AND RESULTS: We phenotyped the antigen-experienced effector/memory T cells purified from heart-draining lymph nodes of 2-, 6-, 12-, and 18-month-old C57BL/6J mice using single-cell RNA/T cell receptor sequencing. Simultaneously, we profiled all non-cardiomyocyte cell subsets purified from 2- to 18-month-old hearts and integrated our data with publicly available cardiomyocyte single-cell sequencing datasets. Some of these findings were confirmed at the protein level by flow cytometry. With aging, the heart-draining lymph node and myocardial T cells underwent clonal expansion and exhibited an up-regulated pro-inflammatory transcription signature, marked by an increased interferon-γ (IFN-γ) production. In parallel, all major myocardial cell populations showed increased IFN-γ responsive signature with aging. In the aged cardiomyocytes, a stronger IFN-γ response signature was paralleled by the dampening of expression levels of transcripts related to most metabolic pathways, especially oxidative phosphorylation. Likewise, induced pluripotent stem cells-derived cardiomyocytes exposed to chronic, low grade IFN-γ treatment showed a similar inhibition of metabolic activity. CONCLUSIONS: By investigating the paired age-related alterations in the T cells found in the heart and its draining lymph nodes, we provide evidence for increased myocardial IFN-γ signaling with age, which is associated with inflammatory and metabolic shifts typically seen in heart failure.
+categories: [Artigo]
+citation: 
+  container-title: "Cardiovascular Research"
+  volume: "119"
+  issue: "14"
+  doi: "10.1093/cvr/cvad068"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">An interferon gamma response signature links myocardial aging and immunosenescence</li>
+  </ol>
+</nav>
+```

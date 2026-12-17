@@ -2,18 +2,16 @@
 title: "Deep neural networks can differentiate thyroid pathologies on infrared hyperspectral images"
 date: 2024-04-01
 author:
-  - name: Baffa, Matheus De Freitas Oliveira
-  - name: Zezell, Denise Maria
-  - name: Bachmann, Luciano
-  - name: Pereira, Thiago Martini
-  - name: Deserno, Thomas Martin
-  - name: Felipe, Joaquim Cezar
-abstract: > 
-  Resumo não disponível.
+  - name: "Matheus De Freitas Oliveira Baffa"
+  - name: "Denise Maria Zezell"
+  - name: "Luciano Bachmann"
+  - name: "Thiago Martini Pereira"
+  - name: "Thomas Martin Deserno"
+  - name: "Joaquim Cezar Felipe"
 categories: [Artigo]
 citation: 
   container-title: "Computer Methods and Programs in Biomedicine"
-  volume: 247
+  volume: "247"
   doi: "10.1016/j.cmpb.2024.108100"
 ---
 

@@ -1,0 +1,35 @@
+---
+title: "Disturbed Repolarization-Relaxation Coupling During Acute Myocardial Ischemia Permits Systolic Mechano-Arrhythmogenesis"
+date: 2025-06-02
+author:
+  - name: "Breanne Ashleigh Cameron"
+  - name: "Peter Baumeister"
+  - name: "Tarek Lawen"
+  - name: "Sara A. Rafferty"
+  - name: "Behzad Taeb"
+  - name: "Matthew R. Stoyek"
+  - name: "Joachim Greiner"
+  - name: "Ilija Uzelac"
+  - name: "Flavio H. Fenton"
+  - name: "Rémi Peyronnet"
+  - name: "Peter Köhl"
+  - name: "Thomas Alexander Quinn"
+abstract: >
+  BACKGROUND: The heart's mechanical state feeds back to its electrical activity, potentially contributing to arrhythmias. Mechano-arrhythmogenesis has been mechanistically explained during electrical diastole, when cardiomyocytes are at their resting membrane potential. During electrical systole, cardiomyocytes are refractory right after the onset of depolarization, while during repolarization in physiological conditions, they seem to be protected from systolic mechano-arrhythmogenesis by near-simultaneous restoration of resting membrane potential and cytosolic calcium concentration ([Ca2+]i): repolarization-relaxation coupling (RRC). Yet, late-systolic mechano-arrhythmogenesis has been reported in ischemic myocardium, with unclear underlying mechanisms. We hypothesize that ischemia-induced alteration of RRC gives rise to a vulnerable period for mechano-arrhythmogenesis. METHODS: Acute left ventricular regional ischemia was induced by coronary artery ligation in Langendorff-perfused rabbit hearts, with mechanical load controlled by an intraventricular balloon. Mechanical activity was assessed by echocardiography and arrhythmia incidence by ECG. Single left ventricular cardiomyocytes were exposed to simulated ischemia or pinacidil (ATP-sensitive potassium channel opener). Stretch was applied in diastole or late systole using carbon fibers. Stretch characteristics and arrhythmia incidence were assessed by sarcomere length measurement. In both models, RRC was assessed by simultaneous voltage-[Ca2+]i fluorescence imaging and mechano-arrhythmogenesis mechanisms were pharmacologically tested. RESULTS: In whole hearts, acute regional ischemia leads to systolic stretch and disturbed RRC at the ischemic border. These electro-mechanical changes were associated with waves of arrhythmias, which could be reduced by mechanical unloading, electro-mechanical uncoupling, or buffering of [Ca2+]i. In left ventricular cardiomyocytes, physiological RRC is associated with a low incidence of systolic mechano-arrhythmogenesis, while a vulnerable period emerged by prolonged RRC during ischemia. The increase in systolic mechano-arrhythmogenesis was reduced by restoring RRC, chelating [Ca2+]i, blocking mechano-sensitive TRPA1 (transient receptor potential ankyrin 1) channels, or buffering reactive oxygen species levels. CONCLUSIONS: Prolonged RRC allows for late-systolic mechano-arrhythmogenesis in acute ischemia, involving contributions of elevated [Ca2+]i, TRPA1 activity, and reactive oxygen species, which represent potential antiarrhythmic targets.
+categories: [Artigo]
+citation: 
+  container-title: "Circulation Research"
+  volume: "137"
+  issue: "3"
+  doi: "10.1161/circresaha.124.326057"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Disturbed Repolarization-Relaxation Coupling During Acute Myocardial Ischemia Permits Systolic Mechano-Arrhythmogenesis</li>
+  </ol>
+</nav>
+```

@@ -1,0 +1,33 @@
+---
+title: "Position paper of Brazilian Society of Head and Neck Surgery among competencies in Head and Neck Surgery teaching for general Surgery residents"
+date: 2026-07-22
+author:
+  - name: "Mário Augusto Ferrari de Castro"
+  - name: "Rogério Aparecido Dedivitis"
+  - name: "Fátima Cristina Mendes de Matos"
+  - name: "Marianne Yumi Nakai"
+  - name: "Leandro Luongo Matos"
+  - name: "Marco Aurélio Vamondes Kulcsar"
+  - name: "Carlos Takahiro Chone"
+  - name: "Luiz Paulo Kowalski"
+  - name: "Julia Fonseca Ferreira da Silva"
+  - name: "Thiago Yuuki Kuroiwa"
+abstract: >
+  OBJECTIVES: To standardize the necessary competencies for General Surgery residents related to Head and Neck Surgery. METHODS: The Delphi process was employed in its sequential phases: the selection of an expert panel; a structured questionnaire containing a preliminary list of potential competencies; the electronic distribution of the questionnaire to the experts, with options to 'maintain', 'remove', or 'modify' the competencies and to suggest the inclusion of new competencies; a second round indicating 'agree' or 'disagree' for each reformulated or new competency; and the final consensus. RESULTS: Twenty-two competencies were established for General Surgery residents in the specialty of Head and Neck Surgery. CONCLUSION: General Surgery residents and trainees should be trained for topics and procedures frequently encountered in general clinical practice. The establishment of minimum competencies emerges as a guide in Medical Education, aligning teaching with the actual needs of clinical practice.
+categories: [Artigo]
+citation: 
+  container-title: "Brazilian Journal of Otorhinolaryngology"
+  volume: "92"
+  issue: "5"
+  doi: "10.1016/j.bjorl.2026.101875"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Position paper of Brazilian Society of Head and Neck Surgery among competencies in Head and Neck Surgery teaching for general Surgery residents</li>
+  </ol>
+</nav>
+```

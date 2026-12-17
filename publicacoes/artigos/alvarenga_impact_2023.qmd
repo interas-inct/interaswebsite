@@ -2,23 +2,21 @@
 title: "Impact of the COVID-19 Pandemic on Brazilian Head and Neck Surgery Centers"
 date: 2023-05-01
 author:
-  - name: Alvarenga, Gustavo Fernandes De
-  - name: Nogueira Leite, Ana Kober
-  - name: Lehn, Carlos Neutzling
-  - name: Dedivitis, Rogério Aparecido
-  - name: Yumi Nakai, Marianne
-  - name: Cavalheiro, Beatriz Godoi
-  - name: Vaz Teixeira, Gilberto
-  - name: De Cicco, Rafael
-  - name: Kowalski, Luiz Paulo
-  - name: Matos, Leandro Luongo De
-abstract: > 
-  Resumo não disponível.
+  - name: "Gustavo Fernandes De Alvarenga"
+  - name: "Ana Kober Nogueira Leite"
+  - name: "Carlos Neutzling Lehn"
+  - name: "Rogério Aparecido Dedivitis"
+  - name: "Marianne Yumi Nakai"
+  - name: "Beatriz Godoi Cavalheiro"
+  - name: "Gilberto Vaz Teixeira"
+  - name: "Rafael De Cicco"
+  - name: "Luiz Paulo Kowalski"
+  - name: "Leandro Luongo De Matos"
 categories: [Artigo]
 citation: 
   container-title: "Brazilian Journal of Otorhinolaryngology"
-  volume: 89
-  issue: 3
+  volume: "89"
+  issue: "3"
   doi: "10.1016/j.bjorl.2023.01.002"
 ---
 

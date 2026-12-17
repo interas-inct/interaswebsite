@@ -1,0 +1,27 @@
+---
+title: "Role of uremic compound, indoxyl sulfate, in the cardiac alterations lead by the acute kidney injury"
+date: 2024-05-01
+author:
+  - name: "Fernanda Fogaça-Ruiz"
+  - name: "Marcela Sorelli Carneiro‐Ramos"
+  - name: "Jéssica Verônica da Silva"
+  - name: "Carlos Alexandre Falconi"
+abstract: >
+  Background and Aims Uremic toxins (UTs) have been largely discussed in the late years due to its deleterious effects in different tissues in the human body. In healthy people, UTs are excreted by the kidneys, however, if they are not filtered because of any imbalance of the organism, the state of uremia starts damaging not only the kidneys but also the heart and other organs. Indoxyl Sulfate (IS) is a protein-bound UT, that is not removed by the dialysis membrane, and has its mechanisms still unknown. The cross-talk between the heart and the kidneys is called cardiorenal syndrome (CRS) and is usually divided in 5 different types. The CRS 3 is described as an acute kidney injury (AKI) leading to posterior cardiac alterations. Therefore, the present work aims to investigate the effects of IS in a model of CRS 3 induced by AKI. Method All surgical procedures and protocols were approved by the Ethics Committee on Animal Use of the Federal University of ABC (no. 5250040123) in accordance with the National Council for Control of Animal Experimentation (CONCEA). Mice C57BL/6 (between 6 and 8 weeks of age) were submitted to the left kidney ischemia and reperfusion protocol as previously described by our group [1] for 60 minutes. After, they were divided in two groups: 1) Injected with IS (100 mg/kg/day) during 15 days intraperitoneally; 2) Control: treated with saline 0.9% for the same period. The Sham group went through the same procedures but didn't have the renal pedicle clipped. The animals were submitted to euthanasia and the blood, heart, kidneys and tibia were harvested to posterior analysis. Data are expressed as mean ± SEM. One-way ANOVA was used to statistically analyze all groups followed by Tukey's post hoc test; p < 0.05 was considered statistically significant. Results The morphometric analysis demonstrated that there was no difference in the heart weight/body weight and heart weight/tibia length ratios in the different experimental groups. IR+IS promoted a significant increase in the right kidney weight/tibia length ratio (80.54 ± 2.919 sham vs 94.34 ± 2.698 IR+IS). Regarding the left kidney, IR promoted a decrease in the kidney weight/tibia length ratio, when compared to the sham group (35.88%), indicating success in the AKI induction protocol. The urea dosage was reduced in the group treated with IS in relation to IR (52.88 ± 1.767 Sham+IS vs 70.75 ± 3.004 IR), but it did not present statistical significance among the other groups. Creatinine levels remained unchanged regardless of the group. Conclusion Treatment with IS does not lead to morphometric changes in the heart, and in the kidneys, it does not intensify the effect of ischemia.
+categories: [Artigo]
+citation: 
+  container-title: "Nephrology Dialysis Transplantation"
+  volume: "39"
+  issue: "Supplement_1"
+  doi: "10.1093/ndt/gfae069.1093"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Role of uremic compound, indoxyl sulfate, in the cardiac alterations lead by the acute kidney injury</li>
+  </ol>
+</nav>
+```

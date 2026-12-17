@@ -1,0 +1,30 @@
+---
+title: "Membrane Permeation of Psychedelic Tryptamines by Dynamic Simulations"
+date: 2024-02-07
+author:
+  - name: "Vito F. Palmisano"
+  - name: "Claudio Agnorelli"
+  - name: "Andrea M. Fagiolini"
+  - name: "David Erritzøe"
+  - name: "David John Nutt"
+  - name: "Shirin Faraji"
+  - name: "Juan José Nogueira"
+abstract: >
+  Renewed scientific interest in psychedelic compounds represents one of the most promising avenues for addressing the current burden of mental health disorders. Classic psychedelics are a group of compounds that exhibit structural similarities to the naturally occurring neurotransmitter serotonin (5-HT). Acting on the 5-HT type 2A receptors (HT2ARs), psychedelics induce enduring neurophysiological changes that parallel their therapeutic psychological and behavioral effects. Recent preclinical evidence suggests that the ability of psychedelics to exert their action is determined by their ability to permeate the neuronal membrane to target a pool of intracellular 5-HT2ARs. In this computational study, we employ classical molecular dynamics simulations and umbrella sampling techniques to investigate the permeation behavior of 12 selected tryptamines and to characterize the interactions that drive the process. We aim at elucidating the impact of N-alkylation, indole ring substitution and positional modifications, and protonation on their membrane permeability. Dimethylation of the primary amine group and the introduction of a methoxy group at position 5 exhibited an increase in permeability. Moreover, there is a significant influence of positional substitutions on the indole groups, and the protonation of the molecules substantially increases the energy barrier at the center of the bilayer, making the compounds highly impermeable. All the information extracted from the trends predicted by the simulations can be applied in future drug design projects to develop psychedelics with enhanced activity.
+categories: [Artigo]
+citation: 
+  container-title: "Biochemistry"
+  volume: "63"
+  issue: "4"
+  doi: "10.1021/acs.biochem.3c00598"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Membrane Permeation of Psychedelic Tryptamines by Dynamic Simulations</li>
+  </ol>
+</nav>
+```

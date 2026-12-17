@@ -13,13 +13,13 @@ about:
   links:
     - icon: link
       text: Lattes
-      href: "http://lattes.cnpq.br/6452778998744417"
-    - icon: mortarboard
-      text: scholar
-      href: ""
+      href: "http://lattes.cnpq.br/6452778998744794"
     - icon: bank
       text: Instituição
       href: "http://www.ufabc.br"
+    - icon: person-badge
+      text: ORCID
+      href: "https://orcid.org/0000-0003-2666-1280"
 ---
 
 ```{=html}
@@ -46,3 +46,31 @@ Fisiologia Cardiovascular, Citologia e Biologia Celular, Histologia, Imunologia 
 ### Atuação no Projeto
 
 Coordenar as investigação dos processos inflamatórios derivados de doenças cardiovasculares. É bem estabelecido que as funções cardíacas e renais estão intimamente conectadas e, portanto, alteração em um dos órgãos, é capaz de levar à alterações no outro órgão. Nesse sentido, é bastante relevante o entendimento dos conectores do eixo rim-coração. Assim, dentre as diversas doenças cardiovasculares, iremos focar no quadro de síndrome cardiorrenal tipo 3, onde é possível observar os efeitos cardíacos oriundos de um quadro de lesão renal aguda (LRA). A LRA apresenta elevada incidência na população mundial e, quando não diagnosticada corretamente ou tardiamente, pode levar ao quadro de doença renal crônica, onde ocorre a perda progressiva e irreversível da função renal e, consequentemente, cardíaca. O presente projeto conta com as colaborações nacionais e internacionais (UFPR, Canada e Espanha)
+
+<!-- INTERAS:AUTO-START -->
+### Grupo de Pesquisa no INTERAS
+
+- [Laboratório de Imunologia Cardiovascular](/grupos/lab_imunologiacardio_ufabc.qmd)
+
+### Indicadores Bibliométricos (OpenAlex)
+
+- **Índice h:** 27 | **Índice i10:** 45 | **Citações:** 1953 | **Obras indexadas:** 108
+
+### Publicações no INTERAS (15)
+
+- **2026** — [The Comparison between Different Extracellular Vesicle Isolation Methods by AFM-IR Nanospectroscopy](/publicacoes/artigos/da_silva_comparison_2026.qmd) (*Analytical Chemistry*)
+- **2025** — [One toxin, two outcomes: Indoxyl sulfate drives renal but not cardiac injury Post-AKI](/publicacoes/artigos/fogaca-ruiz_one_2025.qmd) (*Biochemical and Biophysical Research Communications*)
+- **2025** — [Nitric oxide tuning enhances cytotoxicity and reduces inflammation in prostate cancer nanotherapy](/publicacoes/artigos/pieretti_nitric_2025.qmd) (*Nitric Oxide*)
+- **2025** — [From AKI to CKD: Role of miRNAs in disease progression](/publicacoes/artigos/carneiro-ramos_aki_2025.qmd) (*Life Sciences*)
+- **2025** — [IL-1β enhances susceptibility to atrial fibrillation in mice by acting through resident macrophages and promoting caspase-1 expression](/publicacoes/artigos/moreno-loaiza_il-1_2025.qmd) (*Nature Cardiovascular Research*)
+- **2024** — [Renal ischemia and reperfusion impact the purinergic signaling in a vascular bed distant from the injured site](/publicacoes/artigos/stabile_renal_2024.qmd) (*Biochimie*)
+- **2024** — [A prognostic model for use before elective surgery to estimate the risk of postoperative pulmonary complications (GSU-Pulmonary Score): a development and validation study in three international cohorts](/publicacoes/artigos/bravo_prognostic_2024.qmd) (*The Lancet Digital Health*)
+- **2024** — [In Vitro Bactericidal Activity of Biogenic Copper Oxide Nanoparticles for <i>Neisseria gonorrhoeae</i> with Enhanced Compatibility for Human Cells](/publicacoes/artigos/santana_vitro_2024.qmd) (*ACS Applied Materials & Interfaces*)
+- **2024** — [Blood collection tube components interference on spectral signatures of chronic kidney disease probed by micro-reflectance Fourier-transform infrared spectroscopy on serum](/publicacoes/artigos/da_silva_blood_2024.qmd) (*Vibrational Spectroscopy*)
+- **2024** — [Nitric Oxide Plays a Dual Role in Cardiorenal Syndrome in Vitro Model](/publicacoes/artigos/marchini_armentano_nitric_2024.qmd) (*Cellular Physiology and Biochemistry*)
+- **2023** — [Renocardiac Effects of p-Cresyl Sulfate Administration in Acute Kidney Injury Induced by Unilateral Ischemia and Reperfusion Injury In Vivo](/publicacoes/artigos/falconi_renocardiac_2023.qmd) (*Toxins*)
+- **2023** — [Chronic exposure to nitric oxide sensitizes prostate cancer cells and improved ZnO/CisPt NPs cytotoxicity and selectivity](/publicacoes/artigos/pieretti_chronic_2023.qmd) (*International Journal of Pharmaceutics*)
+- **2023** — [Periodontal disease in chronic kidney disease patients: salivomics by Fourier-transform infrared spectroscopy](/publicacoes/artigos/teodoro_nepomuceno_periodontal_2023.qmd) (*Journal of the Optical Society of America A*)
+- **2023** — [Immune Cells Are Differentially Modulated in the Heart and the Kidney during the Development of Cardiorenal Syndrome 3](/publicacoes/artigos/vernier_immune_2023.qmd) (*Cells*)
+- **2023** — [Progress and Challenges of Understanding Cardiorenal Syndrome Type 3](/publicacoes/artigos/neres-santos_progress_2023.qmd) (*Reviews in Cardiovascular Medicine*)
+<!-- INTERAS:AUTO-END -->

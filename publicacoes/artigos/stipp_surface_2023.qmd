@@ -2,20 +2,18 @@
 title: "Surface contaminants’ incorporation after nanosecond laser ablation"
 date: 2023-11-01
 author:
-  - name: Stipp, Wagner
-  - name: Morais, Nathanael Wagner Sales
-  - name: Martins, José Vinicius
-  - name: Matos, Priscila
-  - name: Rossi, Jesualdo Luiz
-  - name: De Rossi, Wagner
-  - name: Raele, Marcus Paulo
-abstract: > 
-  Resumo não disponível.
+  - name: "Wagner Stipp"
+  - name: "Nathanael Wagner Sales Morais"
+  - name: "José Vinicius Martins"
+  - name: "Priscila Matos"
+  - name: "Jesualdo Luiz Rossi"
+  - name: "Wagner De Rossi"
+  - name: "Marcus Paulo Raele"
 categories: [Artigo]
 citation: 
   container-title: "Journal of Radioanalytical and Nuclear Chemistry"
-  volume: 332
-  issue: 11
+  volume: "332"
+  issue: "11"
   doi: "10.1007/s10967-023-09153-3"
 ---
 

@@ -1,0 +1,31 @@
+---
+title: "Development of Spheroid in Co-Culture of Prostate Tumor with Human Fibroblast, using the Hanging Drop Technique with Plate Inversion for Analysis of GammaCell220 Irradiation in Co-60"
+date: 2026-01-23
+author:
+  - name: "Thais Monteiro"
+  - name: "Alex Alves Rodrigues"
+  - name: "Giovana Dias da Silva"
+  - name: "Esther Carolina dos Santos"
+  - name: "Patrícia Lima Falcão"
+  - name: "Suleyna Ribeiro Prudente"
+  - name: "Mayelle Maria Paz"
+  - name: "Daniel Perez Vieira"
+abstract: >
+  The development of tumor spheroids in co-culture with human fibroblasts represents an innovative approach to modeling the prostate cancer microenvironment and assessing radiation effects. In this study, we employed the 'hanging drop' technique in conjunction with plate inversion to generate three-dimensional spheroids composed of prostate tumor cells (LNCAP cell line) co-cultivated with human fibroblasts. This approach aims to create a more representative in vivo-like tumor environment, facilitating a detailed analysis of the interactions between tumor cells and fibroblasts in 3D conditions. The formed spheroids were exposed to gamma radiation using a GammaCell 220 irradiator with Co-60, with the goal of investigating the effects of radiation on both fibroblastic and tumor cells. Gamma radiation is known to induce cell death, and this study examines how such damage impacts cellular morphology within the spheroid microenvironment.
+categories: [Artigo]
+citation: 
+  container-title: "Brazilian Journal of Radiation Sciences"
+  volume: "14"
+  issue: "1"
+  doi: "10.15392/2319-0612.2024.2682"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Development of Spheroid in Co-Culture of Prostate Tumor with Human Fibroblast, using the Hanging Drop Technique with Plate Inversion for Analysis of GammaCell220 Irradiation in Co-60</li>
+  </ol>
+</nav>
+```

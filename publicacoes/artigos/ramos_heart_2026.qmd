@@ -1,0 +1,20 @@
+---
+title: "Heart-specific T cell responses: from antigens to disease mechanisms"
+date: 2026-10-12
+author:
+  - name: "Gustavo Campos Ramos"
+categories: [Artigo]
+citation: 
+  container-title: "Nature Reviews Cardiology"
+  doi: "10.1038/s41569-026-01356-x"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Heart-specific T cell responses: from antigens to disease mechanisms</li>
+  </ol>
+</nav>
+```

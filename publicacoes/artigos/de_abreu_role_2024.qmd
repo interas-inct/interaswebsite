@@ -2,21 +2,19 @@
 title: "The Role of Ceramics in Xingó History: An Archaeometric Approach"
 date: 2024-08-01
 author:
-  - name: De Abreu, Carolina Melo
-  - name: Silveira, Iury Santos
-  - name: De Almeida, Fernando Ozorio
-  - name: Barrera, Gerardo Rivera
-  - name: De Carvalho, Oívia Alexandre
-  - name: De Queiroz, Albérico Nogueira
-  - name: Machado, Rogério
-  - name: Do Nascimento Souza, Divanizia
-abstract: > 
-  Resumo não disponível.
+  - name: "Carolina Melo De Abreu"
+  - name: "Iury Santos Silveira"
+  - name: "Fernando Ozorio De Almeida"
+  - name: "Gerardo Rivera Barrera"
+  - name: "Oívia Alexandre De Carvalho"
+  - name: "Albérico Nogueira De Queiroz"
+  - name: "Rogério Machado"
+  - name: "Divanizia Do Nascimento Souza"
 categories: [Artigo]
 citation: 
   container-title: "Brazilian Journal of Physics"
-  volume: 54
-  issue: 4
+  volume: "54"
+  issue: "4"
   doi: "10.1007/s13538-024-01512-z"
 ---
 

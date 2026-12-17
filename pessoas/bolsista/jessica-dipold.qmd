@@ -20,6 +20,9 @@ about:
     - icon: bank
       text: Instituição
       href: "http://www.ipen.br"
+    - icon: person-badge
+      text: ORCID
+      href: "https://orcid.org/0000-0002-1855-3020"
 ---
 
 ```{=html}
@@ -46,3 +49,35 @@ Prop. Óticas e Espectrosc. da Mat. Condens; Outras Inter. da Mat. com Rad. e Pa
 ### Atuação no Projeto
 
 Responsável pelas medidas de espectros raman e microscopia de força atômica para para caracterização de Zica virus, em função de doses de radiação gama.
+
+<!-- INTERAS:AUTO-START -->
+### Indicadores Bibliométricos (OpenAlex)
+
+- **Índice h:** 12 | **Índice i10:** 15 | **Citações:** 356 | **Obras indexadas:** 63
+
+### Publicações no INTERAS (23)
+
+- **2026** — [Microplastic distribution and potential ecological risk in the Amazon River estuary: No detectable differences in composition among environmental compartments in a mesotidal, high-discharge system](/publicacoes/artigos/guimaraes_microplastic_2026.qmd) (*Regional Studies in Marine Science*)
+- **2026** — [Microplastics in the sediment of the Amazonian fluvio-estuarine system: Possible influences of sediment characteristics on microplastics composition](/publicacoes/artigos/costa_microplastics_2026.qmd) (*Regional Studies in Marine Science*)
+- **2026** — [Microplastic Occurrence in Foragers of Two Neotropical Bee Species (Apidae: Meliponini) from the Eastern Amazon](/publicacoes/artigos/lopes_microplastic_2026.qmd) (*Water Air & Soil Pollution*)
+- **2026** — [Short-term depuration reduces the levels of microplastics of a commercial mussel from Eastern Amazon](/publicacoes/artigos/rodrigues_short_2026.qmd) (*Environmental Science and Pollution Research*)
+- **2026** — [Revealing microplastic and anthropogenic microparticles contamination in tidal blue carbon ecosystems from eastern Brazil](/publicacoes/artigos/zanetti_revealing_2026.qmd) (*Marine Pollution Bulletin*)
+- **2026** — [Microplastics and POPs on the Southwestern Atlantic deep-sea floor: a study of megafauna and sediments](/publicacoes/artigos/stefanelli-silva_microplastics_2026.qmd) (*Marine Pollution Bulletin*)
+- **2025** — [White Random Laser based on a Ho3+/Tm3+/Yb3+ doped GeO2-PbO glass](/publicacoes/artigos/dipold_white_2025.qmd) (*Journal of Luminescence*)
+- **2025** — [The effect of gamma-irradiated recycled polyolefins as asphalt binder modifiers](/publicacoes/artigos/pinheiro_effect_2025.qmd) (*Road Materials and Pavement Design*)
+- **2025** — [Random Lasers Based on Tellurite and Germanate Glasses and Glass-Ceramics Doped with Rare-Earth Ions](/publicacoes/artigos/da_silva_random_2025.qmd) (*Micromachines*)
+- **2025** — [Microplastic Deposits Prediction on Urban Sandy Beaches: Integrating Remote Sensing, GNSS Positioning, µ-Raman Spectroscopy, and Machine Learning Models](/publicacoes/artigos/ferreira_microplastic_2025.qmd) (*Microplastics*)
+- **2025** — [First record of microplastic contamination in adult endemic amazonian anuran species](/publicacoes/artigos/e_souza-ferreira_first_2025.qmd) (*Scientific Reports*)
+- **2025** — [Strong enhancement of effective refractive index in structured colloids (TiO<sub>2</sub> @Silica): Localization of light](/publicacoes/artigos/dipold_strong_2025.qmd) (*Nanoscale*)
+- **2025** — [Forensic determination of adhesive vinyl microplastics in urban soils](/publicacoes/artigos/sebastiao_forensic_2025.qmd) (*Journal of Environmental Management*)
+- **2024** — [Morphodynamics drive the transport and accumulation of anthropogenic microparticles in tropical coastal depositional systems in southeastern Brazil](/publicacoes/artigos/furlan_morphodynamics_2024.qmd) (*Science of The Total Environment*)
+- **2024** — [Nd:YVO4 Random Laser with Preferential Emission at 1340 nm over 1064 nm](/publicacoes/artigos/dipold_ndyvo4_2024.qmd) (*Photonics*)
+- **2024** — [Improved relative gain in Nd3+doped GeO2-PbO glass with double waveguides irradiated by femtosecond laser micromachining and decorated with Au nanoparticles](/publicacoes/artigos/bordon_improved_2024.qmd) (*Journal of Luminescence*)
+- **2024** — [Strong Raman enhancement in structured colloids: localization of light](/publicacoes/artigos/dipold_strong_2024.qmd) (*Journal of the Optical Society of America B*)
+- **2023** — [Sub-10 nm Nanoparticle Detection Using Multi-Technique-Based Micro-Raman Spectroscopy](/publicacoes/artigos/bereczki_sub-10_2023.qmd) (*Polymers*)
+- **2023** — [(U)SAXS characterization of porous microstructure of chert: insights into organic matter preservation](/publicacoes/artigos/munoz_usaxs_2023.qmd) (*Journal of Applied Crystallography*)
+- **2023** — [Tunable Visible Light and Energy Transfer Mechanism in Tm3+ and Silver Nanoclusters within Co-Doped GeO2-PbO Glasses](/publicacoes/artigos/nishimura_tunable_2023.qmd) (*Micromachines*)
+- **2023** — [1337 nm Emission of a Nd3+-Doped TZA Glass Random Laser](/publicacoes/artigos/dipold_1337_2023.qmd) (*Nanomaterials*)
+- **2023** — [Silver Nanoclusters Tunable Visible Emission and Energy Transfer to Yb3+ Ions in Co-Doped GeO2-PbO Glasses for Photonic Applications](/publicacoes/artigos/amaro_silver_2023.qmd) (*Nanomaterials*)
+- **2023** — [Effect of Silver Nanoparticles on the Optical Properties of Double Line Waveguides Written by fs Laser in Nd3+-Doped GeO2-PbO Glasses](/publicacoes/artigos/bordon_effect_2023.qmd) (*Nanomaterials*)
+<!-- INTERAS:AUTO-END -->

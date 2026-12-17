@@ -20,6 +20,9 @@ about:
     - icon: bank
       text: Instituição
       href: "http://www.usp.br"
+    - icon: person-badge
+      text: ORCID
+      href: "https://orcid.org/0000-0002-5742-5283"
 ---
 
 ```{=html}
@@ -46,3 +49,24 @@ Odontologia, Dentistica Restauradora, Clínica Odontológica, Materiais Odontol�
 ### Atuação no Projeto
 
 Estudar os efeitos da radiação ionizante nas proteases endógenas em dentina hígida e restaurada. Desenvolvimento de metodologia com uso de lasers combinada ou não a outras tecnicas para prevençao e tratamento de lesões cervicais não cariosas, hipersensibilidade dentinária. Estudo clinico duplo cego, longitudinal randomizado com Laser de Er, Cr:YSGG e pasta de fosfosilicato de sódio cálcio como tratamentos de consultório da hipersensibilidade dentinária. Promover treinamento de profissionais e atuar na difusão científica.
+
+<!-- INTERAS:AUTO-START -->
+### Indicadores Bibliométricos (OpenAlex)
+
+- **Índice h:** 43 | **Índice i10:** 100 | **Citações:** 4985 | **Obras indexadas:** 203
+
+### Publicações no INTERAS (12)
+
+- **2026** — [Protective Effects of Er:YAG Laser and PRG Pro‐Care Gel on Enamel Demineralization](/publicacoes/artigos/pequenodasilva_protective_2026.qmd) (*Lasers in Surgery and Medicine*)
+- **2025** — [Effect of 1064 nm Nd:YAG laser or 15% calcium sodium phosphosilicate prophy paste on dentin hypersensitivity over six months: a double-blind randomized clinical trial](/publicacoes/artigos/maximiano_effect_2025.qmd) (*Lasers in Medical Science*)
+- **2025** — [Effect of Er:YAG Laser with or without fluoride on the prevention and progression of erosive tooth wear in primary enamel: an in vitro study](/publicacoes/artigos/cabral_effect_2025.qmd) (*Lasers in Medical Science*)
+- **2025** — [The role of dentifrices containing different desensitizing agents on erosive tooth wear in dentin and tubule occlusion.](/publicacoes/artigos/tawil_role_2025.qmd) (*PubMed*)
+- **2025** — [Impact of Photobiomodulation on the Pro-Osteogenic Activity of Dental Pulp Mesenchymal Stem/Stromal Cells](/publicacoes/artigos/fernandes_impact_2025.qmd) (*International Journal of Molecular Sciences*)
+- **2025** — [Herpes Simplex Treated With Antimicrobial Photodynamic Therapy: Randomized Controlled Trial](/publicacoes/artigos/selva_herpes_2025.qmd) (*Journal of Oral Pathology and Medicine*)
+- **2025** — [Effect of Simvastatin Combined with Photobiomodulation Therapy on Orthodontic Tooth Movement and the Expression of Metalloproteinases and Inhibitors - An Experimental Study](/publicacoes/artigos/fernandes_effect_2025.qmd) (*Lasers in Medical Science*)
+- **2025** — [Role of Amine and/or Tin‐Containing Dentifrices on Tooth Discoloration and Surface Properties](/publicacoes/artigos/maia_role_2025.qmd) (*Journal of Esthetic and Restorative Dentistry*)
+- **2024** — [Treatment of lingual nerve paresthesia through photobiomodulation therapy: a case report employing an approach integrating extraoral and intraoral modalities](/publicacoes/artigos/gabriel_treatment_2024.qmd) (*Journal of Research in Dentistry*)
+- **2024** — [Lasers nunca foram tão FATO](/publicacoes/artigos/aranha_lasers_2024.qmd) (*Journal of Clinical Dentistry and Research*)
+- **2023** — [Individualizar o tratamento: fato ou fake?](/publicacoes/artigos/aranha_individualizar_2023.qmd) (*Journal of Clinical Dentistry and Research*)
+- **2023** — [Odontologia brasileira: desafios e oportunidades em busca da excelência](/publicacoes/artigos/aranha_odontologia_2023.qmd) (*Journal of Clinical Dentistry and Research*)
+<!-- INTERAS:AUTO-END -->

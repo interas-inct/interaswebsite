@@ -2,17 +2,15 @@
 title: "Plant-derived polyphenolic compounds: nanodelivery through polysaccharide-based systems to improve the biological properties"
 date: 2024-12-20
 author:
-  - name: Rosales, Thiécla Katiane Osvaldt
-  - name: Da Silva, Fábio Fernando Alves
-  - name: Bernardes, Emerson Soares
-  - name: Paulo Fabi, João
-abstract: > 
-  Resumo não disponível.
+  - name: "Thiécla Katiane Osvaldt Rosales"
+  - name: "Fábio Fernando Alves Da Silva"
+  - name: "Emerson Soares Bernardes"
+  - name: "João Paulo Fabi"
 categories: [Artigo]
 citation: 
   container-title: "Critical Reviews in Food Science and Nutrition"
-  volume: 64
-  issue: 32
+  volume: "64"
+  issue: "32"
   doi: "10.1080/10408398.2023.2245038"
 ---
 

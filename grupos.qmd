@@ -19,7 +19,7 @@ listing:
     #    filter-categories-title: "Filtrar por tema"
 ---
 
-Abaixo estão listados os grupos de pesquisa e laboratórios que compõem o Instituto Nacional de Tecnologia das Radiações na Saúde (INTERAS).
+Abaixo estão listados os grupos de pesquisa e laboratórios que compõem o Instituto Nacional de Ciência e Tecnologia das Radiações na Saúde (INTERAS).
 
 Utilize os filtros para navegar pelos principais eixos de atuação do instituto.
 

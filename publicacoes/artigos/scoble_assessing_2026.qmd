@@ -1,0 +1,31 @@
+---
+title: "Assessing the application of Optical-PhotoThermal Infrared spectroscopy for single-grain chemical palynology"
+date: 2026-06-26
+author:
+  - name: "Laura Scoble"
+  - name: "Hao Meng"
+  - name: "Simon J. Ussher"
+  - name: "Mark F. Fitzsimons"
+  - name: "Lauren Ansell"
+  - name: "Mustafa Kansiz"
+  - name: "Billy Simmonds"
+  - name: "Nicholas Stone"
+  - name: "Ralph Fyfe"
+abstract: >
+  Single-grain pollen analysis is essential for advancing chemical palynology, which classifies morphologically similar taxa based on taxon-specific pollen and sporopollenin chemistry. Fourier-Transform Infrared (FT-IR) spectroscopy and microspectroscopy (μFT-IR) are widely used to differentiate morphologically similar grains but face limitations from Mie scattering and coarse spatial resolution. Here, we present the first application of Optical-PhotoThermal Infrared (O-PTIR) spectroscopy to chemically treated single pollen grains, using Molinia caerulea as a model taxon to fully test and evaluate the technical capabilities and limitations of this technique. O-PTIR achieves sub-micron “super-resolution” infrared spectroscopy through non-contact, non-destructive measurements by exploiting the photothermal effect. O-PTIR spectra exhibited close similarity to FT-IR datasets, with all major sporopollenin bands present and only minor peak shifts (4 cm −1 ). Reliable application of sub-micron spectra for classification purposes requires a robust understanding of intra- and inter-grain variability. This can now be assessed using O-PTIR to distinguish whether intra-grain surface heterogeneity or true inter-grain biochemical differences drives grain separation. Multivariate analysis of intra- and inter-grain variability indicated that greater intra-grain variability does not drive greater inter-grain variability, confirming that observed pollen grain separation reflects true biochemical differences rather than technical or surface related effects. Similarly, intra- and inter-grain variability did not differ significantly between plants, While a single O-PTIR measurement can produce a spectrum highly similar to the species centroid, averaging four measurements per grain yields reliable and representative results. This work establishes the methodological foundations necessary for future multi-taxon chemotaxonomic studies using O-PTIR.
+categories: [Artigo]
+citation: 
+  container-title: "Review of Palaeobotany and Palynology"
+  volume: "353"
+  doi: "10.1016/j.revpalbo.2026.105664"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Assessing the application of Optical-PhotoThermal Infrared spectroscopy for single-grain chemical palynology</li>
+  </ol>
+</nav>
+```

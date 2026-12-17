@@ -1,0 +1,26 @@
+---
+title: "Thermoluminescent dosimeters (TLD-100) for absorbed dose measurements in alpha-emitting radionuclides"
+date: 2024-03-29
+author:
+  - name: "Andrew J. White"
+  - name: "Sean Jollota"
+  - name: "Cliff G. Hammer"
+  - name: "Ahtesham Ullah Khan"
+  - name: "Larry A. DeWerd"
+  - name: "Wesley S. Culberson"
+categories: [Artigo]
+citation: 
+  container-title: "Applied Radiation and Isotopes"
+  volume: "208"
+  doi: "10.1016/j.apradiso.2024.111307"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Thermoluminescent dosimeters (TLD-100) for absorbed dose measurements in alpha-emitting radionuclides</li>
+  </ol>
+</nav>
+```

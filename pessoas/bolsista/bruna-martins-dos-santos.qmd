@@ -14,12 +14,12 @@ about:
     - icon: link
       text: Lattes
       href: "http://lattes.cnpq.br/4511519662658263"
-    - icon: mortarboard
-      text: scholar
-      href: ""
     - icon: bank
       text: Instituição
       href: "http://www.ipen.br"
+    - icon: person-badge
+      text: ORCID
+      href: "https://orcid.org/0009-0001-4359-3841"
 ---
 
 ```{=html}
@@ -46,3 +46,9 @@ Odontologia
 ### Atuação no Projeto
 
 Determinar a resistência de remoção de laminados cerâmicos com laser Er:YAG em diferentes potências, de esmalte dental.
+
+<!-- INTERAS:AUTO-START -->
+### Publicações no INTERAS (1)
+
+- **2026** — [Thermal, Morphological, and Optical Analysis in the Removal of Ceramic Veneers with Er:YAG Laser](/publicacoes/artigos/windlin_thermal_2026.qmd) (*Photobiomodulation Photomedicine and Laser Surgery*)
+<!-- INTERAS:AUTO-END -->

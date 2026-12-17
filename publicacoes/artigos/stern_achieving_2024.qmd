@@ -1,0 +1,37 @@
+---
+title: "Achieving Consistent Reporting of Radiation Dosimetry by Adoption of Compatibility in Irradiation Research Protocols Expert Roundtable (CIRPER) Recommendations"
+date: 2024-01-11
+author:
+  - name: "Warren Stern"
+  - name: "Parham Alaei"
+  - name: "Ross Berbeco"
+  - name: "Larry A. DeWerd"
+  - name: "Jacob Kamen"
+  - name: "Carolyn MacKenzie"
+  - name: "Eduardo G. Moros"
+  - name: "Yannick P. Poirier"
+  - name: "Charles A. Potter"
+  - name: "Dörthe Schaue"
+  - name: "Ileana Silvestre Patallo"
+  - name: "Michael Abend"
+  - name: "Steven G Swarts"
+  - name: "F. Trompier"
+abstract: >
+  In radiobiology, radiation physics, and related areas, there is growing interest in transitioning from cesium-based irradiators to X-ray technologies. Therefore, it makes it imperative for reproducibility purposes, for researchers to provide specifications regarding device parameters, machine calibration details, and experimental setup when innovative X-ray technology is being employed.
+categories: [Artigo]
+citation: 
+  container-title: "Radiation Research"
+  volume: "201"
+  issue: "3"
+  doi: "10.1667/rade-23-00234.1"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Achieving Consistent Reporting of Radiation Dosimetry by Adoption of Compatibility in Irradiation Research Protocols Expert Roundtable (CIRPER) Recommendations</li>
+  </ol>
+</nav>
+```

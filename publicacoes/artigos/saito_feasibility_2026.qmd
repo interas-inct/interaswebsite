@@ -1,0 +1,26 @@
+---
+title: "Feasibility of a low-cost porcine model for objective assessment of intestinal anastomosis skills in medical students using burst volume"
+date: 2026-12-02
+author:
+  - name: "Letícia Saito"
+  - name: "Leandro Luongo Matos"
+  - name: "Francisco Tustumi"
+  - name: "Daniel José Szor"
+abstract: >
+  OBJECTIVE: To objectively assess the intestinal anastomosis performance of preclinical medical students using a low-cost ex vivo porcine model, explore the individual predictors, and evaluate whether the workshop shifted surgical-career interest. METHODS: This single-center study of an end-to-end anastomosis workshop was conducted in a sixth-semester surgical clerkship at a Brazilian medical school across two annual student cohorts (2025, 2026). Each student created one anastomosis on the fresh porcine small bowel. The primary outcome was anastomotic burst volume (mL of air insufflated into the submerged bowel loop until bubbling was observed). A questionnaire was administered to capture demographics, dexterity-related habits, prior surgical experience, and surgical-career interest before and after the workshop. Non-normal data were analyzed using the Mann-Whitney, Kruskal-Wallis, and Spearman tests; a multivariable linear model was pre-specified; and the exact McNemar test was used to evaluate paired interest change. RESULTS: Among 101 respondents (46 in 2025, 55 in 2026), 93 had valid measurements. Burst volume distribution was non-normal (median 10mL, interquartile range 7-12). Female students had a higher volume than males (10 versus 8mL; p=0.021), and younger age correlated with a higher volume (rho=-0.236; p=0.023); all other predictors and the multivariable model were non-significant (R2=0.143; p=0.280). Among 46 students initially unfavorable toward surgery, 11 (23.9%; 95% confidence interval 13.9-37.9) moved toward surgery (McNemar p<0.001); performance was unrelated to post-class interest (p=0.56). The pre-class video was rated helpful by 93/101 (92.1%) students. CONCLUSION: A low-cost ex vivo porcine model provided an objective, instructor-independent performance metric usable preclinically. Most assumed predictors did not predict performance; the clearest impact was attitudinal, with about one in four initially-reluctant students moving toward surgery.
+categories: [Artigo]
+citation: 
+  container-title: "Einstein (São Paulo)"
+  volume: "24"
+  doi: "10.31744/einstein_journal/2026ao2687"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Feasibility of a low-cost porcine model for objective assessment of intestinal anastomosis skills in medical students using burst volume</li>
+  </ol>
+</nav>
+```

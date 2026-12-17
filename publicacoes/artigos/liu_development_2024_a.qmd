@@ -1,0 +1,26 @@
+---
+title: "Development of next-generation ion chambers for reference dosimetry in FLASH"
+date: 2024-05-01
+author:
+  - name: "Kevin Liu"
+  - name: "Ahtesham Ullah Khan"
+  - name: "Shannon M. Holmes"
+  - name: "Larry A. DeWerd"
+  - name: "Sam A. Beddar"
+  - name: "Emil Schüler"
+categories: [Artigo]
+citation: 
+  container-title: "Radiotherapy and Oncology"
+  volume: "194"
+  doi: "10.1016/s0167-8140(24)01099-5"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Development of next-generation ion chambers for reference dosimetry in FLASH</li>
+  </ol>
+</nav>
+```

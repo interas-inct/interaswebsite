@@ -2,19 +2,17 @@
 title: "Improved relative gain in Nd3+doped GeO2-PbO glass with double waveguides irradiated by femtosecond laser micromachining and decorated with Au nanoparticles"
 date: 2024-08-01
 author:
-  - name: Bordon, Camila D.S.
-  - name: Dipold, Jessica
-  - name: Vecchi, Thiago F.
-  - name: Wetter, Niklaus U.
-  - name: De Rossi, Wagner
-  - name: Freitas, Anderson Z.
-  - name: Kassab, Luciana R.P.
-abstract: > 
-  Resumo não disponível.
+  - name: "Camila D.S. Bordon"
+  - name: "Jessica Dipold"
+  - name: "Thiago F. Vecchi"
+  - name: "Niklaus U. Wetter"
+  - name: "Wagner De Rossi"
+  - name: "Anderson Z. Freitas"
+  - name: "Luciana R.P. Kassab"
 categories: [Artigo]
 citation: 
   container-title: "Journal of Luminescence"
-  volume: 272
+  volume: "272"
   doi: "10.1016/j.jlumin.2024.120655"
 ---
 

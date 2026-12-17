@@ -2,21 +2,19 @@
 title: "Eco-friendly and effective antimicrobial Melaleuca alternifolia essential oil Pickering emulsions stabilized with cellulose nanofibrils against bacteria and SARS-CoV-2"
 date: 2023-07-01
 author:
-  - name: Da S. Ferreira, Greiciele
-  - name: Da Silva, Daniel J.
-  - name: Souza, Alana G.
-  - name: Yudice, Eliana D.C.
-  - name: De Campos, Ivana B.
-  - name: Col, Rute Dal
-  - name: Mourão, Andre
-  - name: Martinho, Herculano S.
-  - name: Rosa, Derval S.
-abstract: > 
-  Resumo não disponível.
+  - name: "Greiciele Da S. Ferreira"
+  - name: "Daniel J. Da Silva"
+  - name: "Alana G. Souza"
+  - name: "Eliana D.C. Yudice"
+  - name: "Ivana B. De Campos"
+  - name: "Rute Dal Col"
+  - name: "Andre Mourão"
+  - name: "Herculano S. Martinho"
+  - name: "Derval S. Rosa"
 categories: [Artigo]
 citation: 
   container-title: "International Journal of Biological Macromolecules"
-  volume: 243
+  volume: "243"
   doi: "10.1016/j.ijbiomac.2023.125228"
 ---
 

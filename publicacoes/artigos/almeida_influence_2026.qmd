@@ -1,0 +1,30 @@
+---
+title: "Influence of Ce3 + doping on the structural, optical, thermal, and photoelectrochemical properties of lithium-magnesium borate glasses"
+date: 2026-08-22
+author:
+  - name: "Adriel S. Almeida"
+  - name: "Heryka R.A. Costa"
+  - name: "Rosiane Maria da Costa Farias"
+  - name: "Gerardo Rivera Barrera"
+  - name: "Cleanio L. Lima"
+  - name: "Andréa de Lima Ferreira Novais"
+  - name: "Divanízia N. Souza"
+  - name: "Thiago M.B.F. Oliveira"
+abstract: >
+  Borate-based glasses have attracted attention due to their tunable structural and functional properties. Herein, we present a systematic investigation of Ce 3+ -doped binary (Li 2 O-B 2 O 3 and MgO-B 2 O 3 ) and ternary (Li 2 O-MgO-B 2 O 3 ) borate glasses, establishing direct correlations among glass composition, structural evolution, defect formation, and photoelectrochemical response. Glasses were synthesized using the melt-quenching method and characterized by complementary structural, thermal, electrical, and luminescence techniques. XRD, FTIR, Raman, DSC, and EIS analyses indicated that variations in Li 2 O and MgO content modify the glass network connectivity and charge transport. Ce 3+ incorporation promoted a more homogeneous structural environment, as evidenced by smoother thermodynamic and optical signatures, and enhanced photoinduced charge-transport through defect-related states. OSL-C and OSL-P measurements confirmed the presence of efficient trapping centers associated with Ce 3+ , supporting a defect-mediated charge transport and recombination mechanism. These findings provide new insights into the combined role of Ce 3+ incorporation and glass composition in tailoring the photoelectrochemical properties of lithium-magnesium borate glasses, offering guidance for the design of advanced optoelectronic and photoactive materials.
+categories: [Artigo]
+citation: 
+  container-title: "Journal of Alloys and Compounds"
+  volume: "1080"
+  doi: "10.1016/j.jallcom.2026.190630"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Influence of Ce3 + doping on the structural, optical, thermal, and photoelectrochemical properties of lithium-magnesium borate glasses</li>
+  </ol>
+</nav>
+```

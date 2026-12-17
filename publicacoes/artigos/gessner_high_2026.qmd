@@ -1,0 +1,30 @@
+---
+title: "High Sensitivity Transient Holographic Full-Polarization Microscopy"
+date: 2026-12-01
+author:
+  - name: "Julia Anthea Gessner"
+  - name: "Philipp Kollenz"
+  - name: "Godwin Maliyekkal"
+  - name: "Milena Rene Neubert"
+  - name: "Garrett May"
+  - name: "Lukas Becker"
+  - name: "Nasrin Solhtalab"
+  - name: "Tiago Buckup"
+  - name: "Felix Deschler"
+abstract: >
+  The polarization state of light provides direct access to ultrafast electronic, magnetic, and structural dynamics in materials. Transient wide-field microscopy with simultaneous amplitude, phase, and polarization sensitivity enables spatially resolved measurements of these dynamics, but its sensitivity is often limited by technical noise and background fluctuations. Here, we demonstrate transient holographic full-polarization microscopy with substantially reduced instrumental noise and sensitivity approaching the shot-noise limit. We compare holographic geometries using one, two, and four reference beams and find that the single-reference configuration provides the most favourable shot-noise-limited sensitivity for the derived polarization observables. Combined with two-camera detection, it simultaneously captures both orthogonal polarization components without distributing reference photons among multiple carriers. A self-referenced noise-reduction framework combining singular value decomposition and background subtraction further suppresses correlated noise. For spatially averaged regions, the baseline noise is reduced by factors of three-sixty, enabling detection of weaker transient responses at lower excitation densities and in weakly absorbing materials.
+categories: [Artigo]
+citation: 
+  container-title: "Optics Express"
+  doi: "10.1364/oe.617935"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">High Sensitivity Transient Holographic Full-Polarization Microscopy</li>
+  </ol>
+</nav>
+```

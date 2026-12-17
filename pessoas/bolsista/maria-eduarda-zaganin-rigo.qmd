@@ -14,12 +14,12 @@ about:
     - icon: link
       text: Lattes
       href: "http://lattes.cnpq.br/0254602247275495"
-    - icon: mortarboard
-      text: scholar
-      href: ""
     - icon: bank
       text: Instituição
       href: "http://www.ipen.br"
+    - icon: person-badge
+      text: ORCID
+      href: "https://orcid.org/0000-0002-9108-1429"
 ---
 
 ```{=html}
@@ -46,3 +46,12 @@ Física Médica
 ### Atuação no Projeto
 
 Síntese e caracterização de nanopartículas de ouro (AuNPs) radioativa e não-radioativa; funcionalização das nanopartículas para direcionamento ao tumor; ensaios de citotoxicidade in vitro.
+
+<!-- INTERAS:AUTO-START -->
+### Publicações no INTERAS (4)
+
+- **2025** — [Evaluation of<sup>198</sup> Au Nanoparticles Coated with Gum Arabic for Prostate Cancer: A Contextual Comparison with BSA-Coated](/publicacoes/artigos/barbezan_evaluation_2025.qmd) (*ACS Omega*)
+- **2024** — [Using a Monte Carlo simulation to analyze the ideal activity for a phosphorus-32 polymeric brachytherapy source for paraspinal tumors](/publicacoes/artigos/hajj_using_2024.qmd) (*Radiation Physics and Chemistry*)
+- **2024** — [Radioactive gold nanoparticles coated with BSA: A promising approach for prostate cancer treatment](/publicacoes/artigos/barbezan_radioactive_2024.qmd) (*Nanotheranostics*)
+- **2022** — [Comparative analysis between radioactive seed localization and wire-guided for non-palpable breast cancer surgery](/publicacoes/artigos/ferreira_comparative_2022.qmd) (*Brazilian Journal of Radiation Sciences*)
+<!-- INTERAS:AUTO-END -->

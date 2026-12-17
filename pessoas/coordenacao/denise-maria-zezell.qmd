@@ -20,6 +20,9 @@ about:
     - icon: bank
       text: Instituição
       href: "http://www.ipen.br"
+    - icon: person-badge
+      text: ORCID
+      href: "https://orcid.org/0000-0001-7404-9606"
 ---
 
 ```{=html}
@@ -46,3 +49,53 @@ Prop. Óticas e Espectrosc. da Mat. Condens; Outras Inter. da Mat. com Rad. e Pa
 ### Atuação no Projeto
 
 Gerenciar o INCT, coordenação geral e dos subprojetos; liderar a equipe, coordenar os ensaios pré-clínicos (in vitro e in vivo); coordenar as ações de difusão científica; coordenar as ações de transferência de tecnologia para empresas e hospitais; coordenar a busca de parcerias nacionais e internacionais; coordenar as atividades de formação de recursos humanos.
+
+<!-- INTERAS:AUTO-START -->
+### Grupo de Pesquisa no INTERAS
+
+- [Laboratório de Biofotônica Aplicada](/grupos/lab_biofotonica.qmd)
+
+### Indicadores Bibliométricos (OpenAlex)
+
+- **Índice h:** 42 | **Índice i10:** 119 | **Citações:** 5576 | **Obras indexadas:** 396
+
+### Publicações no INTERAS (37)
+
+- **2026** — [µFTIR Amide Images for Oral Cancer Classification](/publicacoes/artigos/peres_ftir_2026.qmd) (*Zenodo (CERN European Organization for Nuclear Research)*)
+- **2026** — [Radiomics of SEM Images of NdYAG Laser Irradiated Dental Enamel: Effect of the Number of Irradiations and Subsequent Fluoride Application](/publicacoes/artigos/cavalero_radiomics_2026.qmd) (*Zenodo (CERN European Organization for Nuclear Research)*)
+- **2026** — [Optical Clearing Agents Outperform Mechanical Compression in Reducing Porcine Skin Attenuation](/publicacoes/artigos/silva_optical_2026.qmd) (*Zenodo (CERN European Organization for Nuclear Research)*)
+- **2026** — [Influence of Ionizing Radiation and Laser Power on Veneer Debonding: Chemical Evaluation of Light-Cured Versus Dual-Cured Resin Cements](/publicacoes/artigos/leite_influence_2026.qmd) (*Zenodo (CERN European Organization for Nuclear Research)*)
+- **2026** — [FTIR Vibrational Spectroscopy as a Photonic Tool for Monitoring Breast Cancer Therapy Response](/publicacoes/artigos/freire_ftir_2026.qmd) (*Zenodo (CERN European Organization for Nuclear Research)*)
+- **2026** — [FTIR Spectroscopy of Blood Serum with SVM for Renal Damage Biomarker Detection in 177Lu-DOTATATE-Irradiated Mice](/publicacoes/artigos/silva_ftir_2026.qmd) (*Zenodo (CERN European Organization for Nuclear Research)*)
+- **2026** — [Automated 1D-CNN Preprocessing of FTIR Spectra for Antibiotic Monitoring](/publicacoes/artigos/anjos_automated_2026.qmd) (*Zenodo (CERN European Organization for Nuclear Research)*)
+- **2026** — [High-power diode laser-assisted reintervention for recurrent fibrotic ankyloglossia following two scalpel frenectomies: a case report with 23-month follow-up](/publicacoes/artigos/silvestre_high_2026.qmd) (*Lasers in Dental Science*)
+- **2026** — [Beyond a single scan: physicochemical modification of enamel subjected to multiple Nd:YAG laser irradiations in a preventive context](/publicacoes/artigos/cavalero_beyond_2026.qmd) (*Lasers in Medical Science*)
+- **2026** — [Thermal, Morphological, and Optical Analysis in the Removal of Ceramic Veneers with Er:YAG Laser](/publicacoes/artigos/windlin_thermal_2026.qmd) (*Photobiomodulation Photomedicine and Laser Surgery*)
+- **2026** — [In Vitro Evaluation of Temperature Variation in Dental Tissues During Er:YAG Laser-Assisted Ceramic Veneer Removal](/publicacoes/artigos/leite_vitro_2026.qmd) (*Photobiomodulation Photomedicine and Laser Surgery*)
+- **2026** — [Comparing the Effects of Chemical Optical Clearing Agents and Mechanical Compression on the Optical Attenuation of Porcine Skin](/publicacoes/artigos/silva_comparing_2026.qmd) (*Journal of Biophotonics*)
+- **2026** — [LASiS-Synthesized Metal Nanoparticles for Surface-Enhanced Infrared Absorption Spectroscopy of Amoxicillin](/publicacoes/artigos/anjos_lasis_2026.qmd) (*ACS Applied Nano Materials*)
+- **2026** — [Evaluation of Physicochemical, Optical, and Ultrastructural Characteristics of Different Dental Whitening Toothpastes](/publicacoes/artigos/cavalcanti_evaluation_2026.qmd) (*Pesquisa Brasileira em Odontopediatria e Clínica Integrada*)
+- **2025** — [In vitro study of high-power Er: YAG laser parameters for the management of dentin hypersensitivity in hypomineralized permanent teeth](/publicacoes/artigos/marinho_vitro_2025.qmd) (*Lasers in Medical Science*)
+- **2025** — [Enhancing cementoenamel junction (CEJ) imaging using gold nanorods in optical coherence tomography (OCT)](/publicacoes/artigos/da_silva_enhancing_2025.qmd) (*Lasers in Medical Science*)
+- **2025** — [Effect of Er:YAG Laser with or without fluoride on the prevention and progression of erosive tooth wear in primary enamel: an in vitro study](/publicacoes/artigos/cabral_effect_2025.qmd) (*Lasers in Medical Science*)
+- **2025** — [A comparative analysis of deep learning architectures for thyroid tissue classification with hyperspectral imaging](/publicacoes/artigos/baffa_comparative_2025.qmd) (*Scientific Reports*)
+- **2025** — [FTIR Spectroscopy Analysis of Bound Water in Dried Saliva Samples: Differentiation of Smoking and Non-Smoking Groups and Implications for Oral Cancer Risk](/publicacoes/artigos/ferreira_ftir_2025.qmd) (*Technology in Cancer Research & Treatment*)
+- **2025** — [External Root Temperature and Its Relationship With Dentin Thickness During Gutta-Percha Removal Procedures With Ultrasound. An Ex Vivo Study](/publicacoes/artigos/salazar-silva_external_2025.qmd) (*Journal of Endodontics*)
+- **2025** — [In vitro study of the effects of diode laser on dentin hypersensitivity and evaluation of intra-pulpal temperature variation](/publicacoes/artigos/rodriguez_vitro_2025.qmd) (*Lasers in Medical Science*)
+- **2025** — [Morphology, roughness, and surface loss of sound enamel submitted to different acid etching agents and different durations of application](/publicacoes/artigos/landmayer_morphology_2025.qmd) (*Brazilian Dental Science*)
+- **2025** — [Etching on the edge: enamel loss under repeated and active HCl applications as a resin infiltration pretreatment](/publicacoes/artigos/manna_etching_2025.qmd) (*Journal of Applied Oral Science*)
+- **2024** — [Identifying the Molecular Fingerprint of Beta-Lactams via Raman/SERS Spectroscopy Using Unconventional Nanoparticles for Antimicrobial Stewardship](/publicacoes/artigos/anjos_identifying_2024.qmd) (*Antibiotics*)
+- **2024** — [ATR FTIR spectroscopy imaging of bone repair in mandibular laser‐osteotomy](/publicacoes/artigos/benetti_atr_2024.qmd) (*Journal of Biophotonics*)
+- **2024** — [Advances in Metallic-Based Localized Surface Plasmon Sensors for Enhanced Tropical Disease Detection: A Comprehensive Review](/publicacoes/artigos/farooq_advances_2024.qmd) (*Plasmonics*)
+- **2024** — [Recognition of breast cancer subtypes using FTIR hyperspectral data](/publicacoes/artigos/farooq_recognition_2024.qmd) (*Spectrochimica Acta Part A: Molecular and Biomolecular Spectroscopy*)
+- **2024** — [Deep neural networks can differentiate thyroid pathologies on infrared hyperspectral images](/publicacoes/artigos/baffa_deep_2024.qmd) (*Computer Methods and Programs in Biomedicine*)
+- **2024** — [Structural changes in the crystal lattice in enamel under Er,Cr:YSGG laser irradiation and oven heated by Rietveld analysis](/publicacoes/artigos/rabelo_neto_structural_2024.qmd) (*Laser Physics*)
+- **2024** — [Bimolecular Profile of Tobacco Users by Infrared Spectroscopy and Machine Learning Approaches](/publicacoes/artigos/saito_nogueira_bimolecular_2024.qmd) (*Journal of Pharmacy and Pharmacology Research*)
+- **2023** — [Diabetes Monitoring through Urine Analysis Using ATR-FTIR Spectroscopy and Machine Learning](/publicacoes/artigos/farooq_diabetes_2023.qmd) (*Chemosensors*)
+- **2023** — [Caries Preventive Action of Nd:YAG and Fluoride in Three Different pH Conditions: FTIR Spectroscopy and SEM Evaluation](/publicacoes/artigos/caramel-juvino_caries_2023.qmd) (*Photonics*)
+- **2023** — [Monitoring glucose levels in urine using FTIR spectroscopy combined with univariate and multivariate statistical methods](/publicacoes/artigos/caixeta_monitoring_2023.qmd) (*Spectrochimica Acta Part A: Molecular and Biomolecular Spectroscopy*)
+- **2023** — [Rapid identification of breast cancer subtypes using micro-FTIR and machine learning methods](/publicacoes/artigos/farooq_rapid_2023.qmd) (*Applied Optics*)
+- **2023** — [Latin America Optics and Photonics 2022: introduction to the feature issue](/publicacoes/artigos/gomes_latin_2023.qmd) (*Applied Optics*)
+- **2022** — [Comparison of Two Light Wavelengths (λ = 660 nm and λ = 780 nm) in the Repair Process of Oral Mucositis Induced by Ionizing Radiation: Clinical and Microscopic Evaluations in Rats](/publicacoes/artigos/andrade_comparison_2022.qmd) (*Photonics*)
+- **2022** — [Does Photobiomodulation Affects CK10 and CK14 in Oral Mucositis Radioinduced Repair?](/publicacoes/artigos/sardo_does_2022.qmd) (*International Journal of Molecular Sciences*)
+<!-- INTERAS:AUTO-END -->

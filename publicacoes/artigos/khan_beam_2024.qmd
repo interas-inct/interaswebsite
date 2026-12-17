@@ -1,0 +1,23 @@
+---
+title: "Beam quality correction factors for ionization chambers in a 0.35 T magnetic resonance (MR)-linac – A Monte Carlo study"
+date: 2024-02-08
+author:
+  - name: "Ahtesham Ullah Khan"
+  - name: "Larry A. DeWerd"
+  - name: "Poonam Yadav"
+categories: [Artigo]
+citation: 
+  container-title: "Physica Medica"
+  volume: "119"
+  doi: "10.1016/j.ejmp.2024.103314"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Beam quality correction factors for ionization chambers in a 0.35 T magnetic resonance (MR)-linac – A Monte Carlo study</li>
+  </ol>
+</nav>
+```

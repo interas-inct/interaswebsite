@@ -1,0 +1,28 @@
+---
+title: "DFT-based insight into the structural, optoelectronic, and elastic properties of an (HCNO)12 elastin fragment"
+date: 2026-05-09
+author:
+  - name: "Ivana Mara Gomes Andersen Cavalcanti"
+  - name: "Carlos H.P. Silva"
+  - name: "Marcelo F.S. Santos"
+  - name: "Érico Raimundo Pereira de Novais"
+  - name: "Anderson C. Marçal"
+  - name: "Marcos V. dos S. Rezende"
+  - name: "Andréa de Lima Ferreira Novais"
+  - name: "Divanízia N. Souza"
+categories: [Artigo]
+citation: 
+  container-title: "Computational and Theoretical Chemistry"
+  volume: "1262"
+  doi: "10.1016/j.comptc.2026.115860"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">DFT-based insight into the structural, optoelectronic, and elastic properties of an (HCNO)12 elastin fragment</li>
+  </ol>
+</nav>
+```

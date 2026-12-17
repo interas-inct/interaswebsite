@@ -1,11 +1,16 @@
 # --- Carregar bibliotecas necessárias ---
 library(biblio)
 library(glue)
-library(here)
-library(fs)
 
 # --- Configurações ---
-bib_file_path <- "INTERAS_20260415_ate202604.bib"
+args <- commandArgs(trailingOnly = TRUE)
+if (length(args) >= 1 && file.exists(args[1])) {
+  bib_file_path <- args[1]
+} else if (file.exists("INTERAS_atualizado.bib")) {
+  bib_file_path <- "INTERAS_atualizado.bib"
+} else {
+  bib_file_path <- "INTERAS_20260415_ate202604.bib"
+}
 output_dir <- "publicacoes/artigos"
 
 # --- Lógica do Script ---
@@ -14,10 +19,10 @@ output_dir <- "publicacoes/artigos"
 if (!dir.exists(output_dir)) {
   dir.create(output_dir, showWarnings = FALSE, recursive = TRUE)
   cat("Diretório '", output_dir, "' criado com sucesso.\n")
-} else {
-  unlink(dir_ls(path=path(here(),output_dir)))
-  cat("Arquivos .qmd antigos removidos\n")
 }
+created_count <- 0
+updated_count <- 0
+unchanged_count <- 0
 
 # 2. Ler arquivo .bib
 cat("Lendo o arquivo de bibliografia:", bib_file_path, "\n")
@@ -44,11 +49,6 @@ for (i in 1:nrow(pubs_df)) {
   }
   
   output_qmd_path <- file.path(output_dir, paste0(filename_key, ".qmd"))
-  
-  if (file.exists(output_qmd_path)) {
-    cat("O arquivo '", basename(output_qmd_path), "' já existe. Pulando.\n")
-    next 
-  }
   
   # --- Função de Limpeza e Conversão de LaTeX para HTML ---
   sanitize_for_yaml <- function(text) {
@@ -78,12 +78,20 @@ for (i in 1:nrow(pubs_df)) {
   # --- Preparação dos Metadados ---
   
   title <- sanitize_for_yaml(pub$TITLE)
-  abstract <- ifelse("ABSTRACT" %in% names(pub) && !is.na(pub$ABSTRACT), sanitize_for_yaml(pub$ABSTRACT), "Resumo não disponível.")
+  has_abstract <- "ABSTRACT" %in% names(pub) && !is.na(pub$ABSTRACT) && nchar(trimws(pub$ABSTRACT)) > 0
+  abstract <- ifelse(has_abstract, sanitize_for_yaml(pub$ABSTRACT), "")
+  abstract_yaml <- ifelse(nchar(abstract) > 0, paste0("abstract: >\n  ", abstract, "\n"), "")
   
-  # AQUI ESTÁ A CORREÇÃO PRINCIPAL: Aplicando a sanitização nos autores
+  # Normaliza autores "Sobrenome, Nome" -> "Nome Sobrenome" para evitar reinversão no BibTeX do Quarto
   raw_author <- ifelse("AUTHOR" %in% names(pub) && !is.na(pub$AUTHOR), pub$AUTHOR, "Autor Desconhecido")
   authors_list <- unlist(strsplit(raw_author, " and "))
-  authors_list <- sapply(authors_list, sanitize_for_yaml, USE.NAMES = FALSE) # Limpa as chaves e sujeiras de cada autor
+  authors_list <- sapply(authors_list, function(a) {
+    a_clean <- sanitize_for_yaml(a)
+    if (grepl("^[^,]+,\\s*.+$", a_clean)) {
+      a_clean <- sub("^([^,]+),\\s*(.+)$", "\\2 \\1", a_clean)
+    }
+    trimws(a_clean)
+  }, USE.NAMES = FALSE)
   authors_yaml <- paste0('  - name: "', authors_list, '"', collapse = "\n")
   
   date_formatted <- NA
@@ -119,12 +127,12 @@ for (i in 1:nrow(pubs_df)) {
   
   volume <- ifelse("VOLUME" %in% names(pub) && !is.na(pub$VOLUME), sanitize_for_yaml(pub$VOLUME), "")
   if(nchar(volume) > 0) {
-    citation_parts$volume <- glue('  volume: {volume}')
+    citation_parts$volume <- glue('  volume: "{volume}"')
   }
   
   issue <- ifelse("NUMBER" %in% names(pub) && !is.na(pub$NUMBER), sanitize_for_yaml(pub$NUMBER), "")
   if(nchar(issue) > 0) {
-    citation_parts$issue <- glue('  issue: {issue}')
+    citation_parts$issue <- glue('  issue: "{issue}"')
   }
   
   doi <- ifelse("DOI" %in% names(pub) && !is.na(pub$DOI), sanitize_for_yaml(pub$DOI), "")
@@ -145,9 +153,7 @@ title: "{title}"
 date: {date_formatted}
 author:
 {authors_yaml}
-abstract: > 
-  {abstract}
-categories: [{bibtype}]
+{abstract_yaml}categories: [{bibtype}]
 {citation_yaml}
 ---
 
@@ -162,12 +168,33 @@ categories: [{bibtype}]
 ```
 ')
   
-  # 4. Escrever o conteúdo no arquivo .qmd
+  # 4. Escrever o conteúdo no arquivo .qmd apenas se for novo ou alterado (modo incremental)
+  new_text <- paste0(paste(qmd_content, collapse = "\n"), "\n")
+  if (file.exists(output_qmd_path)) {
+    old_text <- paste(readLines(output_qmd_path, warn = FALSE, encoding = "UTF-8"), collapse = "\n")
+    old_text <- paste0(old_text, "\n")
+    if (identical(old_text, new_text)) {
+      unchanged_count <- unchanged_count + 1
+      next
+    }
+    updated_count <- updated_count + 1
+  } else {
+    created_count <- created_count + 1
+  }
   con <- file(output_qmd_path, "w", encoding = "UTF-8")
   writeLines(qmd_content, con, useBytes = TRUE)
   close(con)
-  
-  cat("Arquivo '", basename(output_qmd_path), "' criado com sucesso.\n")
 }
 
-cat("\nProcessamento concluído.\n")
+cat(sprintf("\nProcessamento concluído. Criados: %d | Atualizados: %d | Inalterados: %d\n",
+            created_count, updated_count, unchanged_count))
+
+# Remover .qmd órfãos que não existem mais no .bib
+valid_keys <- pubs_df$BIBTEXKEY[!is.na(pubs_df$BIBTEXKEY) & nchar(pubs_df$BIBTEXKEY) > 0]
+expected_files <- paste0(valid_keys, ".qmd")
+existing_files <- list.files(output_dir, pattern = "\\.qmd$", full.names = FALSE)
+orphans <- setdiff(existing_files, expected_files)
+if (length(orphans) > 0) {
+  unlink(file.path(output_dir, orphans))
+  cat("Removidos", length(orphans), "arquivos .qmd órfãos.\n")
+}

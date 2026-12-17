@@ -1,0 +1,29 @@
+---
+title: "Development and evaluation of a standard for absorbed dose to water from alpha-particle-emitting radionuclides"
+date: 2023-10-03
+author:
+  - name: "Ahtesham Ullah Khan"
+  - name: "Jeff Radtke"
+  - name: "Benjamin Palmer"
+  - name: "Jennifer L. Hull"
+  - name: "Keith A. Kunugi"
+  - name: "Larry A. DeWerd"
+abstract: >
+  Targeted radionuclide therapy and brachytherapy with alpha particles has gained significant clinical relevance recently. Absorbed dose traceability to a standard is currently lacking in the dosimetry chain. The short range of alpha particles in water of <100 μm complicates the absorbed dose measurements in the form of significant attenuation and perturbation effects. The aim of this work was to develop and validate a standard for absorbed dose to water from alpha-particle-emitting radionuclides. A dosimetric formalism to realize surface absorbed dose to water per unit activity using a windowless cylindrical parallel-plate ion chamber (IC) was introduced. IC-based and Monte Carlo (MC)-based correction factors were calculated for a planar circular 210Po alpha-particle emitter. The measured absorbed dose to air was compared to the MC-calculated absorbed dose. A parallel-plate IC with a nominal 4 mm collector diameter composed of polystyrene-equivalent material was utilized as a standard. MC simulations were performed using the TOPAS MC code and finite source size, backscatter, and emission angle divergence correction factors were calculated by modeling the IC and the source. Multiple measurement trials were performed to measure ionization current at air gaps in the 0.3 mm to 0.525 mm range. The proposed dosimetric formalism was employed to calculate the surface absorbed dose to water from a point-like 210Po source. The recombination and polarity correction factors were measured to be <0.50% when a 150 V mm−1 electric field strength was applied. The MC-calculated and measured absorbed dose to air agreed within 2.05%. The finite source size and backscatter corrections were <10% with the emission angle divergence correction being in the 93%–239% range. The surface absorbed dose to water was measured to be 2.8913 × 10−6 Gy s−1 Bq−1 with a combined uncertainty of 4.23% at k = 1. This work demonstrated the ability of a windowless parallel-plate IC as a standard for absorbed dose from alpha-particle-emitting radionuclides.
+categories: [Artigo]
+citation: 
+  container-title: "Metrologia"
+  volume: "60"
+  issue: "6"
+  doi: "10.1088/1681-7575/acfb89"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Development and evaluation of a standard for absorbed dose to water from alpha-particle-emitting radionuclides</li>
+  </ol>
+</nav>
+```

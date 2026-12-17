@@ -2,21 +2,19 @@
 title: "Noninvasive Red Laser Intervention before Radiotherapy of Triple-negative Breast Cancer in a Murine Model"
 date: 2023-09-13
 author:
-  - name: Silva, Camila R.
-  - name: Pereira, Saulo T.
-  - name: Silva, Daniela F.T.
-  - name: De Pretto, Lucas R.
-  - name: Freitas, Anderson Z.
-  - name: Zeituni, Carlos A.
-  - name: Rostelato, Maria E.C.M.
-  - name: Ribeiro, Martha S.
-abstract: > 
-  Resumo não disponível.
+  - name: "Camila R. Silva"
+  - name: "Saulo T. Pereira"
+  - name: "Daniela F.T. Silva"
+  - name: "Lucas R. De Pretto"
+  - name: "Anderson Z. Freitas"
+  - name: "Carlos A. Zeituni"
+  - name: "Maria E.C.M. Rostelato"
+  - name: "Martha S. Ribeiro"
 categories: [Artigo]
 citation: 
   container-title: "Radiation Research"
-  volume: 200
-  issue: 4
+  volume: "200"
+  issue: "4"
   doi: "10.1667/RADE-23-00050.1"
 ---
 

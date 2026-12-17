@@ -20,6 +20,9 @@ about:
     - icon: bank
       text: Instituição
       href: "http://www.ipen.br"
+    - icon: person-badge
+      text: ORCID
+      href: "https://orcid.org/0000-0003-0263-3541"
 ---
 
 ```{=html}
@@ -46,3 +49,24 @@ Inteligência Artificial e Aprendizado de Máquina, Física Nuclear, Modelos Ana
 ### Atuação no Projeto
 
 Estudo e aplicação de aprendizado de máquina, redes neurais diversas e outras técnicas de inteligência artificial para análises de dados e imagens, geração de insights e melhoria de processos. Analisar imagens hiperespectrais de amostras de tecidos irradiados por luz em diversos processos biológicos no tratamentos de cânceres. Os principais desafios científicos e tecnológicos que deverá superar incluem, mas não se limitam a: i) apropriação dos conceitos básicos relacionados à técnica de FTIR; ii) apropriação dos conceitos básicos da aquisição das imagens e dos respectivos espectrômetros; iii) identificação das técnicas de aprendizado de máquina apropriadas para análises deste tipo de imagens; iv) expor as explicações das técnicas de aprendizado de máquina empregadas nas análises de modo a aumentar a confiabilidade dos resultados; v) buscar o engajamento com outros pesquisadores de aprendizado de máquina e inteligência artificial do projeto visando fomentar a formação de alunos.
+
+<!-- INTERAS:AUTO-START -->
+### Grupo de Pesquisa no INTERAS
+
+- [Grupo de Pesquisas em Computação e Inteligência Artificial em Nuclear e Saúde](/grupos/resgroup_cinas.qmd)
+
+### Indicadores Bibliométricos (OpenAlex)
+
+- **Índice h:** 7 | **Índice i10:** 5 | **Citações:** 156 | **Obras indexadas:** 37
+
+### Publicações no INTERAS (8)
+
+- **2026** — [µFTIR Amide Images for Oral Cancer Classification](/publicacoes/artigos/peres_ftir_2026.qmd) (*Zenodo (CERN European Organization for Nuclear Research)*)
+- **2026** — [Automated 1D-CNN Preprocessing of FTIR Spectra for Antibiotic Monitoring](/publicacoes/artigos/anjos_automated_2026.qmd) (*Zenodo (CERN European Organization for Nuclear Research)*)
+- **2025** — [PAPEL DO PET/CT COM 18F- FDG NA AVALIAÇÃO DO COLANGIOCARCINOMA: UM ESTUDO RETROSPECTIVO](/publicacoes/artigos/silva_papel_2025.qmd) (*Hematology Transfusion and Cell Therapy*)
+- **2025** — [A Medicina Nuclear no Sistema Único de Saúde](/publicacoes/artigos/pozzo_medicina_2025.qmd) (*Ciência & Saúde Coletiva*)
+- **2024** — [PANORAMA DOS EXAMES DE PET-CT – FDG- 18F NO CÂNCER DO COLO DO ÚTERO EM UMA INSTITUIÇÃO PRIVADA DO BRASIL](/publicacoes/artigos/pedreira_panorama_2024.qmd) (*Hematology, Transfusion and Cell Therapy*)
+- **2024** — [CONTRIBUIÇÕES DO PET/CT FDG-18F NA DETECÇÃO DE DOENÇA AVANÇADA NO CÂNCER DE MAMA](/publicacoes/artigos/junior_contribuicoes_2024.qmd) (*Hematology, Transfusion and Cell Therapy*)
+- **2024** — [Studying Scientific Collaboration Networks Using Social Network Analysis And Structural Equation Modeling](/publicacoes/artigos/monteiro_studying_2024.qmd) (*IOSR Journal Of Humanities And Social Science (IOSR-JHSS)*)
+- **2023** — [Metastatic Castration-Resistant Prostate Cancer in Brazil: a Real-World Investigation Using INCA Database](/publicacoes/artigos/pozzo_metastatic_2023.qmd) (*Revista Brasileira de Cancerologia*)
+<!-- INTERAS:AUTO-END -->

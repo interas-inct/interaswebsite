@@ -20,6 +20,9 @@ about:
     - icon: bank
       text: Instituição
       href: "http://www.ipen.br"
+    - icon: person-badge
+      text: ORCID
+      href: "https://orcid.org/0000-0001-6027-9603"
 ---
 
 ```{=html}
@@ -46,3 +49,13 @@ Odontologia, Laserterapia, Biotofonica
 ### Atuação no Projeto
 
 Realizar os ensaios laboratoriais de caracterização de esmalte dental irradiado a laser para prevenção da cárie dental.
+
+<!-- INTERAS:AUTO-START -->
+### Indicadores Bibliométricos (OpenAlex)
+
+- **Índice h:** 2 | **Índice i10:** 1 | **Citações:** 34 | **Obras indexadas:** 15
+
+### Publicações no INTERAS (1)
+
+- **2023** — [Caries Preventive Action of Nd:YAG and Fluoride in Three Different pH Conditions: FTIR Spectroscopy and SEM Evaluation](/publicacoes/artigos/caramel-juvino_caries_2023.qmd) (*Photonics*)
+<!-- INTERAS:AUTO-END -->

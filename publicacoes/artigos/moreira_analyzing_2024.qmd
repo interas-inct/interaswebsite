@@ -2,18 +2,16 @@
 title: "Analyzing the influence of the planetary boundary layer height, ventilation coefficient, thermal inversions, and aerosol optical Depth on the concentration of PM2.5 in the city of São Paulo: A long-term study"
 date: 2024-08-01
 author:
-  - name: Moreira, Gregori De Arruda
-  - name: Marques, Marcia Talita Amorim
-  - name: Lopes, Fabio Juliano Da Silva
-  - name: Andrade, Maria De Fátima
-  - name: Landulfo, Eduardo
-abstract: > 
-  Resumo não disponível.
+  - name: "Gregori De Arruda Moreira"
+  - name: "Marcia Talita Amorim Marques"
+  - name: "Fabio Juliano Da Silva Lopes"
+  - name: "Maria De Fátima Andrade"
+  - name: "Eduardo Landulfo"
 categories: [Artigo]
 citation: 
   container-title: "Atmospheric Pollution Research"
-  volume: 15
-  issue: 8
+  volume: "15"
+  issue: "8"
   doi: "10.1016/j.apr.2024.102179"
 ---
 

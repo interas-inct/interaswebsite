@@ -1,0 +1,25 @@
+---
+title: "Fast interactive simulations of cardiac electrical activity in anatomically accurate heart structures by compressing sparse uniform cartesian grids"
+date: 2024-10-24
+author:
+  - name: "Abouzar Kaboudian"
+  - name: "Richard A. Gray"
+  - name: "Ilija Uzelac"
+  - name: "Elizabeth M. Cherry"
+  - name: "Flavio H. Fenton"
+categories: [Artigo]
+citation: 
+  container-title: "Computer Methods and Programs in Biomedicine"
+  volume: "257"
+  doi: "10.1016/j.cmpb.2024.108456"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Fast interactive simulations of cardiac electrical activity in anatomically accurate heart structures by compressing sparse uniform cartesian grids</li>
+  </ol>
+</nav>
+```

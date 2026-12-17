@@ -1,0 +1,34 @@
+---
+title: "FLT3L-dependent dendritic cells control tumor immunity by modulating Treg and NK cell homeostasis"
+date: 2023-12-01
+author:
+  - name: "Paul Régnier"
+  - name: "Mathias Vétillard"
+  - name: "Adèle Bansard"
+  - name: "Eméranne Pierre"
+  - name: "Xinyue Li"
+  - name: "Nicolas Cagnard"
+  - name: "Emmanuel L. Gautier"
+  - name: "Pierre Guermonprez"
+  - name: "Bénédicte Manoury"
+  - name: "Katrina Podsypanina"
+  - name: "Guillaume Darrasse-Jèze"
+abstract: >
+  FLT3-L-dependent classical dendritic cells (cDCs) recruit anti-tumor and tumor-protecting lymphocytes. We evaluate cancer growth in mice with low, normal, or high levels of cDCs. Paradoxically, both low or high numbers of cDCs improve survival in mice with melanoma. In low cDC context, tumors are restrained by the adaptive immune system through influx of effector T cells and depletion of Tregs and NK cells. High cDC numbers favor the innate anti-tumor response, with massive recruitment of activated NK cells, despite high Treg infiltration. Anti CTLA-4 but not anti PD-1 therapy synergizes with FLT3-L therapy in the cDCHi but not in the cDCLo context. A combination of cDC boost and Treg depletion dramatically improves survival of tumor-bearing mice. Transcriptomic data confirm the paradoxical effect of cDC levels on survival in several human tumor types. cDCHi-TregLo state in such patients predicts best survival. Modulating cDC numbers via FLT3 signaling may have therapeutic potential in human cancer.
+categories: [Artigo]
+citation: 
+  container-title: "Cell Reports Medicine"
+  volume: "4"
+  issue: "12"
+  doi: "10.1016/j.xcrm.2023.101256"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">FLT3L-dependent dendritic cells control tumor immunity by modulating Treg and NK cell homeostasis</li>
+  </ol>
+</nav>
+```

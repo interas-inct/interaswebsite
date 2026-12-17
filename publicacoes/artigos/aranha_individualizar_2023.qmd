@@ -1,0 +1,24 @@
+---
+title: "Individualizar o tratamento: fato ou fake?"
+date: 2023-12-30
+author:
+  - name: "Ana Cecília Corrêa Aranha"
+abstract: >
+  Desde o período da graduação em Odontologia, somos instruídos e preparados com o objetivo de nos tornarmos profissionais providos de técnicas aperfeiçoadas e, ao mesmo tempo, para estarmos comprometidos a nos mantermos informados sobre os constantes desenvolvimentos relativos à ciência, aos materiais e às tecnologias que surgem e evoluem com o tempo. Ao longo desses muitos anos ensinando sobre Dentística e Lasers, sempre estive atenta a esses fatores; afinal, quem não quer um aluno que domine os requisitos técnicos daquela disciplina e execute o procedimento clínico em seus pacientes com excelência?
+categories: [Artigo]
+citation: 
+  container-title: "Journal of Clinical Dentistry and Research"
+  volume: "20"
+  issue: "3"
+  doi: "10.14436/2447-911x.20.3.014-016.fak"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Individualizar o tratamento: fato ou fake?</li>
+  </ol>
+</nav>
+```

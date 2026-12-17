@@ -1,0 +1,32 @@
+---
+title: "Minimum reporting standards should be expected for preclinical radiobiology irradiators and dosimetry in the published literature"
+date: 2023-09-11
+author:
+  - name: "F. Trompier"
+  - name: "Larry A. DeWerd"
+  - name: "Yannick P. Poirier"
+  - name: "Morgane Dos Santos"
+  - name: "Ke Sheng"
+  - name: "Keith A. Kunugi"
+  - name: "Thomas A. Winters"
+  - name: "Andrea L. DiCarlo"
+  - name: "Merriline M. Satyamitra"
+abstract: >
+  The cornerstones of science advancement are rigor in performing scientific research, reproducibility of research findings and unbiased reporting of design and results of the experiments. For radiation research, this requires rigor in describing experimental details as well as the irradiation protocols for accurate, precise and reproducible dosimetry. Most institutions conducting radiation biology research in in vitro or animal models do not have describe experimental irradiation protocols in sufficient details to allow for balanced review of their publication nor for other investigators to replicate published experiments. The need to increase and improve dosimetry standards, traceability to National Institute of Standards and Technology (NIST) standard beamlines, and to provide dosimetry harmonization within the radiation biology community has been noted for over a decade both within the United States and France. To address this requirement subject matter experts have outlined minimum reporting standards that should be included in published literature for preclinical irradiators and dosimetry.
+categories: [Artigo]
+citation: 
+  container-title: "International Journal of Radiation Biology"
+  volume: "100"
+  issue: "1"
+  doi: "10.1080/09553002.2023.2250848"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Minimum reporting standards should be expected for preclinical radiobiology irradiators and dosimetry in the published literature</li>
+  </ol>
+</nav>
+```

@@ -1,0 +1,29 @@
+---
+title: "Navigating Oral Cancer Management: Combining Artificial Intelligence and Clinical Guidelines for Optimal Decision-Making"
+date: 2026-07-01
+author:
+  - name: "Mário Augusto Ferrari de Castro"
+  - name: "Rogério Aparecido Dedivitis"
+  - name: "Leandro Luongo Matos"
+  - name: "Paulo Vitor Sola Gimenes"
+  - name: "Bruno Pelinson Fogaça Duarte"
+  - name: "Luiz Paulo Kowalski"
+abstract: >
+  Introduction: Decision-making is one of the most difficult and important tasks performed by surgeons. Clinical guidelines and, more recently, Artificial Intelligence (AI) have been implemented to support these decisions. However, there is a paucity of research exploring the impact of AI on surgical decision-making strategies. Objective: To evaluate the accuracy of AI in informing clinical decision-making for the treatment of advanced oral cancer. Methods: Structured questions based on seven selected clinical recommendations were formulated and processed through multiple large language model (LLM) platforms. Claude (Sonnet 3.5) was used to identify discrepancies between established guidelines and LLM-generated responses. Subsequently, three subject matter experts assessed the identified differences to evaluate their clinical significance. Results: Analysis of the 28 generated responses revealed that 21 (75%) showed congruence between LLM outputs and established guideline recommendations. In three instances, guidelines provided significantly more comprehensive content than LLM responses. One LLM response contained additional relevant information, while three responses were contradictory to the guidelines. Conclusion: The LLMs demonstrated 75% concordance with guideline recommendations and should be considered complementary tools for established clinical guidelines.
+categories: [Artigo]
+citation: 
+  container-title: "International Archives of Otorhinolaryngology"
+  volume: "30"
+  issue: "03"
+  doi: "10.1055/a-2852-9642"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Navigating Oral Cancer Management: Combining Artificial Intelligence and Clinical Guidelines for Optimal Decision-Making</li>
+  </ol>
+</nav>
+```

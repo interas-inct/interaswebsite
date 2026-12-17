@@ -20,6 +20,9 @@ about:
     - icon: bank
       text: Instituição
       href: "http://www.ipen.br"
+    - icon: person-badge
+      text: ORCID
+      href: "https://orcid.org/0000-0002-6704-1910"
 ---
 
 ```{=html}
@@ -46,3 +49,29 @@ Instrumentação para Medida e Controle de Radiação, Proteção Radiológica, 
 ### Atuação no Projeto
 
 Pesquisa e desenvolvimento de materiais de interesse em dosimetria para radiações ionizantes e não ionizantes em aplicações nas áreas da indústria e saúde. Dosimetria experimental; irradiação de amostras, estudos por ressonância paramagnética eletrônica; impressão 3D; simulações computacionais e processamento de imagens.
+
+<!-- INTERAS:AUTO-START -->
+### Indicadores Bibliométricos (OpenAlex)
+
+- **Índice h:** 13 | **Índice i10:** 15 | **Citações:** 721 | **Obras indexadas:** 62
+
+### Publicações no INTERAS (17)
+
+- **2026** — [Environmental fate of atrazine in surface water: The dual role of photoaged microplastics in adsorption and photodegradation](/publicacoes/artigos/dantas_environmental_2026.qmd) (*Journal of Photochemistry and Photobiology A: Chemistry*)
+- **2026** — [Development of high-sensitivity CaSO4:Tm,Mn detectors for thermoluminescent and optically stimulated luminescent dosimetry](/publicacoes/artigos/silva_development_2026.qmd) (*Applied Radiation and Isotopes*)
+- **2026** — [Intratumoral 198Au Nanobrachytherapy Reduces Tumor Growth and Metastasis in a Murine Model of Triple-Negative Breast Cancer](/publicacoes/artigos/pinto_intratumoral_2026.qmd) (*ACS Omega*)
+- **2026** — [Electronic Brachytherapy: A Calibration Protocol in Terms of Absorbed Dose to Water'](/publicacoes/artigos/dias_electronic_2026.qmd) (*Brazilian Journal of Radiation Sciences*)
+- **2025** — [Innovative defect engineering: A novel synthesis approach for an efficient Ti3+-TiO2/SiO2 gas-phase-photocatalyst under UV–VIS radiation](/publicacoes/artigos/gusmao_innovative_2025.qmd) (*Ceramics International*)
+- **2025** — [Determination of an Electron Paramagnetic Resonance Protocol for Characterization of Europium, Thulium Co-Doped Yttria (YET) Nanoparticles](/publicacoes/artigos/santos_determination_2025.qmd) (*Current Physical Chemistry*)
+- **2025** — [Unveiling the Role of Rhenium Precursors in Supercritical CO₂ Hydrogenation: A Comparative Study of ReOx/TiO₂ Catalysts](/publicacoes/artigos/machado_unveiling_2025.qmd) (*ChemCatChem*)
+- **2025** — [Cl-Doped ZnO Nanoparticles with Enhanced Photocatalytic Activity via Selective Surface Lixiviation: Implications for Acetaminophen Degradation](/publicacoes/artigos/fortes_cl-doped_2025.qmd) (*ACS Applied Nano Materials*)
+- **2024** — [Characterization of Ceria Powders as a Continuous Search for New Rare-earth Based Materials for Radiation Dosimetry](/publicacoes/artigos/dos_santos_characterization_2024.qmd) (*Current Materials Science*)
+- **2024** — [Using a Monte Carlo simulation to analyze the ideal activity for a phosphorus-32 polymeric brachytherapy source for paraspinal tumors](/publicacoes/artigos/hajj_using_2024.qmd) (*Radiation Physics and Chemistry*)
+- **2024** — [Characterization of a 3D prototyping semi-automated filter holder system for RQR radiation qualities](/publicacoes/artigos/almeida_junior_characterization_2024.qmd) (*Radiation Physics and Chemistry*)
+- **2024** — [Correlation between zeta potential and electron paramagnetic resonance of thulium, europium co-doped yttria based suspensions](/publicacoes/artigos/santos_correlation_2024.qmd) (*Journal of Physics and Chemistry of Solids*)
+- **2024** — [Enhanced visible light photocatalytic VOC oxidation via Ag-loaded TiO2/SiO2 materials](/publicacoes/artigos/gusmao_enhanced_2024.qmd) (*Journal of Materials Science*)
+- **2023** — [Enhanced photocatalytic activity and stability of WO3-AgCl/Ag composites: Surface modulation by structure-directing agents for effective sunlight treatment of pharmaceutical wastewater](/publicacoes/artigos/palharim_enhanced_2023.qmd) (*Journal of Photochemistry and Photobiology A: Chemistry*)
+- **2023** — [X- ray experimental set-up for in-vitro nail test](/publicacoes/artigos/bugno_zamboni_x-_2023.qmd) (*Brazilian Journal of Radiation Sciences*)
+- **2023** — [A Glance at Dysprosium Oxide Free Powders](/publicacoes/artigos/cardoso_glance_2023.qmd) (*Current Materials Science*)
+- **2022** — [Development of an additional filtration system by 3D printing for the implementation of new X-ray beam qualities used in diagnostic radiology.](/publicacoes/artigos/almeida_development_2022.qmd) (*Brazilian Journal of Radiation Sciences*)
+<!-- INTERAS:AUTO-END -->

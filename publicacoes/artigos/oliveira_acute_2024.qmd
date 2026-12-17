@@ -1,0 +1,37 @@
+---
+title: "Acute toxicity and biodistribution assessment of quantum dots conjugated to lectins from Schinus terebinthifolia leaves (SteLL) and Punica granatum sarcotesta (PgTeL)"
+date: 2024-11-27
+author:
+  - name: "Raquel Cordeiro de Oliveira"
+  - name: "Abdênego Rodrigues da Silva"
+  - name: "Robson Raion de Vasconcelos Alves"
+  - name: "Matheus Cavalcanti de Barros"
+  - name: "Talita Giselly dos Santos Souza"
+  - name: "Alisson Macário de Oliveira"
+  - name: "Leydianne Leite de Siqueira Patriota"
+  - name: "Patrícia Maria Guedes Paiva"
+  - name: "Fernanda das Chagas Ângelo Mendes Tenório"
+  - name: "Paulo E. Cabral Filho"
+  - name: "Adriana Fontes"
+  - name: "Thiago Henrique Napoleão"
+  - name: "Mércia Liane de Oliveira"
+  - name: "Elvis Joacir de França"
+abstract: >
+  This work reports the in vivo investigation of telluride cadmium quantum dots (CdTe QDs) conjugated to plant lectins from Schinus terebinthifolia (SteLL) and Punica granatum (PgTeL) for acute toxicity and genotoxicity in healthy mice and 24-h biodistribution in sarcoma 180-bearing animals. Acute toxicity data indicated their safety, despite some histopathological alterations. Comet assay revealed that the QDs-PgTeL group presented a higher damage index and frequency of damage than the negative control. The micronucleus test did not reveal a genotoxic effect. The 24-h biodistribution study showed a major uptake of cadmium by the liver, spleen, and kidneys. A greater accumulation of cadmium was found in tumors of the QDs-SteLL group. In conclusion, the biodistribution study showed no influence of the studied lectins in the absorption of QDs by different organs and that the conjugation of SteLL resulted in increased targeting of QDs to sarcoma 180 cells, suggesting a potential theranostic application in cancer.
+categories: [Artigo]
+citation: 
+  container-title: "Drug and Chemical Toxicology"
+  volume: "48"
+  issue: "4"
+  doi: "10.1080/01480545.2024.2433074"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Acute toxicity and biodistribution assessment of quantum dots conjugated to lectins from Schinus terebinthifolia leaves (SteLL) and Punica granatum sarcotesta (PgTeL)</li>
+  </ol>
+</nav>
+```

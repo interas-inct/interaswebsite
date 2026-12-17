@@ -1,0 +1,30 @@
+---
+title: "Gravimetric Drop-on-Demand Inkjet Deposition for Imaging Phantoms with Traceable Activity"
+date: 2025-01-18
+author:
+  - name: "Sean Jollota"
+  - name: "Denis E. Bergeron"
+  - name: "R. Michael Verkouteren"
+  - name: "S. Nour"
+  - name: "Ryan Fitzgerald"
+  - name: "Ohyun Kwon"
+  - name: "Jeffrey L. Radtke"
+  - name: "Bryan P. Bednarz"
+  - name: "Brian W. Miller"
+  - name: "Larry A. DeWerd"
+categories: [Artigo]
+citation: 
+  container-title: "Applied Radiation and Isotopes"
+  volume: "218"
+  doi: "10.1016/j.apradiso.2025.111683"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Gravimetric Drop-on-Demand Inkjet Deposition for Imaging Phantoms with Traceable Activity</li>
+  </ol>
+</nav>
+```

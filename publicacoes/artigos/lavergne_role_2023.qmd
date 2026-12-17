@@ -1,0 +1,24 @@
+---
+title: "The role of the antigen processing machinery in the regulation and trafficking of intracellular -Toll-like receptor molecules"
+date: 2023-08-08
+author:
+  - name: "Moïse de Lavergne"
+  - name: "Lucie Maisonneuve"
+  - name: "Katrina Podsypanina"
+  - name: "Bénédicte Manoury"
+categories: [Artigo]
+citation: 
+  container-title: "Current Opinion in Immunology"
+  volume: "84"
+  doi: "10.1016/j.coi.2023.102375"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">The role of the antigen processing machinery in the regulation and trafficking of intracellular -Toll-like receptor molecules</li>
+  </ol>
+</nav>
+```

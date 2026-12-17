@@ -1,0 +1,27 @@
+---
+title: "FTIR Vibrational Spectroscopy as a Photonic Tool for Monitoring Breast Cancer Therapy Response"
+date: 2026-12-10
+author:
+  - name: "Maria Renata Valente Brandão Freire"
+  - name: "Daniella Lúmara Pereira Mendes de Oliveira Peres"
+  - name: "Maria Ângela Pepe Carneiro"
+  - name: "Fabio Fernando Alves da Silva"
+  - name: "Emerson Soares Bernardes"
+  - name: "Denise Maria Zezéll"
+abstract: >
+  Fourier-transform infrared spectroscopy was employed to investigate molecular alterations in breast cancer xenografts treated with 2-[¹³¹I]iodomelatonin or Na[¹³¹I]. Spectral analysis revealed alterations in protein secondary structures and nucleic acid-associated bands consistent with radiation-induced damage, highlighting FTIR spectroscopy as a photonic tool for monitoring therapeutic response and detecting treatment-induced biochemical alterations.
+categories: [Artigo]
+citation: 
+  container-title: "Zenodo (CERN European Organization for Nuclear Research)"
+  doi: "10.5281/zenodo.25055408"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">FTIR Vibrational Spectroscopy as a Photonic Tool for Monitoring Breast Cancer Therapy Response</li>
+  </ol>
+</nav>
+```

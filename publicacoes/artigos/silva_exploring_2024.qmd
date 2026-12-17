@@ -2,20 +2,18 @@
 title: "Exploring the luminescence properties and dosimetric characteristics of CaSO4:Tb, CaSO4:Mn, and CaSO4:Mn,Tb phosphors synthesized by slow evaporation route"
 date: 2024-09-01
 author:
-  - name: Silva, Anderson M.B.
-  - name: Rodrigues, Daniel S.
-  - name: Guedes, Beatriz D.O.
-  - name: Silveira, Iury S.
-  - name: Antonio, Patrícia L.
-  - name: Junot, Danilo O.
-  - name: Caldas, Linda V.E.
-  - name: Souza, Divanizia N.
-abstract: > 
-  Resumo não disponível.
+  - name: "Anderson M.B. Silva"
+  - name: "Daniel S. Rodrigues"
+  - name: "Beatriz D.O. Guedes"
+  - name: "Iury S. Silveira"
+  - name: "Patrícia L. Antonio"
+  - name: "Danilo O. Junot"
+  - name: "Linda V.E. Caldas"
+  - name: "Divanizia N. Souza"
 categories: [Artigo]
 citation: 
   container-title: "Radiation Measurements"
-  volume: 177
+  volume: "177"
   doi: "10.1016/j.radmeas.2024.107261"
 ---
 

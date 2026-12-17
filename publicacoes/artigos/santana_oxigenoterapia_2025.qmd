@@ -1,0 +1,32 @@
+---
+title: "Oxigenoterapia Hiperbárica, uma alternativa possível no tratamento para a Covid-19"
+date: 2025-11-14
+author:
+  - name: "Filipe Almeida de Santana"
+  - name: "Emília Fabiana G. Fernandes"
+  - name: "Paulo Santos Pantoja"
+  - name: "Marisa Costa Bourbon e Pantoja"
+  - name: "Elvis Joacir de França"
+  - name: "Ana Cláudia Paiva"
+  - name: "Fernando Luiz Cavalcanti Lundgren"
+  - name: "Wanuska Munique Portugal"
+  - name: "Giselda Bezerra Correia Neves"
+abstract: >
+  Introdução Na oxigenoterapia hiperbárica (OHB), se oferta oxigênio a 100%, dentro de uma câmara em uma pressão maior que a da atmosférica. Com a pandemia causada pelo novo coronavírus e a elevada morbimortalidade, tratamentos alternativos têm sido propostos e a OHB seria potencialmente benéfica pois os altos níveis de oxigênio diluído no sangue são conhecidos por apresentarem efeitos antiinflamatórios e teoricamente poderia tratar a hipoxemia nas manifestações graves da Covid-19. Objetivo Descrever sobre o uso da OHB como adjuvante no tratamento da Covid-19. Métodos Revisão integrativa desenvolvida a partir de publicações científicas, das bases de dados CINAHL, COCHRANE, LILACS, PubMed, SCOPUS e na biblioteca virtual SciELO, utilizando os descritores indexados Oxigenação Hiperbárica, COVID-19 e Infecção e ou Oxygenation Hyperbaric, Covid-19 and Infection. Conclusão Até o momento, as evidências da aplicabilidade clínica da OHB na Covid-19 são limitadas, no entanto, o interesse na adição desta terapêutica vem crescendo. A OHB permite o fornecimento de oxigênio em alta pressão e concentrações elevadas atingindo os tecidos rapidamente, o que pode reverter a condição de hipóxia e preservar o metabolismo celular, podendo assim ser uma alternativa para o tratamento da Covid-19.
+categories: [Artigo]
+citation: 
+  container-title: "Avanços em Medicina"
+  volume: "1"
+  issue: "1"
+  doi: "10.52329/avanmed.13"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Oxigenoterapia Hiperbárica, uma alternativa possível no tratamento para a Covid-19</li>
+  </ol>
+</nav>
+```

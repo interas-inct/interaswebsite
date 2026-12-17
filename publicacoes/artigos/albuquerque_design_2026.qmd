@@ -1,0 +1,27 @@
+---
+title: "Design of a multi-pass optical system for neutral particle density and electron parameter measurements in the TCABR tokamak"
+date: 2026-07-01
+author:
+  - name: "Fernando A. F. Albuquerque"
+  - name: "J. H. F. Severo"
+  - name: "Gustavo Paganini Canal"
+  - name: "Niklaus Ursus Wetter"
+abstract: >
+  The measurement of neutral particle density and electron parameters is essential for understanding edge plasma behavior in magnetically confined fusion devices, particularly in the presence of resonant magnetic perturbations and strong plasma–wall interactions. In this work, we present the design and performance assessment of a multi-pass optical diagnostic system for the Tokamak à Chauffage Alfvén Brésilien tokamak, aimed at simultaneous measurements of neutral hydrogen density via laser-induced ionization and electron temperature and density via Thomson scattering (TS). For extended laser pulse durations, photon yields on the order of 10 6 for H α and 10 5 for H β are expected under saturated or near-saturated LII conditions. In parallel, simulations of the integrated multi-pass TS system predict an increase of nearly eight times in detectable scattered photons compared to the existing single-pass configuration.
+categories: [Artigo]
+citation: 
+  container-title: "Plasma Physics and Controlled Fusion"
+  volume: "68"
+  issue: "7"
+  doi: "10.1088/1361-6587/ae8965"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Design of a multi-pass optical system for neutral particle density and electron parameter measurements in the TCABR tokamak</li>
+  </ol>
+</nav>
+```

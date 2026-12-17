@@ -1,0 +1,33 @@
+---
+title: "Patients with oral squamous cell carcinoma with depth of invasion greater than 1 cm have improved outcomes with adjuvant radiotherapy"
+date: 2026-06-01
+author:
+  - name: "Leandro Luongo Matos"
+  - name: "Yasmin Laryssa Moura Guimarães"
+  - name: "R.F.E. Nunes"
+  - name: "R Zantieff"
+  - name: "Ângela Tavares Paes"
+  - name: "Gilberto de Castro"
+  - name: "Gustavo Nader Marta"
+  - name: "A.T. Souza"
+  - name: "Evandro Sobroza de Mello"
+  - name: "Ana Maria da Cunha Mercante"
+  - name: "Marco Aurélio Vamondes Kulcsar"
+  - name: "Luiz Paulo Kowalski"
+abstract: >
+  The incorporation of depth of invasion (DOI) into the AJCC 8th edition staging system substantially changed risk stratification in oral squamous cell carcinoma (OSCC), with important implications for adjuvant treatment decision-making. This retrospective cohort study was performed to evaluate the impact of adjuvant treatment on the risk of recurrence and mortality in patients with OSCC and DOI >1 cm. Overall, 818 consecutive patients treated surgically for OSCC were included. All possible two-factor interactions (treatment and adverse features) were tested using multivariate models. Patients with OSCC and DOI >1 cm who did not receive postoperative radiotherapy (PORT) had significantly worse disease-specific survival (hazard ratio 4.55, 95% confidence interval 2.89-7.16; P < 0.001). A statistically significant interaction between DOI and PORT was observed across primary outcomes (P-value for interaction ≤0.001), indicating differential treatment effects according to DOI status. Among patients with DOI >1 cm treated with PORT, the excess risk was attenuated (hazard ratio 1.45, 95% confidence interval 1.03-2.05; P = 0.033), with consistent patterns across disease-free survival, loco-regional recurrence-free survival, and overall survival. Significant interaction effects with radiotherapy were also identified for selected high-risk features, including perineural invasion, pT4a/b status, and nodal positivity; no significant interaction was observed for surgical margins or extranodal extension. For concurrent chemotherapy, significant interaction effects were mainly observed for pT4a/b and pN positivity. This study is novel in recognizing the imperative need for PORT in OSCC with DOI >1 cm, independently of other well-established prognostic factors or those deemed high risk for these patients.
+categories: [Artigo]
+citation: 
+  container-title: "International Journal of Oral and Maxillofacial Surgery"
+  doi: "10.1016/j.ijom.2026.06.004"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Patients with oral squamous cell carcinoma with depth of invasion greater than 1 cm have improved outcomes with adjuvant radiotherapy</li>
+  </ol>
+</nav>
+```

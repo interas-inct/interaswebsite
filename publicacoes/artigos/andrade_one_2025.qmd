@@ -1,18 +1,16 @@
 ---
-title: "One Strain Many Compounds Approach for Anti- <i>Trypanosoma</i> cruzi Compounds: Empowering the Marine Bacterium <i>Metabacillus</i> indicus"
+title: "One Strain Many Compounds Approach for Anti- <i>Trypanosoma cruzi</i> Compounds: Empowering the Marine Bacterium <i>Metabacillus indicus</i>"
 date: 2025-05-01
 author:
-  - name: Andrade, Beatriz A.
-  - name: Dos Santos, Augusto L.
-  - name: Ferreira, Dayana A. S.
-  - name: Abiuzi, Mariana B.
-  - name: Vieira, Daniel P.
-  - name: Gonçalves, Marina M.
-  - name: Lago, João Henrique G.
-  - name: Sartorelli, Patricia
-  - name: Tempone, Andre G.
-abstract: > 
-  Resumo não disponível.
+  - name: "Beatriz A. Andrade"
+  - name: "Augusto L. Dos Santos"
+  - name: "Dayana A. S. Ferreira"
+  - name: "Mariana B. Abiuzi"
+  - name: "Daniel P. Vieira"
+  - name: "Marina M. Gonçalves"
+  - name: "João Henrique G. Lago"
+  - name: "Patricia Sartorelli"
+  - name: "Andre G. Tempone"
 categories: [Artigo]
 citation: 
   container-title: "ACS Omega"
@@ -24,7 +22,7 @@ citation:
   <ol class="breadcrumb">
     <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
     <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
-    <li class="breadcrumb-item active" aria-current="page">One Strain Many Compounds Approach for Anti- <i>Trypanosoma</i> cruzi Compounds: Empowering the Marine Bacterium <i>Metabacillus</i> indicus</li>
+    <li class="breadcrumb-item active" aria-current="page">One Strain Many Compounds Approach for Anti- <i>Trypanosoma cruzi</i> Compounds: Empowering the Marine Bacterium <i>Metabacillus indicus</i></li>
   </ol>
 </nav>
 ```

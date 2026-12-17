@@ -1,0 +1,31 @@
+---
+title: "Tuning the emission and exciton utilization mechanisms of pyrazine-based multi-carbazole emitters and their use in organic light-emitting diodes"
+date: 2023-07-13
+author:
+  - name: "Dongyang Chen"
+  - name: "Le Zhang"
+  - name: "Tomas Matulaitis"
+  - name: "David B. Cordes"
+  - name: "Alexandra M. Z. Slawin"
+  - name: "Xiaohong Zhang"
+  - name: "Ifor D. W. Samuel"
+  - name: "Eli Zysman‐Colman"
+abstract: >
+  We report there pyridine-based emitters where the efficiency of the TADF differs significantly, leading to divergent OLED efficiencies.
+categories: [Artigo]
+citation: 
+  container-title: "Journal of Materials Chemistry C"
+  volume: "11"
+  issue: "38"
+  doi: "10.1039/d3tc02463f"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Tuning the emission and exciton utilization mechanisms of pyrazine-based multi-carbazole emitters and their use in organic light-emitting diodes</li>
+  </ol>
+</nav>
+```

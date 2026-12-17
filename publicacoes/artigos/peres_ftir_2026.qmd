@@ -1,0 +1,27 @@
+---
+title: "µFTIR Amide Images for Oral Cancer Classification"
+date: 2026-12-10
+author:
+  - name: "Daniella L. Peres"
+  - name: "Leandro Luongo de Matos"
+  - name: "Joaquim Cezar Felipe"
+  - name: "Mário O. de Menezes"
+  - name: "Thiago Martini Pereira"
+  - name: "Denise Maria Zezéll"
+abstract: >
+  Hyperspectral µFTIR images from oral squamous cell carcinoma (OSCC) and control tissues were represented by Amide I–III wavenumber intensity images and classified using a convolutional neural network. The proposed approach achieved 82.6% specimen-level accuracy (ROC-AUC=0.920), demonstrating that amide-region information alone supports accurate OSCC discrimination with reduced dimensionality and computational cost.
+categories: [Artigo]
+citation: 
+  container-title: "Zenodo (CERN European Organization for Nuclear Research)"
+  doi: "10.5281/zenodo.25055422"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">µFTIR Amide Images for Oral Cancer Classification</li>
+  </ol>
+</nav>
+```

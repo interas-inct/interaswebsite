@@ -1,0 +1,35 @@
+---
+title: "Impact of orbital and rotational atherectomy on side branch patency in severely calcified coronary artery lesions"
+date: 2025-08-13
+author:
+  - name: "Hassan Saleh"
+  - name: "Kush Patel"
+  - name: "Nicholas Pavlatos"
+  - name: "Zachary Meili"
+  - name: "Thomas Beyerle"
+  - name: "Suneil Bhaskara"
+  - name: "Emily Converse"
+  - name: "John C. Dillon"
+  - name: "Nicholas Stone"
+  - name: "Hesham Mohamed Aly Afify"
+  - name: "Prafull Raheja"
+  - name: "Ravi K. Sharma"
+  - name: "Sohail Ikram"
+  - name: "Naresh Kumar Solankhi"
+categories: [Artigo]
+citation: 
+  container-title: "Journal of Cardiology"
+  volume: "86"
+  issue: "5"
+  doi: "10.1016/j.jjcc.2025.08.003"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Impact of orbital and rotational atherectomy on side branch patency in severely calcified coronary artery lesions</li>
+  </ol>
+</nav>
+```

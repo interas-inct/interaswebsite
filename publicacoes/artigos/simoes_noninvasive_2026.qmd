@@ -1,0 +1,28 @@
+---
+title: "Non‐Invasive Management of Osteoradionecrosis With Intra‐ and Extraoral Fistulas Using Combined Photodynamic and Photobiomodulation Therapy: A Case Report"
+date: 2026-07-01
+author:
+  - name: "Alyne Simões"
+  - name: "Fábio Abreu Alves"
+  - name: "Caio Camargo Calarga"
+  - name: "Luciane Hiramatsu Azevedo"
+  - name: "Cláudia Carrara Cotomácio"
+abstract: >
+  AIMS: Osteoradionecrosis (ORN) is a severe late complication of head and neck radiotherapy, often refractory to conventional treatment. Photobiomodulation therapy (PBMT) and photodynamic therapy (PDT) have shown regenerative, analgesic, and antimicrobial effects. This report aims to describe the non-invasive management of extensive mandibular ORN with intra- and extraoral fistulas using a combined PBMT-PDT protocol. CASE REPORT: A 72-year-old man previously treated with chemoradiation for laryngeal carcinoma developed chronic mandibular ORN after third molar extraction, complicated by a pathologic fracture, persistent suppuration, and failure of surgery, hyperbaric oxygen, antibiotics, and curettage. Clinical evaluation revealed intra- and extraoral suppurative fistulas and radiographic bone sequestration. A conservative regimen was initiated, consisting of weekly PBMT and PDT sessions following chlorhexidine irrigation. Over approximately one year (50 sessions), the patient reported progressive pain relief and reduced analgesic use. Complete closure of both fistulas was achieved, with recovery of soft-tissue sensitivity and radiographic resolution of sequestration. No adverse effects occurred, and the planned surgical debridement was canceled. CONCLUSION: Combined PBMT and PDT promoted complete resolution of extensive, refractory mandibular ORN using a fully non-invasive approach. This case highlights the synergistic potential of dual phototherapy as a safe and effective alternative when surgery is contraindicated or declined. Further studies are warranted to clarify underlying mechanisms and optimize treatment parameters.
+categories: [Artigo]
+citation: 
+  container-title: "Special Care in Dentistry"
+  volume: "46"
+  issue: "4"
+  doi: "10.1111/scd.70214"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Non‐Invasive Management of Osteoradionecrosis With Intra‐ and Extraoral Fistulas Using Combined Photodynamic and Photobiomodulation Therapy: A Case Report</li>
+  </ol>
+</nav>
+```

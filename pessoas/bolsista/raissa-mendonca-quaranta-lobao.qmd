@@ -14,12 +14,12 @@ about:
     - icon: link
       text: Lattes
       href: "http://lattes.cnpq.br/8464944020910515"
-    - icon: mortarboard
-      text: scholar
-      href: ""
     - icon: bank
       text: Instituição
       href: "http://www.usp.br"
+    - icon: person-badge
+      text: ORCID
+      href: "https://orcid.org/0000-0002-2157-9395"
 ---
 
 ```{=html}
@@ -46,3 +46,10 @@ Física Médica
 ### Atuação no Projeto
 
 Simulações de Monte Carlo para propagação de radiação óptica na pele
+
+<!-- INTERAS:AUTO-START -->
+### Publicações no INTERAS (2)
+
+- **2026** — [Monte Carlo simulations of optical propagation in human skin using experimentally measured laser parameters](/publicacoes/artigos/girasol_monte_2026.qmd) (*Lasers in Medical Science*)
+- **2025** — [Absorption Coefficient Estimation of Pigmented Skin Phantoms Using Colorimetric Parameters](/publicacoes/artigos/barbosa_da_cruz_junior_absorption_2025.qmd) (*Applied Spectroscopy*)
+<!-- INTERAS:AUTO-END -->

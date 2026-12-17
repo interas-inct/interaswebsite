@@ -1,0 +1,26 @@
+---
+title: "Das toxinas urêmicas ao ecossistema urêmico: repensando a uremia na era da nefrologia de precisão"
+date: 2027-03-01
+author:
+  - name: "Guilherme Miniskiskosky"
+  - name: "Regiane Stafim da Cunha"
+  - name: "Andréa Emília Marques Stinghen"
+abstract: >
+  Chronic kidney disease (CKD) is a highly prevalent condition worldwide and is characterized by the progressive accumulation of metabolites that would normally be cleared by the kidneys, leading to the development of uremic syndrome. Traditionally, uremia has been conceptualized as the retention of a defined group of uremic toxins, classified according to their physicochemical properties and dialytic removal. However, advances in metabolomics, microbiome research, and immunology have substantially expanded our understanding of the uremic state, revealing a complex and heterogeneous network of metabolic, microbial, and inflammatory interactions. Despite these advances, research on uremic toxicity has become fragmented across different scientific domains, often diluting the integrative concept of uremia in contemporary nephrology. We argue that this fragmentation may limit the development of integrative therapeutic strategies for patients with CKD. In this perspective, we revisit the concept of uremic toxicity and propose its reinterpretation as a dynamic 'uremic ecosystem,' encompassing the interplay between retained solutes, gut microbiota, immune dysregulation, and patient-specific characteristics. This framework highlights uremia as a multidimensional and individualized phenomenon, extending beyond the traditional focus on solute accumulation. We further discuss how this integrative view aligns with the principles of precision nephrology, in which molecular profiling and patient heterogeneity may guide more targeted therapeutic strategies, including personalized dialysis approaches and modulation of toxin generation. Reframing uremia within this ecosystem-based perspective may help unify emerging evidence across disciplines and support the development of more effective and individualized approaches to CKD management.
+categories: [Artigo]
+citation: 
+  container-title: "Brazilian Journal of Nephrology"
+  volume: "49"
+  issue: "1"
+  doi: "10.1590/2175-8239-jbn-2026-0218en"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Das toxinas urêmicas ao ecossistema urêmico: repensando a uremia na era da nefrologia de precisão</li>
+  </ol>
+</nav>
+```

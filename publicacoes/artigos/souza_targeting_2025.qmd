@@ -2,20 +2,18 @@
 title: "Targeting effective treatment to cutaneous Leishmaniasis: A preclinical investigation on photodynamic therapy mediated by the water-soluble Zn(II) porphyrin, ZnTnHex-2-PyP4+"
 date: 2025-01-01
 author:
-  - name: Souza, Tiago H.S.
-  - name: Cabral, Fernanda V.
-  - name: Sarmento-Neto, José F.
-  - name: Rebouças, Júlio S.
-  - name: Santos, Beate S.
-  - name: Ribeiro, Martha S.
-  - name: Figueiredo, Regina C.B.Q.
-  - name: Fontes, Adriana
-abstract: > 
-  Resumo não disponível.
+  - name: "Tiago H.S. Souza"
+  - name: "Fernanda V. Cabral"
+  - name: "José F. Sarmento-Neto"
+  - name: "Júlio S. Rebouças"
+  - name: "Beate S. Santos"
+  - name: "Martha S. Ribeiro"
+  - name: "Regina C.B.Q. Figueiredo"
+  - name: "Adriana Fontes"
 categories: [Artigo]
 citation: 
   container-title: "Journal of Photochemistry and Photobiology B: Biology"
-  volume: 262
+  volume: "262"
   doi: "10.1016/j.jphotobiol.2024.113077"
 ---
 

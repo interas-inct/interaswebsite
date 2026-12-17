@@ -1,0 +1,36 @@
+---
+title: "Chlorine retention enables the indoor light harvesting of triple halide wide bandgap perovskites"
+date: 2023-01-01
+author:
+  - name: "Shaoyang Wang"
+  - name: "P. R. Edwards"
+  - name: "Maged Abdelsamie"
+  - name: "Peter Brown"
+  - name: "David Webster"
+  - name: "Arvydas Ruseckas"
+  - name: "Gopika Rajan"
+  - name: "Ana I. S. Neves"
+  - name: "Robert Martin"
+  - name: "Carolin M. Sutter‐Fella"
+  - name: "Graham A. Turnbull"
+  - name: "Ifor D. W. Samuel"
+  - name: "Lethy Krishnan Jagadamma"
+abstract: >
+  Chlorine incorporation in triple halide perovskites reduces trap density and enhances the efficiency of indoor light harvesting.
+categories: [Artigo]
+citation: 
+  container-title: "Journal of Materials Chemistry A"
+  volume: "11"
+  issue: "23"
+  doi: "10.1039/d3ta01784b"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Chlorine retention enables the indoor light harvesting of triple halide wide bandgap perovskites</li>
+  </ol>
+</nav>
+```

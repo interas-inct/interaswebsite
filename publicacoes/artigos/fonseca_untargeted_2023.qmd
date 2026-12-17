@@ -1,0 +1,27 @@
+---
+title: "Untargeted plasma 1H NMR-based metabolomic profiling in different stages of chronic kidney disease"
+date: 2023-03-11
+author:
+  - name: "Renato Itamar Duarte Fonseca"
+  - name: "Leociley Rocha Alencar Menezes"
+  - name: "Arquimedes Paixão Santana-Filho"
+  - name: "Elberth Manfron Schiefer"
+  - name: "Roberto Pecoits‐Filho"
+  - name: "Andréa Emília Marques Stinghen"
+  - name: "Guilherme L. Sassaki"
+categories: [Artigo]
+citation: 
+  container-title: "Journal of Pharmaceutical and Biomedical Analysis"
+  volume: "229"
+  doi: "10.1016/j.jpba.2023.115339"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Untargeted plasma 1H NMR-based metabolomic profiling in different stages of chronic kidney disease</li>
+  </ol>
+</nav>
+```

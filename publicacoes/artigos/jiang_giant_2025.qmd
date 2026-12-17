@@ -1,0 +1,40 @@
+---
+title: "Giant nonlinear Raman responses from organic semiconductors"
+date: 2025-04-02
+author:
+  - name: "Yi Jiang"
+  - name: "He Lin"
+  - name: "Jin‐Qiang Pan"
+  - name: "Jia-Ling Zhang"
+  - name: "Hoi Lam Tam"
+  - name: "King‐Fai Li"
+  - name: "Qi Wei"
+  - name: "Shamay S. M. Ng"
+  - name: "Chee Leung Mak"
+  - name: "Yongjie Huang"
+  - name: "Yang Wang"
+  - name: "Zhan-Bo Jia"
+  - name: "Xiangchun Li"
+  - name: "Luying Yi"
+  - name: "Ifor D. W. Samuel"
+  - name: "Kok‐Wai Cheah"
+  - name: "Xiaogang Liu"
+  - name: "Wei Huang"
+  - name: "Wen‐Yong Lai"
+categories: [Artigo]
+citation: 
+  container-title: "Nature Materials"
+  volume: "24"
+  issue: "7"
+  doi: "10.1038/s41563-025-02196-9"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Giant nonlinear Raman responses from organic semiconductors</li>
+  </ol>
+</nav>
+```

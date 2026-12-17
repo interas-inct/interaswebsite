@@ -20,6 +20,9 @@ about:
     - icon: bank
       text: Instituição
       href: "http://www.ipen.br"
+    - icon: person-badge
+      text: ORCID
+      href: "https://orcid.org/0000-0003-1371-7521"
 ---
 
 ```{=html}
@@ -46,3 +49,27 @@ Processos de Usinagem a Laser, microusinagem com laser de femtosegundo, Soldagem
 ### Atuação no Projeto
 
 1-Responsável pela Estação de microusinagem com laser de femtosegundos.
+
+<!-- INTERAS:AUTO-START -->
+### Indicadores Bibliométricos (OpenAlex)
+
+- **Índice h:** 23 | **Índice i10:** 38 | **Citações:** 1732 | **Obras indexadas:** 153
+
+### Publicações no INTERAS (15)
+
+- **2026** — [Experimental Determination of Ultrashort Laser Pulse Micromachining Parameters for Complex Geometries in BK7 Glass](/publicacoes/artigos/gomes_experimental_2026.qmd) (*Zenodo (CERN European Organization for Nuclear Research)*)
+- **2026** — [Towards Integrated Photonics: a review of femtosecond laser-written double-line waveguides in GeO2-PbO glasses](/publicacoes/artigos/fernandes_towards_2026.qmd) (*Optical Materials*)
+- **2026** — [Integrated photonic platforms based on femtosecond laser-inscribed S-bend and Y-branch waveguides in Nd3+-doped GeO₂–PbO glass](/publicacoes/artigos/fernandes_integrated_2026.qmd) (*Results in Optics*)
+- **2026** — [Post-column derivatization high-performance liquid chromatography-ultraviolet-ultraviolet (HPLC-UV) method for the detection of Kryptofix 2.2.2 content in Positron Emission Tomography (PET) tracers](/publicacoes/artigos/xu_post-column_2026.qmd) (*Nuclear Medicine and Biology*)
+- **2026** — [Numerical modeling of deposition kinetics in the MCVD process for silica-based optical fibers](/publicacoes/artigos/silva_numerical_2026.qmd) (*International Journal of Thermal Sciences*)
+- **2026** — [Analysis of the influence of geometric parameters of laser-produced texturing on carbide tools in Ti6Al4V turning](/publicacoes/artigos/souza_analysis_2026.qmd) (*The International Journal of Advanced Manufacturing Technology*)
+- **2025** — [Production and characterization of texture in PCD cutting tools with femtosecond laser: Analysis of texture quality and surface integrity in the turning of AA2011-T4 aluminum](/publicacoes/artigos/de_souza_production_2025.qmd) (*Tribology International*)
+- **2025** — [Unveiling the Effect of Scanning Speed on the Corrosion and Tribological Performance of Electron Beam Melted (EBM) Ti-6Al-4V-ELI Alloy](/publicacoes/artigos/pieretti_unveiling_2025.qmd) (*Materials*)
+- **2025** — [High-efficiency [18F]fluoride pre-concentration using a laser-micromachined anion-exchange micro-cartridge](/publicacoes/artigos/gomes_high-efficiency_2025.qmd) (*EJNMMI Radiopharmacy and Chemistry*)
+- **2025** — [S-Bend and Y Waveguide Architectures in Germanate Glasses Irradiated by Femtosecond Laser](/publicacoes/artigos/fernandes_s-bend_2025.qmd) (*Micromachines*)
+- **2024** — [Improved relative gain in Nd3+doped GeO2-PbO glass with double waveguides irradiated by femtosecond laser micromachining and decorated with Au nanoparticles](/publicacoes/artigos/bordon_improved_2024.qmd) (*Journal of Luminescence*)
+- **2024** — [Performance of cutting-tool patterns textured via ultrashort laser pulses in the turning of martensitic stainless steel under dry and lubricated conditions](/publicacoes/artigos/santana_performance_2024.qmd) (*Proceedings of the Institution of Mechanical Engineers, Part B: Journal of Engineering Manufacture*)
+- **2023** — [Surface contaminants’ incorporation after nanosecond laser ablation](/publicacoes/artigos/stipp_surface_2023.qmd) (*Journal of Radioanalytical and Nuclear Chemistry*)
+- **2023** — [Study of the Effect of Nanosecond Laser Texturing on the Corrosion Behavior of Ti6Al4V and Ti6Al4V Parts Produced by Powder Bed Fusion](/publicacoes/artigos/martins_queiroz_study_2023.qmd) (*Materials Performance and Characterization*)
+- **2023** — [Effect of Silver Nanoparticles on the Optical Properties of Double Line Waveguides Written by fs Laser in Nd3+-Doped GeO2-PbO Glasses](/publicacoes/artigos/bordon_effect_2023.qmd) (*Nanomaterials*)
+<!-- INTERAS:AUTO-END -->

@@ -2,16 +2,14 @@
 title: "Vibrational spectra of human tissues: Experimental data and density functional theory calculations comparison"
 date: 2023-01-01
 author:
-  - name: Machado, Neila
-  - name: Sato, Erika T.
-  - name: Alape, Julian M. Rayo
-  - name: Martinho, Herculano
-abstract: > 
-  Resumo não disponível.
+  - name: "Neila Machado"
+  - name: "Erika T. Sato"
+  - name: "Julian M. Rayo Alape"
+  - name: "Herculano Martinho"
 categories: [Artigo]
 citation: 
   container-title: "Vibrational Spectroscopy"
-  volume: 124
+  volume: "124"
   doi: "10.1016/j.vibspec.2022.103492"
 ---
 

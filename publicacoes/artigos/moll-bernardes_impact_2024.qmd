@@ -2,39 +2,37 @@
 title: "Impact of the immune profiles of hypertensive patients with and without obesity on COVID-19 severity"
 date: 2024-02-01
 author:
-  - name: Moll-Bernardes, Renata
-  - name: Ferreira, Juliana R.
-  - name: Sousa, Andréa Silvestre
-  - name: Tortelly, Mariana B.
-  - name: Pimentel, Adriana L.
-  - name: Figueiredo, Ana Cristina B. S.
-  - name: Schaustz, Eduardo B.
-  - name: Secco, José Carlos Pizzolante
-  - name: Sales, Allan Robson Kluser
-  - name: Terzi, Flavia V. O.
-  - name: Xavier De Brito, Adriana
-  - name: Sarmento, Renée O.
-  - name: Noya-Rabelo, Marcia M.
-  - name: Fortier, Sergio
-  - name: Matos E Silva, Flavia A.
-  - name: Vera, Narendra
-  - name: Conde, Luciana
-  - name: Cabral-Castro, Mauro Jorge
-  - name: Albuquerque, Denilson C.
-  - name: Rosado de-Castro, Paulo
-  - name: Camargo, Gabriel C.
-  - name: Pinheiro, Martha V. T.
-  - name: Souza, Olga F.
-  - name: Bozza, Fernando A.
-  - name: Luiz, Ronir R.
-  - name: Medei, Emiliano
-abstract: > 
-  Resumo não disponível.
+  - name: "Renata Moll-Bernardes"
+  - name: "Juliana R. Ferreira"
+  - name: "Andréa Silvestre Sousa"
+  - name: "Mariana B. Tortelly"
+  - name: "Adriana L. Pimentel"
+  - name: "Ana Cristina B. S. Figueiredo"
+  - name: "Eduardo B. Schaustz"
+  - name: "José Carlos Pizzolante Secco"
+  - name: "Allan Robson Kluser Sales"
+  - name: "Flavia V. O. Terzi"
+  - name: "Adriana Xavier De Brito"
+  - name: "Renée O. Sarmento"
+  - name: "Marcia M. Noya-Rabelo"
+  - name: "Sergio Fortier"
+  - name: "Flavia A. Matos E Silva"
+  - name: "Narendra Vera"
+  - name: "Luciana Conde"
+  - name: "Mauro Jorge Cabral-Castro"
+  - name: "Denilson C. Albuquerque"
+  - name: "Paulo Rosado de-Castro"
+  - name: "Gabriel C. Camargo"
+  - name: "Martha V. T. Pinheiro"
+  - name: "Olga F. Souza"
+  - name: "Fernando A. Bozza"
+  - name: "Ronir R. Luiz"
+  - name: "Emiliano Medei"
 categories: [Artigo]
 citation: 
   container-title: "International Journal of Obesity"
-  volume: 48
-  issue: 2
+  volume: "48"
+  issue: "2"
   doi: "10.1038/s41366-023-01407-0"
 ---
 

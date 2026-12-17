@@ -11,9 +11,6 @@ about:
   template: jolla
   
   links:
-    - icon: link
-      text: Lattes
-      href: ""
     - icon: mortarboard
       text: scholar
       href: "https://scholar.google.com/citations?hl=en&user=ivFZZgMAAAAJ"
@@ -46,3 +43,13 @@ Engenharia Biomédica
 ### Atuação no Projeto
 
 Desenvolver metodologia de caracterização de tecidos biológicos e de diagnóstico de doenças for imagem hiperespectral por FTIR e analise de aprendizado de maquina profundo.
+
+<!-- INTERAS:AUTO-START -->
+### Publicações no INTERAS (5)
+
+- **2024** — [Advances in Metallic-Based Localized Surface Plasmon Sensors for Enhanced Tropical Disease Detection: A Comprehensive Review](/publicacoes/artigos/farooq_advances_2024.qmd) (*Plasmonics*)
+- **2024** — [High-performance plasmonics nanostructures in gas sensing: a comprehensive review](/publicacoes/artigos/farooq_high_2024.qmd) (*Medical Gas Research*)
+- **2024** — [Recognition of breast cancer subtypes using FTIR hyperspectral data](/publicacoes/artigos/farooq_recognition_2024.qmd) (*Spectrochimica Acta Part A: Molecular and Biomolecular Spectroscopy*)
+- **2023** — [Diabetes Monitoring through Urine Analysis Using ATR-FTIR Spectroscopy and Machine Learning](/publicacoes/artigos/farooq_diabetes_2023.qmd) (*Chemosensors*)
+- **2023** — [Rapid identification of breast cancer subtypes using micro-FTIR and machine learning methods](/publicacoes/artigos/farooq_rapid_2023.qmd) (*Applied Optics*)
+<!-- INTERAS:AUTO-END -->

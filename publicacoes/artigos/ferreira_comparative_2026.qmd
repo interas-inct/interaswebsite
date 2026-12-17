@@ -2,22 +2,20 @@
 title: "Comparative FT-IR Spectroscopy Salivary Profiles of University Students: E-Cigarette Users vs Nonusers"
 date: 2026-01-13
 author:
-  - name: Ferreira, Camila Lopes
-  - name: Rocha, Emanuelly Caroline Dos Santos
-  - name: Reis, Yasmin Ferreira Azevedo Dos
-  - name: Zanon Guimarães, Raphael
-  - name: Silva, Sara Maria Santos Dias Da
-  - name: Paiva, Rodrigo Teodoro Gomes De
-  - name: Moraes, Jean Patrick Dos Santos
-  - name: Dos Santos, Laurita
-  - name: Carvalho, Luis Felipe Das Chagas E Silva De
-abstract: > 
-  Resumo não disponível.
+  - name: "Camila Lopes Ferreira"
+  - name: "Emanuelly Caroline Dos Santos Rocha"
+  - name: "Yasmin Ferreira Azevedo Dos Reis"
+  - name: "Raphael Zanon Guimarães"
+  - name: "Sara Maria Santos Dias Da Silva"
+  - name: "Rodrigo Teodoro Gomes De Paiva"
+  - name: "Jean Patrick Dos Santos Moraes"
+  - name: "Laurita Dos Santos"
+  - name: "Luis Felipe Das Chagas E Silva De Carvalho"
 categories: [Artigo]
 citation: 
   container-title: "ACS Omega"
-  volume: 11
-  issue: 1
+  volume: "11"
+  issue: "1"
   doi: "10.1021/acsomega.5c10219"
 ---
 

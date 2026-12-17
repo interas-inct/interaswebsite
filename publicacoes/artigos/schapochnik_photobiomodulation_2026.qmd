@@ -1,0 +1,29 @@
+---
+title: "Photobiomodulation for temporomandibular disorders: A conceptual evidence map from an umbrella review"
+date: 2026-11-20
+author:
+  - name: "Adriana Schapochnik"
+  - name: "Rosely Cordon"
+  - name: "Fernando Rodrigues de Carvalho"
+  - name: "Luciane Hiramatsu Azevedo"
+  - name: "Michael Richard Hamblin"
+  - name: "Patrícia Moreira de Freitas"
+abstract: >
+  Purpose To develop an umbrella review with conceptual evidence map of Photobiomodulation (PBM) applications in temporomandibular disorders (TMDs), synthesizing evidence regarding local PBM, laser acupuncture (LA), and intravascular laser irradiation of blood (ILIB), as well as their main clinical outcomes. Methods Systematic reviews, with or without meta-analysis, investigating PBM in TMDs management were included. Systematic searches were performed in PubMed/MEDLINE, EMBASE, Scopus, Web of Science, Cochrane Library, LILACS, and BBO (last search: January 2026), combining controlled vocabulary and free-text terms for TMD and for photobiomodulation/laser therapy. Methodological appraisal was conducted using an adapted domain-based assessment of selected AMSTAR 2 domains, rather than the complete AMSTAR 2 assessment. A conceptual evidence map was developed to synthesize the relationships between PBM modalities and clinical outcomes. Overlap of primary studies across reviews was quantified with the corrected covered area (CCA). Results Eighteen systematic reviews were included. Local PBM was the most extensively investigated modality and had the largest body of supporting systematic review evidence, particularly for pain reduction and improvement of mandibular function. Pain reduction was the most consistently reported outcome across the included reviews, followed by improvements in maximum mouth opening and mandibular function. LA showed promising but limited evidence for symptom reduction and functional improvement. No systematic reviews specifically investigating ILIB for TMDs were identified. Heterogeneity was observed in dosimetric parameters. Overlap of primary studies across reviews was high (CCA = 11.4%). Conclusion At the systematic review level, local PBM has the most substantial body of evidence for the management of TMDs, particularly for pain-related outcomes, although methodological limitations, high overlap of primary studies and heterogeneity preclude definitive conclusions. LA shows promising but limited evidence, and the absence of systematic reviews on ILIB indicates a lack of evidence rather than ineffectiveness. The conceptual evidence map highlights evidence clusters and research gaps that may guide future research.
+categories: [Artigo]
+citation: 
+  container-title: "Lasers in Dental Science"
+  volume: "10"
+  issue: "1"
+  doi: "10.1007/s41547-026-00367-8"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Photobiomodulation for temporomandibular disorders: A conceptual evidence map from an umbrella review</li>
+  </ol>
+</nav>
+```

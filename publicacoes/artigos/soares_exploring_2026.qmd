@@ -1,0 +1,30 @@
+---
+title: "Exploring Hematological Parameters in Head and Neck Squamous Cell Carcinoma: Associations with Patient Characteristics and Considerations for Future Studies"
+date: 2026-11-26
+author:
+  - name: "Pamela de Oliveira Soares"
+  - name: "Luiz Paulo Kowalski"
+  - name: "Leandro Luongo Matos"
+  - name: "Leonardo Freitas Boaventura Rios"
+  - name: "Aline Paterno Miazaki"
+  - name: "Maria Lúcia Bueno Garcia"
+  - name: "Raquel Ajub Moysés"
+abstract: >
+  Background/Objectives: This retrospective exploratory study described unadjusted differences in complete blood count (CBC) parameters according to smoking, alcohol consumption, sex, age, and polymerase chain reaction (PCR)-based HPV status. Methods: The analytic sample included 624 patients with head and neck squamous cell carcinoma (HNSCC) and 479 hospital-based controls. Reference-midpoint-normalized red blood cell parameters differed by sex, while smoking, alcohol consumption, and age were associated with selected leukocyte and platelet differences. Results: In the small oropharyngeal subgroup (12 HPV-positive and 94 HPV-negative cases), selected CBC parameters also differed by PCR-based HPV status. Because the analyses were univariate, used nominal p-values without multiplicity correction, and did not control for correlated clinical and exposure variables, the findings are provisional and do not establish independent effects, causality, diagnostic accuracy, prediction, or prognosis. Conclusions: Future studies should prespecify adjustment for patient-related factors when evaluating CBC-derived markers in HNSCC.
+categories: [Artigo]
+citation: 
+  container-title: "Diagnostics"
+  volume: "16"
+  issue: "23"
+  doi: "10.3390/diagnostics16234002"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Exploring Hematological Parameters in Head and Neck Squamous Cell Carcinoma: Associations with Patient Characteristics and Considerations for Future Studies</li>
+  </ol>
+</nav>
+```

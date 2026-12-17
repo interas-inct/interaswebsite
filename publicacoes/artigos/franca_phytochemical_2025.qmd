@@ -1,0 +1,27 @@
+---
+title: "Phytochemical Analysis and Antioxidant Activity Assessment of Croton linearifolius Stem Extracts"
+date: 2025-04-09
+author:
+  - name: "Cleia Teixeira Santos de Franca"
+  - name: "Marcel Mark da Silva Passos"
+  - name: "Matheus Andrade Rocha Costa"
+  - name: "Esaul Lucas Oliveira"
+  - name: "Simone Andrade Gualberto"
+abstract: >
+  Croton linearifolius is a species with promising medicinal potential. This study investigated the antioxidant activity, total phenolic and flavonoid contents, and conducted chemical prospecting of its ethanolic stem extract and fractions. The extract was obtained by exhaustive percolation with 70% hydroethanolic solution, followed by liquid-liquid partitioning using hexane, dichloromethane, and ethyl acetate. In vitro tests were used for chemical analysis, and antioxidant activity was evaluated by DPPH and FRAP methods. The ethyl acetate fraction showed the highest antioxidant activity (80.62% in DPPH), with elevated phenolic and flavonoid levels, indicating potential for herbal medicine development.
+categories: [Artigo]
+citation: 
+  container-title: "Semina: Ciências Exatas e Tecnológicas"
+  volume: "46"
+  doi: "10.5433/1679-0375.2025.v46.50875"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Phytochemical Analysis and Antioxidant Activity Assessment of Croton linearifolius Stem Extracts</li>
+  </ol>
+</nav>
+```

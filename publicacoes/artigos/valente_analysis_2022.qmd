@@ -1,0 +1,28 @@
+---
+title: "Analysis of the physical, mechanical and morphological properties of polyethylene terephthalate polymer in the manufacture of dentistry prosthetic components"
+date: 2022-12-08
+author:
+  - name: "Mariana Lima da Costa Valente"
+  - name: "Geyson Galo da Silva"
+  - name: "Denise Tornavoi de Castro"
+  - name: "Vanessa Teixeira Marinho"
+  - name: "Luciano Bachmann"
+  - name: "José Augusto Marcondes Agnelli"
+  - name: "Andréa Cândido dos Reis"
+categories: [Artigo]
+citation: 
+  container-title: "Polymer Bulletin"
+  volume: "80"
+  issue: "11"
+  doi: "10.1007/s00289-022-04621-4"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Analysis of the physical, mechanical and morphological properties of polyethylene terephthalate polymer in the manufacture of dentistry prosthetic components</li>
+  </ol>
+</nav>
+```

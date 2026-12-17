@@ -1,0 +1,25 @@
+---
+title: "Determination of an air kerma-rate correction factor for the S7600 Xoft AxxentⓇ source model"
+date: 2023-03-23
+author:
+  - name: "Autumn E. Walter"
+  - name: "Larry A. DeWerd"
+abstract: >
+  PURPOSE: The purpose of this work was to provide guidance for the lack of an air-kerma rate standard for the S7600 Xoft Axxent® source by providing a correction factor to apply to the National Institute of Standards and Technology (NIST) traceable S7500 well chamber (WC) calibration coefficient before the development of an S7600 standard at NIST. METHODS AND MATERIALS: The Attix free air chamber (FAC) at the University of Wisconsin Medical Radiation Research Center was used to measure the air-kerma rate at 50 cm for six S7500 and six S7600 sources. These same sources were then measured using five standard imaging HDR1000+ WCs. The measurements made with the FAC were used to calculate source-specific WC calibration coefficients for the S7500 and S7600 source. These results were compared to the NIST traceable calibration coefficients for the S7500 source. The average results for each WC were then averaged together, and a ratio of the S7600 to S7500 WC calibration coefficients was determined. RESULTS: The average S7600 air-kerma rate measurement with the FAC was 7% lower than the average air-kerma rate measurements of the S7500 source. On average, the S7500 determined WC calibration coefficients agreed within ±1% of the NIST traceable S7500 values. The S7600 WC calibration coefficients were up to 16% less than the NIST traceable S7500 values. The final correction factor determined to be applied to the NIST traceable S7500 value was 0.8415 with an associated uncertainty of ±8.1% at k = 2. CONCLUSIONS: This work provides a suggested correction factor for the S7600 Xoft Axxent source such that the sources can be accurately implemented in the clinical setting.
+categories: [Artigo]
+citation: 
+  container-title: "Brachytherapy"
+  volume: "22"
+  issue: "4"
+  doi: "10.1016/j.brachy.2023.02.005"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Determination of an air kerma-rate correction factor for the S7600 Xoft AxxentⓇ source model</li>
+  </ol>
+</nav>
+```

@@ -1,0 +1,31 @@
+---
+title: "Evaluation of Physicochemical, Optical, and Ultrastructural Characteristics of Different Dental Whitening Toothpastes"
+date: 2026-01-01
+author:
+  - name: "Maria Luísa Leão de Alencar Cavalcanti"
+  - name: "Luana Osório Fernandes"
+  - name: "Marlon Ferreira Dias"
+  - name: "Danielle Ferreira Sobral-Souza"
+  - name: "Luciana Afonso de Melo"
+  - name: "Anderson S. L. Gomes"
+  - name: "Denise Maria Zezéll"
+  - name: "Hilcia Mezzalira Teixeira"
+  - name: "Renata Pedrosa Guimarães"
+abstract: >
+  Objective: To compare optical, morphological, and physicochemical characteristics of whitening and conventional toothpaste. Material and Methods: The following groups were established: G1: Colgate Máxima Proteção; G2: Closeup White Now; G3: Sorriso Xtreme White 4D; G4: Colgate Luminous White; G5: Closeup Extra Whitening; G6: Oral-B Complete; G7: Oral-B 3D White; G8: Sensodyne Whitening. Scanning Electron Microscopy (SEM) with an X-Ray Energy-Dispersive Spectrometer (EDS) was used to characterize the morphology of the abrasive particles. Images were adjusted by spectral-domain Optical Coherence tomography (OCT) from each toothpaste to characterize the different phases present in the samples. Images of different toothpastes were also compared using an optical microscope (OM). Physical-chemical analysis was performed using Fourier Transform Infrared Spectroscopy (FTIR) to characterize the main components in each toothpaste analyzed. Results: The FTIR analysis showed a high content of silica and calcium carbonate as abrasive agents in toothpastes, especially silica in whitening toothpastes. OCT demonstrated the presence of reflective particles in G2, G4, and G7. SEM with EDS confirmed the high content of large silica (abrasive) particles in all whitening toothpastes except G5. Conclusion: All analyses revealed the absence of whitening agents in the composition of the whitening toothpastes and a significant amount of abrasives, such as silica and reflective particles, which are mainly responsible for the apparent whitening effect on the tooth structure.
+categories: [Artigo]
+citation: 
+  container-title: "Pesquisa Brasileira em Odontopediatria e Clínica Integrada"
+  volume: "26"
+  doi: "10.1590/pboci.2026.075"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Evaluation of Physicochemical, Optical, and Ultrastructural Characteristics of Different Dental Whitening Toothpastes</li>
+  </ol>
+</nav>
+```

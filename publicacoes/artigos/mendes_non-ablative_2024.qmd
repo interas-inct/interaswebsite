@@ -2,15 +2,13 @@
 title: "Non-ablative laser treatment for snoring and obstructive sleep apnea - a controlled randomized double-blind clinical trial"
 date: 2024-02-01
 author:
-  - name: Mendes, V.
-  - name: Azevedo, L.
-  - name: Zezell, D.
-abstract: > 
-  Resumo não disponível.
+  - name: "V. Mendes"
+  - name: "L. Azevedo"
+  - name: "D. Zezell"
 categories: [Artigo]
 citation: 
   container-title: "Sleep Medicine"
-  volume: 115
+  volume: "115"
   doi: "10.1016/j.sleep.2023.11.990"
 ---
 

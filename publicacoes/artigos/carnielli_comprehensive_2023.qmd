@@ -2,24 +2,22 @@
 title: "Comprehensive Glycoprofiling of Oral Tumors Associates N-Glycosylation With Lymph Node Metastasis and Patient Survival"
 date: 2023-07-01
 author:
-  - name: Carnielli, Carolina Moretto
-  - name: Melo De Lima Morais, Thayná
-  - name: Malta De Sá Patroni, Fábio
-  - name: Prado Ribeiro, Ana Carolina
-  - name: Brandão, Thaís Bianca
-  - name: Sobroza, Evandro
-  - name: Matos, Leandro Luongo
-  - name: Kowalski, Luiz Paulo
-  - name: Paes Leme, Adriana Franco
-  - name: Kawahara, Rebeca
-  - name: Thaysen-Andersen, Morten
-abstract: > 
-  Resumo não disponível.
+  - name: "Carolina Moretto Carnielli"
+  - name: "Thayná Melo De Lima Morais"
+  - name: "Fábio Malta De Sá Patroni"
+  - name: "Ana Carolina Prado Ribeiro"
+  - name: "Thaís Bianca Brandão"
+  - name: "Evandro Sobroza"
+  - name: "Leandro Luongo Matos"
+  - name: "Luiz Paulo Kowalski"
+  - name: "Adriana Franco Paes Leme"
+  - name: "Rebeca Kawahara"
+  - name: "Morten Thaysen-Andersen"
 categories: [Artigo]
 citation: 
   container-title: "Molecular & Cellular Proteomics"
-  volume: 22
-  issue: 7
+  volume: "22"
+  issue: "7"
   doi: "10.1016/j.mcpro.2023.100586"
 ---
 

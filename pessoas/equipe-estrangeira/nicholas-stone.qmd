@@ -11,15 +11,12 @@ about:
   template: jolla
   
   links:
-    - icon: link
-      text: Lattes
-      href: ""
-    - icon: mortarboard
-      text: scholar
-      href: ""
     - icon: bank
       text: Instituição
       href: "https://www.exeter.ac.uk/"
+    - icon: person-badge
+      text: ORCID
+      href: "https://orcid.org/0000-0001-5603-3731"
 ---
 
 ```{=html}
@@ -46,3 +43,48 @@ about:
 ### Atuação no Projeto
 
 Irá colaborar no desenvolvimento de plataformas SERS e métodos baseados em espectroscopia vibracional para tecnologias de diagnóstico não invasivo.
+
+<!-- INTERAS:AUTO-START -->
+### Indicadores Bibliométricos (OpenAlex)
+
+- **Índice h:** 62 | **Índice i10:** 194 | **Citações:** 16076 | **Obras indexadas:** 382
+
+### Publicações no INTERAS (36)
+
+- **2026** — [Effects of LSPR Tuning in Gold Nanorods on Laser Resonance and Heating Properties: Implications for Clinical Translation in Photothermal Therapy](/publicacoes/artigos/blein_dezayes_effects_2026.qmd) (*The Journal of Physical Chemistry C*)
+- **2026** — [Surface-enhanced CARS from plasmonic gold island films fabricated by simple thermal annealing](/publicacoes/artigos/sharahili_surface_2026.qmd) (*Analytical Methods*)
+- **2026** — [Optical photothermal infrared (O-PTIR) micro-spectroscopic characterisation of breast cancer cell lines: a comparative molecular profile of MCF7, MDA-MB-231, and SKBR3 cells](/publicacoes/artigos/mehta_optical_2026.qmd) (*The Analyst*)
+- **2026** — [SORS and SESORS: deep Raman spectroscopy in biomedical analysis and disease diagnosis](/publicacoes/artigos/dey_sors_2026.qmd) (*Chemical Society Reviews*)
+- **2026** — [Assessing the application of Optical-PhotoThermal Infrared spectroscopy for single-grain chemical palynology](/publicacoes/artigos/scoble_assessing_2026.qmd) (*Review of Palaeobotany and Palynology*)
+- **2026** — [A Renally Excretable Gold Nanoparticle Oncology Platform Enabling Effective Photothermal Therapy and Chemotherapy Combination](/publicacoes/artigos/xiong_renally_2026.qmd) (*ACS Nano Medicine*)
+- **2025** — [Cross-National Radiomics Validation Using Mammography to Predict Occult Invasion in Ductal Carcinoma in Situ](/publicacoes/artigos/hou_cross_2025.qmd) (*Radiology*)
+- **2025** — [Impact of orbital and rotational atherectomy on side branch patency in severely calcified coronary artery lesions](/publicacoes/artigos/saleh_impact_2025.qmd) (*Journal of Cardiology*)
+- **2025** — [The international society for clinical spectroscopy; reflections on the first 10 years](/publicacoes/artigos/baranska_international_2025.qmd) (*The Analyst*)
+- **2025** — [Revealing Prostate Calcification Heterogeneity through Their Elemental Distribution](/publicacoes/artigos/gosling_revealing_2025.qmd) (*Chemical & Biomedical Imaging*)
+- **2025** — [Fluorescence Guided Raman Spectroscopy enables the training of robust support vector machines for the detection of tumour marker proteins](/publicacoes/artigos/reifenrath_fluorescence_2025.qmd) (*Scientific Reports*)
+- **2025** — [Clustered, SERS-Active, Ultrasmall AuNPs for Photothermal Therapy](/publicacoes/artigos/mellor_clustered_2025.qmd) (*International Journal of Nanomedicine*)
+- **2025** — [Prostate microcalcification crystallography as a marker of pathology](/publicacoes/artigos/gosling_prostate_2025.qmd) (*Scientific Reports*)
+- **2025** — [An All-in-One Nanoheater and Optical Thermometer Fabricated from Fractal Nanoparticle Assemblies](/publicacoes/artigos/skinner_nanoheater_2025.qmd) (*ACS Nano*)
+- **2025** — [Raman spectroscopy of ovarian and peritoneal tissue in the assessment of ovarian cancer](/publicacoes/artigos/frimpong_raman_2025.qmd) (*The Analyst*)
+- **2025** — [Surface-Enhanced Raman Spectroscopy for Biomedical Applications: Recent Advances and Future Challenges](/publicacoes/artigos/lin_surface_2025.qmd) (*ACS Applied Materials & Interfaces*)
+- **2025** — [Anisotropy visualisation from X-ray diffraction of biological apatite in mixed phase calcified tissue samples](/publicacoes/artigos/scott_anisotropy_2025.qmd) (*Scientific Reports*)
+- **2025** — [Prediction of post-treatment recurrence in early-stage breast cancer using deep-learning with mid-infrared chemical histopathological imaging](/publicacoes/artigos/keogan_prediction_2025.qmd) (*npj Precision Oncology*)
+- **2025** — [Plasmonic Nanoparticles for Photothermal Therapy: Benchmarking of Photothermal Properties and Modeling of Heating at Depth in Human Tissues](/publicacoes/artigos/skinner_plasmonic_2025.qmd) (*The Journal of Physical Chemistry C*)
+- **2025** — [Optimising Shifted Excitation Raman Difference Spectroscopy (SERDS) for application in highly fluorescent biological samples, using fibre optic probes](/publicacoes/artigos/sheridan_optimising_2025.qmd) (*The Analyst*)
+- **2024** — [Identification of tauopathy-associated lipid signatures in Alzheimer’s disease mouse brain using label-free chemical imaging](/publicacoes/artigos/meng_identification_2024.qmd) (*Communications Biology*)
+- **2024** — [A systematic scoping review exploring variation in practice in specimen mammography for Intraoperative Margin Analysis in Breast Conserving Surgery and the role of artificial intelligence in optimising diagnostic accuracy](/publicacoes/artigos/hubbard_systematic_2024.qmd) (*European Journal of Radiology*)
+- **2024** — [Ouroboros: cross-linking protein expression perturbations and cancer histology imaging with generative-predictive modeling](/publicacoes/artigos/deshpande_ouroboros_2024.qmd) (*Bioinformatics*)
+- **2024** — [Active Surface-Enhanced Raman Spectroscopy (SERS): A Novel Concept for Enhancing Signal Contrast in Complex Matrices Using External Perturbation](/publicacoes/artigos/mosca_active_2024.qmd) (*Applied Spectroscopy*)
+- **2024** — [System transferability of Raman-based oesophageal tissue classification using modern machine learning to support multi-centre clinical diagnostics](/publicacoes/artigos/blake_system_2024.qmd) (*BJC Reports*)
+- **2024** — [Taking a Tailored Approach to Material Design: A Mechanistic Study of the Selective Localization of Phase-Separated Graphene Microdomains](/publicacoes/artigos/he_taking_2024.qmd) (*ACS Applied Materials & Interfaces*)
+- **2024** — [A systematic scoping review exploring the role of artificial intelligence in optimising specimen mammography diagnostic accuracy for margin analysis for breast conserving surgery](/publicacoes/artigos/hubbard_systematic_2024_a.qmd) (*European Journal of Surgical Oncology*)
+- **2024** — [Nuclear moments: recent developments](/publicacoes/artigos/stone_nuclear_2024.qmd) (*Interactions*)
+- **2024** — [Translating microcalcification biomarker information into the laboratory: A preliminary assessment utilizing core biopsies obtained from sites of mammographic calcification](/publicacoes/artigos/lyburn_translating_2024.qmd) (*Heliyon*)
+- **2024** — [Guided principal component analysis (GPCA): a simple method for improving detection of a known analyte](/publicacoes/artigos/gardner_guided_2024.qmd) (*The Analyst*)
+- **2024** — [Comparative Analysis Of Bacterial Isolation Rates From Corneal Scrapes And Corneal Impression Membranes In Cases Suspected Microbial Keratitis](/publicacoes/artigos/gorton_comparative_2024.qmd) (*ESCRS Abstracts*)
+- **2023** — [Microcalcification crystallography as a potential marker of DCIS recurrence](/publicacoes/artigos/gosling_microcalcification_2023.qmd) (*Scientific Reports*)
+- **2023** — [Excerptum ex Elysio Terreno Morridis](/publicacoes/artigos/stone_excerptum_2023.qmd) (*Mouseion: Journal of the Classical Association of Canada*)
+- **2023** — [10 kHz Shifted-Excitation Raman Difference Spectroscopy with Charge-Shifting Charge-Coupled Device Read-Out for Effective Mitigation of Dynamic Interfering Backgrounds](/publicacoes/artigos/mosca_shifted_2023.qmd) (*Applied Spectroscopy*)
+- **2023** — [Exploration of utility of combined optical photothermal infrared and Raman imaging for investigating the chemical composition of microcalcifications in breast cancer](/publicacoes/artigos/bouzy_exploration_2023.qmd) (*Analytical Methods*)
+- **2022** — [OGC P28 Raman Needle Probe Lymph Node Assessment for Oesophageal Cancer: The DOLOMITE Study](/publicacoes/artigos/ireland_raman_2022.qmd) (*British journal of surgery*)
+<!-- INTERAS:AUTO-END -->

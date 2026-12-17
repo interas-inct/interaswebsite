@@ -1,0 +1,31 @@
+---
+title: "Spatial mapping of defensive toxins in the cutaneous glands of toad (Rhinella icterica) using optical coherence tomography and Raman microspectroscopy"
+date: 2026-11-12
+author:
+  - name: "Lucas Antonio de Sousa Ribeiro"
+  - name: "Patrick Jack Spencer"
+  - name: "Pedro Luiz Mailho‐Fontana"
+  - name: "Anselmo Sigari Moriscot"
+  - name: "Luis D Chinait"
+  - name: "Marta Maria Antoniazzi"
+  - name: "Carlos Jared"
+  - name: "Daniel Carvalho Pimenta"
+  - name: "Niklaus Ursus Wetter"
+  - name: "Anderson Zanardi de Freitas"
+abstract: >
+  The cutaneous glands of anurans play a central role in defense against predators, water balance, and physiological adaptation. In toads of the genus Rhinella , dorsal granular glands and parotoid macroglands produce and store chemically complex secretions that include alkaloids and bufadienolides. This study investigated the morphology of cutaneous gland types and the spatial distribution of gland-associated components in Rhinella icterica , emphasizing the localization of bufotenine (an alkaloid) and marinobufagin (a steroid), both previously investigated using desorption electrospray ionization mass spectroscopy imaging (DESI-MSI). Optical coherence tomography (OCT) was used to reconstruct parotoid and dorsal skin regions in male and female specimens, whereas optical microscopy and Raman microspectroscopy were applied to histological sections of the parotoid macroglands. Density functional theory (DFT), using the B3LYP/6-311++G** level of theory, supported the assignment of theoretical Raman modes for bufotenine, marinobufagin, and water. OCT showed that parotoid plugs could be detected and measured, although the deeper parotoid granular glands were beyond the effective imaging depth of the instrument. Dorsal granular glands were identifiable inside wart-like structures. Raman spectra of the extracted poison and the granular glands shared bands that were absent from mucous glands, particularly in the 1050–1200 cm (^-1) and 1450–1500 cm (^-1) regions. This supports the well-known hypothesis that granular glands are the main site of toxin production and storage in amphibians. Raman mapping further indicated that marinobufagin is preferentially concentrated near the connective tissue, whereas bufotenine was more abundant in the plug and inner granular-gland region. These results demonstrate that Raman microspectroscopy, supported by DFT and OCT-based morphology, is a promising approach for localizing defensive compounds in amphibian skin glands.
+categories: [Artigo]
+citation: 
+  container-title: "Scientific Reports"
+  doi: "10.1038/s41598-026-79569-w"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Spatial mapping of defensive toxins in the cutaneous glands of toad (Rhinella icterica) using optical coherence tomography and Raman microspectroscopy</li>
+  </ol>
+</nav>
+```

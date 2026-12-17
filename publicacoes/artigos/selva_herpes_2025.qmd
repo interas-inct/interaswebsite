@@ -1,0 +1,39 @@
+---
+title: "Herpes Simplex Treated With Antimicrobial Photodynamic Therapy: Randomized Controlled Trial"
+date: 2025-06-08
+author:
+  - name: "Andreia La Selva"
+  - name: "Daniella Teixeira Bezerra"
+  - name: "Rodrigo Melim Zerbinati"
+  - name: "Marcela Letícia Leal Gonçalves"
+  - name: "Ricardo Scarparo Navarro"
+  - name: "Marina Stella Bello–Silva"
+  - name: "Ellen Sayuri Ando‐Suguimoto"
+  - name: "Ana Cecília Corrêa Aranha"
+  - name: "Paulo Henrique Braz‐Silva"
+  - name: "Karen Müller Ramalho"
+  - name: "Lara Jansiski Motta"
+  - name: "Kristianne Porta Santos Fernandes"
+  - name: "Sandra Kalil Bussadori"
+  - name: "Raquel Agnelli Mesquita‐Ferrari"
+  - name: "Céline Frochot"
+  - name: "Anna Carolina Ratto Tempestini Horliana"
+abstract: >
+  OBJECTIVE: To compare the efficacy of antimicrobial photodynamic therapy (aPDT) with topical acyclovir in terms of healing time for herpes simplex lesions, recurrence rates, HSV-1 quantification in secretion and saliva, pain levels, temperature changes, and outcomes measured by the Oral Health Impact Profile Questionnaire (OHIP-14). SUBJECTS AND METHODS: Patients with vesicle or ulcer phase lesions were randomly divided into two groups: the control group (topical acyclovir four times daily for 7 days + aPDT simulation, n = 12) and the experimental group (placebo acyclovir ointment + aPDT applied once, n = 12). The primary outcome was lesion resolution time, with secondary assessments for recurrence, pain, local temperature, virus quantification via quantitative polymerase chain reaction (qPCR), and impact on quality of life. RESULTS: After 1 year, the remission and recurrence rates were similar between groups (p = 0.718 and p = 0.317, respectively), as were pain levels and temperature (p = 0.039 and 0.217). There was an increase in HSV-1 viral load in saliva, measured by qPCR, on Day 3 in the ACV group (p = 0.043). The OHIP-14 scores were similar between groups after 1 year. CONCLUSION: This study found no differences between aPDT and topical acyclovir regarding lesion resolution time, recurrence rates, pain levels, local temperature changes, and OHIP-14 scores. Both treatments showed similar efficacy in managing herpes simplex lesions over 1 year. While there was an increase in HSV-1 viral load in saliva in the acyclovir group on Day 3, this did not translate into differences in clinical outcomes between the groups. TRIAL REGISTRATION: NCT04037475.
+categories: [Artigo]
+citation: 
+  container-title: "Journal of Oral Pathology and Medicine"
+  volume: "54"
+  issue: "7"
+  doi: "10.1111/jop.13647"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Herpes Simplex Treated With Antimicrobial Photodynamic Therapy: Randomized Controlled Trial</li>
+  </ol>
+</nav>
+```

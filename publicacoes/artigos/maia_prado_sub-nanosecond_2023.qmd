@@ -2,15 +2,13 @@
 title: "Sub-nanosecond, 41 mJ pulse energy, passively Q-switched Nd:YLF laser"
 date: 2023-07-01
 author:
-  - name: Maia Prado, Felipe
-  - name: Junqueira Franco, Tomás
-  - name: Ursus Wetter, Niklaus
-abstract: > 
-  Resumo não disponível.
+  - name: "Felipe Maia Prado"
+  - name: "Tomás Junqueira Franco"
+  - name: "Niklaus Ursus Wetter"
 categories: [Artigo]
 citation: 
   container-title: "Optics & Laser Technology"
-  volume: 162
+  volume: "162"
   doi: "10.1016/j.optlastec.2023.109257"
 ---
 

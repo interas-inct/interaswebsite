@@ -1,0 +1,28 @@
+---
+title: "Prosthetic rehabilitation associated with the use of high-power laser following pelveglossectomy and radiotherapy for oral squamous cell carcinoma: A clinical report"
+date: 2026-03-10
+author:
+  - name: "Camila Paloma PINTO"
+  - name: "Cintia Baena Elchin"
+  - name: "Antonio Adilson Soares de Lima"
+  - name: "Dorival Pedroso da Silva"
+  - name: "Luciane Hiramatsu Azevedo"
+  - name: "Neide Pena Coto"
+  - name: "Henrique da Graça Pinto"
+categories: [Artigo]
+citation: 
+  container-title: "Journal of Prosthetic Dentistry"
+  volume: "136"
+  issue: "1"
+  doi: "10.1016/j.prosdent.2026.02.028"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Prosthetic rehabilitation associated with the use of high-power laser following pelveglossectomy and radiotherapy for oral squamous cell carcinoma: A clinical report</li>
+  </ol>
+</nav>
+```

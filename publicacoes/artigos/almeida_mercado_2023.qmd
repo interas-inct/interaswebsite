@@ -1,0 +1,27 @@
+---
+title: "O mercado de radiofármacos no Brasil: situação atual e perspectivas"
+date: 2023-08-30
+author:
+  - name: "Madison Coelho de Almeida"
+  - name: "Emerson Soares Bernardes"
+  - name: "Marina Bicalho Silveira"
+  - name: "Delvonei Alves de Andrade"
+abstract: >
+  A Medicina Nuclear é uma especialidade chave, na qual radiofármacos são utilizados para o devido tratamento e acompanhamento de variadas patologias. Estes, processados a partir de insumos importados em sua maioria, implicam em cadeia logística complexa e de escala global. Neste trabalho, tem-se como objetivo apontar as principais questões envolvendo a produção e a distribuição de radiofármacos, bem como perspectivas. Através de pesquisa documental, exploratória, verifica-se o papel do contexto produtivo brasileiro, contemplado em sua maior parte pelo orçamento público, sendo que as meias vidas dos insumos e dos produtos finais são fator de planejamento das aquisições. Situações internacionais, recorrentes, que promovem descontinuidade das cadeias de fornecimento, são alvo de preocupação, levando à busca de soluções. Um panorama através de uma contextualização, o portfólio da Comissão Nacional de Energia Nuclear (CNEN) com suas aplicações, a logística mundial e seus óbices, o Reator Multipropósito Brasileiro, aliados às ações realizadas no orçamento, são seguidos por uma análise de perspectivas, nesta abordagem.
+categories: [Artigo]
+citation: 
+  container-title: "Cuadernos de Educación y Desarrollo"
+  volume: "15"
+  issue: "8"
+  doi: "10.55905/cuadv15n8-059"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">O mercado de radiofármacos no Brasil: situação atual e perspectivas</li>
+  </ol>
+</nav>
+```

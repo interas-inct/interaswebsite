@@ -1,0 +1,25 @@
+---
+title: "Nanoimprint Lithography as a Route to Nanoscale Back-Contact Perovskite Solar Cells"
+date: 2023-08-16
+author:
+  - name: "Jonathon R. Harwell"
+  - name: "Ifor D. W. Samuel"
+abstract: >
+  Back-contact perovskite solar cells are of great interest because they could achieve higher performance than conventional designs while also eliminating the need for transparent conductors. Current research in this field has focused on making electrode structures with reduced widths to collect charges more efficiently, but current lift-off-based fabrication techniques have struggled to achieve electrode widths smaller than 1000 nm and are difficult to implement on large areas. We demonstrate nanoimprint lithography in an etch-down procedure as a simple and easily scalable method to produce honeycomb-shaped, quasi-interdigitated electrode structures with widths as small as 230 nm. We then use electrodeposition to selectively deposit conformal coatings of a range of different hole-selective layers and explore how the efficiency of back-contact perovskite solar cells changes as the feature sizes are pushed into the nanoscale. We find that the efficiency of the resulting devices remains almost unchanged as the electrode width is varied from 230 to 2000 nm, which differs from reported device simulations. Our results suggest that reducing recombination and improving the quality of the charge transport layers, rather than reducing the minimum feature size, are likely to be the best pathway to maximizing the performance of back-contact perovskite solar cells.
+categories: [Artigo]
+citation: 
+  container-title: "ACS Applied Nano Materials"
+  volume: "6"
+  issue: "16"
+  doi: "10.1021/acsanm.3c02493"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Nanoimprint Lithography as a Route to Nanoscale Back-Contact Perovskite Solar Cells</li>
+  </ol>
+</nav>
+```

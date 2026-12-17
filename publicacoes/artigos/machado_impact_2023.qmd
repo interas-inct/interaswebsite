@@ -1,0 +1,25 @@
+---
+title: "Impact of SiO2 nanoparticle morphology on scattering efficiency for random lasers"
+date: 2023-12-31
+author:
+  - name: "Yan D. R. Machado"
+  - name: "Gleice C. M. Germano"
+  - name: "Édison Pécoraro"
+  - name: "Antonio M.L.M. Costa"
+  - name: "Isabel C. S. Carvalho"
+categories: [Artigo]
+citation: 
+  container-title: "Optical Materials"
+  volume: "148"
+  doi: "10.1016/j.optmat.2023.114775"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Impact of SiO2 nanoparticle morphology on scattering efficiency for random lasers</li>
+  </ol>
+</nav>
+```

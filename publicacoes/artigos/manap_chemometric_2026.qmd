@@ -1,0 +1,32 @@
+---
+title: "Chemometric analysis of microplastics in tropical beach sediments of Bali, Indonesia: Distribution, polymer composition, and coastal processes"
+date: 2026-06-01
+author:
+  - name: "Mohd Rashidi Abdull Manap"
+  - name: "Nur Fariesya Athierah Mohd Fadil"
+  - name: "Nur Hayatna Mukhni"
+  - name: "Muhammad Ibadurrahman bin Imizan"
+  - name: "Herculano da Silva Martinho"
+  - name: "Julián M. Rayo Alape"
+  - name: "Jannik Werner Dams"
+  - name: "Bruno Marangoni"
+  - name: "Giorgio S. Senesi"
+  - name: "Ramizah Azis"
+  - name: "Pande Gde Sasmita Julyantoro"
+  - name: "Haruka Nakano"
+categories: [Artigo]
+citation: 
+  container-title: "Regional Studies in Marine Science"
+  volume: "99"
+  doi: "10.1016/j.rsma.2026.105123"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Chemometric analysis of microplastics in tropical beach sediments of Bali, Indonesia: Distribution, polymer composition, and coastal processes</li>
+  </ol>
+</nav>
+```

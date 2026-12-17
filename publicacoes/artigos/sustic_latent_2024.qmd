@@ -1,0 +1,30 @@
+---
+title: "Latent cytomegalovirus infection causes substantial alterations in cardiac cell composition and confers poorer left ventricular function after experimental myocardial infarction in a murine model"
+date: 2024-11-01
+author:
+  - name: "Marko Šustić"
+  - name: "Berislav Lisnić"
+  - name: "Eleni Dapergola"
+  - name: "DiyaaElDin Ashour"
+  - name: "Lisa Popiolkowski"
+  - name: "Ilija Brizić"
+  - name: "Georg Gasteiger"
+  - name: "Gustavo Campos Ramos"
+  - name: "Stipan Jonjić"
+categories: [Artigo]
+citation: 
+  container-title: "Cardiologia Croatica"
+  volume: "19"
+  issue: "11-12"
+  doi: "10.15836/ccar2024.518"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Latent cytomegalovirus infection causes substantial alterations in cardiac cell composition and confers poorer left ventricular function after experimental myocardial infarction in a murine model</li>
+  </ol>
+</nav>
+```

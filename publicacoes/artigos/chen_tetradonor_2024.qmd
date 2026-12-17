@@ -1,0 +1,32 @@
+---
+title: "Tetra‐Donor Pyrazine Based Thermally Activated Delayed Fluorescence Emitters for Electroluminescence and Amplified Spontaneous Emission"
+date: 2024-07-14
+author:
+  - name: "Dongyang Chen"
+  - name: "Junyi Gong"
+  - name: "Jeannine Grüne"
+  - name: "Tomas Matulaitis"
+  - name: "Alexander J. Gillett"
+  - name: "Xiaohong Zhang"
+  - name: "Ifor D. W. Samuel"
+  - name: "Graham A. Turnbull"
+  - name: "Eli Zysman‐Colman"
+abstract: >
+  Thermally activated delayed fluorescence (TADF) materials are expected to address triplet‐related losses in electrically driven organic lasers, as the electrically generated triplets in the materials can be converted to radiative singlets through reverse intersystem crossing (RISC). This offers a way to bypass triplet absorption and annihilation in organic semiconductor lasers (OSLs). In this work, two versatile TADF emitters 4tCzPz and 4αCbPz for application in organic light‐emitting diodes (OLEDs) and OSLs are presented. Both emitters possess moderately high singlet‐triplet energy gap, Δ E ST (≈0.30 eV) and show high photoluminescence quantum yields, Φ PL, in solution and solid‐state and prominent stimulated emission features in solution. Films of 4tCzPz and 4αCbPz doped in mCBP show an amplified spontaneous emission (ASE) threshold of 41.0 and 44.9 µJ/cm 2, respectively. The OLEDs with 4tCzPz and 4αCbPz emit with peak wavelengths of 492 and 475 nm, respectively, and show corresponding maximum external quantum efficiencies, EQE max, of 24.6 and 21.3%. The research shows that D‐A TADF materials hold significant potential not only as emitters for OLEDs but also in OSLs.
+categories: [Artigo]
+citation: 
+  container-title: "Advanced Functional Materials"
+  volume: "34"
+  issue: "49"
+  doi: "10.1002/adfm.202409592"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Tetra‐Donor Pyrazine Based Thermally Activated Delayed Fluorescence Emitters for Electroluminescence and Amplified Spontaneous Emission</li>
+  </ol>
+</nav>
+```

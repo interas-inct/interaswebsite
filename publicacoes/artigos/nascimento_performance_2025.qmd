@@ -2,17 +2,15 @@
 title: "Performance evaluation of a new dosimetric system for lens dosimetry made using 3D printing"
 date: 2025-07-01
 author:
-  - name: Nascimento, G.G.
-  - name: Rodrigues, O.
-  - name: Savi, M.
-  - name: Villani, D.
-  - name: Potiens, M.P.A.
-abstract: > 
-  Resumo não disponível.
+  - name: "G.G. Nascimento"
+  - name: "O. Rodrigues"
+  - name: "M. Savi"
+  - name: "D. Villani"
+  - name: "M.P.A. Potiens"
 categories: [Artigo]
 citation: 
   container-title: "Radiation Physics and Chemistry"
-  volume: 232
+  volume: "232"
   doi: "10.1016/j.radphyschem.2025.112701"
 ---
 

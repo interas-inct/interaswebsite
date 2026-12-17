@@ -1,0 +1,31 @@
+---
+title: "Calculations of the average relative intensities of clay, sand, and silt in agricultural soil samples using a speckle methodology"
+date: 2026-06-29
+author:
+  - name: "Sidney da Silva"
+  - name: "Patrícia Vanessa Barcellos"
+  - name: "Douglas de Mattos"
+  - name: "Felipe Maia Prado"
+  - name: "Luís Eduardo Rissato Zamariolli"
+  - name: "Fábio Esteves da Silva"
+  - name: "Gustavo Di Chiacchio Faulin"
+  - name: "Niklaus Ursus Wetter"
+abstract: >
+  Study aimed to obtain reference curves of speckle pattern intensity to verify contrasts between soil classifications: clayey, very clayey, silty, sandy, and medium. Normalizations were performed using proportionality factors of known concentrations of the mineral materials: clay, sand, and silt. The application was to determine the classifications and concentrations of two occult samples from the cataloged intensity averages. Speckle methodology was used for data collection and analysis. The intensities of the classifications silty (0.429±0.017), very clayey (0.498±0.019), clayey (0.506±0.021), sandy (0.518±0.021), and medium (0.528±0.022) show good accuracy to the methodology.
+categories: [Artigo]
+citation: 
+  container-title: "Journal of the Optical Society of America A"
+  volume: "43"
+  issue: "9"
+  doi: "10.1364/josaa.592787"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Calculations of the average relative intensities of clay, sand, and silt in agricultural soil samples using a speckle methodology</li>
+  </ol>
+</nav>
+```

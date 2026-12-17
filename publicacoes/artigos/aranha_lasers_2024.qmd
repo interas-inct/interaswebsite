@@ -1,0 +1,24 @@
+---
+title: "Lasers nunca foram tão FATO"
+date: 2024-04-30
+author:
+  - name: "Ana Cecília Corrêa Aranha"
+abstract: >
+  Se existe algo que eu gosto de fazer, escrever e ensinar sobre, é o uso do laser em Odontologia. Assim, não poderia começar essa coluna sem trazer para discussão uma tecnologia que eu pesquiso, uso e ensino há 23 anos.
+categories: [Artigo]
+citation: 
+  container-title: "Journal of Clinical Dentistry and Research"
+  volume: "21"
+  issue: "1"
+  doi: "10.14436/2447-911x.21.1.014-017.fak"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Lasers nunca foram tão FATO</li>
+  </ol>
+</nav>
+```

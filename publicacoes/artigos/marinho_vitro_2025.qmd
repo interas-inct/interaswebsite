@@ -1,0 +1,29 @@
+---
+title: "In vitro study of high-power Er: YAG laser parameters for the management of dentin hypersensitivity in hypomineralized permanent teeth"
+date: 2025-11-19
+author:
+  - name: "Giovanna Bueno Marinho"
+  - name: "Patrícia Moreira de Freitas"
+  - name: "Luciane Hiramatsu Azevedo"
+  - name: "Daniela de Fátima Teixeira da Silva"
+  - name: "Denise Maria Zezéll"
+  - name: "Bruna Cordeiro Amarante"
+  - name: "Victor Elias Arana-Chavez"
+  - name: "Marcelo Bönecker"
+categories: [Artigo]
+citation: 
+  container-title: "Lasers in Medical Science"
+  volume: "40"
+  issue: "1"
+  doi: "10.1007/s10103-025-04718-y"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">In vitro study of high-power Er: YAG laser parameters for the management of dentin hypersensitivity in hypomineralized permanent teeth</li>
+  </ol>
+</nav>
+```

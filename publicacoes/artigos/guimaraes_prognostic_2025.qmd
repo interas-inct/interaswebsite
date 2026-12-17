@@ -2,19 +2,17 @@
 title: "Prognostic stratification of stage III oral squamous cell carcinoma based on tumor extension, depth of invasion, and nodal status"
 date: 2025-08-01
 author:
-  - name: Guimarães, Yasmin Laryssa Moura
-  - name: Marinho, Pedro Burlacchini Sanches
-  - name: Azenha Da Silva, Flávia Mince
-  - name: Gama, Ricardo Ribeiro
-  - name: Köhler, Hugo Fontan
-  - name: Kowalski, Luiz Paulo
-  - name: Matos, Leandro Luongo
-abstract: > 
-  Resumo não disponível.
+  - name: "Yasmin Laryssa Moura Guimarães"
+  - name: "Pedro Burlacchini Sanches Marinho"
+  - name: "Flávia Mince Azenha Da Silva"
+  - name: "Ricardo Ribeiro Gama"
+  - name: "Hugo Fontan Köhler"
+  - name: "Luiz Paulo Kowalski"
+  - name: "Leandro Luongo Matos"
 categories: [Artigo]
 citation: 
   container-title: "Oral Oncology"
-  volume: 167
+  volume: "167"
   doi: "10.1016/j.oraloncology.2025.107420"
 ---
 

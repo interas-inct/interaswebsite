@@ -1,0 +1,29 @@
+---
+title: "Amine-PEG functionalized graphene oxide enhances the mechanical performance and biocompatibility of bovine pericardium for cardiovascular applications"
+date: 2026-10-10
+author:
+  - name: "J.J.S. Soares"
+  - name: "Antonio Garcia Soares"
+  - name: "Soraia K.P. Costa"
+  - name: "Raynara Maria Silva Jacovone"
+  - name: "Kleicy Cavalcante Amaral"
+  - name: "Daniel Perez Vieira"
+  - name: "Carlos A.R. Costa"
+  - name: "Marina J.S. Maizato"
+  - name: "Solange K. Sakata"
+categories: [Artigo]
+citation: 
+  container-title: "Nanomedicine Nanotechnology Biology and Medicine"
+  volume: "78"
+  doi: "10.1016/j.nano.2026.103037"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Amine-PEG functionalized graphene oxide enhances the mechanical performance and biocompatibility of bovine pericardium for cardiovascular applications</li>
+  </ol>
+</nav>
+```

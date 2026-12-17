@@ -20,6 +20,9 @@ about:
     - icon: bank
       text: Instituição
       href: "http://www.unifesp.br"
+    - icon: person-badge
+      text: ORCID
+      href: "https://orcid.org/0009-0007-1101-5354"
 ---
 
 ```{=html}
@@ -46,3 +49,22 @@ ESPECTROSCOPIA NO INFRAVERMELHO, ESPECTROSCOPIA RAMAN, PROCESSAMENTO DE SINAIS B
 ### Atuação no Projeto
 
 Otimização de métodos de processamento de imagens hiperespectrais na região do infravermelho para o diagnóstico de neoplasias e outras doenças de interesse do projeto. Adicionalmente será o responsável pelo desenvolvimento da plataforma Web para a unificação dos dados espectroscópicos com o objetivo de divulgar as técnicas ópticas dentro da comunidade médica. Serás o responsável pelo desenvolvimento de uma aplicação para tablet na qual ira auxiliar o patologista na análise dos dados do projeto.
+
+<!-- INTERAS:AUTO-START -->
+### Indicadores Bibliométricos (OpenAlex)
+
+- **Índice h:** 10 | **Índice i10:** 11 | **Citações:** 426 | **Obras indexadas:** 41
+
+### Publicações no INTERAS (10)
+
+- **2026** — [The challenge of digitalization in resource-constrained clinical environments: building a complex ICU database in a SUS hospital in Brazil](/publicacoes/artigos/oliveira_challenge_2026.qmd) (*Journal of Critical Care*)
+- **2026** — [FTIR plasma spectroscopy: a novel optical biomarker of sepsis progression](/publicacoes/artigos/pereira_ftir_2026.qmd) (*Journal of Critical Care*)
+- **2026** — [Deep learning-based detection of hematological elements in canine and feline blood smears using YOLOv8 and cross-validation analysis](/publicacoes/artigos/souza_deep_2026.qmd) (*Journal of Critical Care*)
+- **2026** — [µFTIR Amide Images for Oral Cancer Classification](/publicacoes/artigos/peres_ftir_2026.qmd) (*Zenodo (CERN European Organization for Nuclear Research)*)
+- **2026** — [AI-driven infrared spectroscopy in salivary oral leukoplakia](/publicacoes/artigos/silva_driven_2026.qmd) (*Clinical Oral Investigations*)
+- **2026** — [Machine Learning for Predicting Malignant Transformation in Actinic Cheilitis: A Prognostic Support System Based on Demographic and Clinical Descriptors](/publicacoes/artigos/correianeto_machine_2026.qmd) (*Journal of Oral Pathology & Medicine*)
+- **2026** — [Saliva Spectral Signature and LINE‐1 Methylation in Oral Cells: Impact of Air Pollution in São Paulo State Residents](/publicacoes/artigos/nunes_saliva_2026.qmd) (*Scientifica*)
+- **2025** — [A comparative analysis of deep learning architectures for thyroid tissue classification with hyperspectral imaging](/publicacoes/artigos/baffa_comparative_2025.qmd) (*Scientific Reports*)
+- **2024** — [A prognostic model for use before elective surgery to estimate the risk of postoperative pulmonary complications (GSU-Pulmonary Score): a development and validation study in three international cohorts](/publicacoes/artigos/bravo_prognostic_2024.qmd) (*The Lancet Digital Health*)
+- **2024** — [Deep neural networks can differentiate thyroid pathologies on infrared hyperspectral images](/publicacoes/artigos/baffa_deep_2024.qmd) (*Computer Methods and Programs in Biomedicine*)
+<!-- INTERAS:AUTO-END -->

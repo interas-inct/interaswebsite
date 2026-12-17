@@ -2,24 +2,22 @@
 title: "Enhancing cementoenamel junction (CEJ) imaging using gold nanorods in optical coherence tomography (OCT)"
 date: 2025-11-10
 author:
-  - name: Da Silva, Carolina Pereira
-  - name: De Lima, Maria Heloísa Da Conceição Tavares
-  - name: Da Silva Júnior, Manoel Bernardo
-  - name: Cavalcanti, Marcela Rosa Nogueira
-  - name: De Andrade, Audrey Nunes
-  - name: Das, Avishek
-  - name: Pramanik, Manojit
-  - name: Da Silva, Daniela De Fátima Teixeira
-  - name: Zezell, Denise Maria
-  - name: Gomes, Anderson Stevens Leônidas
-  - name: Lopes, Daniela Siqueira
-abstract: > 
-  Resumo não disponível.
+  - name: "Carolina Pereira Da Silva"
+  - name: "Maria Heloísa Da Conceição Tavares De Lima"
+  - name: "Manoel Bernardo Da Silva Júnior"
+  - name: "Marcela Rosa Nogueira Cavalcanti"
+  - name: "Audrey Nunes De Andrade"
+  - name: "Avishek Das"
+  - name: "Manojit Pramanik"
+  - name: "Daniela De Fátima Teixeira Da Silva"
+  - name: "Denise Maria Zezell"
+  - name: "Anderson Stevens Leônidas Gomes"
+  - name: "Daniela Siqueira Lopes"
 categories: [Artigo]
 citation: 
   container-title: "Lasers in Medical Science"
-  volume: 40
-  issue: 1
+  volume: "40"
+  issue: "1"
   doi: "10.1007/s10103-025-04735-x"
 ---
 

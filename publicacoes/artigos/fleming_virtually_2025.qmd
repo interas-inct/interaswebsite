@@ -1,0 +1,27 @@
+---
+title: "Virtually structured illumination for terahertz super-resolution imaging"
+date: 2025-06-12
+author:
+  - name: "James P. Fleming"
+  - name: "Lucy A. Downes"
+  - name: "John M. Girkin"
+  - name: "Kevin J. Weatherill"
+abstract: >
+  We demonstrate far-field super-resolution imaging in the terahertz (THz) frequency band by using a structured illumination via the virtually structured detection (VSD) method. Leveraging our previously reported high-speed, high-sensitivity atomic-based THz imager, we achieve a resolution enhancement of (74 ± 3)% at 0.55 THz, without the aid of deconvolution methods. We show a high-speed THz imaging system is compatible with the use of advanced optical techniques, with potential disruptive effects on applications requiring both high speed and high spatial resolution imaging in the THz range.
+categories: [Artigo]
+citation: 
+  container-title: "Optics Express"
+  volume: "33"
+  issue: "12"
+  doi: "10.1364/oe.563675"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Virtually structured illumination for terahertz super-resolution imaging</li>
+  </ol>
+</nav>
+```

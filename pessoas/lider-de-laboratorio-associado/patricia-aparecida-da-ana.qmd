@@ -14,12 +14,12 @@ about:
     - icon: link
       text: Lattes
       href: "http://lattes.cnpq.br/2372516182094204"
-    - icon: mortarboard
-      text: scholar
-      href: ""
     - icon: bank
       text: Instituição
       href: "http://www.ufabc.br"
+    - icon: person-badge
+      text: ORCID
+      href: "https://orcid.org/0000-0003-2857-7517"
 ---
 
 ```{=html}
@@ -46,3 +46,15 @@ Biofotonica e Óptica Biomédica, Engenharia Biomédica, Lasers Em Odontologia
 ### Atuação no Projeto
 
 Empregar a Biofotônica e a óptica biomédica para desenvolver estratégias diagnósticas e terapêuticas para combate ao câncer e doenças crônicas que acometem a cavidade oral, tais como cárie, erosão dentária e osteoporose, para fornecer tecnologias de ponta e de baixo custo para melhora da qualidade de vida. Os principais desafios científicos e tecnológicos que deverá superar envolvem, mas não limitam-se a, i) desenvolver dispositivo baseado em fluorescência e inteligência artificial para diagnóstico precoce e preditivo de câncer de mama por análise de saliva; ii) desenvolver e aprimorar estratégias que empreguem lasers de alta potência Q-switched para paralisar lesões de tecidos duros dentais; iii) desenvolver e aplicar biomaterial à base de colágeno com potencial de drug delivery, a fim de possibilitar o reparo de lesões de tecidos ósseos; iv) aprimorar metodologia analítica, envolvendo tomografia por coerência óptica, para diagnóstico precoce e monitoramento de osteoporose.
+
+<!-- INTERAS:AUTO-START -->
+### Indicadores Bibliométricos (OpenAlex)
+
+- **Índice h:** 21 | **Índice i10:** 37 | **Citações:** 1548 | **Obras indexadas:** 103
+
+### Publicações no INTERAS (3)
+
+- **2026** — [FTIR plasma spectroscopy: a novel optical biomarker of sepsis progression](/publicacoes/artigos/pereira_ftir_2026.qmd) (*Journal of Critical Care*)
+- **2024** — [Structural changes in the crystal lattice in enamel under Er,Cr:YSGG laser irradiation and oven heated by Rietveld analysis](/publicacoes/artigos/rabelo_neto_structural_2024.qmd) (*Laser Physics*)
+- **2022** — [Effect of Er, Cr: YSGG laser irradiation in the physics properties of different dentin bonding systems](/publicacoes/artigos/brianezzi_effect_2022.qmd) (*Research Society and Development*)
+<!-- INTERAS:AUTO-END -->

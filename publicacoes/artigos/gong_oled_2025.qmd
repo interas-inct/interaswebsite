@@ -1,0 +1,29 @@
+---
+title: "OLED illuminated metasurfaces for holographic image projection"
+date: 2025-08-27
+author:
+  - name: "Junyi Gong"
+  - name: "Mohammad Biabanifard"
+  - name: "Kou Yoshida"
+  - name: "Graham A. Turnbull"
+  - name: "Andrea Di Falco"
+  - name: "Ifor D. W. Samuel"
+abstract: >
+  Organic light-emitting diodes (OLEDs) are thin film optoelectronic devices that feature simple fabrication, light weight and broad tunability, which makes them widely used in mobile phone and TV displays. As a flat and surface-emitting light source, OLEDs are also used in emerging applications such as optical wireless communications, biophotonics and sensing, where the ability to integrate with other technologies makes them good candidates to realise miniaturised photonic platforms. Control of the OLED far-field emission is increasingly important for both displays and these emerging applications. At present, however, studies mainly focus on tuning the electroluminescence (EL) spectrum and emission directionality. Fine-tuning of the far-field emission is particularly challenging and is limited by the low spatial coherence of OLEDs. In this work, we show that it is possible for a single OLED to project a high-resolution image when combined with a holographic metasurface as a compact projection system. The metasurface-OLED projector allows us to directly manipulate the OLED far-field emission and display holographic images on a screen. Here, we further show how the projected image quality relates to the spatial coherence length and the spectrum of the OLED. We believe our demonstration provides a path towards a miniaturised and highly integrated metasurface display.
+categories: [Artigo]
+citation: 
+  container-title: "Light: Science & Applications"
+  volume: "14"
+  issue: "1"
+  doi: "10.1038/s41377-025-01912-z"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">OLED illuminated metasurfaces for holographic image projection</li>
+  </ol>
+</nav>
+```

@@ -1,0 +1,22 @@
+---
+title: "Excerptum ex Elysio Terreno Morridis"
+date: 2023-04-27
+author:
+  - name: "Nicholas Stone"
+categories: [Artigo]
+citation: 
+  container-title: "Mouseion: Journal of the Classical Association of Canada"
+  volume: "19"
+  issue: "2"
+  doi: "10.3138/mous.19.2.04"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Excerptum ex Elysio Terreno Morridis</li>
+  </ol>
+</nav>
+```

@@ -1,0 +1,29 @@
+---
+title: "Feasibility, outcomes, and cost analysis of robotic head and neck surgery in the Public Health System"
+date: 2026-04-02
+author:
+  - name: "Marco Aurélio Vamondes Kulcsar"
+  - name: "Christiana Maria Ribeiro Salles Vanni"
+  - name: "Leandro Luongo Matos"
+  - name: "Lenine Garcia Brandão"
+  - name: "Luiz Paulo Kowalski"
+  - name: "Cláudio Roberto Cernea"
+  - name: "Dhara Giovanna Santin de Souza"
+abstract: >
+  OBJECTIVE: To assess the feasibility and benefits of transoral robotic surgery in the public healthcare system and to conduct a cost analysis of its implementation. METHODS: This prospective, nonrandomized, observational cohort study was conducted over 24 months and included patients with T1-T2 oropharyngeal and supraglottic laryngeal tumors. RESULTS: Thirty patients were included. The mean surgery duration was 204 min, and the mean hospital stay was 2.1 days. Postoperative complications included one case of bleeding and one case of aspiration. The estimated 5-year survival rate was 77%. Cost analysis revealed a higher initial cost for robotic surgery compared with conventional approaches; however, reduced postoperative complications mitigated the overall expenses. CONCLUSION: Transoral robotic surgery is a feasible and safe option within the public healthcare system. It enables highly complex procedures with faster postoperative recovery, lower morbidity, and survival outcomes comparable to conventional approaches.
+categories: [Artigo]
+citation: 
+  container-title: "Einstein (São Paulo)"
+  volume: "24"
+  doi: "10.31744/einstein_journal/2026ao1666"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Feasibility, outcomes, and cost analysis of robotic head and neck surgery in the Public Health System</li>
+  </ol>
+</nav>
+```

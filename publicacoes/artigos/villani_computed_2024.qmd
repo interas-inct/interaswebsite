@@ -2,17 +2,15 @@
 title: "Computed tomography imaging analysis of a fused filament fabrication (FFF) 3D printed neck-thyroid phantom for multidisciplinary purposes"
 date: 2024-11-01
 author:
-  - name: Villani, D.
-  - name: Savi, M.
-  - name: Rodrigues, O.
-  - name: Potiens, M.P.A.
-  - name: Campos, L.L.
-abstract: > 
-  Resumo não disponível.
+  - name: "D. Villani"
+  - name: "M. Savi"
+  - name: "O. Rodrigues"
+  - name: "M.P.A. Potiens"
+  - name: "L.L. Campos"
 categories: [Artigo]
 citation: 
   container-title: "Radiation Physics and Chemistry"
-  volume: 224
+  volume: "224"
   doi: "10.1016/j.radphyschem.2024.112103"
 ---
 

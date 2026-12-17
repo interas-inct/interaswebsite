@@ -14,12 +14,12 @@ about:
     - icon: link
       text: Lattes
       href: "https://www.dur.ac.uk/physics/staff/profiles/?username=vdxs54"
-    - icon: mortarboard
-      text: scholar
-      href: ""
     - icon: bank
       text: Instituição
       href: "https://www.durham.ac.uk/"
+    - icon: person-badge
+      text: ORCID
+      href: "https://orcid.org/0000-0003-2568-3576"
 ---
 
 ```{=html}
@@ -46,3 +46,21 @@ about:
 ### Atuação no Projeto
 
 Colaborar com o grupo de aplicações de laser e também no diagnóstico com luz. Usar a imagem no domínio da frequência espacial (SFDI) como um candidato promissor para melhorar o diagnóstico da ferida cirúrgica, detectando a heterogeneidade vertical e medindo o valor de espalhamento reduzido ¿¿¿¿¿¿ Para melhorar melhorar a imagem in vivo no pulmão. Novos Detectores de Avalanche de Fóton Único (SPADS) que foram projetados com eletrônica de contagem de fóton único integrado para realizar imagens de vida de fluorescência com alta resolução espectral, espacial e temporal. Esta tecnologia é combinada com uma gama de novos marcadores fluorescentes medicamente seguros e um único feixe de fibra coerente de modo único para obter imagens gravadas dentro do pulmão humano vivo.
+
+<!-- INTERAS:AUTO-START -->
+### Indicadores Bibliométricos (OpenAlex)
+
+- **Índice h:** 41 | **Índice i10:** 99 | **Citações:** 5384 | **Obras indexadas:** 297
+
+### Publicações no INTERAS (9)
+
+- **2026** — [Rheodialysis: A Platform for Probing Rheology in Evolving Chemical Environments](/publicacoes/artigos/zhang_rheodialysis_2026.qmd) (*Annual Transactions of the Nordic Rheology Society*)
+- **2026** — [Advanced multimodal imaging: FLIM, PLIM, and FluoRaman enabled by novel diarylacetylene probes](/publicacoes/artigos/hughes_advanced_2026.qmd) (*The Analyst*)
+- **2025** — [Identifying Pathoadaptation in Pseudomonas aeruginosa Using Glycopolymer Sensor Arrays](/publicacoes/artigos/johnson_identifying_2025.qmd) (*ACS Sensors*)
+- **2025** — [Virtually structured illumination for terahertz super-resolution imaging](/publicacoes/artigos/fleming_virtually_2025.qmd) (*Optics Express*)
+- **2025** — [Biomimetic polypropylene-carbon intra-ply hybrid 3D woven composite with enhanced impact resistance](/publicacoes/artigos/weatherburn_biomimetic_2025.qmd) (*Composite Structures*)
+- **2024** — [Using spatial frequency domain imaging to monitor a skin biopsy wound: a pilot study](/publicacoes/artigos/zhang_using_2024.qmd) (*Biomedical Optics Express*)
+- **2023** — [Monte Carlo simulations and phantom modeling for spatial frequency domain imaging of surgical wound monitoring](/publicacoes/artigos/zhang_monte_2023.qmd) (*Journal of Biomedical Optics*)
+- **2023** — [Evaluation of cataract formation in fish exposed to environmental radiation at Chernobyl and Fukushima](/publicacoes/artigos/lerebours_evaluation_2023.qmd) (*The Science of The Total Environment*)
+- **2022** — [Bullseye Analysis: A Fluorescence Microscopy Technique to Detect Local Changes in Intracellular Reactive Oxygen Species (ROS) Production](/publicacoes/artigos/hughes_bullseye_2022.qmd) (*Microscopy and Microanalysis*)
+<!-- INTERAS:AUTO-END -->

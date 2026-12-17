@@ -2,19 +2,17 @@
 title: "Step-by-step of 3D printing a head-and-neck phantom: Proposal of a methodology using fused filament fabrication (FFF) technology"
 date: 2024-10-01
 author:
-  - name: Savi, M.
-  - name: Villani, D.
-  - name: Andrade, B.
-  - name: Soares, F.A.P.
-  - name: Rodrigues Jr., O.
-  - name: Campos, L.L.
-  - name: Potiens, M.P.A.
-abstract: > 
-  Resumo não disponível.
+  - name: "M. Savi"
+  - name: "D. Villani"
+  - name: "B. Andrade"
+  - name: "F.A.P. Soares"
+  - name: "O. Rodrigues Jr."
+  - name: "L.L. Campos"
+  - name: "M.P.A. Potiens"
 categories: [Artigo]
 citation: 
   container-title: "Radiation Physics and Chemistry"
-  volume: 223
+  volume: "223"
   doi: "10.1016/j.radphyschem.2024.111965"
 ---
 

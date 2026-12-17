@@ -2,20 +2,18 @@
 title: "Pre-clinical training, technical adjustment and human case experience of transoral robotic surgery using Versius System"
 date: 2025-01-01
 author:
-  - name: Agne, Guilherme Reimann
-  - name: Bento, Gustavo Nunes
-  - name: Belli, Marcelo
-  - name: Pereira, Gustavo Becker
-  - name: Lira, Renan Bezerra
-  - name: Matos, Leandro Luongo
-  - name: Kowalski, Luiz Paulo
-abstract: > 
-  Resumo não disponível.
+  - name: "Guilherme Reimann Agne"
+  - name: "Gustavo Nunes Bento"
+  - name: "Marcelo Belli"
+  - name: "Gustavo Becker Pereira"
+  - name: "Renan Bezerra Lira"
+  - name: "Leandro Luongo Matos"
+  - name: "Luiz Paulo Kowalski"
 categories: [Artigo]
 citation: 
   container-title: "Brazilian Journal of Otorhinolaryngology"
-  volume: 91
-  issue: 1
+  volume: "91"
+  issue: "1"
   doi: "10.1016/j.bjorl.2024.101515"
 ---
 

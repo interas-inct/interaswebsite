@@ -1,0 +1,26 @@
+---
+title: "Development and dosimetric characterization of a custom lead shielding device for localized X-ray irradiation of breast tumors in mice"
+date: 2026-11-26
+author:
+  - name: "Nancy K. Umisedo"
+  - name: "Edilaine Honorio Silva"
+  - name: "Martha Simões Ribeiro"
+  - name: "Camila Ramos Silva"
+abstract: >
+  Breast cancer (BC) radiotherapy (RT) relies on accurate dose delivery to the target volume while minimizing exposure to surrounding healthy tissues. In preclinical research, however, access to dedicated small-animal irradiation platforms remains limited due to high costs, particularly in developing countries. This work presents the development and dosimetric validation of a custom lead body-shielding device for localized X-ray irradiation of BC-bearing mice. We designed a custom cylindrical shielding system (7 × 14 × 1 cm; diameter × height × wall thickness) with a 1 cm circular aperture for breast exposure and coupled it to a polymethyl methacrylate (PMMA) solid phantom (3.5 cm thickness) to simulate tissue-equivalent conditions. Air kerma measurements were performed using thermoluminescent (CaF 2 ) and optically stimulated luminescence (Al 2 O 3 :C) dosimeters positioned at multiple depths and locations in the phantom to characterize radiation distribution and attenuation. Irradiations were conducted using an X-ray source operating at 140 kV and 2.5 mA, with a source-to-surface distance of 27 cm. A calibration curve was generated to validate dose reproducibility and system performance. Dosimetric analysis showed effective shielding, with 69% radiation attenuation in the dorsal region and approximately 96% along the body axis. For biological validation, female BALB/c mice bearing BC tumors (∼100 mm 3 ) were positioned within the shielding device and irradiated at different experimental times. Dosimeters at the tumor site during irradiation at the 20 min time point indicated an air kerma of 6.91 ± 0.20 Gy, in agreement with phantom-based measurements. Tumor growth analysis showed significantly reduced tumor progression and relative tumor mass in irradiated animals compared with non-irradiated controls after 21 days of irradiation. These results show that the proposed shielding device enables accurate, localized dose delivery with substantial sparing of out-of-target tissue, offering a practical, cost-effective solution for preclinical RT studies.
+categories: [Artigo]
+citation: 
+  container-title: "Radiation Physics and Chemistry"
+  volume: "253"
+  doi: "10.1016/j.radphyschem.2026.114676"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Development and dosimetric characterization of a custom lead shielding device for localized X-ray irradiation of breast tumors in mice</li>
+  </ol>
+</nav>
+```

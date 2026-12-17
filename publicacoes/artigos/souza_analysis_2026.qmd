@@ -1,0 +1,27 @@
+---
+title: "Analysis of the influence of geometric parameters of laser-produced texturing on carbide tools in Ti6Al4V turning"
+date: 2026-02-16
+author:
+  - name: "Felipe Chagas Rodrigues de Souza"
+  - name: "Fábio Rüstow de Paula"
+  - name: "Álisson Rocha Machado"
+  - name: "Wagner de Rossi"
+abstract: >
+  This study focuses on analyzing the influence of different groove texture geometries on carbide cutting tools for turning Ti6Al4V titanium alloy, exploring how different parameters (depth, width, spacing, direction, and distance from the cutting edge) affect machining performance. This work contributes to the advancement of machining techniques, promoting more efficient and sustainable processes, with potential practical applications in industries. The objectives include reducing machining forces while minimizing machining cost. The methodology employed advanced technologies, such as femtosecond lasers, to produce defect-free textures without thermal damage or microcracks. Initial results demonstrated that textured tools can significantly improve the machining process by reducing machining forces. The results showed that texture direction and distance from the cutting edge were the most influential parameters, while texture dimensions had a lesser impact. Furthermore, the effects of textures were found to vary with feed rate, highlighting the need for specific optimizations for different cutting regimes (such as roughing or finishing).
+categories: [Artigo]
+citation: 
+  container-title: "The International Journal of Advanced Manufacturing Technology"
+  volume: "143"
+  issue: "9-10"
+  doi: "10.1007/s00170-026-17449-3"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Analysis of the influence of geometric parameters of laser-produced texturing on carbide tools in Ti6Al4V turning</li>
+  </ol>
+</nav>
+```

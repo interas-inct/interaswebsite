@@ -2,15 +2,13 @@
 title: "Metastasis to the ciliary body and iris from a parotid carcinoma"
 date: 2024-12-01
 author:
-  - name: Vieira, Suellen Hornos
-  - name: Vidoris, André Alexis Corazza
-  - name: Matos, Leandro Luongo
-abstract: > 
-  Resumo não disponível.
+  - name: "Suellen Hornos Vieira"
+  - name: "André Alexis Corazza Vidoris"
+  - name: "Leandro Luongo Matos"
 categories: [Artigo]
 citation: 
   container-title: "Oral Oncology"
-  volume: 159
+  volume: "159"
   doi: "10.1016/j.oraloncology.2024.107098"
 ---
 

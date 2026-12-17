@@ -14,12 +14,12 @@ about:
     - icon: link
       text: Lattes
       href: "http://lattes.cnpq.br/9966425262167122"
-    - icon: mortarboard
-      text: scholar
-      href: ""
     - icon: bank
       text: Instituição
       href: "http://www.ipen.br"
+    - icon: person-badge
+      text: ORCID
+      href: "https://orcid.org/0000-0001-7904-8565"
 ---
 
 ```{=html}
@@ -46,3 +46,14 @@ FÍSICA MÉDICA
 ### Atuação no Projeto
 
 Ensaios dosimétricos com Filmes radiocrômicos, Fricke gel e Monte Carlo
+
+<!-- INTERAS:AUTO-START -->
+### Indicadores Bibliométricos (OpenAlex)
+
+- **Índice h:** 3 | **Índice i10:** 0 | **Citações:** 22 | **Obras indexadas:** 5
+
+### Publicações no INTERAS (2)
+
+- **2024** — [Using a Monte Carlo simulation to analyze the ideal activity for a phosphorus-32 polymeric brachytherapy source for paraspinal tumors](/publicacoes/artigos/hajj_using_2024.qmd) (*Radiation Physics and Chemistry*)
+- **2024** — [Investigation for Monte Carlo simulation with geometric simplification of the GammaCell 220 irradiator with experimental measurements using Fricke xylenol gel (FXG)](/publicacoes/artigos/rodrigues_investigation_2024.qmd) (*Radiation Physics and Chemistry*)
+<!-- INTERAS:AUTO-END -->

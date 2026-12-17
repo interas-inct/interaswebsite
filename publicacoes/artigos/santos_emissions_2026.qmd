@@ -1,0 +1,29 @@
+---
+title: "Emissions from fuel combustion by stoves in residential kitchens in São Paulo – Brazil"
+date: 2026-07-09
+author:
+  - name: "Tailine Corrêa dos Santos"
+  - name: "Elaine Cristina Araújo"
+  - name: "Thaís Andrade da Silva"
+  - name: "Enrico Valente Freire"
+  - name: "Eduardo Landulfo"
+  - name: "María de Fátima Andrade"
+abstract: >
+  This study investigates greenhouse gas (GHG) emissions and indoor air quality associated with residential cooking practices in São Paulo, Brazil. Measurements were conducted in 30 households, focusing on kitchens using natural gas (NG) or liquefied petroleum gas (LPG) stoves. A measurement protocol was developed to assess emissions of carbon dioxide (CO 2), methane (CH 4), and nitrogen oxides (NO x) under different operational conditions. Emission rates and factors were calculated using mass balance approaches, considering kitchen volume, air exchange rates, and gas concentrations. The results show different behavior for the type of fuel, especially for methane, which has a significant response to the use of NG, unlike LPG. It was also possible to observe a difference between the temporal variability cycles, as the burners responded quickly to the increase in concentration, while the oven showed a delayed increase observed in the environment. There was a high variability in the concentrations in the different residences, which may be associated with factors such as the age of the stove, model, leak and internal influence. The emission factors obtained were three times higher than the IPCC considering only the consistent values, but when considering the outliers it is up to 10 times higher for CH 4 in the case of NG. For CO 2 the factor obtained was lower than the IPCC. The findings highlight the importance of considering fuel type in evaluating GHG emissions from residential cooking and the need for robust data on residential emissions in Brazil.
+categories: [Artigo]
+citation: 
+  container-title: "Atmospheric measurement techniques"
+  volume: "19"
+  issue: "13"
+  doi: "10.5194/amt-19-4539-2026"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Emissions from fuel combustion by stoves in residential kitchens in São Paulo – Brazil</li>
+  </ol>
+</nav>
+```

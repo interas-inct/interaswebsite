@@ -1,0 +1,26 @@
+---
+title: "The challenge of digitalization in resource-constrained clinical environments: building a complex ICU database in a SUS hospital in Brazil"
+date: 2026-12-11
+author:
+  - name: "Beatriz Neves de Oliveira"
+  - name: "Vinicius Granco Gonçalves"
+  - name: "Isabelle Yadoya Chakur"
+  - name: "Alessandra Santos Vieira"
+  - name: "Thiago Martini Pereira"
+  - name: "Federico Mario Aletti"
+categories: [Artigo]
+citation: 
+  container-title: "Journal of Critical Care"
+  volume: "97"
+  doi: "10.1016/j.jcrc.2026.155788"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">The challenge of digitalization in resource-constrained clinical environments: building a complex ICU database in a SUS hospital in Brazil</li>
+  </ol>
+</nav>
+```

@@ -2,19 +2,17 @@
 title: "PANORAMA DOS EXAMES DE PET-CT – FDG- 18F NO CÂNCER DO COLO DO ÚTERO EM UMA INSTITUIÇÃO PRIVADA DO BRASIL"
 date: 2024-04-01
 author:
-  - name: Pedreira, Yuri Aguillera
-  - name: Do Prado, Leonardo Fonseca Monteiro
-  - name: Da Silva, Marcelo Moreira
-  - name: Menezes, Mario Olimpio De
-  - name: Viviani, Dionisio Nepomuceno
-  - name: Boeno, Bruno Russiano De Oliveira
-  - name: Viviani, Carla Lima Santos
-abstract: > 
-  Resumo não disponível.
+  - name: "Yuri Aguillera Pedreira"
+  - name: "Leonardo Fonseca Monteiro Do Prado"
+  - name: "Marcelo Moreira Da Silva"
+  - name: "Mario Olimpio De Menezes"
+  - name: "Dionisio Nepomuceno Viviani"
+  - name: "Bruno Russiano De Oliveira Boeno"
+  - name: "Carla Lima Santos Viviani"
 categories: [Artigo]
 citation: 
   container-title: "Hematology, Transfusion and Cell Therapy"
-  volume: 46
+  volume: "46"
   doi: "10.1016/j.htct.2024.04.073"
 ---
 

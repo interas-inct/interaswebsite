@@ -2,18 +2,16 @@
 title: "Survival patterns and prognostic stratification based on distant metastasis characteristics in oral squamous cell carcinoma"
 date: 2025-10-01
 author:
-  - name: Marinho, Pedro Burlacchini Sanches
-  - name: Silva, Flávia Mince Azenha Da
-  - name: Gama, Ricardo Ribeiro
-  - name: Moyses, Raquel Ajub
-  - name: Kowalski, Luiz Paulo
-  - name: Matos, Leandro Luongo
-abstract: > 
-  Resumo não disponível.
+  - name: "Pedro Burlacchini Sanches Marinho"
+  - name: "Flávia Mince Azenha Da Silva"
+  - name: "Ricardo Ribeiro Gama"
+  - name: "Raquel Ajub Moyses"
+  - name: "Luiz Paulo Kowalski"
+  - name: "Leandro Luongo Matos"
 categories: [Artigo]
 citation: 
   container-title: "Oral Oncology"
-  volume: 169
+  volume: "169"
   doi: "10.1016/j.oraloncology.2025.107615"
 ---
 

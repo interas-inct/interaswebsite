@@ -2,22 +2,20 @@
 title: "Machine learning combined with infrared spectroscopy for detection of hypertension pregnancy: towards newborn and pregnant blood analysis"
 date: 2025-03-27
 author:
-  - name: Da Silva, Sara Maria Santos Dias
-  - name: Nogueira, Marcelo Saito
-  - name: Rizzato, Jaqueline Maria Brandão
-  - name: De Lima Silva, Simone
-  - name: Cortelli, Sheila Cavalca
-  - name: Borges, Roger
-  - name: Da Silva Martinho, Herculano
-  - name: Silva, Rodrigo Augusto
-  - name: Das Chagas E Silva De Carvalho, Luis Felipe
-abstract: > 
-  Resumo não disponível.
+  - name: "Sara Maria Santos Dias Da Silva"
+  - name: "Marcelo Saito Nogueira"
+  - name: "Jaqueline Maria Brandão Rizzato"
+  - name: "Simone De Lima Silva"
+  - name: "Sheila Cavalca Cortelli"
+  - name: "Roger Borges"
+  - name: "Herculano Da Silva Martinho"
+  - name: "Rodrigo Augusto Silva"
+  - name: "Luis Felipe Das Chagas E Silva De Carvalho"
 categories: [Artigo]
 citation: 
   container-title: "BMC Pregnancy and Childbirth"
-  volume: 25
-  issue: 1
+  volume: "25"
+  issue: "1"
   doi: "10.1186/s12884-024-06941-x"
 ---
 

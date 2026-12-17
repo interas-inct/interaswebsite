@@ -1,0 +1,55 @@
+---
+title: "Advancing Biobehavioral Research: An Overview and Update from the University of São Paulo Twin Panel"
+date: 2026-01-23
+author:
+  - name: "E Crosato"
+  - name: "Maria de Lourdes Brizot"
+  - name: "John Fontenele Araújo"
+  - name: "Fräulein Vidigal de Paula"
+  - name: "Patrícia Ferreira Monticelli"
+  - name: "Briseida Resende"
+  - name: "Mário Henrique Burlacchini de Carvalho"
+  - name: "Mariana Azevedo Carvalho"
+  - name: "Cíntia Fridman"
+  - name: "Fausto Medeiros Mendes"
+  - name: "Mariana Minatel Braga Fraga"
+  - name: "Paulo Henrique Braz da Silva"
+  - name: "Herculano da Silva Martinho"
+  - name: "Nancy Lee Segal"
+  - name: "Rana Esseily"
+  - name: "Tânia Kiehl Lucci"
+  - name: "Ricardo Prist"
+  - name: "Cláudio Possani"
+  - name: "Cláudia Peixoto"
+  - name: "Rosana Suemi Tokumaru"
+  - name: "Isabella França Ferreira"
+  - name: "Lilian Cristina Luchesi"
+  - name: "Jennifer Leão Correia"
+  - name: "Elisangela dos Anjos Paula Vieira"
+  - name: "Timon Lebaron-Khérif"
+  - name: "Julia Gomes Freitas"
+  - name: "Adriana Sicuto de Oliveira Ueno"
+  - name: "Sarah Maria Barneze Costa"
+  - name: "Thaís Gomes de Oliveira Machado"
+  - name: "L. C. R. Pontes"
+  - name: "Liana Isler Kupferman"
+  - name: "Emma Otta"
+abstract: >
+  The Painel USP de Gêmeos (University of São Paulo Twin Panel) is, based at the Instituto de Psicologia da Universidade de São Paulo. It was formally established in 2017 to advance research on fundamental psychological processes through twin study designs. Our relatively new registry comprises a volunteer sample of 8839 twin individuals, 70% of whom live in Brazil's Southeast, the region with the highest twinning birth rate (10.64‰) of the country, within a national population of 213 million. Our collaborative research group has expanded to include partners from psychology, dentistry, and medicine at USP, as well as other Brazilian institutions, such as the Universidade Federal do Rio Grande do Norte, Universidade Federal da Bahia, and Universidade Federal do Espírito Santo. We are advancing biobehavioral research in Brazil through innovative methodologies, interdisciplinary collaboration, and international partnerships. All twin participants contribute to multiple studies associated with four datasets employing the same hierarchical identification system for participants and families: the Biorepository, the Physiological and Physical Repository, the Behavioral Repository, and Fonoteca Cesar Ades (FOCA). Future directions include expanding our twin registry across the five regions of Brazil, our research partnerships, promoting genetic literacy, and fostering public engagement.
+categories: [Artigo]
+citation: 
+  container-title: "Twin Research and Human Genetics"
+  volume: "29"
+  issue: "4"
+  doi: "10.1017/thg.2025.10040"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Advancing Biobehavioral Research: An Overview and Update from the University of São Paulo Twin Panel</li>
+  </ol>
+</nav>
+```

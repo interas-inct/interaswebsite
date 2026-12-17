@@ -1,0 +1,64 @@
+---
+title: "Status report on emerging photovoltaics"
+date: 2023-12-14
+author:
+  - name: "Annick Anctil"
+  - name: "Meghan N. Beattie"
+  - name: "Christopher Case"
+  - name: "Aditya Chaudhary"
+  - name: "Benjamin D. Chrysler"
+  - name: "Michael G. Debije"
+  - name: "Stephanie Essig"
+  - name: "David K. Ferry"
+  - name: "Vivian E. Ferry"
+  - name: "Marina Freitag"
+  - name: "Isaac E. Gould"
+  - name: "Karin Hinzer"
+  - name: "Harald Hoppe"
+  - name: "Olle Inganäs"
+  - name: "Lethy Krishnan Jagadamma"
+  - name: "Min Hun Jee"
+  - name: "Raymond K. Kostuk"
+  - name: "Daniel Kirk"
+  - name: "Stephan Kube"
+  - name: "Minyoung Lim"
+  - name: "Joseph M. Luther"
+  - name: "Lorelle M. Mansfield"
+  - name: "Michael D. McGehee"
+  - name: "Duong Nguyen Minh"
+  - name: "Preeti Nain"
+  - name: "Matthew O. Reese"
+  - name: "Angele H. M. E. Reinders"
+  - name: "Ifor D. W. Samuel"
+  - name: "Wilfried G.J.H.M. van Sark"
+  - name: "Hele I. Savin"
+  - name: "Ian Roberts Sellers"
+  - name: "Sean E. Shaheen"
+  - name: "Zheng Tang"
+  - name: "Fatima Toor"
+  - name: "Ville Vähänissi"
+  - name: "Ella L. Wassweiler"
+  - name: "Emily L. Warren"
+  - name: "Vincent R. Whiteside"
+  - name: "Han Young Woo"
+  - name: "Gang Xiong"
+  - name: "Xitong Zhu"
+abstract: >
+  This report provides a snapshot of emerging photovoltaic (PV) technologies. It consists of concise contributions from experts in a wide range of fields including silicon, thin film, III-V, perovskite, organic, and dye-sensitized PVs. Strategies for exceeding the detailed balance limit and for light managing are presented, followed by a section detailing key applications and commercialization pathways. A section on sustainability then discusses the need for minimization of the environmental footprint in PV manufacturing and recycling. The report concludes with a perspective based on broad survey questions presented to the contributing authors regarding the needs and future evolution of PV.
+categories: [Artigo]
+citation: 
+  container-title: "Journal of Photonics for Energy"
+  volume: "13"
+  issue: "04"
+  doi: "10.1117/1.jpe.13.042301"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Status report on emerging photovoltaics</li>
+  </ol>
+</nav>
+```

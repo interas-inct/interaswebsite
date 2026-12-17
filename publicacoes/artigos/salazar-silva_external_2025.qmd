@@ -2,19 +2,17 @@
 title: "External Root Temperature and Its Relationship With Dentin Thickness During Gutta-Percha Removal Procedures With Ultrasound. An Ex Vivo Study"
 date: 2025-03-01
 author:
-  - name: Salazar-Silva, Juan Ramon
-  - name: Paschoal, Carlos Emilio
-  - name: De Fatima Teixeira Da Silva, Daniela
-  - name: Zezell, Denise Maria
-  - name: Cunha D'Assuncao, Fábio Luiz
-  - name: Caldeira, Celso Luiz
-abstract: > 
-  Resumo não disponível.
+  - name: "Juan Ramon Salazar-Silva"
+  - name: "Carlos Emilio Paschoal"
+  - name: "Daniela De Fatima Teixeira Da Silva"
+  - name: "Denise Maria Zezell"
+  - name: "Fábio Luiz Cunha D'Assuncao"
+  - name: "Celso Luiz Caldeira"
 categories: [Artigo]
 citation: 
   container-title: "Journal of Endodontics"
-  volume: 51
-  issue: 3
+  volume: "51"
+  issue: "3"
   doi: "10.1016/j.joen.2024.12.007"
 ---
 

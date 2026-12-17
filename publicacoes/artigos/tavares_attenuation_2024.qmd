@@ -2,16 +2,14 @@
 title: "Attenuation images of optical CT using Fricke xylenol orange gel for dose mapping in radiotherapy"
 date: 2024-11-01
 author:
-  - name: Tavares, P.V.S.
-  - name: Diniz, R.E.
-  - name: Rodrigues, O.
-  - name: Campos, L.L.
-abstract: > 
-  Resumo não disponível.
+  - name: "P.V.S. Tavares"
+  - name: "R.E. Diniz"
+  - name: "O. Rodrigues"
+  - name: "L.L. Campos"
 categories: [Artigo]
 citation: 
   container-title: "Radiation Physics and Chemistry"
-  volume: 224
+  volume: "224"
   doi: "10.1016/j.radphyschem.2024.112016"
 ---
 

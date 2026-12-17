@@ -2,15 +2,13 @@
 title: "Building up europium thulium co-doped yttria nanoparticles with electron paramagnetic resonance response by colloidal synthesis"
 date: 2023-08-01
 author:
-  - name: Santos, S.C.
-  - name: Rodrigues, O
-  - name: Campos, L.L.
-abstract: > 
-  Resumo não disponível.
+  - name: "S.C. Santos"
+  - name: "O Rodrigues"
+  - name: "L.L. Campos"
 categories: [Artigo]
 citation: 
   container-title: "Materialia"
-  volume: 30
+  volume: "30"
   doi: "10.1016/j.mtla.2023.101829"
 ---
 

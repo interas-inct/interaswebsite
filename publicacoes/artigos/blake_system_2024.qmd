@@ -1,0 +1,37 @@
+---
+title: "System transferability of Raman-based oesophageal tissue classification using modern machine learning to support multi-centre clinical diagnostics"
+date: 2024-07-23
+author:
+  - name: "Nathan Blake"
+  - name: "Riana Gaifulina"
+  - name: "Martin E. Isabelle"
+  - name: "Jennifer Dorney"
+  - name: "Manuel Rodriguez‐Justo"
+  - name: "Katherine Lau"
+  - name: "Stéphanie Ohrel"
+  - name: "Gavin Rhys Lloyd"
+  - name: "Neil A. Shepherd"
+  - name: "Aaran T. Lewis"
+  - name: "Catherine A. Kendall"
+  - name: "Nicholas Stone"
+  - name: "Ian Bell"
+  - name: "Geraint M. H. Thomas"
+abstract: >
+  BACKGROUND: The clinical potential of Raman spectroscopy is well established but has yet to become established in routine oncology workflows. One barrier slowing clinical adoption is a lack of evidence demonstrating that data taken on one spectrometer transfers across to data taken on another spectrometer to provide consistent diagnoses. METHODS: We investigated multi-centre transferability using human oesophageal tissue. Raman spectra were taken across three different centres with different spectrometers of the same make and model. By using a common protocol, we aimed to minimise the difference in machine learning performance between centres. RESULTS: 61 oesophageal samples from 51 patients were interrogated by Raman spectroscopy at each centre and classified into one of five pathologies. The overall accuracy and log-loss did not significantly vary when a model trained upon data from any one centre was applied to data taken at the other centres. Computational methods to correct for the data during pre-processing were not needed. CONCLUSION: We have found that when using the same make and model of spectrometer, together with a common protocol, across different centres it is possible to achieve system transferability without the need for additional computational instrument correction.
+categories: [Artigo]
+citation: 
+  container-title: "BJC Reports"
+  volume: "2"
+  issue: "1"
+  doi: "10.1038/s44276-024-00080-8"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">System transferability of Raman-based oesophageal tissue classification using modern machine learning to support multi-centre clinical diagnostics</li>
+  </ol>
+</nav>
+```

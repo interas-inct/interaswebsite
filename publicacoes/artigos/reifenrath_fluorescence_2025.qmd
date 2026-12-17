@@ -1,0 +1,30 @@
+---
+title: "Fluorescence Guided Raman Spectroscopy enables the training of robust support vector machines for the detection of tumour marker proteins"
+date: 2025-07-03
+author:
+  - name: "Johannes Reifenrath"
+  - name: "Benjamin Gardner"
+  - name: "Alexander M. Gigler"
+  - name: "Friederike Liesche‐Starnecker"
+  - name: "Suzy A. Eldershaw"
+  - name: "Nicholas Stone"
+  - name: "Jürgen Schlegel"
+abstract: >
+  Raman spectroscopy provides comprehensive biochemical information on a sample's composition, yet it is often used to analyze aggregated spectra rather than specific shifts. We introduce Fluorescence Guided Raman Spectroscopy (FGRS) as a methodology enabling the isolation of proteins' spectral signatures and the training of classifiers that generalize across cell lines. We demonstrate the utility of this approach using connexin 43, a marker protein of glioblastoma tumour microtubes. By screening eGFP, sodium fluorescein, and mTagBFP2 for their compatibility with a Raman system operating at 532 nm, we selected mTagBFP2 as the most Raman-compatible fluorophore, whereas the other fluorophores emitting near 532 nm caused spectral interference. mTagBFP2 was cloned into a connexin 43 expression vector, allowing fluorescent tracking and Raman interrogation with subsequent peak identification and correlation to an I-TASSER protein prediction model. We then trained two support vector machines (SVMs) for the classification of cells based on their connexin 43 content and highlighted the impact of different spectral ranges (full spectrum vs. most significant Raman shifts) on specificity and sensitivity in glioblastoma target cell lines. Connexin 43 expression led to a loss of the peaks at 600, 1253, and 1401 cm⁻¹, consistent with an increased α-helical content as predicted by I-TASSER. SVMs achieved up to 79% accuracy on unseen glioblastoma lines, with full-spectrum models reaching 98.7% sensitivity. Thus, FGRS enables the spectral isolation of tumour marker proteins and the development of robust classifiers across cell lines. By focusing on key Raman shifts, this method holds the potential to improve diagnostic accuracy and sensitivity, offering a customizable tool for tumour detection.
+categories: [Artigo]
+citation: 
+  container-title: "Scientific Reports"
+  volume: "15"
+  issue: "1"
+  doi: "10.1038/s41598-025-08425-0"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Fluorescence Guided Raman Spectroscopy enables the training of robust support vector machines for the detection of tumour marker proteins</li>
+  </ol>
+</nav>
+```

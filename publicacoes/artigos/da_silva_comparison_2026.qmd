@@ -2,18 +2,16 @@
 title: "The Comparison between Different Extracellular Vesicle Isolation Methods by AFM-IR Nanospectroscopy"
 date: 2026-03-24
 author:
-  - name: Da Silva, Jéssica Verônica
-  - name: Berenguel, Otávio
-  - name: Neres-Santos, Raquel Silva
-  - name: Martinho, Herculano Da Silva
-  - name: Carneiro-Ramos, Marcela Sorelli
-abstract: > 
-  Resumo não disponível.
+  - name: "Jéssica Verônica Da Silva"
+  - name: "Otávio Berenguel"
+  - name: "Raquel Silva Neres-Santos"
+  - name: "Herculano Da Silva Martinho"
+  - name: "Marcela Sorelli Carneiro-Ramos"
 categories: [Artigo]
 citation: 
   container-title: "Analytical Chemistry"
-  volume: 98
-  issue: 11
+  volume: "98"
+  issue: "11"
   doi: "10.1021/acs.analchem.5c07289"
 ---
 

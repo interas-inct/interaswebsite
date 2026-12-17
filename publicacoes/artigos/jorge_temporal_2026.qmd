@@ -1,0 +1,26 @@
+---
+title: "Temporal trends in head and neck cancer among older adults in Brazil: A Hospital-Based analysis from 2001 to 2020"
+date: 2026-12-04
+author:
+  - name: "Gabriel Machado Chavez Passos Jorge"
+  - name: "Luiz Paulo Kowalski"
+  - name: "Leandro Luongo Matos"
+abstract: >
+  OBJECTIVE: This study analyzed nationwide hospital-based cancer registry data to characterize temporal changes in the proportion of head and neck cancers among older adults in Brazil compared with other prevalent malignancies. METHODS: This nationwide hospital-based study analyzed secondary data from the Hospital Cancer Registry Integrator of the Brazilian National Cancer Institute (RHC INCA). Cases diagnosed between 2001 and 2020 were stratified by age thresholds. Head and neck cancers were evaluated alongside thyroid, salivary gland, and skin cancers of the face and neck and compared with colorectal, lung, stomach, and esophageal cancers. Temporal trends were assessed using Annual Percent Change (APC), with corresponding 95% Confidence intervals. RESULTS: Between 2001 and 2020, the proportion of head and neck cancers occurring among adults aged ≥60-years increased from 46.7% to 54.4%, corresponding to a 7.8-percentage-point increase and an APC of 1.16% (95% CI 1.09-1.24; p<0.001). Significant increasing trends were observed across all evaluated age thresholds. Among individuals aged ≥60-years, head and neck cancer showed the second-largest absolute increase among the evaluated malignancies, surpassed only by lung cancer (9.1 percentage points). Stratified analyses showed significant increasing trends particularly among men, individuals self-identified as mixed race (pardo), patients with stage IV disease, and residents of the South and Southeast regions. CONCLUSIONS: Head and neck cancers showed a marked and sustained increase in their proportional burden among older adults in Brazil, often comparable to or exceeding that of more prevalent malignancies. These findings demonstrate a changing age distribution among patients with head and neck cancer and underscore the need to adapt oncologic care, surgical decision-making, and health policies to the growing impact of this disease in aging populations.
+categories: [Artigo]
+citation: 
+  container-title: "Brazilian Journal of Otorhinolaryngology"
+  volume: "93"
+  issue: "1"
+  doi: "10.1016/j.bjorl.2026.101959"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Temporal trends in head and neck cancer among older adults in Brazil: A Hospital-Based analysis from 2001 to 2020</li>
+  </ol>
+</nav>
+```

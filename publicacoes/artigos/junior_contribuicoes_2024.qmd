@@ -2,19 +2,17 @@
 title: "CONTRIBUIÇÕES DO PET/CT FDG-18F NA DETECÇÃO DE DOENÇA AVANÇADA NO CÂNCER DE MAMA"
 date: 2024-04-01
 author:
-  - name: Junior, Romel Jefferson Hilgemberg
-  - name: Prado, Leonardo Fonseca Monteiro Do
-  - name: Cavalcante, Jorge Augusto Gomes
-  - name: Viviani, Carla Lima Santos
-  - name: Alves, Alyne Sellani Ferreira
-  - name: Menezes, Mario Olimpio De
-  - name: Da Silva, Marcelo Moreira
-abstract: > 
-  Resumo não disponível.
+  - name: "Romel Jefferson Hilgemberg Junior"
+  - name: "Leonardo Fonseca Monteiro Do Prado"
+  - name: "Jorge Augusto Gomes Cavalcante"
+  - name: "Carla Lima Santos Viviani"
+  - name: "Alyne Sellani Ferreira Alves"
+  - name: "Mario Olimpio De Menezes"
+  - name: "Marcelo Moreira Da Silva"
 categories: [Artigo]
 citation: 
   container-title: "Hematology, Transfusion and Cell Therapy"
-  volume: 46
+  volume: "46"
   doi: "10.1016/j.htct.2024.04.072"
 ---
 

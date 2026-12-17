@@ -2,20 +2,18 @@
 title: "Estimation of doses absorbed by the thyroid and salivary glands, eyes, and brains of pediatric dental patients"
 date: 2024-09-01
 author:
-  - name: Freire, Weslei Rocha
-  - name: Machado, Ariadny Thayla
-  - name: Guimarães, Guilherme Brilhante
-  - name: De Souza Santos, William
-  - name: Perini, Ana Paula
-  - name: Neves, Lucio Pereira
-  - name: Souza, Divanizia Do Nascimento
-  - name: Belinato, Walmir
-abstract: > 
-  Resumo não disponível.
+  - name: "Weslei Rocha Freire"
+  - name: "Ariadny Thayla Machado"
+  - name: "Guilherme Brilhante Guimarães"
+  - name: "William De Souza Santos"
+  - name: "Ana Paula Perini"
+  - name: "Lucio Pereira Neves"
+  - name: "Divanizia Do Nascimento Souza"
+  - name: "Walmir Belinato"
 categories: [Artigo]
 citation: 
   container-title: "Radiation Measurements"
-  volume: 177
+  volume: "177"
   doi: "10.1016/j.radmeas.2024.107250"
 ---
 

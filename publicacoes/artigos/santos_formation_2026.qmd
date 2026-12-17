@@ -2,15 +2,13 @@
 title: "Formation of dysprosium doped yttria (YDy) powders with EPR response"
 date: 2026-04-01
 author:
-  - name: Santos, S.C.
-  - name: Rodrigues, O.
-  - name: Caldas, L.
-abstract: > 
-  Resumo não disponível.
+  - name: "S.C. Santos"
+  - name: "O. Rodrigues"
+  - name: "L. Caldas"
 categories: [Artigo]
 citation: 
   container-title: "Next Materials"
-  volume: 11
+  volume: "11"
   doi: "10.1016/j.nxmate.2026.101760"
 ---
 

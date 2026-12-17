@@ -1,0 +1,28 @@
+---
+title: "Micro-CT phantom-based optimization and [18F]FDG feasibility for molecular imaging of small herbaceous plants using a preclinical PET/CT system"
+date: 2026-01-01
+author:
+  - name: "Matheus Andrade Rocha Costa"
+  - name: "Brígida Gomes de Almeida Schirmer"
+  - name: "O. Pereira de Oliveira"
+  - name: "Wellen Aguiar de Araújo"
+  - name: "Neura Mendes da Silva"
+  - name: "Luciana Maria Herculano Da Silva"
+  - name: "Elvis Joacir de França"
+categories: [Artigo]
+citation: 
+  container-title: "Journal of Radioanalytical and Nuclear Chemistry"
+  volume: "335"
+  issue: "1"
+  doi: "10.1007/s10967-025-10709-8"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Micro-CT phantom-based optimization and [18F]FDG feasibility for molecular imaging of small herbaceous plants using a preclinical PET/CT system</li>
+  </ol>
+</nav>
+```

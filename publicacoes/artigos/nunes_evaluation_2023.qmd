@@ -1,0 +1,31 @@
+---
+title: "Evaluation of dual application of photodynamic therapy—PDT in Candida albicans"
+date: 2023-02-09
+author:
+  - name: "Iago P.F. Nunes"
+  - name: "Pedro Jorge Louro Crugeira"
+  - name: "Fernando José P. Sampaio"
+  - name: "Susana C. P. S. de Oliveira"
+  - name: "Juliana M. Azevedo"
+  - name: "Caio L.O. Santos"
+  - name: "Luiz Guilherme P. Soares"
+  - name: "Ifor D. W. Samuel"
+  - name: "Saydulla Persheyev"
+  - name: "Paulo F. de Ameida"
+  - name: "Antônio Luiz Barbosa Pinheiro"
+categories: [Artigo]
+citation: 
+  container-title: "Photodiagnosis and Photodynamic Therapy"
+  volume: "42"
+  doi: "10.1016/j.pdpdt.2023.103327"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Evaluation of dual application of photodynamic therapy—PDT in Candida albicans</li>
+  </ol>
+</nav>
+```

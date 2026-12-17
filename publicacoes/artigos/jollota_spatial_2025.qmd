@@ -1,0 +1,31 @@
+---
+title: "Spatial uniformity and resolution in inkjet-printed 241Am phantoms imaged by digital autoradiography"
+date: 2025-08-15
+author:
+  - name: "Sean Jollota"
+  - name: "Denis E. Bergeron"
+  - name: "Andrew T Nupp"
+  - name: "R. Michael Verkouteren"
+  - name: "Svetlana Nour"
+  - name: "Ryan Fitzgerald"
+  - name: "Ohyun Kwon"
+  - name: "Jeffrey L. Radtke"
+  - name: "Bryan P. Bednarz"
+  - name: "Brian W. Miller"
+  - name: "Larry A. DeWerd"
+categories: [Artigo]
+citation: 
+  container-title: "Applied Radiation and Isotopes"
+  volume: "226"
+  doi: "10.1016/j.apradiso.2025.112108"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Spatial uniformity and resolution in inkjet-printed 241Am phantoms imaged by digital autoradiography</li>
+  </ol>
+</nav>
+```

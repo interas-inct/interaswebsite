@@ -11,9 +11,6 @@ about:
   template: jolla
   
   links:
-    - icon: link
-      text: Lattes
-      href: ""
     - icon: mortarboard
       text: scholar
       href: "https://scholar.google.com/citations?hl=en&user=f-uNHgkAAAAJ"
@@ -46,3 +43,9 @@ about:
 ### Atuação no Projeto
 
 To find, validate and exploit differences between protozoan and mammalian metabolism, in particular the molecular and biochemical parasitology, including T. brucei, T.cruzi, Leishmania, Toxoplasma and Plasmodium, treated by antimicrobial photodynamic therapy (aPDT) in collaboration with Martha S. Ribeiro from IPEN.
+
+<!-- INTERAS:AUTO-START -->
+### Publicações no INTERAS (1)
+
+- **2023** — [New insights in photodynamic inactivation of Leishmania amazonensis: A focus on lipidomics and resistance](/publicacoes/artigos/cabral_new_2023.qmd) (*PLOS ONE*)
+<!-- INTERAS:AUTO-END -->

@@ -1,0 +1,27 @@
+---
+title: "Exciton Diffusion to Low Energy Sites of the Acceptor Drives Charge Photogeneration in D18:Y6 Solar Cells"
+date: 2024-10-31
+author:
+  - name: "Thomas Sayner"
+  - name: "Arvydas Ruseckas"
+  - name: "Jonathon R. Harwell"
+  - name: "Ifor D. W. Samuel"
+abstract: >
+  We have investigated charge generation pathways in efficient organic photovoltaic blends of the polymer donor D18 and the small-molecule acceptor Y6 using transient absorption and time-resolved fluorescence spectroscopies. We find that energy transfer from D18 to Y6 outcompetes electron transfer and is followed by exciton diffusion from regions of the disordered Y6 phase to Y6 aggregates before hole transfer to D18. Aggregation of Y6 molecules increases their ionization energy by ∼0.3 eV and provides a driving force for hole transfer from Y6 excitons and spontaneously generated charge pairs to D18. We observed ultrafast depolarization of the Y6 ground-state bleaching in <200 fs, which indicates delocalization of primary excitons in Y6 aggregates. This delocalization can explain the spontaneous generation of charge pairs in neat Y6 films and Y6-rich blends. Our results show that subtle aggregation control of the low-energy absorber can be used for balancing photocurrent generation with low voltage loss in photovoltaic blends.
+categories: [Artigo]
+citation: 
+  container-title: "The Journal of Physical Chemistry C"
+  volume: "128"
+  issue: "45"
+  doi: "10.1021/acs.jpcc.4c06706"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Exciton Diffusion to Low Energy Sites of the Acceptor Drives Charge Photogeneration in D18:Y6 Solar Cells</li>
+  </ol>
+</nav>
+```

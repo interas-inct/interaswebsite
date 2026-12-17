@@ -11,15 +11,12 @@ about:
   template: jolla
   
   links:
-    - icon: link
-      text: Lattes
-      href: ""
-    - icon: mortarboard
-      text: scholar
-      href: ""
     - icon: bank
       text: Instituição
       href: "https://www.st-andrews.ac.uk/"
+    - icon: person-badge
+      text: ORCID
+      href: "https://orcid.org/0000-0001-7821-7208"
 ---
 
 ```{=html}
@@ -46,3 +43,74 @@ about:
 ### Atuação no Projeto
 
 Estudar a fotofísica e o desenvolvimento de novos materiais como diodos emissores de luz e lasers. Colaboração com Martha S. Ribeiro do IPEN nos Diodos Emissores de Luz Orgânicos (OLEDs), para desenvolvimento de fontes de luz vestíveis para terapia fotodinâmica ambulatorial de câncer de pele e outras doenças.
+
+<!-- INTERAS:AUTO-START -->
+### Indicadores Bibliométricos (OpenAlex)
+
+- **Índice h:** 95 | **Índice i10:** 498 | **Citações:** 35541 | **Obras indexadas:** 1081
+
+### Publicações no INTERAS (62)
+
+- **2026** — [Organic photodiode receiver for a 3.6 gigabit per second visible light communication link](/publicacoes/artigos/riahi_organic_2026.qmd) (*Communications Materials*)
+- **2026** — [A Blue Emissive Heavy Atom‐Free Multiresonant Thermally Activated Delayed Fluorescent Emitter Shows Ultra‐Fast Reverse Intersystem Crossing](/publicacoes/artigos/wang_blue_2026.qmd) (*Angewandte Chemie*)
+- **2026** — [Interaction of Polymer of Intrinsic Microporosity PIM-1 with Explosive Analytes at the Molecular Level: Combined Experiment and Computational Modeling](/publicacoes/artigos/mohammed_interaction_2026.qmd) (*The Journal of Physical Chemistry C*)
+- **2026** — [Uncovering the Origin of Efficiency Roll‐Off in TADF OLEDs](/publicacoes/artigos/king_uncovering_2026.qmd) (*Advanced Functional Materials*)
+- **2026** — [Intramolecular through-space heavy-atom effect in multiresonant thermally activated delayed fluorescence emitters with [2.2]paracyclophane](/publicacoes/artigos/xu_intramolecular_2026.qmd) (*Organic Chemistry Frontiers*)
+- **2026** — [Analysis and control of untemplated DNA polymerase activity for guided synthesis of kilobase-scale DNA sequences](/publicacoes/artigos/castle_analysis_2026.qmd) (*Nature Communications*)
+- **2026** — [Photoluminescence Turn‐On Method to Determine the Kinetics of Thermally Activated Delayed Fluorescence Materials](/publicacoes/artigos/diesing_photoluminescence_2026.qmd) (*Advanced Physics Research*)
+- **2026** — [Method for measuring exciton–exciton annihilation rate constants in thermally activated delayed fluorescent emitters to understand efficiency roll-off in OLEDs](/publicacoes/artigos/zhang_method_2026.qmd) (*Materials Horizons*)
+- **2026** — [A trade‐off between efficiency and stability in a class of sky‐blue organic light‐emitting diodes](/publicacoes/artigos/tankeleviciute_tradeoff_2026.qmd) (*FlexMat*)
+- **2026** — [Absolute Calibration for Cyclic Voltammetry from the Solution-Phase Ionisation of Ferrocene](/publicacoes/artigos/baikie_absolute_2026.qmd) (*ACS Electrochemistry*)
+- **2026** — [Novel optical measurement technique for antimicrobial photodynamic therapy using Scattered Light Integrating Collector (SLIC)](/publicacoes/artigos/avellar_novel_2026.qmd) (*Scientific Reports*)
+- **2026** — [Organic light-emitting diode-based photodynamic therapy treats bacterial infection in a preclinical ex vivo burn wound model](/publicacoes/artigos/maesschalck_organic_2026.qmd) (*Burns & Trauma*)
+- **2025** — [Exploring the Impact of the Presence of 9,9′‐Spirobifluorene Moieties on the Performance of Carbonyl‐Based Multiresonant Thermally Activated Delayed Fluorescence Organic Light‐Emitting Diodes](/publicacoes/artigos/haug_exploring_2025.qmd) (*Advanced Optical Materials*)
+- **2025** — [OLED illuminated metasurfaces for holographic image projection](/publicacoes/artigos/gong_oled_2025.qmd) (*Light: Science & Applications*)
+- **2025** — [Visible light communication using thermally activated delayed fluorescent OLEDs](/publicacoes/artigos/king_visible_2025.qmd) (*Device*)
+- **2025** — [Common mechanism of dual emission in linearly-linked donor–acceptor-type thermally activated delayed fluorescence molecules](/publicacoes/artigos/ryu_common_2025.qmd) (*Physical Chemistry Chemical Physics*)
+- **2025** — [Chiral Selenium‐Integrated Multi‐Resonant Thermally Activated Delayed Fluorescent Emitters Showing Improved Reverse Intersystem Crossing Rate](/publicacoes/artigos/wang_chiral_2025.qmd) (*Angewandte Chemie International Edition*)
+- **2025** — [High-speed organic light-emitting diodes based on dinaphthylperylene achieving 4-Gbps communication](/publicacoes/artigos/yoshida_high_2025.qmd) (*Advanced Photonics*)
+- **2025** — [Optical Wireless Communications: Enabling the Next-Generation Network of Networks](/publicacoes/artigos/krishnamoorthy_optical_2025.qmd) (*IEEE Vehicular Technology Magazine*)
+- **2025** — [Giant nonlinear Raman responses from organic semiconductors](/publicacoes/artigos/jiang_giant_2025.qmd) (*Nature Materials*)
+- **2025** — [In-operando investigation of Purcell effect on efficiency roll-off in top-emitting phosphorescent organic light emitting diodes](/publicacoes/artigos/riahi_operando_2025.qmd) (*Synthetic Metals*)
+- **2025** — [Deep-red to NIR solution-processed OLEDs of donor-decorated quinoxaline-based TADF aggregates](/publicacoes/artigos/gupta_deep_2025.qmd) (*Journal of Materials Chemistry C*)
+- **2024** — [The Golden Age of Thermally Activated Delayed Fluorescence Materials: Design and Exploitation](/publicacoes/artigos/santos_golden_2024.qmd) (*Chemical Reviews*)
+- **2024** — [Exciton Diffusion to Low Energy Sites of the Acceptor Drives Charge Photogeneration in D18:Y6 Solar Cells](/publicacoes/artigos/sayner_exciton_2024.qmd) (*The Journal of Physical Chemistry C*)
+- **2024** — [RGB‐Single‐Chip OLEDs for High‐Speed Visible‐Light Communication by Wavelength‐Division Multiplexing](/publicacoes/artigos/yoshida_rgbsinglechip_2024.qmd) (*Advanced Science*)
+- **2024** — [A critical overview of rate models for the determination of the rate constants associated with thermally activated delayed fluorescence](/publicacoes/artigos/diesing_critical_2024.qmd) (*Chemical Physics Reviews*)
+- **2024** — [Improving the air stability of flexible top-emitting organic light-emitting diodes](/publicacoes/artigos/riahi_improving_2024.qmd) (*npj Flexible Electronics*)
+- **2024** — [Photodynamic therapy offers a novel approach to managing miltefosine-resistant cutaneous leishmaniasis](/publicacoes/artigos/cabral_photodynamic_2024.qmd) (*Biomedicine & Pharmacotherapy*)
+- **2024** — [A Mononuclear [PtCl(tpy)]PF6 Complex for a Yellow Emitting Solution-Processable Organic Light Emitting Diode](/publicacoes/artigos/gupta_mononuclear_2024.qmd) (*Inorganic Chemistry*)
+- **2024** — [Tetra‐Donor Pyrazine Based Thermally Activated Delayed Fluorescence Emitters for Electroluminescence and Amplified Spontaneous Emission](/publicacoes/artigos/chen_tetradonor_2024.qmd) (*Advanced Functional Materials*)
+- **2024** — [Highly efficient organic light‐emitting diodes and light‐emitting electrochemical cells employing multiresonant thermally activated delayed fluorescent emitters with bulky donor or acceptor peripheral groups](/publicacoes/artigos/wang_highly_2024.qmd) (*Aggregate*)
+- **2024** — [A Novel Carbazolophane: A Comparison of the Performance of Two Planar Chiral CP‐TADF Emitters](/publicacoes/artigos/seibert_novel_2024.qmd) (*Advanced Functional Materials*)
+- **2024** — [Wearable Light Sources for Antimicrobial Photodynamic Therapy](/publicacoes/artigos/riahi_wearable_2024.qmd) (*Photodiagnosis and Photodynamic Therapy*)
+- **2024** — [A figure of merit for efficiency roll-off in TADF-based organic LEDs](/publicacoes/artigos/diesing_figure_2024.qmd) (*Nature*)
+- **2024** — [[2.2]Paracyclophane‐Substituted Chiral Multiresonant Thermally Activated Delayed Fluorescence Emitters for Efficient Organic Light‐Emitting Diodes](/publicacoes/artigos/xu_paracyclophanesubstituted_2024.qmd) (*Advanced Functional Materials*)
+- **2024** — [Multi‐Responsive Thermally Activated Delayed Fluorescence Materials: Optical ZnCl 2 Sensors and Efficient Green to Deep‐Red OLEDs](/publicacoes/artigos/si_multiresponsive_2024.qmd) (*Advanced Functional Materials*)
+- **2024** — [The Blue Problem: OLED Stability and Degradation Mechanisms](/publicacoes/artigos/tankeleviciute_blue_2024.qmd) (*The Journal of Physical Chemistry Letters*)
+- **2024** — [Evaluation of acenes as potential acceptors in thermally activated delayed fluorescence emitters and the promise of a phenoxazine–naphthalene emitter for OLEDs](/publicacoes/artigos/lee_evaluation_2024.qmd) (*Journal of Materials Chemistry C*)
+- **2023** — [Status report on emerging photovoltaics](/publicacoes/artigos/anctil_status_2023.qmd) (*Journal of Photonics for Energy*)
+- **2023** — [Frequency-domain time-resolved luminescence for In-operando study of efficiency roll-off in organic light-emitting diodes](/publicacoes/artigos/king_frequency_2023.qmd) (*Synthetic Metals*)
+- **2023** — [Improving the Uniformity of Top Emitting Organic Light Emitting Diodes Using a Hybrid Electrode Structure](/publicacoes/artigos/riahi_improving_2023.qmd) (*Advanced Electronic Materials*)
+- **2023** — [Dominance of photo over chromatic acclimation strategies by habitat-forming mesophotic red algae](/publicacoes/artigos/voerman_dominance_2023.qmd) (*Proceedings of the Royal Society B: Biological Sciences*)
+- **2023** — [Electrically driven organic laser using integrated OLED pumping](/publicacoes/artigos/yoshida_electrically_2023.qmd) (*Nature*)
+- **2023** — [New insights in photodynamic inactivation of Leishmania amazonensis: A focus on lipidomics and resistance](/publicacoes/artigos/cabral_new_2023.qmd) (*PLOS ONE*)
+- **2023** — [Organic and inorganic light-emitting diodes for photodynamic therapy of cutaneous leishmaniasis](/publicacoes/artigos/persheyev_organic_2023.qmd) (*Global Journal of Infectious Diseases and Clinical Research*)
+- **2023** — [Treatment of antibiotic-resistant bacteria colonizing diabetic foot ulcers by OLED induced antimicrobial photodynamic therapy](/publicacoes/artigos/piksa_treatment_2023.qmd) (*Scientific Reports*)
+- **2023** — [Nanoimprint Lithography as a Route to Nanoscale Back-Contact Perovskite Solar Cells](/publicacoes/artigos/harwell_nanoimprint_2023.qmd) (*ACS Applied Nano Materials*)
+- **2023** — [Tuning the emission and exciton utilization mechanisms of pyrazine-based multi-carbazole emitters and their use in organic light-emitting diodes](/publicacoes/artigos/chen_tuning_2023.qmd) (*Journal of Materials Chemistry C*)
+- **2023** — [Judicious Heteroatom Doping Produces High‐Performance Deep‐Blue/Near‐UV Multiresonant Thermally Activated Delayed Fluorescence OLEDs](/publicacoes/artigos/suresh_judicious_2023.qmd) (*Advanced Materials*)
+- **2023** — [Achieving Bright Organic Light-Emitting Field-Effect Transistors with Sustained Efficiency through Hybrid Contact Design](/publicacoes/artigos/chiu_achieving_2023.qmd) (*ACS Applied Materials & Interfaces*)
+- **2023** — [Merging Boron and Carbonyl based MR‐TADF Emitter Designs to Achieve High Performance Pure Blue OLEDs**](/publicacoes/artigos/wu_merging_2023.qmd) (*Angewandte Chemie International Edition*)
+- **2023** — [Manipulation of the Structure and Optoelectronic Properties through Bromine Inclusion in a Layered Lead Bromide Perovskite](/publicacoes/artigos/yang_manipulation_2023.qmd) (*Chemistry of Materials*)
+- **2023** — [Distinguishing Electron Diffusion and Extraction in Methylammonium Lead Iodide](/publicacoes/artigos/brown_distinguishing_2023.qmd) (*The Journal of Physical Chemistry Letters*)
+- **2023** — [The role of the light source in antimicrobial photodynamic therapy](/publicacoes/artigos/piksa_role_2023.qmd) (*Chemical Society Reviews*)
+- **2023** — [Donor Influence on the Optoelectronic Properties of N‐Substituted Tetraphenylimidazole Derivatives](/publicacoes/artigos/matulaitis_donor_2023.qmd) (*ChemistrySelect*)
+- **2023** — [Enhanced Photoluminescence and Reduced Dimensionality via Vacancy Ordering in a 10H Halide Perovskite](/publicacoes/artigos/liu_enhanced_2023.qmd) (*Inorganic Chemistry*)
+- **2023** — [Evaluation of dual application of photodynamic therapy—PDT in Candida albicans](/publicacoes/artigos/nunes_evaluation_2023.qmd) (*Photodiagnosis and Photodynamic Therapy*)
+- **2023** — [A Deep‐Blue‐Emitting Heteroatom‐Doped MR‐TADF Nonacene for High‐Performance Organic Light‐Emitting Diodes**](/publicacoes/artigos/suresh_deepblueemitting_2023.qmd) (*Angewandte Chemie International Edition*)
+- **2023** — [Synthesis and optical characterization of lead-free phenylenediammonium bismuth halide perovskites: a long charge carrier lifetime in phenylenediammonium bismuth iodide](/publicacoes/artigos/siddique_synthesis_2023.qmd) (*Journal of Materials Chemistry C*)
+- **2023** — [Chlorine retention enables the indoor light harvesting of triple halide wide bandgap perovskites](/publicacoes/artigos/wang_chlorine_2023.qmd) (*Journal of Materials Chemistry A*)
+- **2022** — [Red algae acclimate to low light by modifying phycobilisome composition to maintain efficient light harvesting](/publicacoes/artigos/voerman_algae_2022.qmd) (*BMC Biology*)
+- **2022** — [Organic Light-Emitting Diode Based Fluorescence-Linked Immunosorbent Assay for SARS-CoV-2 Antibody Detection](/publicacoes/artigos/lian_organic_2022.qmd) (*Biosensors*)
+<!-- INTERAS:AUTO-END -->

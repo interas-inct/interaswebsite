@@ -11,15 +11,12 @@ about:
   template: jolla
   
   links:
-    - icon: link
-      text: Lattes
-      href: ""
-    - icon: mortarboard
-      text: scholar
-      href: ""
     - icon: bank
       text: Instituição
       href: "https://www.unc.edu.ar/"
+    - icon: person-badge
+      text: ORCID
+      href: "https://orcid.org/0000-0003-2040-7038"
 ---
 
 ```{=html}
@@ -46,3 +43,18 @@ about:
 ### Atuação no Projeto
 
 Estudo conjuntos com o IPEN no uso de tecnologias assistidas por luz para caracterização e terapia de doença de Chagas e Leishmania.
+
+<!-- INTERAS:AUTO-START -->
+### Indicadores Bibliométricos (OpenAlex)
+
+- **Índice h:** 5 | **Índice i10:** 4 | **Citações:** 120 | **Obras indexadas:** 19
+
+### Publicações no INTERAS (6)
+
+- **2026** — [From crop waste to drug leads: enzymatic synthesis of cynaropicrin esters with promising leishmanicidal activity](/publicacoes/artigos/elso_from_2026.qmd) (*Sustainable Chemistry and Pharmacy*)
+- **2026** — [Furanocoumarin-rich extracts from Trichocline plicata as natural photosensitizers for the photodynamic inactivation of Leishmania amazonensis: Insights into ROS- and DNA-mediated mechanisms](/publicacoes/artigos/dimmer_furanocoumarin_2026.qmd) (*Journal of Photochemistry and Photobiology B: Biology*)
+- **2026** — [Parasite burden, genetic profiling and geographic distribution of Trypanosoma cruzi detected in chronic Chagas disease patients from Córdoba, Argentina](/publicacoes/artigos/lopez_parasite_2026.qmd) (*Acta Tropica*)
+- **2025** — [Photoinactivation of Leishmania amazonensis by Soranjidiol and white LED: Unraveling photodynamic and cell death mechanisms](/publicacoes/artigos/dimmer_photoinactivation_2025.qmd) (*Bioorganic Chemistry*)
+- **2023** — [Towards effective natural anthraquinones to mediate antimicrobial photodynamic therapy of cutaneous leishmaniasis](/publicacoes/artigos/dimmer_towards_2023.qmd) (*Photodiagnosis and Photodynamic Therapy*)
+- **2023** — [Development and Characterization of Pharmaceutical Systems Containing Rifampicin](/publicacoes/artigos/cordoba_development_2023.qmd) (*Pharmaceutics*)
+<!-- INTERAS:AUTO-END -->

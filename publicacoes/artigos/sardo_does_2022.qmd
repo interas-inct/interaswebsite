@@ -1,0 +1,29 @@
+---
+title: "Does Photobiomodulation Affects CK10 and CK14 in Oral Mucositis Radioinduced Repair?"
+date: 2022-12-09
+author:
+  - name: "Ariane Venzon da Naia Sardo"
+  - name: "Maíra Franco Andrade"
+  - name: "Anaeliza Figueiredo"
+  - name: "Flávia Cristina Perillo Rosin"
+  - name: "Luciana Côrrea"
+  - name: "Denise Maria Zezéll"
+abstract: >
+  The mechanisms of action of photobiomodulation (PBM) in oral mucositis (OM) are not completely elucidated. To enlighten the role of PBM in the evolution of epithelial maturity in OM ulcers, the present study evaluated the effect of PBM with red (λ) wavelength of 660 nanometers (nm) and infrared of 780 nm in radio-induced OM wounds on the tongue of rats, eight and twenty days after irradiation with single dose of 20 Gy. The percentage area corresponding to positive staining for cytokeratin 10 (CK10) and 14 (CK14) proteins was evaluated in the epithelial area of the lesions, using an immunohistochemical technique (IHC), 8 and 20 days after the induction of lesions, and compared with an untreated control group. CK10 was significantly more expressed in the group treated with 660 nm PBM. CK14 did not show quantitative differences between the groups evaluated. However, whereas in the groups treated with PBM, CK14 was already restricted to the basal layer of the epithelium, as expected in healthy epithelia, in control group it was also expressed in upper layers of the epithelium. In this work, PBM was able to improve epithelial maturity of the repaired OM wound, especially in the 660 nm group.
+categories: [Artigo]
+citation: 
+  container-title: "International Journal of Molecular Sciences"
+  volume: "23"
+  issue: "24"
+  doi: "10.3390/ijms232415611"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Does Photobiomodulation Affects CK10 and CK14 in Oral Mucositis Radioinduced Repair?</li>
+  </ol>
+</nav>
+```

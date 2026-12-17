@@ -1,0 +1,27 @@
+---
+title: "Prognostic significance of NOTCH1 in adenoid cystic carcinoma: a systematic review and meta-analysis"
+date: 2025-03-14
+author:
+  - name: "Isabela de Sousa Slivar"
+  - name: "Manoela Domingues Martins"
+  - name: "Leandro Luongo Matos"
+  - name: "Fábio Daumas Nunes"
+  - name: "Lauren Frenzel Schuch"
+  - name: "Vivian Petersen Wagner"
+categories: [Artigo]
+citation: 
+  container-title: "Oral Surgery Oral Medicine Oral Pathology and Oral Radiology"
+  volume: "139"
+  issue: "5"
+  doi: "10.1016/j.oooo.2025.01.635"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Prognostic significance of NOTCH1 in adenoid cystic carcinoma: a systematic review and meta-analysis</li>
+  </ol>
+</nav>
+```

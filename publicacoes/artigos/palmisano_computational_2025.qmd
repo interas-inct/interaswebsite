@@ -1,0 +1,27 @@
+---
+title: "Computational design of an improved photoswitchable psychedelic based on light absorption, membrane permeation and protein binding"
+date: 2025-09-18
+author:
+  - name: "Vito F. Palmisano"
+  - name: "Claudio Agnorelli"
+  - name: "Shirin Faraji"
+  - name: "Juan José Nogueira"
+abstract: >
+  Psychedelic compounds can induce rapid-acting and long-lasting antidepressant benefits. Understanding the role of their hallucinatory effects is crucial for shaping the future trajectory of antidepressant drug development. Photoswitchable compounds targeting the 5-HT2AR offer precise spatio-temporal control over the activation of different downstream pathways. In this work, we computationally discovered PQ-azo-N,N-DMT (34), a photoswitch with improved features compared to the previously synthesized azo-N,N-DMT (1). The new compound shows tight binding to the 5-HT2AR, retaining all important interactions of lysergic acid diethylamide (LSD), exhibits positive membrane permeability, and has a strong red-shifted absorption that would allow photocontrol in the visible spectrum.
+categories: [Artigo]
+citation: 
+  container-title: "Physical Chemistry Chemical Physics"
+  volume: "27"
+  issue: "36"
+  doi: "10.1039/d5cp01252j"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Computational design of an improved photoswitchable psychedelic based on light absorption, membrane permeation and protein binding</li>
+  </ol>
+</nav>
+```

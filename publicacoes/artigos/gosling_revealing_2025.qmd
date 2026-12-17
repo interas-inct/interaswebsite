@@ -1,0 +1,34 @@
+---
+title: "Revealing Prostate Calcification Heterogeneity through Their Elemental Distribution"
+date: 2025-07-07
+author:
+  - name: "Sarah B. Gosling"
+  - name: "Emily L. Arnold"
+  - name: "Lois Adams"
+  - name: "Paul Cool"
+  - name: "Kalotina Geraki"
+  - name: "Mark Kitchen"
+  - name: "Iain Douglas Lyburn"
+  - name: "Keith D. Rogers"
+  - name: "Tim Snow"
+  - name: "Nicholas Stone"
+  - name: "Charlene Greenwood"
+abstract: >
+  Calcifications across the body offer snapshots of the surrounding ionic environment at the time of their formation. Links between prostate calcification chemistry and cancer are becoming of increasing interest, particularly in identifying biomarkers for disease. This study utilizes X-ray fluorescence mapping of 72 human prostate calcifications, measured at the I18 beamline at the Diamond Light Source, to determine the links between calcifications and their environment. This paper offers the first investigation of the elemental heterogeneity of prostate calcifications, demonstrating lower relative levels of minor elements at the calcification center compared to the edge but higher levels of zinc. Importantly, this study uniquely presents links between average Fe, Cr, Mn, Cu, and Ni ratios and grade Group (a classification system for urological tumors, specifically for prostate cancer), highlighting a potential avenue of exploration for biomarkers in prostate calcifications.
+categories: [Artigo]
+citation: 
+  container-title: "Chemical & Biomedical Imaging"
+  volume: "3"
+  issue: "12"
+  doi: "10.1021/cbmi.5c00050"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Revealing Prostate Calcification Heterogeneity through Their Elemental Distribution</li>
+  </ol>
+</nav>
+```

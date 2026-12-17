@@ -2,27 +2,25 @@
 title: "CD39 regulates P2RX7-mediated lung necrotic lesions in severe experimental tuberculosis"
 date: 2026-03-01
 author:
-  - name: Almeida-Santos, Gislane
-  - name: Santiago-Carvalho, Igor
-  - name: Almeida, Fabrício Moreira
-  - name: Barbosa Bomfim, Caio César
-  - name: Santos E Silva, Juan Carlo
-  - name: Cantarini, Deborah Giovanna
-  - name: Silva, Camila Ramos
-  - name: Ribeiro, Martha Simões
-  - name: Do Nascimento, Rogério Silva
-  - name: De Gois Macedo, Bruna
-  - name: Lisboa Raeder, Paulo Henrique
-  - name: Teixeira-Xavier Junior, Joaquim
-  - name: Alvarez, José Maria
-  - name: Hirata, Mario Hiroyuki
-  - name: Coutinho-Silva, Robson
-  - name: Robson, Simon C.
-  - name: Amaral, Eduardo Pinheiro
-  - name: Lasunskaia, Elena
-  - name: D’Império Lima, Maria Regina
-abstract: > 
-  Resumo não disponível.
+  - name: "Gislane Almeida-Santos"
+  - name: "Igor Santiago-Carvalho"
+  - name: "Fabrício Moreira Almeida"
+  - name: "Caio César Barbosa Bomfim"
+  - name: "Juan Carlo Santos E Silva"
+  - name: "Deborah Giovanna Cantarini"
+  - name: "Camila Ramos Silva"
+  - name: "Martha Simões Ribeiro"
+  - name: "Rogério Silva Do Nascimento"
+  - name: "Bruna De Gois Macedo"
+  - name: "Paulo Henrique Lisboa Raeder"
+  - name: "Joaquim Teixeira-Xavier Junior"
+  - name: "José Maria Alvarez"
+  - name: "Mario Hiroyuki Hirata"
+  - name: "Robson Coutinho-Silva"
+  - name: "Simon C. Robson"
+  - name: "Eduardo Pinheiro Amaral"
+  - name: "Elena Lasunskaia"
+  - name: "Maria Regina D’Império Lima"
 categories: [Artigo]
 citation: 
   container-title: "Mucosal Immunology"

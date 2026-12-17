@@ -1,0 +1,67 @@
+---
+title: "The Golden Age of Thermally Activated Delayed Fluorescence Materials: Design and Exploitation"
+date: 2024-12-12
+author:
+  - name: "John Marques dos Santos"
+  - name: "David Hall"
+  - name: "Biju Basumatary"
+  - name: "Megan Amy Bryden"
+  - name: "Dongyang Chen"
+  - name: "Praveen Choudhary"
+  - name: "Thomas A. Comerford"
+  - name: "Ettore Crovini"
+  - name: "Andrew Danos"
+  - name: "Joydip De"
+  - name: "Stefan Diesing"
+  - name: "Mahni Fatahi"
+  - name: "Máire Griffin"
+  - name: "Abhishek Kumar Gupta"
+  - name: "Hassan Hafeez"
+  - name: "Lea Hämmerling"
+  - name: "Emily L. Hanover"
+  - name: "Janine Haug"
+  - name: "Tabea Heil"
+  - name: "Durai Karthik"
+  - name: "Shiv Kumar"
+  - name: "Oliver Lee"
+  - name: "Haoyang Li"
+  - name: "Fabien Lucas"
+  - name: "Campbell F. R. Mackenzie"
+  - name: "Aminata Mariko"
+  - name: "Tomas Matulaitis"
+  - name: "Francis Millward"
+  - name: "Yoann Olivier"
+  - name: "Quan Qi"
+  - name: "Ifor D. W. Samuel"
+  - name: "Nidhi Sharma"
+  - name: "Changfeng Si"
+  - name: "Leander Spierling"
+  - name: "Pagidi Sudhakar"
+  - name: "Dianming Sun"
+  - name: "Eglė Tankelevičiūtė"
+  - name: "Michele Duarte Tonet"
+  - name: "Jingxiang Wang"
+  - name: "Tao Wang"
+  - name: "Sen Wu"
+  - name: "Yan Xu"
+  - name: "Le Zhang"
+  - name: "Eli Zysman‐Colman"
+abstract: >
+  Since the seminal report by Adachi and co-workers in 2012, there has been a veritable explosion of interest in the design of thermally activated delayed fluorescence (TADF) compounds, particularly as emitters for organic light-emitting diodes (OLEDs). With rapid advancements and innovation in materials design, the efficiencies of TADF OLEDs for each of the primary color points as well as for white devices now rival those of state-of-the-art phosphorescent emitters. Beyond electroluminescent devices, TADF compounds have also found increasing utility and applications in numerous related fields, from photocatalysis, to sensing, to imaging and beyond. Following from our previous review in 2017 ( Adv. Mater. 2017, 1605444), we here comprehensively document subsequent advances made in TADF materials design and their uses from 2017-2022. Correlations highlighted between structure and properties as well as detailed comparisons and analyses should assist future TADF materials development. The necessarily broadened breadth and scope of this review attests to the bustling activity in this field. We note that the rapidly expanding and accelerating research activity in TADF material development is indicative of a field that has reached adolescence, with an exciting maturity still yet to come.
+categories: [Artigo]
+citation: 
+  container-title: "Chemical Reviews"
+  volume: "124"
+  issue: "24"
+  doi: "10.1021/acs.chemrev.3c00755"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">The Golden Age of Thermally Activated Delayed Fluorescence Materials: Design and Exploitation</li>
+  </ol>
+</nav>
+```

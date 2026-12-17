@@ -1,0 +1,29 @@
+---
+title: "Use of both the diode and Er : YAG lasers in esthetic crown lengthening with the aid of digitally guided dual technique: 3 years follow‐up"
+date: 2023-11-27
+author:
+  - name: "Carlos Guillermo Benítez"
+  - name: "Luciane Hiramatsu Azevedo"
+  - name: "Igor Sombra Silva"
+  - name: "Mirella de Oliveira Lima"
+  - name: "Fernanda Yoshiko Yanai"
+  - name: "Alexandre Hugo Llanos"
+abstract: >
+  OBJECTIVE: To explore the feasibility of the usage of digital guides in combination with low- and high-power lasers for the treatment of excessive gingival display, also known as 'gummy smile'. CLINICAL CONSIDERATIONS: Excessive gingival display due to altered passive eruption can affect patient's perception of their own esthetics and consequently have an impact on self-confidence. Therefore, the management of this condition should offer a predictable and stable long-lasting solution. To attain these objectives, digital planning emerges as a tool in optimizing the outcomes of crown lengthening surgery for this condition by enhancing precision through the use of surgical guides. Additionally, the usage of high- and low-powered lasers can provide a safe approach because of their tissue selective removal properties. CONCLUSIONS: The technique described showed satisfactory clinical results in the short- and long-term follow-up, leading to an improvement in patients' self-esteem. This approach integrates digital and laser technologies to deliver a surgical treatment characterized by precision, efficiency, and safety. CLINICAL SIGNIFICANCE: Digital dentistry has contributed to innovative dental procedures, as personalizing surgical guides for patients, assisting and guiding incisions of the gingival margins, as well as the extension of the osteotomy, during the procedures for increasing the clinical crown. Furthermore, smile esthetics are directly related to an individual's improved emotional and social quality of life.
+categories: [Artigo]
+citation: 
+  container-title: "Journal of Esthetic and Restorative Dentistry"
+  volume: "36"
+  issue: "5"
+  doi: "10.1111/jerd.13170"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Use of both the diode and Er : YAG lasers in esthetic crown lengthening with the aid of digitally guided dual technique: 3 years follow‐up</li>
+  </ol>
+</nav>
+```

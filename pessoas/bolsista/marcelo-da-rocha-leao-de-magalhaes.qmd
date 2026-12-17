@@ -14,9 +14,6 @@ about:
     - icon: link
       text: Lattes
       href: "http://lattes.cnpq.br/8935154311909224"
-    - icon: mortarboard
-      text: scholar
-      href: ""
     - icon: bank
       text: Instituição
       href: "https://www.gov.br/crcnne/pt-br"
@@ -46,3 +43,9 @@ about:
 ### Atuação no Projeto
 
 Implementação do biotério de experimentação; definição dos protocolos de imageamento molecular por Micro-PET/CT
+
+<!-- INTERAS:AUTO-START -->
+### Publicações no INTERAS (1)
+
+- **2023** — [Radônio-222 indoor e associação com risco de câncer de pulmão na Região Metropolitana de Recife, Brasil](/publicacoes/artigos/ramos_radonio-222_2023.qmd) (*Revista Brasileira Multidisciplinar*)
+<!-- INTERAS:AUTO-END -->

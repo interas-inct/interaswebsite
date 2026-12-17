@@ -1,0 +1,32 @@
+---
+title: "A cross species thermoelectric and spatiotemporal analysis of alternans in live explanted hearts using dual voltage-calcium fluorescence optical mapping"
+date: 2024-06-01
+author:
+  - name: "Anna Crispino"
+  - name: "Alessandro Loppini"
+  - name: "Ilija Uzelac"
+  - name: "Shahriar Iravanian"
+  - name: "Neal Kumar Bhatia"
+  - name: "Michael A. Burke"
+  - name: "Simonetta Filippi"
+  - name: "Flavio H. Fenton"
+  - name: "Alessio Gizzi"
+abstract: >
+  Objective. Temperature plays a crucial role in influencing the spatiotemporal dynamics of the heart. Electrical instabilities due to specific thermal conditions typically lead to early period-doubling bifurcations and beat-to-beat alternans. These pro-arrhythmic phenomena manifest in voltage and calcium traces, resulting in compromised contractile behaviors. In such intricate scenario, dual optical mapping technique was used to uncover unexplored multi-scale and nonlinear couplings, essential for early detection and understanding of cardiac arrhythmia.Approach.We propose a methodological analysis of synchronized voltage-calcium signals for detecting alternans, restitution curves, and spatiotemporal alternans patterns under different thermal conditions, based on integral features calculation. To validate our approach, we conducted a cross-species investigation involving rabbit and guinea pig epicardial ventricular surfaces and human endocardial tissue under pacing-down protocols. Main results. We show that the proposed integral feature, as the area under the curve, could be an easily applicable indicator that may enhance the predictability of the onset and progression of cardiac alternans. Insights into spatiotemporal correlation analysis of characteristic spatial lengths across different heart species were further provided.Significance.Exploring cross-species thermoelectric features contributes to understanding temperature-dependent proarrhythmic regimes and their implications on coupled spatiotemporal voltage-calcium dynamics. The findings provide preliminary insights and potential strategies for enhancing arrhythmia detection and treatment.
+categories: [Artigo]
+citation: 
+  container-title: "Physiological Measurement"
+  volume: "45"
+  issue: "6"
+  doi: "10.1088/1361-6579/ad4e8f"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">A cross species thermoelectric and spatiotemporal analysis of alternans in live explanted hearts using dual voltage-calcium fluorescence optical mapping</li>
+  </ol>
+</nav>
+```

@@ -2,15 +2,13 @@
 title: "Advances in Metallic-Based Localized Surface Plasmon Sensors for Enhanced Tropical Disease Detection: A Comprehensive Review"
 date: 2024-08-01
 author:
-  - name: Farooq, Sajid
-  - name: Zezell, Denise Maria
-abstract: > 
-  Resumo não disponível.
+  - name: "Sajid Farooq"
+  - name: "Denise Maria Zezell"
 categories: [Artigo]
 citation: 
   container-title: "Plasmonics"
-  volume: 19
-  issue: 4
+  volume: "19"
+  issue: "4"
   doi: "10.1007/s11468-023-02109-z"
 ---
 

@@ -1,0 +1,29 @@
+---
+title: "Visible light communication using thermally activated delayed fluorescent OLEDs"
+date: 2025-07-02
+author:
+  - name: "Liam G. King"
+  - name: "Behnaz Majlesein"
+  - name: "Isaac N. O. Osahon"
+  - name: "Kou Yoshida"
+  - name: "Harald Haas"
+  - name: "Ifor D. W. Samuel"
+abstract: >
+  Thermally activated delayed fluorescent (TADF) materials are appealing due to their ability to make efficient organic light-emitting diodes (OLEDs). In this study, we develop TADF OLEDs for visible light communication (VLC) and show that devices using the TADF emitter 1,2,3,5-tetrakis(carbazol-9-yl)-4,6-dicyanobenzene (4CzIPN) can achieve a data rate of 54 Mbps over a 2 m VLC link. To enhance the bandwidth and data rate, we then developed TADF-sensitized fluorescent (hyperfluorescent) OLEDs. Using the fluorescent material 5,10,15,20-tetraphenylbisbenz[5,6]indeno[1,2,3-cd:1′,2′,3′-lm]perylene (DBP) as the terminal emitter, we achieve a data rate of 102 Mbps, which is much higher than the 10 Mbps reported for a phosphorescent OLED. Our results show that TADF and hyperfluorescent OLEDs are suitable for optical wireless communication, as the delayed fluorescence was found not to limit the data rate. This is particularly relevant for VLC applications requiring higher efficiency than fluorescent OLEDs can provide, such as lighting and displays.
+categories: [Artigo]
+citation: 
+  container-title: "Device"
+  volume: "3"
+  issue: "9"
+  doi: "10.1016/j.device.2025.100835"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Visible light communication using thermally activated delayed fluorescent OLEDs</li>
+  </ol>
+</nav>
+```

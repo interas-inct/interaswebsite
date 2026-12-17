@@ -1,0 +1,24 @@
+---
+title: "Molecular Basis of Isomer-Dependent Odorant Binding to the Human Olfactory Receptor OR1A1"
+date: 2026-12-07
+author:
+  - name: "Cuadrado-Benavent Beatriz"
+  - name: "David Ferro‐Costas"
+  - name: "Juan José Nogueira"
+abstract: >
+  Understanding the molecular mechanisms underlying odorant recognition by olfactory receptors (ORs) is essential for elucidating the molecular basis of olfaction. In this computational work, we investigate the binding of three structurally related terpene odorants, namely geraniol, nerol, and linalool, to the human OR1A1 with the aim of understanding how differences in molecular structure influence protein-ligand interactions. We perform molecular docking simulations to identify potential binding poses, which are subsequently evaluated by molecular dynamics (MD) simulations in a membrane-solvated medium to assess their stability over time. Furthermore, binding free energies are calculated using the molecular mechanics/generalized Born surface area (MM/GBSA) and complemented by non-covalent interaction (NCI) analysis. Analysis of the MD trajectories revealed distinct binding behaviors among the odorants. All geraniol conformations dissociated away from the active site during the MD simulations, while specific conformations of nerol and linalool remained within or near the pocket, highlighting the importance of isomerism and conformational variability in odorant recognition. Linalool demonstrated the most favorable affinity with an estimated binding energy of -25 kcal/mol, similar to values reported for other odorant–receptor systems. Both MM/GBSA energy decomposition and NCI analysis identified van der Waals interactions as the predominant stabilizing contribution.
+categories: [Artigo]
+citation: 
+  container-title: "Zenodo (CERN European Organization for Nuclear Research)"
+  doi: "10.5281/zenodo.24917477"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Molecular Basis of Isomer-Dependent Odorant Binding to the Human Olfactory Receptor OR1A1</li>
+  </ol>
+</nav>
+```

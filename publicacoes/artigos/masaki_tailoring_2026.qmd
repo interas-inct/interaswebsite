@@ -1,0 +1,44 @@
+---
+title: "Tailoring Fusion Proteins for Interfacial Nanoparticle Functionalization: Toward Fluorescence-Guided Imaging"
+date: 2026-10-13
+author:
+  - name: "Ryu Masaki"
+  - name: "Julia Teixeira Lucena"
+  - name: "Maritza Araújo Todo Bom"
+  - name: "Isabela Pereira Dias"
+  - name: "Mariana Vodiani"
+  - name: "Giovanna Furman"
+  - name: "Joslaine Jacumazo"
+  - name: "Rilton Alves de Freitas"
+  - name: "Guinther Kellerman"
+  - name: "Maísa Colodel"
+  - name: "Luiz Henrique Portela Faria"
+  - name: "Gabriela Casani Cardoso"
+  - name: "Edneia Amancio de Souza Ramos"
+  - name: "Lindomar J. C. Albuquerque"
+  - name: "Genilza da Silva Mello"
+  - name: "Camila de Almeida Salvego"
+  - name: "Breno Castello Branco Beirão"
+  - name: "Edileusa M. Gerhardt"
+  - name: "Emanuel Maltempi de Souza"
+  - name: "Marcelo Müller‐Santos"
+  - name: "Guilherme Fadel Picheth"
+abstract: >
+  Fusion proteins are specially designed molecules created by linking two or more peptides that were originally encoded by separate DNA sequences. To improve control of protein adsorption on poly-(3-hydroxybutyrate) (PHB) surfaces, we developed fusion proteins comprising a polyester substrate-binding domain (SBD) fused to superfolder green fluorescent protein (sfGFP). The subunits were connected via flexible (GGGGS)n or rigid (EAAAK)n linkers with n = 1, 2, or 4. The PHB immobilization efficiency provided by these fusion proteins was extensively evaluated on microparticles and nanoparticles by using various surface-sensitive techniques. Accordingly, constructs linked by rigid sequences with n = 2 and n = 4 exhibited higher PHB adsorption capability. This suggests that reduced interdomain conformational freedom may favor configurations compatible with SBD-mediated interaction with the PHB interface. The stable association of the constructs with PHB nanoparticles enabled fluorescence-based tracking during cellular uptake experiments. The spatial orientation and polyester-binding ability conferred by such constructs via a facile, mild, and persistent association process might represent a significant biotechnological advance in the development of advanced nanosystems sensitive to fluorescence imaging.
+categories: [Artigo]
+citation: 
+  container-title: "ACS Omega"
+  volume: "11"
+  issue: "42"
+  doi: "10.1021/acsomega.6c09485"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Tailoring Fusion Proteins for Interfacial Nanoparticle Functionalization: Toward Fluorescence-Guided Imaging</li>
+  </ol>
+</nav>
+```

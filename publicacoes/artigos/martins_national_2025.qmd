@@ -2,19 +2,17 @@
 title: "National trends in laryngectomy and the influence of hospital volume on short-term outcomes in Brazil: A 16-year cross-sectional analysis"
 date: 2025-11-01
 author:
-  - name: Martins, Rafael Filipe Dal Ben
-  - name: Quirino, Bruna Andressa
-  - name: Matos, Leandro Luongo
-  - name: Teivelis, Marcelo Passos
-  - name: Wolosker, Nelson
-  - name: Leite, Ana Kober Nogueira
-abstract: > 
-  Resumo não disponível.
+  - name: "Rafael Filipe Dal Ben Martins"
+  - name: "Bruna Andressa Quirino"
+  - name: "Leandro Luongo Matos"
+  - name: "Marcelo Passos Teivelis"
+  - name: "Nelson Wolosker"
+  - name: "Ana Kober Nogueira Leite"
 categories: [Artigo]
 citation: 
   container-title: "Brazilian Journal of Otorhinolaryngology"
-  volume: 91
-  issue: 6
+  volume: "91"
+  issue: "6"
   doi: "10.1016/j.bjorl.2025.101659"
 ---
 

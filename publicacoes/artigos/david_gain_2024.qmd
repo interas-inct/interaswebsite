@@ -1,0 +1,55 @@
+---
+title: "Gain-of-function human UNC93B1 variants cause systemic lupus erythematosus and chilblain lupus"
+date: 2024-06-13
+author:
+  - name: "Clémence David"
+  - name: "Carlos A. Arango-Franco"
+  - name: "Mihaly Badonyi"
+  - name: "Julien Fouchet"
+  - name: "Gillian Rice"
+  - name: "Blaise Didry‐Barca"
+  - name: "Lucie Maisonneuve"
+  - name: "Luís Seabra"
+  - name: "Robin Kechiche"
+  - name: "Cécile Masson"
+  - name: "Aurélie Cobat"
+  - name: "Laurent Abel"
+  - name: "Estelle Talouarn"
+  - name: "Vivien Béziat"
+  - name: "Caroline Deswarte"
+  - name: "Katie Livingstone"
+  - name: "Carle F. Paul"
+  - name: "Gulshan Malik"
+  - name: "Alison Ross"
+  - name: "Jane Adam"
+  - name: "Jo Walsh"
+  - name: "Sathish Kumar"
+  - name: "Damien Bonnet"
+  - name: "Christine Bodemer"
+  - name: "Brigitte Bader‐Meunier"
+  - name: "Joseph A. Marsh"
+  - name: "Jean‐Laurent Casanova"
+  - name: "Yanick Joseph Crow"
+  - name: "Bénédicte Manoury"
+  - name: "Marie‐Louise Frémond"
+  - name: "Jonathan Bohlen"
+  - name: "Alice Lepelley"
+abstract: >
+  UNC93B1 is a transmembrane domain protein mediating the signaling of endosomal Toll-like receptors (TLRs). We report five families harboring rare missense substitutions (I317M, G325C, L330R, R466S, and R525P) in UNC93B1 causing systemic lupus erythematosus (SLE) or chilblain lupus (CBL) as either autosomal dominant or autosomal recessive traits. As for a D34A mutation causing murine lupus, we recorded a gain of TLR7 and, to a lesser extent, TLR8 activity with the I317M (in vitro) and G325C (in vitro and ex vivo) variants in the context of SLE. Contrastingly, in three families segregating CBL, the L330R, R466S, and R525P variants were isomorphic with respect to TLR7 activity in vitro and, for R525P, ex vivo. Rather, these variants demonstrated a gain of TLR8 activity. We observed enhanced interaction of the G325C, L330R, and R466S variants with TLR8, but not the R525P substitution, indicating different disease mechanisms. Overall, these observations suggest that UNC93B1 mutations cause monogenic SLE or CBL due to differentially enhanced TLR7 and TLR8 signaling.
+categories: [Artigo]
+citation: 
+  container-title: "The Journal of Experimental Medicine"
+  volume: "221"
+  issue: "8"
+  doi: "10.1084/jem.20232066"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Gain-of-function human UNC93B1 variants cause systemic lupus erythematosus and chilblain lupus</li>
+  </ol>
+</nav>
+```

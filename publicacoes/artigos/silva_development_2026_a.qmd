@@ -1,0 +1,26 @@
+---
+title: "Development and dosimetric characterization of LiBaPO4:Eu phosphor synthesized via sol-gel route"
+date: 2026-06-08
+author:
+  - name: "Anderson M.B. Silva"
+  - name: "Daniela A. Hora"
+  - name: "Danilo Oliveira Junot"
+  - name: "Linda V.E. Caldas"
+  - name: "Divanízia N. Souza"
+  - name: "MS Rezende"
+categories: [Artigo]
+citation: 
+  container-title: "Radiation Physics and Chemistry"
+  volume: "248"
+  doi: "10.1016/j.radphyschem.2026.114131"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Development and dosimetric characterization of LiBaPO4:Eu phosphor synthesized via sol-gel route</li>
+  </ol>
+</nav>
+```

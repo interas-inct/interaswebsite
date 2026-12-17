@@ -1,0 +1,29 @@
+---
+title: "Extracellular Vesicle-Associated miR-126-3p and miR-144-3p Reflect Vascular Injury in CKD"
+date: 2026-10-01
+author:
+  - name: "Regiane Stafim da Cunha"
+  - name: "Guilherme Miniskiskosky"
+  - name: "Carolina Amaral Bueno Azevedo"
+  - name: "Paulo Cézar Gregório"
+  - name: "Maria Vitória Guimarães del Amo"
+  - name: "Vitória Povala Theisen"
+  - name: "Thyago Proença de Moraes"
+  - name: "Andréa Emília Marques Stinghen"
+categories: [Artigo]
+citation: 
+  container-title: "Journal of the American Society of Nephrology"
+  volume: "37"
+  issue: "10S"
+  doi: "10.1681/asn.2026esyyj6f2"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Extracellular Vesicle-Associated miR-126-3p and miR-144-3p Reflect Vascular Injury in CKD</li>
+  </ol>
+</nav>
+```

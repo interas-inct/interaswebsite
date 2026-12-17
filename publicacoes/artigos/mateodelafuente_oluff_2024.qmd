@@ -1,0 +1,23 @@
+---
+title: "OLUFF: a novel set of ground and excited state force field parameters of the emitting oxyluciferin species"
+date: 2024-11-13
+author:
+  - name: "Henar Mateo‐delaFuente"
+  - name: "Juan José Nogueira"
+categories: [Artigo]
+citation: 
+  container-title: "Photochemical & Photobiological Sciences"
+  volume: "23"
+  issue: "12"
+  doi: "10.1007/s43630-024-00654-y"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">OLUFF: a novel set of ground and excited state force field parameters of the emitting oxyluciferin species</li>
+  </ol>
+</nav>
+```

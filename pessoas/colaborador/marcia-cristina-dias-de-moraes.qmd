@@ -14,12 +14,12 @@ about:
     - icon: link
       text: Lattes
       href: "http://lattes.cnpq.br/6125991234101338"
-    - icon: mortarboard
-      text: scholar
-      href: ""
     - icon: bank
       text: Instituição
       href: "https://www.ceso.edu.br/"
+    - icon: person-badge
+      text: ORCID
+      href: "https://orcid.org/0000-0002-0820-9920"
 ---
 
 ```{=html}
@@ -46,3 +46,24 @@ Laserterapia, Clínica Odontológica, Analgesia Gasosa
 ### Atuação no Projeto
 
 Empregar em ambiente ambulatorial e/ou hospitalar, lasers em alta e baixa intensidade e a terapia fotodinâmica antimicrobiana (aPDT) em processos infecciosos na cavidade oral; manejo de osteonecrose dos maxilares e descontaminação pré-cirúrgica nas estruturas ósseas orais; infecções oportunistas em pacientes oncológicos e pacientes com necessidades especiais. Empregar a tomografia por coerência óptica (OCT) para avaliar as alterações em tecidos orais provenientes de tratamento oncológico e em diferentes patologias, em tecidos moles e duros na cavidade oral.
+
+<!-- INTERAS:AUTO-START -->
+### Indicadores Bibliométricos (OpenAlex)
+
+- **Índice h:** 4 | **Índice i10:** 3 | **Citações:** 90 | **Obras indexadas:** 26
+
+### Publicações no INTERAS (12)
+
+- **2026** — [Deep learning-based detection of hematological elements in canine and feline blood smears using YOLOv8 and cross-validation analysis](/publicacoes/artigos/souza_deep_2026.qmd) (*Journal of Critical Care*)
+- **2026** — [Machine Learning for Predicting Malignant Transformation in Actinic Cheilitis: A Prognostic Support System Based on Demographic and Clinical Descriptors](/publicacoes/artigos/correianeto_machine_2026.qmd) (*Journal of Oral Pathology & Medicine*)
+- **2025** — [USO DA APDT NO TRATAMENTO ENDODÔNTICO DE DENTE COM LESÃO PERIRRADICULAR EXTENSA: RELATO DE CASO](/publicacoes/artigos/madeira_apdt_2025.qmd) (*Cadernos de Odontologia do Unifeso*)
+- **2025** — [INTEGRAÇÃO DO CIRURGIÃO DENTISTA EM AMBIENTE HOSPITALAR: IMPORTÂNCIA DA IMPLEMENTAÇÃO DE UM PROTOCOLO DE HIGIENE ORAL PADRONIZADO EM UTI/CTI](/publicacoes/artigos/cordeiro_integracao_2025.qmd) (*Cadernos de Odontologia do Unifeso*)
+- **2024** — [USO DO LASER DE ALTA POTÊNCIA NA CORREÇÃO DO AUMENTO GENGIVAL: RELATO DE CASO](/publicacoes/artigos/defante_uso_2024.qmd) (*Cadernos de Odontologia*)
+- **2024** — [RESPONSABILIDADE DO CIRURGIÃO-DENTISTA FRENTE AO DIAGNÓSTICO DO ABUSO SEXUAL INFANTOJUVENIL](/publicacoes/artigos/fernandes_responsabilidade_2024.qmd) (*Cadernos de Odontologia*)
+- **2024** — [LASERTERAPIA DIANTE DO CONTROLE DA DOR E DOS PROCESSOS INFLAMATÓRIOS](/publicacoes/artigos/da_rocha_laserterapia_2024.qmd) (*Cadernos de Odontologia do UNIFESO*)
+- **2024** — [FRENECTOMIA LINGUAL COM LASER DE ALTA POTÊNCIA EM PACIENTE COM TRANSTORNO DO ESPECTRO AUTISTA - RELATO DE CASO](/publicacoes/artigos/abreu_frenectomia_2024.qmd) (*Cadernos de Odontologia*)
+- **2024** — [CORRELAÇÃO ENTRE BRUXISMO E ANSIEDADE NA PANDEMIA DO COVID-19](/publicacoes/artigos/brasil_correlacao_2024.qmd) (*Cadernos de Odontologia*)
+- **2024** — [APNEIA COMO FATOR DE RISCO PARA O BRUXISMO DO SONO](/publicacoes/artigos/ramos_apneia_2024.qmd) (*Cadernos de Odontologia*)
+- **2024** — [A IMPORTÂNCIA DO TRATAMENTO ODONTOLÓGICOS EM PACIENTES SOB CUIDADOS PALIATIVOS](/publicacoes/artigos/alves_importancia_2024.qmd) (*Cadernos de Odontologia*)
+- **2024** — [A ABORDAGEM CIRÚRGICA NO TRATAMENTO DA OSTEORRADIONECROSE](/publicacoes/artigos/caldas_abordagem_2024.qmd) (*Cadernos de Odontologia*)
+<!-- INTERAS:AUTO-END -->

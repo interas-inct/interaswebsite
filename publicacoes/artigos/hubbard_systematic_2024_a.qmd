@@ -1,0 +1,27 @@
+---
+title: "A systematic scoping review exploring the role of artificial intelligence in optimising specimen mammography diagnostic accuracy for margin analysis for breast conserving surgery"
+date: 2024-05-01
+author:
+  - name: "Thomas J. E. Hubbard"
+  - name: "Ola Shams"
+  - name: "Ben Gardner"
+  - name: "Finley J. Gibson"
+  - name: "Sareh Rowlands"
+  - name: "Tim J. Harries"
+  - name: "Nicholas Stone"
+categories: [Artigo]
+citation: 
+  container-title: "European Journal of Surgical Oncology"
+  volume: "50"
+  doi: "10.1016/j.ejso.2024.108108"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">A systematic scoping review exploring the role of artificial intelligence in optimising specimen mammography diagnostic accuracy for margin analysis for breast conserving surgery</li>
+  </ol>
+</nav>
+```

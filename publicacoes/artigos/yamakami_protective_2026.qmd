@@ -1,0 +1,28 @@
+---
+title: "Protective and remineralizing effects of an experimental chitosan hydrogel loaded with amine-functionalized nanohydroxyapatite on dentin erosion: an in vitro GERD model"
+date: 2026-12-07
+author:
+  - name: "Shelyn Akari Yamakami"
+  - name: "Juliana Jendiroba Faraoni"
+  - name: "Christian Tolentino Dominguez"
+  - name: "Diego Ronaldo Thomaz Sampaio"
+  - name: "Adriana Pigozzo Manso"
+  - name: "Luciano Bachmann"
+  - name: "Ricardo Marins de Carvalho"
+  - name: "Regina Guenka Palma-Dibb"
+categories: [Artigo]
+citation: 
+  container-title: "Materials Chemistry and Physics"
+  volume: "374"
+  doi: "10.1016/j.matchemphys.2026.133421"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Protective and remineralizing effects of an experimental chitosan hydrogel loaded with amine-functionalized nanohydroxyapatite on dentin erosion: an in vitro GERD model</li>
+  </ol>
+</nav>
+```

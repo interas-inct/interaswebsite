@@ -2,17 +2,15 @@
 title: "Changes to the configuration of angiography equipment to reduce exposure to ionizing radiation in FGI procedures"
 date: 2025-12-01
 author:
-  - name: Da Silva Jornada, Tiago
-  - name: Campos, Laélia
-  - name: Santos, Esdras
-  - name: Leyton, Fernando
-  - name: Souza, Divanízia N.
-abstract: > 
-  Resumo não disponível.
+  - name: "Tiago Da Silva Jornada"
+  - name: "Laélia Campos"
+  - name: "Esdras Santos"
+  - name: "Fernando Leyton"
+  - name: "Divanízia N. Souza"
 categories: [Artigo]
 citation: 
   container-title: "Applied Radiation and Isotopes"
-  volume: 226
+  volume: "226"
   doi: "10.1016/j.apradiso.2025.112141"
 ---
 

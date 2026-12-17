@@ -2,31 +2,29 @@
 title: "Detection of serum biomarkers of HPV-16 driven oropharynx and oral cavity cancer in Brazil"
 date: 2024-02-01
 author:
-  - name: Sichero, Laura
-  - name: Gonçalves, Milena Giulia
-  - name: Bettoni, Fabiana
-  - name: Coser, Elisangela Monteiro
-  - name: Mota, Giana
-  - name: Nunes, Rafaella A.L.
-  - name: Mercante, Ana Maria Da Cunha
-  - name: Natalino, Renato
-  - name: Uno, Miyuki
-  - name: Ferreira Alves, Maria José
-  - name: Matos, Leandro Luongo
-  - name: Kowalski, Luiz Paulo
-  - name: Kulcsar, Marco Aurélio Vamondes
-  - name: De Alvarenga, Gustavo Fernandes
-  - name: Höfler, Daniela
-  - name: Schroeder, Lea
-  - name: Waterboer, Tim
-  - name: Tommasino, Massimo
-  - name: Villa, Luisa Lina
-abstract: > 
-  Resumo não disponível.
+  - name: "Laura Sichero"
+  - name: "Milena Giulia Gonçalves"
+  - name: "Fabiana Bettoni"
+  - name: "Elisangela Monteiro Coser"
+  - name: "Giana Mota"
+  - name: "Rafaella A.L. Nunes"
+  - name: "Ana Maria Da Cunha Mercante"
+  - name: "Renato Natalino"
+  - name: "Miyuki Uno"
+  - name: "Maria José Ferreira Alves"
+  - name: "Leandro Luongo Matos"
+  - name: "Luiz Paulo Kowalski"
+  - name: "Marco Aurélio Vamondes Kulcsar"
+  - name: "Gustavo Fernandes De Alvarenga"
+  - name: "Daniela Höfler"
+  - name: "Lea Schroeder"
+  - name: "Tim Waterboer"
+  - name: "Massimo Tommasino"
+  - name: "Luisa Lina Villa"
 categories: [Artigo]
 citation: 
   container-title: "Oral Oncology"
-  volume: 149
+  volume: "149"
   doi: "10.1016/j.oraloncology.2023.106676"
 ---
 

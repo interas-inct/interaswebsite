@@ -2,24 +2,22 @@
 title: "Accessing the Health Risk of Ingestion of Surface Water from Lucrécia and Parelhas Dams in Northeast Brazil Using the Sentinel Organism Drosophila melanogaster"
 date: 2024-01-01
 author:
-  - name: Do Nascimento-Silva, Charles
-  - name: Do Carmo-Neto, Edson Francisco
-  - name: De Santana, Samuel Lima
-  - name: De Amorim, Erima Maria
-  - name: De Oliveira, Rafaela Alves
-  - name: De Amaral, Deric Soares
-  - name: Costa, Matheus Andrade Rocha
-  - name: Do Nascimento, Alesxandro Francisco
-  - name: Dos Santos, Robson Alves
-  - name: De França, Elvis Joacir
-  - name: Rohde, Claudia
-abstract: > 
-  Resumo não disponível.
+  - name: "Charles Do Nascimento-Silva"
+  - name: "Edson Francisco Do Carmo-Neto"
+  - name: "Samuel Lima De Santana"
+  - name: "Erima Maria De Amorim"
+  - name: "Rafaela Alves De Oliveira"
+  - name: "Deric Soares De Amaral"
+  - name: "Matheus Andrade Rocha Costa"
+  - name: "Alesxandro Francisco Do Nascimento"
+  - name: "Robson Alves Dos Santos"
+  - name: "Elvis Joacir De França"
+  - name: "Claudia Rohde"
 categories: [Artigo]
 citation: 
   container-title: "Bulletin of Environmental Contamination and Toxicology"
-  volume: 112
-  issue: 1
+  volume: "112"
+  issue: "1"
   doi: "10.1007/s00128-023-03838-x"
 ---
 

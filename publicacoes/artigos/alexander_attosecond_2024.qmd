@@ -1,0 +1,61 @@
+---
+title: "Attosecond impulsive stimulated X-ray Raman scattering in liquid water"
+date: 2024-09-25
+author:
+  - name: "Oliver Alexander"
+  - name: "Felix Egun"
+  - name: "Laura Rego"
+  - name: "Ana Martinez Gutierrez"
+  - name: "Douglas Garratt"
+  - name: "Gustavo Cárdenas"
+  - name: "Juan José Nogueira"
+  - name: "Jacob P. Lee"
+  - name: "Kaixiang Zhao"
+  - name: "Ru‐Pan Wang"
+  - name: "David Ayuso"
+  - name: "Jonathan C. T. Barnard"
+  - name: "Sandra Beauvarlet"
+  - name: "P. H. Bucksbaum"
+  - name: "David Cesar"
+  - name: "Ryan Coffee"
+  - name: "Joseph Duris"
+  - name: "L. J. Frasinski"
+  - name: "Nils Huse"
+  - name: "Katarzyna M. Kowalczyk"
+  - name: "Kirk A. Larsen"
+  - name: "Mary Matthews"
+  - name: "Shaul Mukamel"
+  - name: "Jordan T. O’Neal"
+  - name: "Thomas J. Penfold"
+  - name: "Emily Thierstein"
+  - name: "John W. G. Tisch"
+  - name: "James R. Turner"
+  - name: "Joshua Vogwell"
+  - name: "Taran Driver"
+  - name: "N. Berrah"
+  - name: "Ming‐Fu Lin"
+  - name: "Georgi L. Dakovski"
+  - name: "Stefan Moeller"
+  - name: "James Patrick Cryan"
+  - name: "Agostino Marinelli"
+  - name: "Antonio Picón"
+  - name: "J. P. Marangos"
+abstract: >
+  We report the measurement of impulsive stimulated x-ray Raman scattering in neutral liquid water. An attosecond pulse drives the excitations of an electronic wavepacket in water molecules. The process comprises two steps: a transition to core-excited states near the oxygen atoms accompanied by transition to valence-excited states. Thus, the wavepacket is impulsively created at a specific atomic site within a few hundred attoseconds through a nonlinear interaction between the water and the x-ray pulse. We observe this nonlinear signature in an intensity-dependent Stokes Raman sideband at 526 eV. Our measurements are supported by our state-of-the-art calculations based on the polarization response of water dimers in bulk solvation and propagation of attosecond x-ray pulses at liquid density.
+categories: [Artigo]
+citation: 
+  container-title: "Science Advances"
+  volume: "10"
+  issue: "39"
+  doi: "10.1126/sciadv.adp0841"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Attosecond impulsive stimulated X-ray Raman scattering in liquid water</li>
+  </ol>
+</nav>
+```

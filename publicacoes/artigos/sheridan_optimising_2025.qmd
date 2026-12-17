@@ -1,0 +1,29 @@
+---
+title: "Optimising Shifted Excitation Raman Difference Spectroscopy (SERDS) for application in highly fluorescent biological samples, using fibre optic probes"
+date: 2025-01-01
+author:
+  - name: "Hannah Sheridan"
+  - name: "Alexander P. Dudgeon"
+  - name: "John C. C. Day"
+  - name: "Catherine A. Kendall"
+  - name: "C. Hall"
+  - name: "Nicholas Stone"
+abstract: >
+  Fibre optic probe based Raman spectroscopy can deliver in vivo molecular compositional analysis of a range of diseases. However, some biological tissues exhibit high levels of fluorescence which limit the utility of the technique, particularly when the fluorescence induces CCD etaloning, which can be particulalry hard to remove in subsequent analysis. Furthermore, use of fibre probes can result in silica signals superimposed on the biological Raman signals. Shifted excitation Raman difference spectroscopy (SERDS) utilises a small seperation in excitation wavelengths to remove signals from fluorescence, room lights, optical components and etaloning contributions, while retaining chemical signals from the sample. In this study, we sought to measure the optimum SERDS spectra enabling reconstruction of a range a narrow and broad peaks found in biological samples. A original wavelength of 830 nm was utilised with 7 different shifts between 0.4 and 3.9 nm to determine which gave the best performance. This range roughly corresponds to the typical range of peak widths within biological Raman spectra at 830 nm excitation; 0.41 - 3.25 nm or 6 - 47 cm-1. An wavelength shift of 2.4 nm was identified as optimal. Finally, a fibre optic Raman probe was used to measure 2 human lymph nodes ex vivo to demonstrate the feasibility of the approach with real-world examples.
+categories: [Artigo]
+citation: 
+  container-title: "The Analyst"
+  volume: "150"
+  issue: "1"
+  doi: "10.1039/d4an01264j"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Optimising Shifted Excitation Raman Difference Spectroscopy (SERDS) for application in highly fluorescent biological samples, using fibre optic probes</li>
+  </ol>
+</nav>
+```

@@ -1,0 +1,24 @@
+---
+title: "Effect of Li co-doping on the thermoluminescence and emission properties of CaSO4:Mn phosphor"
+date: 2026-11-17
+author:
+  - name: "Anderson M.B. Silva"
+  - name: "M.C.S. Nunes"
+  - name: "Divanízia N. Souza"
+  - name: "Neilo Marcos Trindade"
+categories: [Artigo]
+citation: 
+  container-title: "Radiation Measurements"
+  volume: "200"
+  doi: "10.1016/j.radmeas.2026.107847"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Effect of Li co-doping on the thermoluminescence and emission properties of CaSO4:Mn phosphor</li>
+  </ol>
+</nav>
+```

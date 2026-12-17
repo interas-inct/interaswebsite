@@ -1,0 +1,27 @@
+---
+title: "Exploratory Study on Mastitis Identification in Bovine Udders Using Thermography"
+date: 2026-03-10
+author:
+  - name: "Víctor Emmanuel Olmi Louzada"
+  - name: "Matheus de Freitas Oliveira Baffa"
+  - name: "Sandra Helena Gabaldi Wolf"
+  - name: "Isabele Pessoa Ribeiro"
+  - name: "Lucas Grassano Lattari"
+abstract: >
+  Subclinical mastitis is one of the most prevalent and costly diseases in dairy farming, being laborious to detect by traditional methods. This exploratory study proposes a computational system for the early identification of subclinical mastitis in cattle by integrating infrared thermography (IRT) and machine learning (ML) algorithms. From thermal images of udders from Girolando and Jersey cows, 226 shape, texture, and statistical features were extracted. Various ML classifiers were evaluated, with emphasis on SVM models with polynomial and RBF kernels, which achieved AUC values around 97%, demonstrating a high ability to discriminate between healthy and diseased animals. The Extra Trees model reached 100% sensitivity, demonstrating IRT as a promising screening tool. The results validate IRT combined with ML as a non-invasive, low-cost, and automatable approach for monitoring herd health.
+categories: [Artigo]
+citation: 
+  container-title: "Electronic System of Publishing Periodicals (Federal University of Rio Grande do Sul)"
+  volume: "33"
+  issue: "2"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Exploratory Study on Mastitis Identification in Bovine Udders Using Thermography</li>
+  </ol>
+</nav>
+```

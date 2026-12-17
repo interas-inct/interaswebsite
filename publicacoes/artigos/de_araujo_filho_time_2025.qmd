@@ -2,15 +2,13 @@
 title: "Time heals. A study of thyroidectomy scars"
 date: 2025-07-01
 author:
-  - name: De Araujo Filho, Vergilius José Furtado
-  - name: De Araujo-Neto, Vergilius José Furtado
-  - name: De Matos, Leandro Luongo
-abstract: > 
-  Resumo não disponível.
+  - name: "Vergilius José Furtado De Araujo Filho"
+  - name: "Vergilius José Furtado De Araujo-Neto"
+  - name: "Leandro Luongo De Matos"
 categories: [Artigo]
 citation: 
   container-title: "Brazilian Journal of Otorhinolaryngology"
-  volume: 91
+  volume: "91"
   doi: "10.1016/j.bjorl.2025.101641"
 ---
 

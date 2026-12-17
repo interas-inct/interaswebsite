@@ -2,48 +2,46 @@
 title: "New Insights on the Mechanisms of Myocardial Injury in Hypertensive Patients With COVID-19"
 date: 2023-10-01
 author:
-  - name: Moll-Bernardes, Renata
-  - name: Ferreira, Juliana R.
-  - name: Schaustz, Eduardo B.
-  - name: Sousa, Andréa S.
-  - name: Mattos, João D.
-  - name: Tortelly, Mariana B.
-  - name: Pimentel, Adriana L.
-  - name: Figueiredo, Ana Cristina B. S.
-  - name: Noya-Rabelo, Marcia M.
-  - name: Fortier, Sergio
-  - name: Matos E Silva, Flavia A.
-  - name: Vera, Narendra
-  - name: Conde, Luciana
-  - name: Cabral-Castro, Mauro Jorge
-  - name: Albuquerque, Denilson C.
-  - name: Rosado-de-Castro, Paulo Henrique
-  - name: Camargo, Gabriel C.
-  - name: Pinheiro, Martha V. T.
-  - name: Freitas, Daniele O. L.
-  - name: Pittella, Ana M.
-  - name: Araújo, José Afonso M.
-  - name: Marques, André C.
-  - name: Gouvêa, Elias P.
-  - name: Terzi, Flavia V. O.
-  - name: Zukowski, Cleverson N.
-  - name: Gismondi, Ronaldo A. O. C.
-  - name: Bandeira, Bruno S.
-  - name: Oliveira, Renée S.
-  - name: Abufaiad, Barbara E. J.
-  - name: Miranda, Jacqueline S. S.
-  - name: Miranda, Luiz Guilherme
-  - name: Souza, Olga F.
-  - name: Bozza, Fernando A.
-  - name: Luiz, Ronir R.
-  - name: Medei, Emiliano
-abstract: > 
-  Resumo não disponível.
+  - name: "Renata Moll-Bernardes"
+  - name: "Juliana R. Ferreira"
+  - name: "Eduardo B. Schaustz"
+  - name: "Andréa S. Sousa"
+  - name: "João D. Mattos"
+  - name: "Mariana B. Tortelly"
+  - name: "Adriana L. Pimentel"
+  - name: "Ana Cristina B. S. Figueiredo"
+  - name: "Marcia M. Noya-Rabelo"
+  - name: "Sergio Fortier"
+  - name: "Flavia A. Matos E Silva"
+  - name: "Narendra Vera"
+  - name: "Luciana Conde"
+  - name: "Mauro Jorge Cabral-Castro"
+  - name: "Denilson C. Albuquerque"
+  - name: "Paulo Henrique Rosado-de-Castro"
+  - name: "Gabriel C. Camargo"
+  - name: "Martha V. T. Pinheiro"
+  - name: "Daniele O. L. Freitas"
+  - name: "Ana M. Pittella"
+  - name: "José Afonso M. Araújo"
+  - name: "André C. Marques"
+  - name: "Elias P. Gouvêa"
+  - name: "Flavia V. O. Terzi"
+  - name: "Cleverson N. Zukowski"
+  - name: "Ronaldo A. O. C. Gismondi"
+  - name: "Bruno S. Bandeira"
+  - name: "Renée S. Oliveira"
+  - name: "Barbara E. J. Abufaiad"
+  - name: "Jacqueline S. S. Miranda"
+  - name: "Luiz Guilherme Miranda"
+  - name: "Olga F. Souza"
+  - name: "Fernando A. Bozza"
+  - name: "Ronir R. Luiz"
+  - name: "Emiliano Medei"
 categories: [Artigo]
 citation: 
   container-title: "Journal of Clinical Immunology"
-  volume: 43
-  issue: 7
+  volume: "43"
+  issue: "7"
   doi: "10.1007/s10875-023-01523-6"
 ---
 

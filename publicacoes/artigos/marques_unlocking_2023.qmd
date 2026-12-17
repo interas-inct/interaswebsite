@@ -1,0 +1,30 @@
+---
+title: "Unlocking the secrets of saliva: the promising potential of salivary biomarkers for evaluating crack use"
+date: 2023-01-01
+author:
+  - name: "Sandra Silva Marques"
+  - name: "Taís Maria Cardoso de Oliveira"
+  - name: "Gabriela Ribeiro Zucco"
+  - name: "Fernando Sabbag"
+  - name: "Herculano da Silva Martinho"
+  - name: "Janete Días Almeida"
+  - name: "Marcelo Ribeiro"
+abstract: >
+  The forthcoming letter will encompass the following highlights: Crack cocaine use involves smoking a highly addictive form of cocaine, which is a significant concern in Brazil, particularly in urban areas. This addiction is linked to various health problems, including cardiovascular issues, sexually transmitted infections (STIs) like AIDS and syphilis, tuberculosis, and a notable increase in mortality, largely due to violent causes. Furthermore, crack cocaine users are particularly vulnerable to dental caries, gingival inflammation, oral mucosa lesions, and xerostomia KEYWORDS Crack Cocaine; Oral Health; Quality of Life; Body Fluids; Biomarkers.
+categories: [Artigo]
+citation: 
+  container-title: "Brazilian Dental Science"
+  volume: "26"
+  issue: "4"
+  doi: "10.4322/bds.2023.e3892"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Unlocking the secrets of saliva: the promising potential of salivary biomarkers for evaluating crack use</li>
+  </ol>
+</nav>
+```

@@ -1,0 +1,28 @@
+---
+title: "From Peripheral Perfusion to Clinical Validation: Translational Considerations for Pulse Oximetry Accuracy Studies"
+date: 2026-10-01
+author:
+  - name: "Kaio Bernardo de Barros"
+  - name: "Jocassia Silva Pinheiro"
+  - name: "Murilo Sanches Sampaio"
+  - name: "Luismar Barbosa da Cruz"
+  - name: "Aníbal Basile-Filho"
+  - name: "Rinaldo Roberto de Jesus Guirro"
+  - name: "Luciano Bachmann"
+categories: [Artigo]
+citation: 
+  container-title: "Nursing in Critical Care"
+  volume: "31"
+  issue: "6"
+  doi: "10.1111/nicc.70713"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">From Peripheral Perfusion to Clinical Validation: Translational Considerations for Pulse Oximetry Accuracy Studies</li>
+  </ol>
+</nav>
+```

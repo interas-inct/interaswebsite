@@ -1,0 +1,35 @@
+---
+title: "Judicious Heteroatom Doping Produces High‐Performance Deep‐Blue/Near‐UV Multiresonant Thermally Activated Delayed Fluorescence OLEDs"
+date: 2023-07-06
+author:
+  - name: "Subeesh Madayanad Suresh"
+  - name: "Le Zhang"
+  - name: "Tomas Matulaitis"
+  - name: "David Hall"
+  - name: "Changfeng Si"
+  - name: "Gaetano Ricci"
+  - name: "Alexandra M. Z. Slawin"
+  - name: "Stuart L. Warriner"
+  - name: "David Beljonne"
+  - name: "Yoann Olivier"
+  - name: "Ifor D. W. Samuel"
+  - name: "Eli Zysman‐Colman"
+abstract: >
+  Two multiresonant thermally activated delayed fluorescence (MR-TADF) emitters are presented and it is shown how further borylation of a deep-blue MR-TADF emitter, DIDOBNA-N, both blueshifts and narrows the emission producing a new near-UV MR-TADF emitter, MesB-DIDOBNA-N, are shown. DIDOBNA-N emits bright blue light (ΦPL = 444 nm, FWHM = 64 nm, ΦPL = 81%, τd = 23 ms, 1.5 wt% in TSPO1). The deep-blue organic light-emitting diode (OLED) based on this twisted MR-TADF compound shows a very high maximum external quantum efficiency (EQEmax ) of 15.3% for a device with CIEy of 0.073. The fused planar MR-TADF emitter, MesB-DIDOBNA-N shows efficient and narrowband near-UV emission (λPL = 402 nm, FWHM = 19 nm, ΦPL = 74.7%, τd = 133 ms, 1.5 wt% in TSPO1). The best OLED with MesB-DIDOBNA-N, doped in a co-host, shows the highest efficiency reported for a near-UV OLED at 16.2%. With a CIEy coordinate of 0.049, this device also shows the bluest EL reported for a MR-TADF OLED to date.
+categories: [Artigo]
+citation: 
+  container-title: "Advanced Materials"
+  volume: "35"
+  issue: "33"
+  doi: "10.1002/adma.202300997"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Judicious Heteroatom Doping Produces High‐Performance Deep‐Blue/Near‐UV Multiresonant Thermally Activated Delayed Fluorescence OLEDs</li>
+  </ol>
+</nav>
+```

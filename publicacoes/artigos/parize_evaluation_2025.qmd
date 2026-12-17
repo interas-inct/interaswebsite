@@ -2,22 +2,20 @@
 title: "Evaluation of Peri-Implantitis through Fourier-Transform Infrared Spectroscopy on Saliva"
 date: 2025-02-07
 author:
-  - name: Parize, Graziele
-  - name: Luana Jimenez, Gabrielle
-  - name: Shibli, Jamil Awad
-  - name: Siroma, Rafael
-  - name: Caetano, Matheus Willian
-  - name: Kim, Yeon Jung
-  - name: Braz-Silva, Paulo Henrique
-  - name: Da Silva Martinho, Herculano
-  - name: Pallos, Debora
-abstract: > 
-  Resumo não disponível.
+  - name: "Graziele Parize"
+  - name: "Gabrielle Luana Jimenez"
+  - name: "Jamil Awad Shibli"
+  - name: "Rafael Siroma"
+  - name: "Matheus Willian Caetano"
+  - name: "Yeon Jung Kim"
+  - name: "Paulo Henrique Braz-Silva"
+  - name: "Herculano Da Silva Martinho"
+  - name: "Debora Pallos"
 categories: [Artigo]
 citation: 
   container-title: "Journal of Proteome Research"
-  volume: 24
-  issue: 2
+  volume: "24"
+  issue: "2"
   doi: "10.1021/acs.jproteome.4c00707"
 ---
 

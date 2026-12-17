@@ -2,20 +2,18 @@
 title: "Infrared spectroscopy for fast screening of diabetes and periodontitis"
 date: 2024-04-01
 author:
-  - name: Da Silva, Sara Maria Santos Dias
-  - name: Ferreira, Camila Lopes
-  - name: Rizzato, Jaqueline Maria Brandão
-  - name: Toledo, Giovana Dos Santos
-  - name: Furukawa, Monique
-  - name: Rovai, Emanuel Silva
-  - name: Nogueira, Marcelo Saito
-  - name: Carvalho, Luis Felipe Das Chagas E Silva De
-abstract: > 
-  Resumo não disponível.
+  - name: "Sara Maria Santos Dias Da Silva"
+  - name: "Camila Lopes Ferreira"
+  - name: "Jaqueline Maria Brandão Rizzato"
+  - name: "Giovana Dos Santos Toledo"
+  - name: "Monique Furukawa"
+  - name: "Emanuel Silva Rovai"
+  - name: "Marcelo Saito Nogueira"
+  - name: "Luis Felipe Das Chagas E Silva De Carvalho"
 categories: [Artigo]
 citation: 
   container-title: "Photodiagnosis and Photodynamic Therapy"
-  volume: 46
+  volume: "46"
   doi: "10.1016/j.pdpdt.2024.104106"
 ---
 

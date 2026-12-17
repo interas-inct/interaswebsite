@@ -1,0 +1,30 @@
+---
+title: "Occupational exposure assessment in ROLL procedures with Tc-99m: A Monte Carlo simulation approach"
+date: 2026-08-14
+author:
+  - name: "Ana G L Ferro"
+  - name: "Jose Rafael Santos Ferreira"
+  - name: "Divanízia N. Souza"
+  - name: "B Carvalho Junior Alberico"
+  - name: "Carla J.S. Santos"
+  - name: "Lucio Pereira Neves"
+  - name: "Ana P. Perini"
+  - name: "Walmir Belinato"
+  - name: "M.P.A. Potiens"
+  - name: "William S. Santos"
+categories: [Artigo]
+citation: 
+  container-title: "Applied Radiation and Isotopes"
+  volume: "237"
+  doi: "10.1016/j.apradiso.2026.112857"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Occupational exposure assessment in ROLL procedures with Tc-99m: A Monte Carlo simulation approach</li>
+  </ol>
+</nav>
+```

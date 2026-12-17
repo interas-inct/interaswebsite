@@ -1,0 +1,26 @@
+---
+title: "Automatic characterization of drug/amino acid interactions by energy decomposition analysis"
+date: 2023-05-15
+author:
+  - name: "Lorena Ruano"
+  - name: "Marcos Mandado"
+  - name: "Juan José Nogueira"
+abstract: >
+  The computational study of drug/protein interactions is fundamental to understand the mode of action of drugs and design new ones. In this study, we have developed a python code aimed at characterizing the nature of drug/amino acids interactions in an accurate and automatic way. Specifically, the code is interfaced with different software packages to compute the interaction energy quantum mechanically, and obtain its different contributions, namely, Pauli repulsion, electrostatic and polarisation terms, by an energy decomposition analysis based on one-electron and two-electron deformation densities. The code was tested by investigating the nature of the interaction between the glycine amino acid and 250 drugs. An energy-structure relationship analysis reveals that the strength of the electrostatic and polarisation contributions is related with the presence of small and large size heteroatoms, respectively, in the structure of the drug.
+categories: [Artigo]
+citation: 
+  container-title: "Theoretical Chemistry Accounts"
+  volume: "142"
+  issue: "6"
+  doi: "10.1007/s00214-023-02997-8"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Automatic characterization of drug/amino acid interactions by energy decomposition analysis</li>
+  </ol>
+</nav>
+```

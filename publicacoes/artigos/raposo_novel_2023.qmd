@@ -2,23 +2,21 @@
 title: "A Novel Strategy Based on Zn(II) Porphyrins and Silver Nanoparticles to Photoinactivate Candida albicans"
 date: 2023-06-01
 author:
-  - name: Raposo, Bruno L
-  - name: Souza, Sueden O
-  - name: Santana, Gleyciane S
-  - name: Lima, Max Ta
-  - name: Sarmento-Neto, José F
-  - name: Reboucas, Júlio S
-  - name: Pereira, Goreti
-  - name: Santos, Beate S
-  - name: Cabral Filho, Paulo E
-  - name: Ribeiro, Martha S
-  - name: Fontes, Adriana
-abstract: > 
-  Resumo não disponível.
+  - name: "Bruno L Raposo"
+  - name: "Sueden O Souza"
+  - name: "Gleyciane S Santana"
+  - name: "Max Ta Lima"
+  - name: "José F Sarmento-Neto"
+  - name: "Júlio S Reboucas"
+  - name: "Goreti Pereira"
+  - name: "Beate S Santos"
+  - name: "Paulo E Cabral Filho"
+  - name: "Martha S Ribeiro"
+  - name: "Adriana Fontes"
 categories: [Artigo]
 citation: 
   container-title: "International Journal of Nanomedicine"
-  volume: Volume 18
+  volume: "Volume 18"
   doi: "10.2147/IJN.S404422"
 ---
 

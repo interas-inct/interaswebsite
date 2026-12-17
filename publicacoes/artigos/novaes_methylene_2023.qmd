@@ -2,17 +2,15 @@
 title: "Methylene blue-mediated antimicrobial photodynamic therapy on chicken semen"
 date: 2023-03-01
 author:
-  - name: Novaes, Ga
-  - name: Blank, Mh
-  - name: Yoshimura, Tm
-  - name: Ribeiro, Ms
-  - name: Pereira, Rjg
-abstract: > 
-  Resumo não disponível.
+  - name: "Ga Novaes"
+  - name: "Mh Blank"
+  - name: "Tm Yoshimura"
+  - name: "Ms Ribeiro"
+  - name: "Rjg Pereira"
 categories: [Artigo]
 citation: 
   container-title: "Photodiagnosis and Photodynamic Therapy"
-  volume: 41
+  volume: "41"
   doi: "10.1016/j.pdpdt.2023.103290"
 ---
 

@@ -1,0 +1,29 @@
+---
+title: "Antimicrobial Photodynamic Therapy in the Approach of Complication After Implantation of Spiculated Polydioxanone Threads"
+date: 2023-07-25
+author:
+  - name: "G. Carrasco"
+  - name: "Luciane Hiramatsu Azevedo"
+  - name: "Alessandro Costa da Silva"
+  - name: "Maristela Maia Lobo"
+  - name: "Roger Kirschner"
+  - name: "Patrícia Moreira de Freitas"
+abstract: >
+  The present manuscript is a clinical case report in which antimicrobial photodynamic therapy (aPDT) - using a low-power laser (660 nm) associated with methylene blue photosensitizer (0.01%) - was considered for treating a case of complication after implantation of spiculated polydioxanone (PDO) threads, an aesthetic procedure worldwide performed in facial cosmetic non-surgical procedures. A 72-year-old female patient presented an infection in the face region where the PDO thread was implanted (mandible angle). After divulsion and local drainage, it was decided to associate aPDT using a low-level laser associated with a 0.01% methylene blue photosensitizer. Two sessions of aPDT were performed - on sequential days - and within 48 hours the region was dry and without signs of secretion. The use of aPDT seems to be a promising and effective option in cases of infections after implantation of PDO threads, consisting of a safe technique, of low execution complexity and without adverse effects.
+categories: [Artigo]
+citation: 
+  container-title: "Cureus"
+  volume: "15"
+  issue: "7"
+  doi: "10.7759/cureus.42418"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Antimicrobial Photodynamic Therapy in the Approach of Complication After Implantation of Spiculated Polydioxanone Threads</li>
+  </ol>
+</nav>
+```

@@ -1,0 +1,27 @@
+---
+title: "A figure of merit for efficiency roll-off in TADF-based organic LEDs"
+date: 2024-03-27
+author:
+  - name: "Stefan Diesing"
+  - name: "Le Zhang"
+  - name: "Eli Zysman‐Colman"
+  - name: "Ifor D. W. Samuel"
+abstract: >
+  Organic light-emitting diodes (OLEDs) are a revolutionary light-emitting display technology that has been successfully commercialized in mobile phones and televisions1,2. The injected charges form both singlet and triplet excitons, and for high efficiency it is important to enable triplets as well as singlets to emit light. At present, materials that harvest triplets by thermally activated delayed fluorescence (TADF) are a very active field of research as an alternative to phosphorescent emitters that usually use heavy metal atoms3,4. Although excellent progress has been made, in most TADF OLEDs there is a severe decrease of efficiency as the drive current is increased, known as efficiency roll-off. So far, much of the literature suggests that efficiency roll-off should be reduced by minimizing the energy difference between singlet and triplet excited states (ΔEST) to maximize the rate of conversion of triplets to singlets by means of reverse intersystem crossing (kRISC)5-20. We analyse the efficiency roll-off in a wide range of TADF OLEDs and find that neither of these parameters fully accounts for the reported efficiency roll-off. By considering the dynamic equilibrium between singlets and triplets in TADF materials, we propose a figure of merit for materials design to reduce efficiency roll-off and discuss its correlation with reported data of TADF OLEDs. Our new figure of merit will guide the design and development of TADF materials that can reduce efficiency roll-off. It will help improve the efficiency of TADF OLEDs at realistic display operating conditions and expand the use of TADF materials to applications that require high brightness, such as lighting, augmented reality and lasing.
+categories: [Artigo]
+citation: 
+  container-title: "Nature"
+  volume: "627"
+  issue: "8005"
+  doi: "10.1038/s41586-024-07149-x"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">A figure of merit for efficiency roll-off in TADF-based organic LEDs</li>
+  </ol>
+</nav>
+```

@@ -1,0 +1,30 @@
+---
+title: "Surface mechanisms governing long-term stability of GEM detectors in CO2-based gaseous mixtures"
+date: 2026-05-04
+author:
+  - name: "Tiago F. Silva"
+  - name: "Thiago Badaro Saramela"
+  - name: "Willian W. R. A. da Silva"
+  - name: "Camilla de S. Codeço"
+  - name: "Maria do Carmo Martins Alves"
+  - name: "Jonder Morais"
+  - name: "Niklaus Ursus Wetter"
+  - name: "Anderson Z. de Freitas"
+abstract: >
+  Understanding the chemical stability of Gas Electron Multipliers (GEMs) operated in CO 2 -based mixtures is essential for improving detector longevity and reliability. In this work, we investigate the interaction between CO 2 molecules and the copper electrodes of GEM foils through near-ambient pressure X-ray photoelectron spectroscopy (NAP-XPS) and complementary Raman mapping. The measurements reveal that CO 2 exposure promotes a mild reduction of CuO to Cu 2 O on untreated surfaces, while sputter-cleaned foils remain metallic and chemically stable. Raman spectroscopy confirms the predominance of Cu 2 O with spatially heterogeneous contributions from CuO at the micrometer scale, providing structural support for the oxidation-state evolution inferred from XPS. Carbon 1s spectra identify carbonyl (C=O), C-O, carbonate, and hydroxyl species, indicating that oxidized copper sites mediate surface reactions and the formation of oxygenated films. A spectral feature consistent with ionized gas phase CO 2 species is observed in the O 1s region, suggesting that a fraction of the gas phase may become ionized in the near-surface region during acquisition. This is relevant for GEM detectors, where CO 2 + and other ionized species generated in the avalanche can interact with the copper electrodes. These findings indicate that CO 2 acts not only as a quencher but also as a weakly reactive component capable of establishing self-limiting redox equilibria that favor the formation of thin, inorganic oxygenated layers. Such layers are expected to be significantly less prone to charge accumulation than the polymeric or carbonaceous deposits typically formed in hydrocarbon-based mixtures. The results provide experimental insight into the mechanisms underlying GEM stability and contribute to a deeper understanding of aging phenomena in GEM-based systems.
+categories: [Artigo]
+citation: 
+  container-title: "Nuclear Instruments and Methods in Physics Research Section A Accelerators Spectrometers Detectors and Associated Equipment"
+  volume: "1090"
+  doi: "10.1016/j.nima.2026.171638"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Surface mechanisms governing long-term stability of GEM detectors in CO2-based gaseous mixtures</li>
+  </ol>
+</nav>
+```

@@ -2,23 +2,21 @@
 title: "Dataset of Fourier transform infrared (FTIR) spectra of a primary amine, selected aldehydes, and their Schiff bases acquired using the Invenio-R spectrometer"
 date: 2025-08-01
 author:
-  - name: Manap, Mohd Rashidi Abdull
-  - name: Sani, Umar
-  - name: Yahaya, Musbahu
-  - name: Ismail, Ahmad Zaidi
-  - name: Kholili, Qhurratul Aina
-  - name: Hasan, Fatin Abu
-  - name: Jamil, Siti Nurul Ain Md
-  - name: Dzingelevičienė, Reda
-  - name: Saiful, Saiful
-  - name: Senesi, Giorgio S.
-  - name: Martinho, Herculano
-abstract: > 
-  Resumo não disponível.
+  - name: "Mohd Rashidi Abdull Manap"
+  - name: "Umar Sani"
+  - name: "Musbahu Yahaya"
+  - name: "Ahmad Zaidi Ismail"
+  - name: "Qhurratul Aina Kholili"
+  - name: "Fatin Abu Hasan"
+  - name: "Siti Nurul Ain Md Jamil"
+  - name: "Reda Dzingelevičienė"
+  - name: "Saiful Saiful"
+  - name: "Giorgio S. Senesi"
+  - name: "Herculano Martinho"
 categories: [Artigo]
 citation: 
   container-title: "Data in Brief"
-  volume: 61
+  volume: "61"
   doi: "10.1016/j.dib.2025.111741"
 ---
 

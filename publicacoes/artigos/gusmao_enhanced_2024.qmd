@@ -2,19 +2,17 @@
 title: "Enhanced visible light photocatalytic VOC oxidation via Ag-loaded TiO2/SiO2 materials"
 date: 2024-01-01
 author:
-  - name: Gusmão, Carolina De Araújo
-  - name: Palharim, Priscila Hasse
-  - name: Ramos, Bruno
-  - name: Gouvea, Douglas
-  - name: Rodrigues, Orlando
-  - name: Teixeira, Antonio Carlos Silva Costa
-abstract: > 
-  Resumo não disponível.
+  - name: "Carolina De Araújo Gusmão"
+  - name: "Priscila Hasse Palharim"
+  - name: "Bruno Ramos"
+  - name: "Douglas Gouvea"
+  - name: "Orlando Rodrigues"
+  - name: "Antonio Carlos Silva Costa Teixeira"
 categories: [Artigo]
 citation: 
   container-title: "Journal of Materials Science"
-  volume: 59
-  issue: 4
+  volume: "59"
+  issue: "4"
   doi: "10.1007/s10853-023-09285-7"
 ---
 

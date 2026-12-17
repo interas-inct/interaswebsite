@@ -2,25 +2,23 @@
 title: "Using a Monte Carlo simulation to analyze the ideal activity for a phosphorus-32 polymeric brachytherapy source for paraspinal tumors"
 date: 2024-11-01
 author:
-  - name: Hajj, Lara El
-  - name: Burin, Ana Laura
-  - name: Talacimon, Cristhian Ferreira
-  - name: Medeiros, Ilca Marli Moitinho Amaral
-  - name: Rigo, Maria Eduarda Zaganin
-  - name: Tavares, Paulo Victor Dos Santos
-  - name: Rodrigues, Priscila Santos
-  - name: Nogueira, Thuany Correa
-  - name: Rosero, Wilmmer Alexander Arcos
-  - name: Rodrigues, Orlando
-  - name: Vieira, José Mauro
-  - name: Zeituni, Carlos Alberto
-  - name: Rostelato, Maria Elisa Chuery Martins
-abstract: > 
-  Resumo não disponível.
+  - name: "Lara El Hajj"
+  - name: "Ana Laura Burin"
+  - name: "Cristhian Ferreira Talacimon"
+  - name: "Ilca Marli Moitinho Amaral Medeiros"
+  - name: "Maria Eduarda Zaganin Rigo"
+  - name: "Paulo Victor Dos Santos Tavares"
+  - name: "Priscila Santos Rodrigues"
+  - name: "Thuany Correa Nogueira"
+  - name: "Wilmmer Alexander Arcos Rosero"
+  - name: "Orlando Rodrigues"
+  - name: "José Mauro Vieira"
+  - name: "Carlos Alberto Zeituni"
+  - name: "Maria Elisa Chuery Martins Rostelato"
 categories: [Artigo]
 citation: 
   container-title: "Radiation Physics and Chemistry"
-  volume: 224
+  volume: "224"
   doi: "10.1016/j.radphyschem.2024.112012"
 ---
 

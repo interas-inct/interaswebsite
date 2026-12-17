@@ -1,0 +1,48 @@
+---
+title: "B cells promote atrial fibrillation via autoantibodies"
+date: 2025-10-08
+author:
+  - name: "Masahiro Yamazoe"
+  - name: "Kenneth K. Y. Ting"
+  - name: "I‐Hsiu Lee"
+  - name: "Aneesh C. Bapat"
+  - name: "Andrew Lewis"
+  - name: "Ling Xiao"
+  - name: "Fadi E. Pulous"
+  - name: "Kyle I. Mentkowski"
+  - name: "Alexandre Paccalet"
+  - name: "Noor Momin"
+  - name: "Hana Seung"
+  - name: "Theresa Dolejsi"
+  - name: "Nina Kumowski"
+  - name: "Maximilian J. Schloss"
+  - name: "Yoshiko Iwamoto"
+  - name: "Gustavo Campos Ramos"
+  - name: "Kenneth Chan"
+  - name: "Charalambos A. Antoniades"
+  - name: "Barbara Casadei"
+  - name: "Filip K. Świrski"
+  - name: "Patrick T. Ellinor"
+  - name: "Kamila Naxerova"
+  - name: "Steffen Pabel"
+  - name: "Maarten Hulsmans"
+  - name: "Matthias Nahrendorf"
+abstract: >
+  Atrial fibrillation, the most frequent cardiac arrhythmia, causes heart failure and stroke. Here we describe that combining the typical risk factors of atrial fibrillation (hypertension, obesity and mitral valve regurgitation (HOMER)) activates adaptive immunity in wild-type mice, ultimately causing electrical remodeling of cardiomyocytes. In HOMER mice, dendritic cells expanded in the left atria and heart-draining lymph nodes, where we detected cardiomyocyte-derived proteins. Systemically expanding B cells, while exposed to interferon-α, produced autoantibodies that disrupted calcium handling in cardiomyocytes. Depleting B cells by using μMT HOMER mice or plasma cells by using Mb1cre/+ Prdm1fl/fl HOMER mice reduced atrial fibrillation while mitigating the prolonged action potential duration we observed in the left atria of HOMER mice. CD20 antibody B cell depletion, a clinical tool in treating lymphoma and autoimmune disease, reduced atrial fibrillation fivefold in HOMER mice. Targeting humoral immunity may provide therapeutic avenues for patients with autoantibody-induced atrial fibrillation.
+categories: [Artigo]
+citation: 
+  container-title: "Nature Cardiovascular Research"
+  volume: "4"
+  issue: "10"
+  doi: "10.1038/s44161-025-00724-z"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">B cells promote atrial fibrillation via autoantibodies</li>
+  </ol>
+</nav>
+```

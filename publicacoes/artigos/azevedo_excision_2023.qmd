@@ -1,0 +1,27 @@
+---
+title: "Excision of Pyogenic Granuloma (PG) With Diode Laser on the Lower Lip in an Unusual Location: A Case Report"
+date: 2023-08-29
+author:
+  - name: "Luciane Hiramatsu Azevedo"
+  - name: "Luana Maria Ferreira Nunes"
+  - name: "Letícia Drumond de Abreu Guimarães"
+  - name: "Pedro Cardoso Soares"
+abstract: >
+  Pyogenic granuloma (PG) is a tumor with regular growth expressed usually in the oral cavity, expressing characteristics of a non-neoplastic lesion. The first treatment option is surgical excision, which can be proceeded with surgical diode lasers (940 nm). This case report focuses on the surgical excision of a PG located in the lower lip using diode lasers. Post-operative follow-up of 6 months demonstrated adequate healing without esthetical compromise and no lesion recurrence, showing that diode lasers can be a safe and effective alternative for PG removal.
+categories: [Artigo]
+citation: 
+  container-title: "Cureus"
+  volume: "15"
+  issue: "8"
+  doi: "10.7759/cureus.44319"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Excision of Pyogenic Granuloma (PG) With Diode Laser on the Lower Lip in an Unusual Location: A Case Report</li>
+  </ol>
+</nav>
+```

@@ -2,20 +2,18 @@
 title: "EVALUATION OF ADHESIVE STRENGTH IN DENTIN IRADIATED WITH ULTRA SHORT PULSE LASER (FS) AT VARIOUS ENERGY DENSITIES USING TWO ADHESIVE STRATEGIES"
 date: 2024-03-11
 author:
-  - name: T, Penha-Junior
-  - name: Map, Rodrigues
-  - name: V, Pecorari
-  - name: Nd, Vieira Jr
-  - name: Dm, Zezell
-  - name: Re, Samad
-  - name: M, Dutra-Correa
-abstract: > 
-  Resumo não disponível.
+  - name: "Penha-Junior T"
+  - name: "Rodrigues Map"
+  - name: "Pecorari V"
+  - name: "Vieira Jr Nd"
+  - name: "Zezell Dm"
+  - name: "Samad Re"
+  - name: "Dutra-Correa M"
 categories: [Artigo]
 citation: 
   container-title: "International Journal of Health Science"
-  volume: 4
-  issue: 25
+  volume: "4"
+  issue: "25"
   doi: "10.22533/at.ed.1594252411034"
 ---
 

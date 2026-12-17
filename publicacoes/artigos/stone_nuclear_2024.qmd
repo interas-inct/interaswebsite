@@ -1,0 +1,24 @@
+---
+title: "Nuclear moments: recent developments"
+date: 2024-03-28
+author:
+  - name: "Nicholas Stone"
+abstract: >
+  The author has for many years kept a watching brief on the experimental study of nuclear electro-magnetic moments. Accurate values of nuclear magnetic dipole and electric quadrupole moments are a major product and the life blood of hyperfine interaction studies and their manifold applications. This paper outlines recent changes in the type of moment measurements being undertaken and the effect of modern complex electronic configuration computation on the extracted moment values.
+categories: [Artigo]
+citation: 
+  container-title: "Interactions"
+  volume: "245"
+  issue: "1"
+  doi: "10.1007/s10751-024-01896-z"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Nuclear moments: recent developments</li>
+  </ol>
+</nav>
+```

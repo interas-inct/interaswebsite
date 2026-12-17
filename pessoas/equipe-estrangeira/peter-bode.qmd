@@ -11,15 +11,12 @@ about:
   template: jolla
   
   links:
-    - icon: link
-      text: Lattes
-      href: ""
-    - icon: mortarboard
-      text: scholar
-      href: ""
     - icon: bank
       text: Instituição
       href: "https://www.tudelft.nl/en/"
+    - icon: person-badge
+      text: ORCID
+      href: "https://orcid.org/0000-0002-4030-7977"
 ---
 
 ```{=html}
@@ -46,3 +43,9 @@ about:
 ### Atuação no Projeto
 
 Colaborará com o CRCN-NE na detecção de lesões benignas e malignas em osso e nos estudos de diagnóstico de pacientes com Alzheimer.
+
+<!-- INTERAS:AUTO-START -->
+### Indicadores Bibliométricos (OpenAlex)
+
+- **Índice h:** 32 | **Índice i10:** 87 | **Citações:** 4802 | **Obras indexadas:** 203
+<!-- INTERAS:AUTO-END -->

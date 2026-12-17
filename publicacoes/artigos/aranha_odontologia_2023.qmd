@@ -1,0 +1,24 @@
+---
+title: "Odontologia brasileira: desafios e oportunidades em busca da excelência"
+date: 2023-08-30
+author:
+  - name: "Ana Cecília Corrêa Aranha"
+abstract: >
+  Recentemente, recebi duas notícias: uma delas é extremamente gratificante e me enche de alegria. Agora, sou a nova colunista da renomada Journal of Clinical Dentistry and Research (JCDR), o que significa que nos encontraremos aqui em cada edição. Escrever uma coluna é uma oportunidade empolgante para expressar opiniões, compartilhar conhecimentos e, até mesmo, iniciar debates sobre temas essenciais. Tenho certeza de que essa será uma excelente chance de compartilhar ideias e perspectivas sobre diversos assuntos relacionados à Odontologia, como seus conceitos fundamentais, suas novas tecnologias, assim como sobre trajetórias profissionais. Espero proporcionar a vocês um conteúdo enriquecedor e envolvente.
+categories: [Artigo]
+citation: 
+  container-title: "Journal of Clinical Dentistry and Research"
+  volume: "20"
+  issue: "2"
+  doi: "10.14436/2447-911x.20.2.064-067.fak"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Odontologia brasileira: desafios e oportunidades em busca da excelência</li>
+  </ol>
+</nav>
+```

@@ -2,30 +2,28 @@
 title: "Explainability and privacy in AI-enabled crop monitoring: Trends and future directions in soybean research"
 date: 2026-03-01
 author:
-  - name: Barbedo, Jayme Garcia Arnal
-  - name: Da Silva, Marcelo Santos
-  - name: Cazzolato, Mirela Teixeira
-  - name: Valem, Lucas Pascotti
-  - name: Tinós, Renato
-  - name: Romero, Roseli Aparecida Francelin
-  - name: Murta, Luiz Otavio
-  - name: De Jesus Holanda, Adriano
-  - name: Felipe, Joaquim Cezar
-  - name: Pinheiro, José Baldin
-  - name: Chagas, José Tiago Barroso
-  - name: Da Silva, Roberto Fray
-  - name: Tetila, Everton Castelão
-  - name: De Castro Jorge, Lucio Andre
-  - name: Yuan, Huaqiang
-  - name: Li, Weiling
-  - name: Kotecha, Ketan
-  - name: Zhao, Liang
-abstract: > 
-  Resumo não disponível.
+  - name: "Jayme Garcia Arnal Barbedo"
+  - name: "Marcelo Santos Da Silva"
+  - name: "Mirela Teixeira Cazzolato"
+  - name: "Lucas Pascotti Valem"
+  - name: "Renato Tinós"
+  - name: "Roseli Aparecida Francelin Romero"
+  - name: "Luiz Otavio Murta"
+  - name: "Adriano De Jesus Holanda"
+  - name: "Joaquim Cezar Felipe"
+  - name: "José Baldin Pinheiro"
+  - name: "José Tiago Barroso Chagas"
+  - name: "Roberto Fray Da Silva"
+  - name: "Everton Castelão Tetila"
+  - name: "Lucio Andre De Castro Jorge"
+  - name: "Huaqiang Yuan"
+  - name: "Weiling Li"
+  - name: "Ketan Kotecha"
+  - name: "Liang Zhao"
 categories: [Artigo]
 citation: 
   container-title: "Computers and Electronics in Agriculture"
-  volume: 243
+  volume: "243"
   doi: "10.1016/j.compag.2025.111392"
 ---
 

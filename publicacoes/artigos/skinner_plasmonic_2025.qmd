@@ -1,0 +1,36 @@
+---
+title: "Plasmonic Nanoparticles for Photothermal Therapy: Benchmarking of Photothermal Properties and Modeling of Heating at Depth in Human Tissues"
+date: 2025-01-09
+author:
+  - name: "William H. Skinner"
+  - name: "Marzieh Salimi"
+  - name: "Laura J. Moran"
+  - name: "Ioana Blein-Dezayes"
+  - name: "Megha Mehta"
+  - name: "Sara Mosca"
+  - name: "Alexandra Vaideanu"
+  - name: "Benjamin Gardner"
+  - name: "Francesca Palombo"
+  - name: "Andreas G. Schätzlein"
+  - name: "Pavel Matousek"
+  - name: "Tim J. Harries"
+  - name: "Nicholas Stone"
+abstract: >
+  Many different types of nanoparticles have been developed for photothermal therapy (PTT), but directly comparing their efficacy as heaters and determining how they will perform when localized at depth in tissue remains complex. To choose the optimal nanoparticle for a desired hyperthermic therapy, it is vital to understand how efficiently different nanoparticles extinguish laser light and convert that energy to heat. In this paper, we apply photothermal mass conversion efficiency (η m ) as a metric to compare nanoparticles of different shapes, sizes, and conversion efficiencies. We selected silica-gold nanoshells (AuNShells), gold nanorods (AuNRs), and gold nanostars (AuNStars) as three archetypal nanoparticles for PTT and measured the η m of each to demonstrate the importance of considering both photothermal efficiency and extinction cross section when comparing nanoparticles. By utilizing a Monte Carlo model, we further applied η m to model how AuNRs performed when located at tissue depths of 0-30 mm by simulating the depth penetration of near-infrared (NIR) laser light. These results show how nanoparticle concentration, laser power, and tissue depth influence the ramp time to a hyperthermic temperature of 43 °C. The methodology outlined in this paper creates a framework to benchmark the heating efficacy of different nanoparticle types and a means of estimating the feasibility of nanoparticle-mediated PTT at depth in the NIR window. These are key considerations when predicting the potential clinical impact in the early stages of nanoparticle design.
+categories: [Artigo]
+citation: 
+  container-title: "The Journal of Physical Chemistry C"
+  volume: "129"
+  issue: "3"
+  doi: "10.1021/acs.jpcc.4c06381"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Plasmonic Nanoparticles for Photothermal Therapy: Benchmarking of Photothermal Properties and Modeling of Heating at Depth in Human Tissues</li>
+  </ol>
+</nav>
+```

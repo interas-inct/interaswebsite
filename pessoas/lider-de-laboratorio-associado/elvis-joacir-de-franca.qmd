@@ -14,12 +14,12 @@ about:
     - icon: link
       text: Lattes
       href: "http://lattes.cnpq.br/1716496767364751"
-    - icon: mortarboard
-      text: scholar
-      href: ""
     - icon: bank
       text: Instituição
       href: "https://www.gov.br/crcnne/pt-br"
+    - icon: person-badge
+      text: ORCID
+      href: "https://orcid.org/0000-0002-0027-2028"
 ---
 
 ```{=html}
@@ -46,3 +46,36 @@ Ciclagem de Elementos Químicos, Análise de Traços e Química Ambiental, Contr
 ### Atuação no Projeto
 
 A proximidade de um cíclotron ao hospital público favorece a aplicação das Radiações Ionizantes na Saúde, ampliando-se a gama de fármacos a serem utilizados para o imageamento molecular em pacientes com respeito ao diagnóstico/enfrentamento de neoplasias, doenças coronárias e desordens cerebrais. Neste INCT, propõe-se disponibilizar infraestrutura para ensaios pré-clínicos para antígeno de membrana prostático específico (PSMA), receptor de estrogênio positivo de câncer de mama (FES) е fluoreto de sódio (NaF), denominado de farmacêutico sem carreador para a detecção de lesões benignas e malignas em osso, além de flutemetamol para o diagnóstico de pacientes com Alzheimer. Os esforços para a implementação do laboratório integrado de pesquisas na Região Nordeste, no contexto desse INCT, são motivados a partir da necessidade de expandir os serviços prestados à sociedade em Medicina Nuclear na Região Norte/Nordeste, além de fomentar pesquisas científicas de alto nível.
+
+<!-- INTERAS:AUTO-START -->
+### Indicadores Bibliométricos (OpenAlex)
+
+- **Índice h:** 21 | **Índice i10:** 47 | **Citações:** 1291 | **Obras indexadas:** 150
+
+### Publicações no INTERAS (24)
+
+- **2026** — [Contrasting carbon and nitrogen burial in pristine vs. impacted mangrove sediments](/publicacoes/artigos/passos_contrasting_2026.qmd) (*Marine Pollution Bulletin*)
+- **2026** — [Assessment of between-bottle homogeneity, particle size, and element content of candidate reference materials of black cricket (Gryllus assimilis) employing energy-dispersive X-ray fluorescence spectrometry](/publicacoes/artigos/pereira_assessment_2026.qmd) (*Analytical and Bioanalytical Chemistry*)
+- **2026** — [Soil attributes are key drivers of calcium, potassium, and magnesium concentrations and stocks in a tropical dry forest](/publicacoes/artigos/dos_santos_soil_2026.qmd) (*Journal of Arid Environments*)
+- **2026** — [Spatio-temporal distribution of trace metals in tropical mangrove sediment cores, northeastern Brazil](/publicacoes/artigos/sotao_neto_spatio_2026.qmd) (*Regional Studies in Marine Science*)
+- **2026** — [Emerging Bacterial Resistance and Genotoxicity of Water-Soluble Fractions of Agricultural Soils from the Semiarid Region of Brazil Affected by the Continuous Use of Glyphosate](/publicacoes/artigos/souza_emerging_2026.qmd) (*Bulletin of Environmental Contamination and Toxicology*)
+- **2026** — [In vivo genotoxicity and water quality assessment reveal urban influences on the Capibaribe River, Northeastern Brazil](/publicacoes/artigos/cipriano_vivo_2026.qmd) (*Mutation Research/Genetic Toxicology and Environmental Mutagenesis*)
+- **2026** — [Micro-CT phantom-based optimization and [18F]FDG feasibility for molecular imaging of small herbaceous plants using a preclinical PET/CT system](/publicacoes/artigos/costa_micro_2026.qmd) (*Journal of Radioanalytical and Nuclear Chemistry*)
+- **2025** — [Oxigenoterapia Hiperbárica, uma alternativa possível no tratamento para a Covid-19](/publicacoes/artigos/santana_oxigenoterapia_2025.qmd) (*Avanços em Medicina*)
+- **2025** — [Promotion effect of nickel on the stability of NiMnAl catalysts for the PET glycolysis](/publicacoes/artigos/nascimento_promotion_2025.qmd) (*Catalysis Today*)
+- **2025** — [Suspension Analysis: an Innovative Approach for the Determination of Total Carbohydrates in Beans by Spectrophotometry](/publicacoes/artigos/silva_suspension_2025.qmd) (*Food Analytical Methods*)
+- **2025** — [Microwave-assisted digestion for multi-elemental determination in beans, basil, and mint by ICP OES and flame photometry: An eco-friendly alternative](/publicacoes/artigos/da_silva_microwave-assisted_2025.qmd) (*Food Chemistry*)
+- **2025** — [Renewable Energy from Beach-Cast Seaweed: Calorific Power Heating Studies with Macroalgae](/publicacoes/artigos/coelho_renewable_2025.qmd) (*Plants*)
+- **2024** — [Acute toxicity and biodistribution assessment of quantum dots conjugated to lectins from Schinus terebinthifolia leaves (SteLL) and Punica granatum sarcotesta (PgTeL)](/publicacoes/artigos/oliveira_acute_2024.qmd) (*Drug and Chemical Toxicology*)
+- **2024** — [Effect of gamma radiation on the crack pattern of a styrene-acrylic emulsion dry droplet](/publicacoes/artigos/da_silva_effect_2024.qmd) (*Radiation Physics and Chemistry*)
+- **2024** — [ELEMENTOS QUÍMICOS NOS PROTETORES RESPIRATÓRIOS ARTESANAIS CONFECCIONADOS EM TECIDOS](/publicacoes/artigos/silva_elementos_2024.qmd) (*International Journal of Health Science*)
+- **2024** — [DESENVOLVIMENTO DE METODOLOGIA DE ANÁLISE QUÍMICA PARA A BIOMONITORIZAÇÃO DE CÁDMIO POR ESPECTROMETRIA DE ABSORÇÃO ATÔMICA COM FORNO DE GRAFITE EM URINA DE PACIENTES CRÍTICOS](/publicacoes/artigos/silva_desenvolvimento_2024.qmd) (*International Journal of Health Science*)
+- **2024** — [Biorefinery of Beach Cast Seaweed in Brazil: Renewable Energy and Sustainability](/publicacoes/artigos/coelho_biorefinery_2024.qmd) (*Phycology*)
+- **2024** — [SUSTAINABILITY OF BEACH CAST SEAWEED BIOMASS FOR BIOREFINARY PROCESS: SAMPLING STUDIES IN THE LITTORAL OF ALAGOAS/BRAZIL](/publicacoes/artigos/coelho_sustainability_2024.qmd) (*Revista Contemporânea*)
+- **2024** — [Nanostructured Lipid Carriers for oral treatment of leishmaniasis: Design and preclinical evaluation](/publicacoes/artigos/souza_nanostructured_2024.qmd) (*Colloids and Surfaces A: Physicochemical and Engineering Aspects*)
+- **2024** — [Accessing the Health Risk of Ingestion of Surface Water from Lucrécia and Parelhas Dams in Northeast Brazil Using the Sentinel Organism Drosophila melanogaster](/publicacoes/artigos/do_nascimento-silva_accessing_2024.qmd) (*Bulletin of Environmental Contamination and Toxicology*)
+- **2023** — [Natural radioisotopes and chemical elements causing carcinogenic risks in soils of urban green spaces in the Metropolitan Region of Recife, Pernambuco, Brazil?](/publicacoes/artigos/de_franca_natural_2023.qmd) (*Journal of Radioanalytical and Nuclear Chemistry*)
+- **2023** — [Radônio-222 indoor e associação com risco de câncer de pulmão na Região Metropolitana de Recife, Brasil](/publicacoes/artigos/ramos_radonio-222_2023.qmd) (*Revista Brasileira Multidisciplinar*)
+- **2023** — [RADIONUCLÍDEOS NATURAIS EM SOLOS DA REGIÃO METROPOLITANA DO RECIFE, PERNAMBUCO, E RISCOS ASSOCIADOS](/publicacoes/artigos/amaral_radionuclideos_2023.qmd) (*Revista Thêma et Scientia*)
+- **2023** — [Evaluation of the Microbiota and Integrity of Respirators Reused by Health Professionals in a Hospital Environment](/publicacoes/artigos/paiva_evaluation_2023.qmd) (*Aerosol and Air Quality Research*)
+<!-- INTERAS:AUTO-END -->

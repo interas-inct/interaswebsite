@@ -1,0 +1,28 @@
+---
+title: "MicroRNAs and vascular damage in chronic kidney disease: advances and clinical implications"
+date: 2025-09-01
+author:
+  - name: "Regiane Stafim da Cunha"
+  - name: "Carolina Amaral Bueno Azevedo"
+  - name: "Guilherme Miniskiskosky"
+  - name: "Paulo Cézar Gregório"
+  - name: "Andréa Emília Marques Stinghen"
+abstract: >
+  Chronic kidney disease (CKD) is closely associated with endothelial dysfunction and vascular calcification, which are major contributors to the development of cardiovascular disease in this population. MicroRNAs (miRNAs) are a group of non-coding RNAs that regulate gene expression and other cellular processes. Recent studies have demonstrated that changes in the levels of several miRNAs are associated with the progression of renal dysfunction. Patients with CKD have reduced levels of miR-126, a microRNA produced by the endothelium that has an atheroprotective function. Reduced miRNA levels that inhibit vascular calcification, such as miR-133a and miR-204-5p, are also found in patients with CKD. These changes may contribute to vascular dysfunction in these patients. Therefore, understanding the profile of microRNAs in the context of CKD may be important for the identification of new biomarkers and potential therapeutic targets. Given the growing relevance of microRNA analysis, this review addresses recent advances in the study of microRNAs related to vascular dysfunction in CKD and their potential applications in translational clinical practice.
+categories: [Artigo]
+citation: 
+  container-title: "Brazilian Journal of Nephrology"
+  volume: "47"
+  issue: "3"
+  doi: "10.1590/2175-8239-jbn-2024-0223en"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">MicroRNAs and vascular damage in chronic kidney disease: advances and clinical implications</li>
+  </ol>
+</nav>
+```

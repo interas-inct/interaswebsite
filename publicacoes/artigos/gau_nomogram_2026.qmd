@@ -2,38 +2,36 @@
 title: "Nomogram for Risk-Adaptive Estimation of the Locoregional Control Benefit Following Postoperative Radiation Therapy for Pathologic N0 Oral Cavity Cancer: A Retrospective Analysis"
 date: 2026-02-01
 author:
-  - name: Gau, Max
-  - name: Su, Jie
-  - name: Huang, Shao Hui
-  - name: Alfaraj, Fatimah A.
-  - name: Olson, Robert
-  - name: Marta, Gustavo N.
-  - name: Kowalski, Luiz P.
-  - name: Kohler, Hugo F.
-  - name: De Matos, Leandro Luongo
-  - name: Moraes, Fabio Y.
-  - name: Xu, Wei
-  - name: Sanz-Garcia, Enrique
-  - name: Hahn, Ezra
-  - name: Kim, John J.
-  - name: McPartlin, Andrew
-  - name: O’Sullivan, Brian
-  - name: Tsai, C. Jillian
-  - name: Waldron, John
-  - name: Prisman, Eitan
-  - name: Irish, Jonathan C.
-  - name: Yao, Christopher M.K.L.
-  - name: De Almeida, John R.
-  - name: Goldstein, David P.
-  - name: Hope, Andrew
-  - name: Hosni, Ali
-abstract: > 
-  Resumo não disponível.
+  - name: "Max Gau"
+  - name: "Jie Su"
+  - name: "Shao Hui Huang"
+  - name: "Fatimah A. Alfaraj"
+  - name: "Robert Olson"
+  - name: "Gustavo N. Marta"
+  - name: "Luiz P. Kowalski"
+  - name: "Hugo F. Kohler"
+  - name: "Leandro Luongo De Matos"
+  - name: "Fabio Y. Moraes"
+  - name: "Wei Xu"
+  - name: "Enrique Sanz-Garcia"
+  - name: "Ezra Hahn"
+  - name: "John J. Kim"
+  - name: "Andrew McPartlin"
+  - name: "Brian O’Sullivan"
+  - name: "C. Jillian Tsai"
+  - name: "John Waldron"
+  - name: "Eitan Prisman"
+  - name: "Jonathan C. Irish"
+  - name: "Christopher M.K.L. Yao"
+  - name: "John R. De Almeida"
+  - name: "David P. Goldstein"
+  - name: "Andrew Hope"
+  - name: "Ali Hosni"
 categories: [Artigo]
 citation: 
   container-title: "International Journal of Radiation Oncology*Biology*Physics"
-  volume: 124
-  issue: 2
+  volume: "124"
+  issue: "2"
   doi: "10.1016/j.ijrobp.2025.09.011"
 ---
 

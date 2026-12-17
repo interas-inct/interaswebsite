@@ -1,0 +1,30 @@
+---
+title: "Biological Characterization of the Effects of Filtration on the Xoft Axxent® Electronic Brachytherapy Source for Cervical Cancer Applications"
+date: 2023-04-04
+author:
+  - name: "Autumn E. Walter"
+  - name: "Pippa F. Cosper"
+  - name: "Kwangok P. Nickel"
+  - name: "Shrey Ramesh"
+  - name: "Ahtesham Ullah Khan"
+  - name: "Larry A. DeWerd"
+  - name: "Randall J. Kimple"
+abstract: >
+  Low-energy X-ray sources that operate in the kilovoltage energy range have been shown to induce more cellular damage when compared to their megavoltage counterparts. However, low-energy X-ray sources are more susceptible to the effects of filtration on the beam spectrum. This work sought to characterize the biological effects of the Xoft Axxent® source, a low-energy therapeutic X-ray source, both with and without the titanium vaginal applicator in place. It was hypothesized that there would be an increase in relative biological effectiveness (RBE) of the Axxent® source compared to 60Co and that the source in the titanium vaginal applicator (SIA) would have decreased biological effects compared to the bare source (BS). This hypothesis was drawn from linear energy transfer (LET) simulations performed using the TOPAS Monte Carlo user code as well a reduction in dose rate of the SIA compared to the BS. A HeLa cell line was maintained and used to evaluate these effects. Clonogenic survival assays were performed to evaluate differences in the RBE between the BS and SIA using 60Co as the reference beam quality. Neutral comet assay was used to assess induction of DNA strand damage by each beam to estimate differences in RBE. Quantification of mitotic errors was used to evaluate differences in chromosomal instability (CIN) induced by the three beam qualities. The BS was responsible for the greatest quantity of cell death due to a greater number of DNA double strand breaks (DSB) and CIN observed in the cells. The differences observed in the BS and SIA surviving fractions and RBE values were consistent with the 13% difference in LET as well as the factor of 3.5 reduction in dose rate of the SIA. Results from the comet and CIN assays were consistent with these results as well. The use of the titanium applicator results in a reduction in the biological effects observed with these sources, but still provides an advantage over megavoltage beam qualities. © 2023 by Radiation Research Society.
+categories: [Artigo]
+citation: 
+  container-title: "Radiation Research"
+  volume: "199"
+  issue: "5"
+  doi: "10.1667/rade-22-00112.1"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Biological Characterization of the Effects of Filtration on the Xoft Axxent® Electronic Brachytherapy Source for Cervical Cancer Applications</li>
+  </ol>
+</nav>
+```

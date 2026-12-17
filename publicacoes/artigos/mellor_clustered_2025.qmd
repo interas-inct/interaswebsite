@@ -1,0 +1,29 @@
+---
+title: "Clustered, SERS-Active, Ultrasmall AuNPs for Photothermal Therapy"
+date: 2025-06-01
+author:
+  - name: "Ryan D. Mellor"
+  - name: "Guojun Xiong"
+  - name: "Alexandra Vaideanu"
+  - name: "Benjamin Gardner"
+  - name: "Nicholas Stone"
+  - name: "Andreas G. Schätzlein"
+  - name: "Ijeoma Florence Uchegbu"
+abstract: >
+  Introduction: Gold nanoclusters (AuNCs) have emerged as promising agents for photothermal cancer therapy due to their unique optical properties and potential for tumour targeting. Methods: In this study, we developed clustered, excretable AuNCs using a glycol chitosan derivative (GCPQ) and investigated their physicochemical properties, photothermal effect, and therapeutic efficacy. Results: The AuNCs exhibited tunable surface plasmon resonance peaks dependent on the polymer:AuNP ratio, with optimized clusters showing surface enhanced Raman scattering and photothermal heating. In vivo studies in a mouse tumour model demonstrated significant tumour growth inhibition (334% growth vs 607% growth for untreated animals after 6 days) when combining intratumoural AuNC injection with near-infrared laser irradiation. Conclusion: The results provide proof-of-concept for the potential of these AuNCs in photothermal cancer therapy. Future work should focus on improving tumour targeting, optimizing treatment parameters, and assessing long-term safety to advance this platform toward clinical translation.
+categories: [Artigo]
+citation: 
+  container-title: "International Journal of Nanomedicine"
+  volume: "Volume 20"
+  doi: "10.2147/ijn.s513400"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Clustered, SERS-Active, Ultrasmall AuNPs for Photothermal Therapy</li>
+  </ol>
+</nav>
+```

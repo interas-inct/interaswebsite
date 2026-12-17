@@ -20,6 +20,9 @@ about:
     - icon: bank
       text: Instituição
       href: "http://www.usp.br"
+    - icon: person-badge
+      text: ORCID
+      href: "https://orcid.org/0000-0001-6622-251X"
 ---
 
 ```{=html}
@@ -46,3 +49,35 @@ Física da Matéria Condensada, Aplicações de Lasers Em Ciências da Vida, fis
 ### Atuação no Projeto
 
 Os sinais hiperespectrais, obtidos por meio de equipamentos de infravermelho, caracterizam-se por apresentar para cada pixel da imagem um espectro de valores de absorbância para as diferentes frequências, que se mostra sensível às características do tecido subjacente. Iremos contribuir neste Instituto investigando sinais hiperespectrais infravermelhos obtidos a partir de lâminas contendo amostras de tecido sadio e de tecido anormal oriundas de diferentes órgãos, tais como tireoide, pele e mama, sadios e com características anormais, em especial a ocorrência de neoplasias, com uso de técnicas computacionais de Aprendizagem Profunda, para a implementação de classificadores, com os quais será possível caracterizar as regiões da lâmina de acordo com as possíveis anomalias presentes. A validação será feita com imagens obtidas a partir de lâminas de biópsias coradas com Hematoxilina e Eosina.
+
+<!-- INTERAS:AUTO-START -->
+### Indicadores Bibliométricos (OpenAlex)
+
+- **Índice h:** 35 | **Índice i10:** 76 | **Citações:** 3536 | **Obras indexadas:** 164
+
+### Publicações no INTERAS (23)
+
+- **2026** — [Skin Simulations Modelling Using Color Map Guidance](/publicacoes/artigos/sampaio_skin_2026.qmd) (*Zenodo (CERN European Organization for Nuclear Research)*)
+- **2026** — [Protective and remineralizing effects of an experimental chitosan hydrogel loaded with amine-functionalized nanohydroxyapatite on dentin erosion: an in vitro GERD model](/publicacoes/artigos/yamakami_protective_2026.qmd) (*Materials Chemistry and Physics*)
+- **2026** — [A Hybrid Method for Generating Local Rule-Based Explanations for Skin Lesion Images Classification](/publicacoes/artigos/vitorino_hybrid_2026.qmd) (*Anais da Brazilian Conference on Intelligent Systems (BRACIS)*)
+- **2026** — [From Peripheral Perfusion to Clinical Validation: Translational Considerations for Pulse Oximetry Accuracy Studies](/publicacoes/artigos/barros_from_2026.qmd) (*Nursing in Critical Care*)
+- **2026** — [Monte Carlo simulations of optical propagation in human skin using experimentally measured laser parameters](/publicacoes/artigos/girasol_monte_2026.qmd) (*Lasers in Medical Science*)
+- **2026** — [Evaluating pulse oximeters in ICU according to the new FDA guidances: skin tone and LED spectra assessment](/publicacoes/artigos/barros_evaluating_2026.qmd) (*Physiological Measurement*)
+- **2026** — [Accuracy and Bias of Pulse Oximetry in the Intensive Care Unit: A Prospective Observational Study](/publicacoes/artigos/barros_accuracy_2026.qmd) (*Nursing in Critical Care*)
+- **2026** — [Portable spatial frequency Domain imaging using Open-source tools](/publicacoes/artigos/sampaio_portable_2026.qmd) (*Instrumentation Science & Technology*)
+- **2026** — [Estimation of skin optical properties with a Monte Carlo simulation and a genetic algorithm](/publicacoes/artigos/sanches_sampaio_estimation_2026.qmd) (*Applied Optics*)
+- **2026** — [Is photobiomodulation therapy free from racial bias?: a narrative review of skin pigmentation](/publicacoes/artigos/girasol_photobiomodulation_2026.qmd) (*Sao Paulo Medical Journal*)
+- **2026** — [Effect of irrigant type, activation method, and contact time on dentin diffusion and ultrastructure](/publicacoes/artigos/costa_effect_2026.qmd) (*Brazilian Oral Research*)
+- **2025** — [ATR-FTIR and confocal microscopy evaluation of irrigation protocols: correlating dentin alteration and biofilm reduction](/publicacoes/artigos/costa_atr-ftir_2025.qmd) (*Clinical Oral Investigations*)
+- **2025** — [A comparative analysis of deep learning architectures for thyroid tissue classification with hyperspectral imaging](/publicacoes/artigos/baffa_comparative_2025.qmd) (*Scientific Reports*)
+- **2025** — [Absorption Coefficient Estimation of Pigmented Skin Phantoms Using Colorimetric Parameters](/publicacoes/artigos/barbosa_da_cruz_junior_absorption_2025.qmd) (*Applied Spectroscopy*)
+- **2025** — [Controlling Alicyclobacillus acidoterrestris spores contamination on orange surfaces using different photosensitizers and light sources](/publicacoes/artigos/prado-silva_controlling_2025.qmd) (*Food Control*)
+- **2024** — [Deep neural networks can differentiate thyroid pathologies on infrared hyperspectral images](/publicacoes/artigos/baffa_deep_2024.qmd) (*Computer Methods and Programs in Biomedicine*)
+- **2024** — [In vivo attenuation profile of 660 nm and 830 nm wavelengths on human elbow skin and calcaneus tendon of different phototypes](/publicacoes/artigos/girasol_vivo_2024.qmd) (*Lasers in Medical Science*)
+- **2023** — [Mitigating skin tone bias in linear array in vivo photoacoustic imaging with short-lag spatial coherence beamforming](/publicacoes/artigos/fernandes_mitigating_2023.qmd) (*Photoacoustics*)
+- **2023** — [Absorption and reduced scattering coefficient estimation in pigmented human skin tissue by experimental colorimetric fitting](/publicacoes/artigos/cruz_junior_absorption_2023.qmd) (*Journal of the Optical Society of America A*)
+- **2023** — [Optical Properties of Human Skin Phototypes and Their Correlation with Individual Angle Typology](/publicacoes/artigos/da_cruz_optical_2023.qmd) (*Photobiomodulation, Photomedicine, and Laser Surgery*)
+- **2023** — [Histopathological diagnosis of colon cancer using micro-FTIR hyperspectral imaging and deep learning](/publicacoes/artigos/muniz_histopathological_2023.qmd) (*Computer Methods and Programs in Biomedicine*)
+- **2023** — [Arterial pulsation modulates the optical attenuation coefficient of skin](/publicacoes/artigos/dominguez_arterial_2023.qmd) (*Journal of the Optical Society of America A*)
+- **2022** — [Analysis of the physical, mechanical and morphological properties of polyethylene terephthalate polymer in the manufacture of dentistry prosthetic components](/publicacoes/artigos/valente_analysis_2022.qmd) (*Polymer Bulletin*)
+<!-- INTERAS:AUTO-END -->

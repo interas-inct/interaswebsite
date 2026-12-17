@@ -1,0 +1,27 @@
+---
+title: "Novel optical measurement technique for antimicrobial photodynamic therapy using Scattered Light Integrating Collector (SLIC)"
+date: 2026-01-14
+author:
+  - name: "Marianna Leite De Avellar"
+  - name: "Hassan Hafeez"
+  - name: "Robert Hammond"
+  - name: "Ifor D. W. Samuel"
+abstract: >
+  Advancing new treatment modalities for microbial infections is a priority, given the threat of antimicrobial resistance. Current work includes the development of new non-traditional treatments, including antimicrobial photodynamic therapy (aPDT). Improvements in the field include innovative technologies that allow screening and optimization of the treatment. In this work it is shown how the Scattered Light Integrating Collector, a novel technology that optically measures bacterial growth in real time, can be used for rapid screening of aPDT using Organic Light Emitting Diodes (OLEDs) as the light source. This technology allows rapid screening of different concentrations of the photosensitizer and real-time observation of the effect of aPDT on Staphylococcus aureus. Evaluation of aPDT efficacy using methylene blue and OLEDs as the light source showed significant inhibition of the growth of S. aureus (3.06, 3.80, 4.24, 4.98 and 4.84 log10 reduction for the concentrations of MB of 1, 2, 4, 8 and 16 µM, respectively). The application of SLIC as a novel technology for evaluation of aPDT is a promising advance that will allow rapid optimization of the treatment.
+categories: [Artigo]
+citation: 
+  container-title: "Scientific Reports"
+  volume: "16"
+  issue: "1"
+  doi: "10.1038/s41598-025-34122-z"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Novel optical measurement technique for antimicrobial photodynamic therapy using Scattered Light Integrating Collector (SLIC)</li>
+  </ol>
+</nav>
+```

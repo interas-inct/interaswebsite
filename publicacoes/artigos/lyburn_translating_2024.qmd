@@ -1,0 +1,32 @@
+---
+title: "Translating microcalcification biomarker information into the laboratory: A preliminary assessment utilizing core biopsies obtained from sites of mammographic calcification"
+date: 2024-03-01
+author:
+  - name: "Iain Douglas Lyburn"
+  - name: "Robert Scott"
+  - name: "Eleanor J. Cornford"
+  - name: "Pascaline Bouzy"
+  - name: "Nicholas Stone"
+  - name: "Charlene Greenwood"
+  - name: "Ihsanne Bouybayoune"
+  - name: "Sarah E. Pinder"
+  - name: "Keith D. Rogers"
+abstract: >
+  Rationale and objectives: The potential of breast microcalcification chemistry to provide clinically valuable intelligence is being increasingly studied. However, acquisition of crystallographic details has, to date, been limited to high brightness, synchrotron radiation sources. This study, for the first time, evaluates a laboratory-based system that interrogates histological sections containing microcalcifications. The principal objective was to determine the measurement precision of the laboratory system and assess whether this was sufficient to provide potentially clinical valuable information. Materials and methods: Sections from 5 histological specimens from breast core biopsies obtained to evaluate mammographic calcification were examined using a synchrotron source and a laboratory-based instrument. The samples were chosen to represent a significant proportion of the known breast tissue, mineralogical landscape. Data were subsequently analysed using conventional methods and microcalcification characteristics such as crystallographic phase, chemical deviation from ideal stoichiometry and microstructure were determined. Results: The crystallographic phase of each microcalcification (e.g., hydroxyapatite, whitlockite) was easily determined from the laboratory derived data even when a mixed phase was apparent. Lattice parameter values from the laboratory experiments agreed well with the corresponding synchrotron values and, critically, were determined to precisions that were significantly greater than required for potential clinical exploitation. Conclusion: It has been shown that crystallographic characteristics of microcalcifications can be determined in the laboratory with sufficient precision to have potential clinical value. The work will thus enable exploitation acceleration of these latent microcalcification features as current dependence upon access to limited synchrotron resources is minimized.
+categories: [Artigo]
+citation: 
+  container-title: "Heliyon"
+  volume: "10"
+  issue: "6"
+  doi: "10.1016/j.heliyon.2024.e27686"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Translating microcalcification biomarker information into the laboratory: A preliminary assessment utilizing core biopsies obtained from sites of mammographic calcification</li>
+  </ol>
+</nav>
+```

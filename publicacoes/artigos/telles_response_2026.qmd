@@ -1,0 +1,28 @@
+---
+title: "Response of a Commercial MOSFET to Clinical Photon and Electron Beams Used in Radiotherapy"
+date: 2026-08-21
+author:
+  - name: "Luiz Flávio Kalil Telles"
+  - name: "L. M. Maria"
+  - name: "Divanízia N. Souza"
+  - name: "Luiz Antonio Pereira dos"
+  - name: "Clayton Augusto Benevides"
+abstract: >
+  One type of dosimeter used in radiotherapy is the metal-oxide-semiconductor field-effect transistor (MOSFET), which is widely employed in in vivo dosimetry. This study investigated the response of a commercial MOSFET (STQ2HNK60ZR-AP) to photon and electron beams from a clinical linear accelerator. Radiation damage is typically associated with the dose received by the device and is reflected in shifts in the transistor’s characteristic curve. In this work, however, a different approach was taken: the evaluated response was the beam-on drain current (ID), integrated during beam exposure. The ID under irradiation (IDX) was obtained by subtracting the ID measured without radiation, making the MOSFET functionally similar to an ionization chamber or diode detector. The transistor was placed between solid water plates in a 10 × 10 cm2 radiation field, with a source-to-surface distance of 100 cm. IDX was found to be directly proportional to the beam dose rate, and the collected charge showed minimal dependence on the dose rate (<3%). A Farmer ionization chamber was used as the reference detector. The MOSFET’s response was linear with dose, and the energy dependence for photon beams was approximately 7% between 15 MV and 6 MV. The calibration factor varied by around 6% across different energies and beam types. These results highlight the need for correction factors when using a beam other than the calibration beam to meet the uncertainty threshold recommended by the International Commission on Radiation Units and Measurements for radiotherapy (±5%). The findings are consistent with previously published results and support the suitability of the MOSFET for dosimetry of photon beams from clinical linear accelerators. Future work will focus on evaluating clinical dosimetry parameters, including percentage depth dose, output factor, and beam profile.
+categories: [Artigo]
+citation: 
+  container-title: "Brazilian Journal of Radiation Sciences"
+  volume: "14"
+  issue: "3"
+  doi: "10.15392/2319-0612.2026.2995"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Response of a Commercial MOSFET to Clinical Photon and Electron Beams Used in Radiotherapy</li>
+  </ol>
+</nav>
+```

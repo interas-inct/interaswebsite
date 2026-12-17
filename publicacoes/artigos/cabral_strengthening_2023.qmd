@@ -2,18 +2,16 @@
 title: "Strengthening collaborations at the Biology-Physics interface: trends in antimicrobial photodynamic therapy"
 date: 2023-08-01
 author:
-  - name: Cabral, Fernanda Viana
-  - name: Dos Santos Souza, Tiago Henrique
-  - name: Sellera, Fábio Parra
-  - name: Fontes, Adriana
-  - name: Ribeiro, Martha Simões
-abstract: > 
-  Resumo não disponível.
+  - name: "Fernanda Viana Cabral"
+  - name: "Tiago Henrique Dos Santos Souza"
+  - name: "Fábio Parra Sellera"
+  - name: "Adriana Fontes"
+  - name: "Martha Simões Ribeiro"
 categories: [Artigo]
 citation: 
   container-title: "Biophysical Reviews"
-  volume: 15
-  issue: 4
+  volume: "15"
+  issue: "4"
   doi: "10.1007/s12551-023-01066-5"
 ---
 

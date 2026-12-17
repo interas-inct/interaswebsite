@@ -1,0 +1,26 @@
+---
+title: "Mensuração da radiação secundária na tireoide e primária em cristalino em exames de tomografia computadorizada de crânio"
+date: 2023-12-10
+author:
+  - name: "J.A. dos Santos"
+  - name: "Kellen A. C. Daros"
+  - name: "Carlos Alberto Zeituni"
+abstract: >
+  Through dosimetry, it is possible to better control the amount of radiation that is emitted to patients, the dose of radiation in organs or tissue that are more sensitive to radiation, in order to prevent at some point the possible harmful effects of ionizing radiation. This study aimed to measure the radiation that reaches the thyroid and lens region in skull computed tomography exams. Being quantitative in nature and a method authored by those involved, 4 dosimeters of the TLD type (Thermoluminescent Dosimeter) were used, positioned in the neck region and 4 dosimeters in the crystalline region, fixed to the eyelids, with 2 being allocated to each eye of patients in skull tomography exams, to check whether they are within the limits considered viable and recommended by protection institutions. A sample of 38 patients was collected and researched using two different devices, from Philips and Siemens, which have different technologies and usage time. This study showed that for the lens region the average dose for all patients was 13.44 mGy, which is within the safe margin of limits established by control and protection bodies. In the neck region, the average dose was 2.29 mGy, which is below the doses recommended by protection institutions. In the neck region, the weighting value is 0.05 and 0.08 Sv for thyroid changes. A single maximum value of 4.77 mGy was obtained in one of the measurements.
+categories: [Artigo]
+citation: 
+  container-title: "E-Acadêmica"
+  volume: "4"
+  issue: "3"
+  doi: "10.52076/eacad-v4i3.524"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Mensuração da radiação secundária na tireoide e primária em cristalino em exames de tomografia computadorizada de crânio</li>
+  </ol>
+</nav>
+```

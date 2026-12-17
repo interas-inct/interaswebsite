@@ -2,19 +2,17 @@
 title: "Differentiation of Clay Content in Soil Samples Containing Clay, Silt, and Sand Using the Speckle Methodology"
 date: 2025-10-01
 author:
-  - name: Da Silva, Sidney
-  - name: Faulin, Gustavo
-  - name: Zamariolli, Luis
-  - name: Souza, Pedro
-  - name: Prado, Felipe
-  - name: Wetter, Niklaus
-abstract: > 
-  Resumo não disponível.
+  - name: "Sidney Da Silva"
+  - name: "Gustavo Faulin"
+  - name: "Luis Zamariolli"
+  - name: "Pedro Souza"
+  - name: "Felipe Prado"
+  - name: "Niklaus Wetter"
 categories: [Artigo]
 citation: 
   container-title: "Brazilian Journal of Physics"
-  volume: 55
-  issue: 5
+  volume: "55"
+  issue: "5"
   doi: "10.1007/s13538-025-01843-5"
 ---
 

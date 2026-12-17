@@ -14,12 +14,12 @@ about:
     - icon: link
       text: Lattes
       href: "http://lattes.cnpq.br/5429925799234442"
-    - icon: mortarboard
-      text: scholar
-      href: ""
     - icon: bank
       text: Instituição
       href: "http://www.ipen.br"
+    - icon: person-badge
+      text: ORCID
+      href: "https://orcid.org/0000-0003-3158-8217"
 ---
 
 ```{=html}
@@ -46,3 +46,17 @@ Química, Dinâmica dos Fluídos, Processos de Fabricação
 ### Atuação no Projeto
 
 Desenvolver sistemas microfluídicos para síntese de radiofármacos que usam flúor radioativo.
+
+<!-- INTERAS:AUTO-START -->
+### Indicadores Bibliométricos (OpenAlex)
+
+- **Índice h:** 5 | **Índice i10:** 3 | **Citações:** 87 | **Obras indexadas:** 23
+
+### Publicações no INTERAS (5)
+
+- **2026** — [Experimental Determination of Ultrashort Laser Pulse Micromachining Parameters for Complex Geometries in BK7 Glass](/publicacoes/artigos/gomes_experimental_2026.qmd) (*Zenodo (CERN European Organization for Nuclear Research)*)
+- **2026** — [Post-column derivatization high-performance liquid chromatography-ultraviolet-ultraviolet (HPLC-UV) method for the detection of Kryptofix 2.2.2 content in Positron Emission Tomography (PET) tracers](/publicacoes/artigos/xu_post-column_2026.qmd) (*Nuclear Medicine and Biology*)
+- **2025** — [Evidence of the consequences of the prolonged fire season on air quality and public health from 2024 São Paulo (Brazil) data](/publicacoes/artigos/moreira_evidence_2025.qmd) (*Scientific Reports*)
+- **2025** — [High-efficiency [18F]fluoride pre-concentration using a laser-micromachined anion-exchange micro-cartridge](/publicacoes/artigos/gomes_high-efficiency_2025.qmd) (*EJNMMI Radiopharmacy and Chemistry*)
+- **2023** — [Analyzing the Influence of Vehicular Traffic on the Concentration of Pollutants in the City of São Paulo: An Approach Based on Pandemic SARS-CoV-2 Data and Deep Learning](/publicacoes/artigos/moreira_analyzing_2023.qmd) (*Atmosphere*)
+<!-- INTERAS:AUTO-END -->

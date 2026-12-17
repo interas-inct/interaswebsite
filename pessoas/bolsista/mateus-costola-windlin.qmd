@@ -20,6 +20,9 @@ about:
     - icon: bank
       text: Instituição
       href: "http://www.ipen.br"
+    - icon: person-badge
+      text: ORCID
+      href: "https://orcid.org/0009-0009-2768-942X"
 ---
 
 ```{=html}
@@ -46,3 +49,9 @@ Odontologia, Estética, Laserterapia, Oncologia
 ### Atuação no Projeto
 
 Desenvolver protocolo de descolamento de laminados cerâmicos com laser de Er:YAG, de esmalte dental. Ensaios de temperatura de segurando-vos; ca durante a irradiação.
+
+<!-- INTERAS:AUTO-START -->
+### Publicações no INTERAS (1)
+
+- **2026** — [Thermal, Morphological, and Optical Analysis in the Removal of Ceramic Veneers with Er:YAG Laser](/publicacoes/artigos/windlin_thermal_2026.qmd) (*Photobiomodulation Photomedicine and Laser Surgery*)
+<!-- INTERAS:AUTO-END -->

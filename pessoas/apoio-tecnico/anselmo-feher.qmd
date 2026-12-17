@@ -14,12 +14,12 @@ about:
     - icon: link
       text: Lattes
       href: "http://lattes.cnpq.br/3913884143750437"
-    - icon: mortarboard
-      text: scholar
-      href: ""
     - icon: bank
       text: Instituição
       href: "http://www.ipen.br"
+    - icon: person-badge
+      text: ORCID
+      href: "https://orcid.org/0009-0004-8910-4865"
 ---
 
 ```{=html}
@@ -46,3 +46,9 @@ Engenharia Mecânica
 ### Atuação no Projeto
 
 Fornecer suporte tecnico especializado e na instrumentação, nos projetos de radioterapia e nanobraquiterapia.
+
+<!-- INTERAS:AUTO-START -->
+### Indicadores Bibliométricos (OpenAlex)
+
+- **Índice h:** 6 | **Índice i10:** 2 | **Citações:** 121 | **Obras indexadas:** 41
+<!-- INTERAS:AUTO-END -->

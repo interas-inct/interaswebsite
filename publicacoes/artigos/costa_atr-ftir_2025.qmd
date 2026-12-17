@@ -2,24 +2,22 @@
 title: "ATR-FTIR and confocal microscopy evaluation of irrigation protocols: correlating dentin alteration and biofilm reduction"
 date: 2025-12-01
 author:
-  - name: Costa, Vanessa Abreu Sanches Marques
-  - name: Zancan, Rafaela Fernandes
-  - name: Tartari, Talita
-  - name: Albino, Carla Regina
-  - name: Weckwerth, Paulo Henrique
-  - name: Bachmann, Luciano
-  - name: Coelho, Letycia Accioly Simões
-  - name: Alcalde, Murilo Priori
-  - name: Da Silva, Guilherme Ferreira
-  - name: Duarte, Marco Antonio Hungaro
-  - name: Vivan, Rodrigo Ricci
-abstract: > 
-  Resumo não disponível.
+  - name: "Vanessa Abreu Sanches Marques Costa"
+  - name: "Rafaela Fernandes Zancan"
+  - name: "Talita Tartari"
+  - name: "Carla Regina Albino"
+  - name: "Paulo Henrique Weckwerth"
+  - name: "Luciano Bachmann"
+  - name: "Letycia Accioly Simões Coelho"
+  - name: "Murilo Priori Alcalde"
+  - name: "Guilherme Ferreira Da Silva"
+  - name: "Marco Antonio Hungaro Duarte"
+  - name: "Rodrigo Ricci Vivan"
 categories: [Artigo]
 citation: 
   container-title: "Clinical Oral Investigations"
-  volume: 29
-  issue: 12
+  volume: "29"
+  issue: "12"
   doi: "10.1007/s00784-025-06662-1"
 ---
 

@@ -2,20 +2,18 @@
 title: "Luminescence characterization of BioGlass undoped and doped with europium and silver ions"
 date: 2023-11-01
 author:
-  - name: Silva, Anderson M.B.
-  - name: Jesus, Laís S.
-  - name: Correa, Wender
-  - name: Junot, Danilo O.
-  - name: Caldas, Linda V.E.
-  - name: Dantas, Noelio O.
-  - name: Souza, Divanizia N.
-  - name: Silva, Anielle C.A.
-abstract: > 
-  Resumo não disponível.
+  - name: "Anderson M.B. Silva"
+  - name: "Laís S. Jesus"
+  - name: "Wender Correa"
+  - name: "Danilo O. Junot"
+  - name: "Linda V.E. Caldas"
+  - name: "Noelio O. Dantas"
+  - name: "Divanizia N. Souza"
+  - name: "Anielle C.A. Silva"
 categories: [Artigo]
 citation: 
   container-title: "Applied Radiation and Isotopes"
-  volume: 201
+  volume: "201"
   doi: "10.1016/j.apradiso.2023.110997"
 ---
 

@@ -2,24 +2,22 @@
 title: "Competencies in head and neck surgery teaching for specialty residents. Position statement of Brazilian Head and Neck Surgery Society"
 date: 2026-01-01
 author:
-  - name: Dedivitis, Rogério Aparecido
-  - name: Castro, Mario Augusto Ferrari De
-  - name: Matos, Fátima Cristina Mendes De
-  - name: Nakai, Marianne Yumi
-  - name: Matos, Leandro Luongo De
-  - name: Kulcsar, Marco Aurélio Vamondes
-  - name: Chone, Carlos Takahiro
-  - name: Kowalski, Luiz Paulo
-  - name: Dias, Fernando Luiz
-  - name: Martins, André Cruz
-  - name: Silva, Bruna Carteiro
-abstract: > 
-  Resumo não disponível.
+  - name: "Rogério Aparecido Dedivitis"
+  - name: "Mario Augusto Ferrari De Castro"
+  - name: "Fátima Cristina Mendes De Matos"
+  - name: "Marianne Yumi Nakai"
+  - name: "Leandro Luongo De Matos"
+  - name: "Marco Aurélio Vamondes Kulcsar"
+  - name: "Carlos Takahiro Chone"
+  - name: "Luiz Paulo Kowalski"
+  - name: "Fernando Luiz Dias"
+  - name: "André Cruz Martins"
+  - name: "Bruna Carteiro Silva"
 categories: [Artigo]
 citation: 
   container-title: "Brazilian Journal of Otorhinolaryngology"
-  volume: 92
-  issue: 1
+  volume: "92"
+  issue: "1"
   doi: "10.1016/j.bjorl.2025.101710"
 ---
 

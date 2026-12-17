@@ -1,0 +1,37 @@
+---
+title: "Ouroboros: cross-linking protein expression perturbations and cancer histology imaging with generative-predictive modeling"
+date: 2024-09-01
+author:
+  - name: "Srijay Deshpande"
+  - name: "Sokratia Georgaka"
+  - name: "Michael Haley"
+  - name: "Robert Sellers"
+  - name: "James Minshull"
+  - name: "Jayakrupakar Nallala"
+  - name: "Martin Fergie"
+  - name: "Nicholas Stone"
+  - name: "Nasir Rajpoot"
+  - name: "Syed Murtuza Baker"
+  - name: "Mudassar Iqbal"
+  - name: "Kevin N. Couper"
+  - name: "Federico Roncaroli"
+  - name: "Fayyaz Minhas"
+abstract: >
+  SUMMARY: Imagine if we could simultaneously predict spatial protein expression in tissues from their routine Hematoxylin and Eosin (H&E) stained images, and create tissue images given protein expression profiles thus enabling virtual simulations of how protein expression alterations impact histology in complex diseases like cancer. Such an approach could lead to more informed diagnostic and therapeutic decisions for precision medicine at lower costs and shorter turnaround times, more detailed insights into underlying disease pathology as well as improvement in predictive and generative performance. In this study, we investigate the intricate correlation between protein expressions obtained from Hyperion mass cytometry and histopathological microstructures in conventional H&E stained glioblastoma (GBM) samples, unveiling morphological patterns and cellular-level spatial alterations associated with protein expression changes. To model these complex relationships, we propose a novel generative-predictive framework called Ouroboros for producing H&E images from protein expressions and simultaneously predicting protein expressions from H&E images. Our comprehensive sample-independent validation over 9920 tissue spots from 4 GBM samples encompassing visual image analysis, quantitative analysis, subspace alignment and perturbation experiments shows that the proposed generative-predictive approach offers significant improvements in predicting protein expression from images in comparison to baseline methods as well as accurate generation of virtual GBM sample images. This proof of concept study can contribute to advancing our understanding of histological responses to protein expression perturbations and lays the foundations for further developments in this area. AVAILABILITY AND IMPLEMENTATION: Implementation and associated data for the proposed approach are available at the URL: https://github.com/Srijay/Ouroboros.
+categories: [Artigo]
+citation: 
+  container-title: "Bioinformatics"
+  volume: "40"
+  issue: "Supplement_2"
+  doi: "10.1093/bioinformatics/btae399"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Ouroboros: cross-linking protein expression perturbations and cancer histology imaging with generative-predictive modeling</li>
+  </ol>
+</nav>
+```

@@ -2,14 +2,12 @@
 title: "Kavanah Project: beyond health promotion"
 date: 2024-09-20
 author:
-  - name: Matos, Leandro Luongo
-  - name: Klajner, Sidney
-abstract: > 
-  Resumo não disponível.
+  - name: "Leandro Luongo Matos"
+  - name: "Sidney Klajner"
 categories: [Artigo]
 citation: 
   container-title: "einstein (São Paulo)"
-  volume: 22
+  volume: "22"
   doi: "10.31744/einstein_journal/2024CE1147"
 ---
 

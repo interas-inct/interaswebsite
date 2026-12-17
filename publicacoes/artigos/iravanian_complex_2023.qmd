@@ -1,0 +1,37 @@
+---
+title: "Complex repolarization dynamics in ex vivo human ventricles are independent of the restitution properties"
+date: 2023-11-25
+author:
+  - name: "Shahriar Iravanian"
+  - name: "Ilija Uzelac"
+  - name: "Anand D. Shah"
+  - name: "Mikael J. Toye"
+  - name: "Michael Shane Lloyd"
+  - name: "Michael A. Burke"
+  - name: "Mani Ali Daneshmand"
+  - name: "Tamer Attia"
+  - name: "John David Vega"
+  - name: "Mikhael F. El‐Chami"
+  - name: "Faisal M. Merchant"
+  - name: "Elizabeth M. Cherry"
+  - name: "Neal Kumar Bhatia"
+  - name: "Flavio H. Fenton"
+abstract: >
+  AIMS: The mechanisms of transition from regular rhythms to ventricular fibrillation (VF) are poorly understood. The concordant to discordant repolarization alternans pathway is extensively studied; however, despite its theoretical centrality, cannot guide ablation. We hypothesize that complex repolarization dynamics, i.e. oscillations in the repolarization phase of action potentials with periods over two of classic alternans, is a marker of electrically unstable substrate, and ablation of these areas has a stabilizing effect and may reduce the risk of VF. To prove the existence of higher-order periodicities in human hearts. METHODS AND RESULTS: We performed optical mapping of explanted human hearts obtained from recipients of heart transplantation at the time of surgery. Signals recorded from the right ventricle endocardial surface were processed to detect global and local repolarization dynamics during rapid pacing. A statistically significant global 1:4 peak was seen in three of six hearts. Local (pixel-wise) analysis revealed the spatially heterogeneous distribution of Periods 4, 6, and 8, with the regional presence of periods greater than two in all the hearts. There was no significant correlation between the underlying restitution properties and the period of each pixel. CONCLUSION: We present evidence of complex higher-order periodicities and the co-existence of such regions with stable non-chaotic areas in ex vivo human hearts. We infer that the oscillation of the calcium cycling machinery is the primary mechanism of higher-order dynamics. These higher-order regions may act as niduses of instability and may provide targets for substrate-based ablation of VF.
+categories: [Artigo]
+citation: 
+  container-title: "EP Europace"
+  volume: "25"
+  issue: "12"
+  doi: "10.1093/europace/euad350"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Complex repolarization dynamics in ex vivo human ventricles are independent of the restitution properties</li>
+  </ol>
+</nav>
+```

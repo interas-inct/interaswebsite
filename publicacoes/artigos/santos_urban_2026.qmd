@@ -2,22 +2,22 @@
 title: "Urban River Microplastics as Vectors for Pharmaceutical Contaminants in a Savannah Region (Caatinga Biome)"
 date: 2026-01-16
 author:
-  - name: Santos, Yannice Tatiane Da Costa
-  - name: Ferreira, Anderson Targino Da Silva
-  - name: Martins, Lyndyanne Dias
-  - name: Sousa, Hellen Da Silva
-  - name: Faustino, Francisco Wedson
-  - name: Ribeiro, Maria Carolina Hernandez
-  - name: Kuznetsova, Maria
-  - name: Freitas, Anderson Zanardi De
-  - name: Wetter, Niklaus Ursus
-abstract: > 
+  - name: "Yannice Tatiane Da Costa Santos"
+  - name: "Anderson Targino Da Silva Ferreira"
+  - name: "Lyndyanne Dias Martins"
+  - name: "Hellen Da Silva Sousa"
+  - name: "Francisco Wedson Faustino"
+  - name: "Maria Carolina Hernandez Ribeiro"
+  - name: "Maria Kuznetsova"
+  - name: "Anderson Zanardi De Freitas"
+  - name: "Niklaus Ursus Wetter"
+abstract: >
   The study investigates the presence of emerging contaminants in a river within a watershed located in the Brazilian semiarid region, specifically within the Caatinga biome, emphasizing the importance of environmental monitoring in areas that have historically been underrepresented in scientific research. The analysis focused on the associations between microplastics and pharmaceutical compounds, demonstrating that the discharge of untreated domestic effluents and the low efficiency of sanitation systems increase water resource contamination and threaten water security. The interdependence between these variables underscores the need for integrated public policies for waste management, complemented by environmental education strategies and technological innovations. The work makes an unprecedented contribution to expanding knowledge about emerging pollutants in semiarid environments, highlighting the urgency of holistic approaches, continuous monitoring, and strengthening environmental governance to ensure the sustainability and resilience of ecosystems like the Caatinga in the face of the challenges posed by global environmental change, urban growth, and those outlined in the Sustainable Development Goals.
 categories: [Artigo]
 citation: 
   container-title: "Microplastics"
-  volume: 5
-  issue: 1
+  volume: "5"
+  issue: "1"
   doi: "10.3390/microplastics5010013"
 ---
 

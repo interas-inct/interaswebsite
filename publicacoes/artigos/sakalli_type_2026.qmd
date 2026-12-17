@@ -1,0 +1,27 @@
+---
+title: "Type I IFN signaling shapes subset-specific monocyte fates in the injured myocardium"
+date: 2026-09-01
+author:
+  - name: "Ecem T. Sakalli"
+  - name: "Giuseppe Rizzo"
+  - name: "Alma Zernecke"
+  - name: "Gustavo Campos Ramos"
+abstract: >
+  Monocytes and macrophages promote tissue repair following myocardial infarction, but the mechanisms tuning their effector functions remain elusive. While macrophages are essential in clearing debris and resolving inflammation, they can also contribute to uncontrolled inflammation and provoke additional damage. Thus, factors that influence macrophage differentiation trajectories and phenotypes play an important role in cardiac repair outcomes. By combining genetic lineage tracing with cell-specific targeting, the study from Koenig et al. sheds light on key signaling events that shape monocyte fate decisions in the injured myocardium, establishing a differentiation hierarchy among monocyte-macrophage subsets. The findings also reveal that macrophages with an IFN response signature give rise to MHCIIhi macrophages, which, in turn, contribute to regulatory T cell generation and cardioprotection. This work underscores the importance of understanding cardiac macrophage phenotypic plasticity within a broader framework of lineage relationships.
+categories: [Artigo]
+citation: 
+  container-title: "Journal of Clinical Investigation"
+  volume: "136"
+  issue: "17"
+  doi: "10.1172/jci209791"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Type I IFN signaling shapes subset-specific monocyte fates in the injured myocardium</li>
+  </ol>
+</nav>
+```

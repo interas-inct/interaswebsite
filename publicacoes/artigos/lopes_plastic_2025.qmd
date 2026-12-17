@@ -2,20 +2,18 @@
 title: "Plastic nests or blue nests? The need for taxonomic rigor in studies on interactions between birds and plastics"
 date: 2025-01-01
 author:
-  - name: Lopes, Adrielle Caroline
-  - name: Martinelli Filho, José Eduardo
-  - name: Gonçalves, Gabriela Ribeiro
-  - name: Morais, Leonardo Mario Siqueira
-  - name: Guimarães, Gabriel Dos Anjos
-  - name: Wetter, Niklaus Ursus
-  - name: Aleixo, Alexandre
-  - name: Giarrizzo, Tommaso
-abstract: > 
-  Resumo não disponível.
+  - name: "Adrielle Caroline Lopes"
+  - name: "José Eduardo Martinelli Filho"
+  - name: "Gabriela Ribeiro Gonçalves"
+  - name: "Leonardo Mario Siqueira Morais"
+  - name: "Gabriel Dos Anjos Guimarães"
+  - name: "Niklaus Ursus Wetter"
+  - name: "Alexandre Aleixo"
+  - name: "Tommaso Giarrizzo"
 categories: [Artigo]
 citation: 
   container-title: "Marine Pollution Bulletin"
-  volume: 210
+  volume: "210"
   doi: "10.1016/j.marpolbul.2024.117335"
 ---
 

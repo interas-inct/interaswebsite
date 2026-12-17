@@ -20,6 +20,9 @@ about:
     - icon: bank
       text: Instituição
       href: "http://www.ipen.br"
+    - icon: person-badge
+      text: ORCID
+      href: "https://orcid.org/0000-0002-9691-5306"
 ---
 
 ```{=html}
@@ -46,3 +49,34 @@ Sensoriamento Remoto, Métodos Experimentais e Instrumentação para Partículas
 ### Atuação no Projeto
 
 Desenvolver uma metodologia de detecção de bioaerossóis na atmosfera e ambientes fechados e concomitantemente levantar um banco de dados de fluorescência e espectroscopia Raman + FTIR de aerossóis de origem biológica.
+
+<!-- INTERAS:AUTO-START -->
+### Indicadores Bibliométricos (OpenAlex)
+
+- **Índice h:** 27 | **Índice i10:** 63 | **Citações:** 2502 | **Obras indexadas:** 280
+
+### Publicações no INTERAS (22)
+
+- **2026** — [Application of CRDS for Monitoring Gaseous Fission Products in Research Reactors](/publicacoes/artigos/santos_application_2026.qmd) (*Zenodo (CERN European Organization for Nuclear Research)*)
+- **2026** — [Biomonitoring: Inferences about Particulate Matter on Tillandsia Leaf Surfaces](/publicacoes/artigos/stem_biomonitoring_2026.qmd) (*Revista de Gestão Social e Ambiental*)
+- **2026** — [Detection and transport of the Australian bushfire plume over Brazil in January 2020: A multi-sensor analysis with emphasis on stratospheric transport](/publicacoes/artigos/lopes_detection_2026.qmd) (*Remote Sensing Applications: Society and Environment*)
+- **2026** — [Emissions from fuel combustion by stoves in residential kitchens in São Paulo – Brazil](/publicacoes/artigos/santos_emissions_2026.qmd) (*Atmospheric measurement techniques*)
+- **2026** — [METROCLIMA-MASP: pioneering urban greenhouse gas monitoring in South America’s largest megacity](/publicacoes/artigos/andrade_metroclima_2026.qmd) (*City and Environment Interactions*)
+- **2025** — [The BIOMASP+ project on biosphere-atmosphere exchanges and their role in air pollution in the subtropical megacity of São Paulo: motivations, methods and preliminary observations](/publicacoes/artigos/borbon_biomasp_2025.qmd) (*Bulletin of the American Meteorological Society*)
+- **2025** — [WRF Simulations of Passive Tracer Transport from Biomass Burning in South America: Sensitivity to PBL Schemes](/publicacoes/artigos/de_bem_wrf_2025.qmd) (*Remote Sensing*)
+- **2025** — [Long-Range Plume Transport from Brazilian Burnings to Urban São Paulo: A Remote Sensing Analysis](/publicacoes/artigos/silva_long-range_2025.qmd) (*Atmosphere*)
+- **2025** — [Evidence of the consequences of the prolonged fire season on air quality and public health from 2024 São Paulo (Brazil) data](/publicacoes/artigos/moreira_evidence_2025.qmd) (*Scientific Reports*)
+- **2025** — [Low-Cost Sensor Networks: Integrating Drone and Stationary Stations for Air Quality Monitoring](/publicacoes/artigos/santos_cost_2025.qmd) (*Revista de Gestão Social e Ambiental*)
+- **2025** — [Landfill methane emission: a case study using inversion methods, satellite and CRDS-based observations](/publicacoes/artigos/silva_landfill_2025.qmd) (*Frontiers in Earth Science*)
+- **2024** — [Long-Term Validation of Aeolus Level-2B Winds in the Brazilian Amazon](/publicacoes/artigos/yoshida_long_2024.qmd) (*Atmosphere*)
+- **2024** — [Analyzing the influence of the planetary boundary layer height, ventilation coefficient, thermal inversions, and aerosol optical Depth on the concentration of PM2.5 in the city of São Paulo: A long-term study](/publicacoes/artigos/moreira_analyzing_2024.qmd) (*Atmospheric Pollution Research*)
+- **2024** — [Machine-learning-based estimate of the wind speed over complex terrain using the long short-term memory (LSTM) recurrent neural network](/publicacoes/artigos/leme_beu_machine-learning-based_2024.qmd) (*Wind Energy Science*)
+- **2024** — [Simultaneous Retrieval Algorithm of Water Cloud Optical and Microphysical Properties by High-Spectral-Resolution Lidar](/publicacoes/artigos/zhang_simultaneous_2024.qmd) (*IEEE Transactions on Geoscience and Remote Sensing*)
+- **2024** — [Evaluation of the potential for greenhouse gas (CO2, CH4) emissions in the southern São Paulo coastal region, Cananéia-Iguape system](/publicacoes/artigos/araujo_evaluation_2024-1.qmd) (*Ocean and Coastal Research*)
+- **2023** — [Comparison of PBL Heights from Ceilometer Measurements and Greenhouse Gases Concentrations in São Paulo](/publicacoes/artigos/vieira_dos_santos_comparison_2023.qmd) (*Atmosphere*)
+- **2023** — [Analyzing the Influence of Vehicular Traffic on the Concentration of Pollutants in the City of São Paulo: An Approach Based on Pandemic SARS-CoV-2 Data and Deep Learning](/publicacoes/artigos/moreira_analyzing_2023.qmd) (*Atmosphere*)
+- **2023** — [Chemical Characterization and Optical Properties of the Aerosol in São Paulo, Brazil](/publicacoes/artigos/vieira_chemical_2023.qmd) (*Atmosphere*)
+- **2023** — [Collaborative development of the Lidar Processing Pipeline (LPP) for retrievals of atmospheric aerosols and clouds](/publicacoes/artigos/pallotta_collaborative_2023.qmd) (*Geoscientific Instrumentation, Methods and Data Systems*)
+- **2023** — [Impact of extreme wildfires from the Brazilian Forests and sugarcane burning on the air quality of the biggest megacity on South America](/publicacoes/artigos/souto-oliveira_impact_2023.qmd) (*Science of The Total Environment*)
+- **2023** — [Simultaneous profiling of dust aerosol mass concentration and optical properties with polarized high-spectral-resolution lidar](/publicacoes/artigos/xiao_simultaneous_2023.qmd) (*Science of The Total Environment*)
+<!-- INTERAS:AUTO-END -->

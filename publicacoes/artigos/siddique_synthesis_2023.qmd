@@ -1,0 +1,32 @@
+---
+title: "Synthesis and optical characterization of lead-free phenylenediammonium bismuth halide perovskites: a long charge carrier lifetime in phenylenediammonium bismuth iodide"
+date: 2023-01-01
+author:
+  - name: "Zumaira Siddique"
+  - name: "Julia Louise Payne"
+  - name: "Muhammad T. Sajjad"
+  - name: "Natalie A. Mica"
+  - name: "David B. Cordes"
+  - name: "Alexandra M. Z. Slawin"
+  - name: "Ifor D. W. Samuel"
+  - name: "Azhar Iqbal"
+  - name: "John T. S. Irvine"
+abstract: >
+  Here we report the synthesis and properties of some lead-free organic bismuth halides. β-(PPD) 2 Bi 2 I 10 has the longest average charge carrier lifetime (>1 μs) of the materials studied here, of the same order of magnitude as that of (CH 3 NH 3)PbI 3 and has a low band gap.
+categories: [Artigo]
+citation: 
+  container-title: "Journal of Materials Chemistry C"
+  volume: "11"
+  issue: "1"
+  doi: "10.1039/d2tc02601e"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Synthesis and optical characterization of lead-free phenylenediammonium bismuth halide perovskites: a long charge carrier lifetime in phenylenediammonium bismuth iodide</li>
+  </ol>
+</nav>
+```

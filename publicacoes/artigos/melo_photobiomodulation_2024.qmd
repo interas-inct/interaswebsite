@@ -1,0 +1,28 @@
+---
+title: "Photobiomodulation Therapy in the Management of Late Complications After Facial Filling"
+date: 2024-05-02
+author:
+  - name: "Maria da Glória B de Melo"
+  - name: "Luciane Hiramatsu Azevedo"
+  - name: "Luiz Fernando N Ruiz"
+  - name: "Maristela Maia Lobo"
+  - name: "Patrícia Moreira de Freitas"
+abstract: >
+  The aim of the present study is to report a clinical case of a patient diagnosed with a late adverse reaction to the injection of filler material - persistent and intermittent delayed swelling (PIDS) - in which photobiomodulation therapy (PBMT) with low-power laser was used for edema reduction. This is an observational, descriptive, and retrospective work of a case report. The female patient, aged 73 years old, had undergone dermal filler six years before and complained of increased volume in the face region (glabellar region, labiomental sulcus, and nasolabial folds) and was submitted to ultrasound and anatomopathological analysis. PBMT using a low-power laser (660 nm and 808 nm, simultaneous irradiation, in contact, 2 J/point, 100 mW) proved to be effective for the non-invasive approach of late adverse reaction to dermal filler, such as PIDS, a common complication related to the use of dermal fillers.
+categories: [Artigo]
+citation: 
+  container-title: "Cureus"
+  volume: "16"
+  issue: "5"
+  doi: "10.7759/cureus.59513"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Photobiomodulation Therapy in the Management of Late Complications After Facial Filling</li>
+  </ol>
+</nav>
+```

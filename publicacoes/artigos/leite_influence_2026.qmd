@@ -1,0 +1,25 @@
+---
+title: "Influence of Ionizing Radiation and Laser Power on Veneer Debonding: Chemical Evaluation of Light-Cured Versus Dual-Cured Resin Cements"
+date: 2026-12-10
+author:
+  - name: "Daniela M. C. Leite"
+  - name: "Daniela FT da Silva"
+  - name: "Vinicius Pereira dos Anjos"
+  - name: "Denise Maria Zezéll"
+abstract: >
+  Er: YAG laser debonding (5W) of lithium disilicate veneers was optimized by the high absorbance and structural stability of dual-cured Panavia V5 compared to Variolink Esthetic LC. PCA (PC1>46.64%) revealed that prior ionizing radiation significantly altered the enamel interface, increasing mechanical resistance and hindering veneer removal for both cements.
+categories: [Artigo]
+citation: 
+  container-title: "Zenodo (CERN European Organization for Nuclear Research)"
+  doi: "10.5281/zenodo.25055433"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Influence of Ionizing Radiation and Laser Power on Veneer Debonding: Chemical Evaluation of Light-Cured Versus Dual-Cured Resin Cements</li>
+  </ol>
+</nav>
+```

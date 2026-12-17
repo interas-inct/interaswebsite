@@ -1,0 +1,28 @@
+---
+title: "Enhanced Levels of MYHCA peptides in Mediastinal Lymph Nodes Following Myocardial Infarction: MMP-2 as a Potential Protease in the Generation of Antigenic Peptides"
+date: 2026-03-01
+author:
+  - name: "Zabed Mahmud"
+  - name: "Bridgette Hartley"
+  - name: "Greta Mattavelli"
+  - name: "Angela Riedel"
+  - name: "Shu Luo"
+  - name: "Olivier Julien"
+  - name: "Gustavo Campos Ramos"
+  - name: "Richard Schulz"
+categories: [Artigo]
+citation: 
+  container-title: "Journal of Molecular and Cellular Cardiology Plus"
+  volume: "15"
+  doi: "10.1016/j.jmccpl.2025.100799"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Enhanced Levels of MYHCA peptides in Mediastinal Lymph Nodes Following Myocardial Infarction: MMP-2 as a Potential Protease in the Generation of Antigenic Peptides</li>
+  </ol>
+</nav>
+```

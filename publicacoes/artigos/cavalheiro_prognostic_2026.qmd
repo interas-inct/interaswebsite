@@ -2,19 +2,17 @@
 title: "Prognostic significance of minimal extrathyroidal extension in differentiated thyroid carcinoma: a retrospective cohort study"
 date: 2026-05-01
 author:
-  - name: Cavalheiro, Beatriz G.
-  - name: De Araújo Filho, Vergilius José Furtado
-  - name: Matos, Leandro Luongo
-  - name: Leite, Ana Kober
-  - name: Cernea, Claudio Roberto
-  - name: Kowalski, Luiz Paulo
-abstract: > 
-  Resumo não disponível.
+  - name: "Beatriz G. Cavalheiro"
+  - name: "Vergilius José Furtado De Araújo Filho"
+  - name: "Leandro Luongo Matos"
+  - name: "Ana Kober Leite"
+  - name: "Claudio Roberto Cernea"
+  - name: "Luiz Paulo Kowalski"
 categories: [Artigo]
 citation: 
   container-title: "Brazilian Journal of Otorhinolaryngology"
-  volume: 92
-  issue: 3
+  volume: "92"
+  issue: "3"
   doi: "10.1016/j.bjorl.2026.101780"
 ---
 

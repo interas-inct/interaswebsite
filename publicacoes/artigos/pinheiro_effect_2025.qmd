@@ -2,17 +2,15 @@
 title: "The effect of gamma-irradiated recycled polyolefins as asphalt binder modifiers"
 date: 2025-05-20
 author:
-  - name: Pinheiro, Gustavo
-  - name: Dipold, Jessica
-  - name: Freitas, Anderson Zanardi
-  - name: Vasconcelos, Kamilla
-  - name: Wetter, Niklaus
-abstract: > 
-  Resumo não disponível.
+  - name: "Gustavo Pinheiro"
+  - name: "Jessica Dipold"
+  - name: "Anderson Zanardi Freitas"
+  - name: "Kamilla Vasconcelos"
+  - name: "Niklaus Wetter"
 categories: [Artigo]
 citation: 
   container-title: "Road Materials and Pavement Design"
-  volume: 26
+  volume: "26"
   doi: "10.1080/14680629.2025.2489028"
 ---
 

@@ -1,0 +1,26 @@
+---
+title: "Laser decontamination of radioactive surfaces: scoping review"
+date: 2026-08-01
+author:
+  - name: "Marcus Paulo Raele"
+  - name: "Frederico Antonio Genezini"
+  - name: "Roberto Vicente"
+abstract: >
+  This review aims to consolidate and critically analyze the current knowledge on laser ablation for the decontamination of radioactive surfaces. By examining 48 manuscripts, including academic papers and technical reports, the study compares different laser regimes, materials, and contaminants in order to identify operational trends, practical guidelines, and limitations of the technique. By synthesizing dispersed experimental results, this work seeks to provide conclusions relevant to process design and to support the development of more efficient laser-based decontamination strategies for radioactive waste management.
+categories: [Artigo]
+citation: 
+  container-title: "Journal of Radioanalytical and Nuclear Chemistry"
+  volume: "335"
+  issue: "8"
+  doi: "10.1007/s10967-026-10980-3"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Laser decontamination of radioactive surfaces: scoping review</li>
+  </ol>
+</nav>
+```

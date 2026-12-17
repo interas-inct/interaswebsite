@@ -1,0 +1,27 @@
+---
+title: "Assessment of between-bottle homogeneity, particle size, and element content of candidate reference materials of black cricket (Gryllus assimilis) employing energy-dispersive X-ray fluorescence spectrometry"
+date: 2026-05-02
+author:
+  - name: "R Soares Pereira"
+  - name: "Vinícius Humberto da Silva Bezerra"
+  - name: "Maria José de Filgueiras Gomes"
+  - name: "Elvis Joacir de França"
+abstract: >
+  Crickets are widely consumed edible insects with high nutritional value, requiring reliable analytical methods for elemental characterization. Their complex matrix can cause matrix effects, making suitable reference materials essential for quality control. Because certified cricket reference materials are scarce, particularly in Brazil, this study aimed to prepare and characterize a national reference material candidate using black cricket (Gryllus assimilis). The production process was adapted to the matrix and included grinding, lyophilization, and packaging, yielding a batch of 25 bottles. The influence of particle size and between-bottle homogeneity was evaluated. Homogeneity was assessed by ANOVA, supported by Levene and Shapiro-Wilk tests, using five randomly selected bottles and three subsamples of 0.250 g per bottle. Elemental characterization was performed by energy-dispersive X-ray fluorescence. Expanded uncertainties were estimated with a coverage factor of k = 2 at approximately 95% confidence. Results showed satisfactory between-bottle homogeneity (p-value > 0.05) and indicated that particle sizes below 500 µm did not significantly affect concentrations. The candidate presented average mass fractions ± expanded uncertainty of Ca (1531.0 ± 176.5 mg kg⁻1), Cl (5559.4 ± 1381.2 mg kg⁻1), Cu (22.9 ± 1.7 mg kg⁻1), Mg (1083.1 ± 295.8 mg kg⁻1), P (10 397.0 ± 1084.6 mg kg⁻1), and S (7608.1 ± 398.0 mg kg⁻1). Coefficients of variation were below 11%, and expanded uncertainties remained under 30%. These results demonstrate adequate precision, reproducibility, and matrix suitability of the proposed material. The study supports continued evaluation of intra-bottle homogeneity, stability, and certification to enable its availability for laboratories performing elemental analysis of cricket-based foods, strengthening analytical reliability and food safety assessment in emerging insect protein chains worldwide. This contribution addresses national needs and supports sustainable nutrition research efforts.
+categories: [Artigo]
+citation: 
+  container-title: "Analytical and Bioanalytical Chemistry"
+  volume: "418"
+  issue: "18"
+  doi: "10.1007/s00216-026-06503-4"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Assessment of between-bottle homogeneity, particle size, and element content of candidate reference materials of black cricket (Gryllus assimilis) employing energy-dispersive X-ray fluorescence spectrometry</li>
+  </ol>
+</nav>
+```

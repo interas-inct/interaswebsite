@@ -11,15 +11,15 @@ about:
   template: jolla
   
   links:
-    - icon: link
-      text: Lattes
-      href: ""
     - icon: mortarboard
       text: scholar
       href: "https://scholar.google.com/citations?hl=en&user=ex6TUS0AAAAJ"
     - icon: bank
       text: Instituição
       href: "https://www.gatech.edu/"
+    - icon: person-badge
+      text: ORCID
+      href: "https://orcid.org/0000-0003-3743-5342"
 ---
 
 ```{=html}
@@ -46,3 +46,20 @@ about:
 ### Atuação no Projeto
 
 Irá colaborar no desenvolvimento do setup experimental e análise crítica dos resultados, em especial no modelo animal e mapeamento óptico panorâmico da atividade arrítmica.
+
+<!-- INTERAS:AUTO-START -->
+### Indicadores Bibliométricos (OpenAlex)
+
+- **Índice h:** 14 | **Índice i10:** 17 | **Citações:** 767 | **Obras indexadas:** 98
+
+### Publicações no INTERAS (8)
+
+- **2025** — [An integrated platform for 2‐D and 3‐D optical and electrical mapping of arrhythmias in Langendorff‐perfused rabbit hearts](/publicacoes/artigos/siles_integrated_2025.qmd) (*The Journal of Physiology*)
+- **2025** — [Disturbed Repolarization-Relaxation Coupling During Acute Myocardial Ischemia Permits Systolic Mechano-Arrhythmogenesis](/publicacoes/artigos/cameron_disturbed_2025.qmd) (*Circulation Research*)
+- **2025** — [IL-1β enhances susceptibility to atrial fibrillation in mice by acting through resident macrophages and promoting caspase-1 expression](/publicacoes/artigos/moreno-loaiza_il-1_2025.qmd) (*Nature Cardiovascular Research*)
+- **2024** — [Fast interactive simulations of cardiac electrical activity in anatomically accurate heart structures by compressing sparse uniform cartesian grids](/publicacoes/artigos/kaboudian_fast_2024.qmd) (*Computer Methods and Programs in Biomedicine*)
+- **2024** — [Functional-Molecular Mechanisms of Sympathetic-Parasympathetic Dysfunction in PVC-Induced Cardiomyopathy Revealed by Dual Stressor PVC-Exercise Challenge](/publicacoes/artigos/shoureshi_functional_2024.qmd) (*JACC. Clinical electrophysiology*)
+- **2024** — [A cross species thermoelectric and spatiotemporal analysis of alternans in live explanted hearts using dual voltage-calcium fluorescence optical mapping](/publicacoes/artigos/crispino_cross_2024.qmd) (*Physiological Measurement*)
+- **2023** — [Complex repolarization dynamics in ex vivo human ventricles are independent of the restitution properties](/publicacoes/artigos/iravanian_complex_2023.qmd) (*EP Europace*)
+- **2023** — [Optical mapping of contracting hearts](/publicacoes/artigos/kappadan_optical_2023.qmd) (*The Journal of Physiology*)
+<!-- INTERAS:AUTO-END -->

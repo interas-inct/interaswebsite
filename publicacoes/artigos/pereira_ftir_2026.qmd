@@ -1,0 +1,24 @@
+---
+title: "FTIR plasma spectroscopy: a novel optical biomarker of sepsis progression"
+date: 2026-12-11
+author:
+  - name: "Thiago Martini Pereira"
+  - name: "Patrícia Aparecida Ana"
+  - name: "Alessandra Santos Vieira"
+  - name: "Federico Mario Aletti"
+categories: [Artigo]
+citation: 
+  container-title: "Journal of Critical Care"
+  volume: "97"
+  doi: "10.1016/j.jcrc.2026.155785"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">FTIR plasma spectroscopy: a novel optical biomarker of sepsis progression</li>
+  </ol>
+</nav>
+```

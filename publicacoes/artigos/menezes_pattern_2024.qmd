@@ -1,0 +1,39 @@
+---
+title: "The Pattern of GH Action in the Mouse Brain"
+date: 2024-05-10
+author:
+  - name: "Filipe Menezes"
+  - name: "Frederick Wasinski"
+  - name: "Gabriel Orefice de Souza"
+  - name: "Amanda Palermo Nunes"
+  - name: "Emerson Soares Bernardes"
+  - name: "Sofia Nascimento dos Santos"
+  - name: "Fábio Fernando Alves da Silva"
+  - name: "Cibele Nunes Peroni"
+  - name: "João Ezequiel Oliveira"
+  - name: "John Joseph Kopchick"
+  - name: "Rosemary S. E. Brown"
+  - name: "Gimena Fernández"
+  - name: "Pablo Nicolás De Francesco"
+  - name: "Mario Perelló"
+  - name: "Carlos Roberto Jorge Soares"
+  - name: "José Donato"
+abstract: >
+  GH acts in numerous organs expressing the GH receptor (GHR), including the brain. However, the mechanisms behind the brain's permeability to GH and how this hormone accesses different brain regions remain unclear. It is well-known that an acute GH administration induces phosphorylation of the signal transducer and activator of transcription 5 (pSTAT5) in the mouse brain. Thus, the pattern of pSTAT5 immunoreactive cells was analyzed at different time points after IP or intracerebroventricular GH injections. After a systemic GH injection, the first cells expressing pSTAT5 were those near circumventricular organs, such as arcuate nucleus neurons adjacent to the median eminence. Both systemic and central GH injections induced a medial-to-lateral pattern of pSTAT5 immunoreactivity over time because GH-responsive cells were initially observed in periventricular areas and were progressively detected in lateral brain structures. Very few choroid plexus cells exhibited GH-induced pSTAT5. Additionally, Ghr mRNA was poorly expressed in the mouse choroid plexus. In contrast, some tanycytes lining the floor of the third ventricle expressed Ghr mRNA and exhibited GH-induced pSTAT5. The transport of radiolabeled GH into the hypothalamus did not differ between wild-type and dwarf Ghr knockout mice, indicating that GH transport into the mouse brain is GHR independent. Also, single-photon emission computed tomography confirmed that radiolabeled GH rapidly reaches the ventral part of the tuberal hypothalamus. In conclusion, our study provides novel and valuable information about the pattern and mechanisms behind GH transport into the mouse brain.
+categories: [Artigo]
+citation: 
+  container-title: "Endocrinology"
+  volume: "165"
+  issue: "7"
+  doi: "10.1210/endocr/bqae057"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">The Pattern of GH Action in the Mouse Brain</li>
+  </ol>
+</nav>
+```

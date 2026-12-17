@@ -2,23 +2,21 @@
 title: "Revealing microplastic and anthropogenic microparticles contamination in tidal blue carbon ecosystems from eastern Brazil"
 date: 2026-04-01
 author:
-  - name: Zanetti, Daniela Gadens
-  - name: De Oliveira Gomes, Luiz Eduardo
-  - name: Gomes, Mitchael Micael Silva
-  - name: De Araújo, Eduardo Nery Duarte
-  - name: De Lima Barizão, Ana Carolina
-  - name: Batista, Anderson Antônio
-  - name: Dipold, Jessica
-  - name: Wetter, Niklaus Ursus
-  - name: De Freitas, Anderson Zanardi
-  - name: Bom, Fabio Cavalca
-  - name: Sá, Fabian
-abstract: > 
-  Resumo não disponível.
+  - name: "Daniela Gadens Zanetti"
+  - name: "Luiz Eduardo De Oliveira Gomes"
+  - name: "Mitchael Micael Silva Gomes"
+  - name: "Eduardo Nery Duarte De Araújo"
+  - name: "Ana Carolina De Lima Barizão"
+  - name: "Anderson Antônio Batista"
+  - name: "Jessica Dipold"
+  - name: "Niklaus Ursus Wetter"
+  - name: "Anderson Zanardi De Freitas"
+  - name: "Fabio Cavalca Bom"
+  - name: "Fabian Sá"
 categories: [Artigo]
 citation: 
   container-title: "Marine Pollution Bulletin"
-  volume: 225
+  volume: "225"
   doi: "10.1016/j.marpolbul.2026.119221"
 ---
 

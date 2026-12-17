@@ -1,0 +1,28 @@
+---
+title: "Enhanced photocatalytic activity and stability of WO3-AgCl/Ag composites: Surface modulation by structure-directing agents for effective sunlight treatment of pharmaceutical wastewater"
+date: 2023-12-26
+author:
+  - name: "Priscila Hasse Palharim"
+  - name: "Maria Clara D.’Amaro Caira"
+  - name: "Carolina de Araújo Gusmão"
+  - name: "Bruno Ramos"
+  - name: "Alan Gomes da Câmara"
+  - name: "José Geraldo A. Pacheco"
+  - name: "Orlando Rodrigues"
+  - name: "Antônio Carlos Silva Costa Teixeira"
+categories: [Artigo]
+citation: 
+  container-title: "Journal of Photochemistry and Photobiology A: Chemistry"
+  volume: "450"
+  doi: "10.1016/j.jphotochem.2023.115433"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Enhanced photocatalytic activity and stability of WO3-AgCl/Ag composites: Surface modulation by structure-directing agents for effective sunlight treatment of pharmaceutical wastewater</li>
+  </ol>
+</nav>
+```

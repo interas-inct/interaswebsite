@@ -2,23 +2,21 @@
 title: "Acquired Radiation Resistance Induces Thiol-dependent Cisplatin Cross-resistance"
 date: 2023-12-11
 author:
-  - name: Jenkins, Samir V.
-  - name: Shah, Shruti
-  - name: Jamshidi-Parsian, Azemat
-  - name: Mortazavi, Amir
-  - name: Kristian, Hailey
-  - name: Boysen, Gunnar
-  - name: Vang, Kieng B.
-  - name: Griffin, Robert J.
-  - name: Rajaram, Narasimhan
-  - name: Dings, Ruud P.M.
-abstract: > 
-  Resumo não disponível.
+  - name: "Samir V. Jenkins"
+  - name: "Shruti Shah"
+  - name: "Azemat Jamshidi-Parsian"
+  - name: "Amir Mortazavi"
+  - name: "Hailey Kristian"
+  - name: "Gunnar Boysen"
+  - name: "Kieng B. Vang"
+  - name: "Robert J. Griffin"
+  - name: "Narasimhan Rajaram"
+  - name: "Ruud P.M. Dings"
 categories: [Artigo]
 citation: 
   container-title: "Radiation Research"
-  volume: 201
-  issue: 2
+  volume: "201"
+  issue: "2"
   doi: "10.1667/RADE-23-00005.1"
 ---
 

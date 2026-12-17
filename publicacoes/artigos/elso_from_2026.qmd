@@ -1,0 +1,26 @@
+---
+title: "From crop waste to drug leads: enzymatic synthesis of cynaropicrin esters with promising leishmanicidal activity"
+date: 2026-10-27
+author:
+  - name: "Orlando G. Elso"
+  - name: "Jesica Ayelen Dimmer"
+  - name: "Juan P. Daneri"
+  - name: "Brenda Salomé Konigheim"
+  - name: "Valeria Patricia Sülsen"
+  - name: "Guadalupe García Liñares"
+categories: [Artigo]
+citation: 
+  container-title: "Sustainable Chemistry and Pharmacy"
+  volume: "54"
+  doi: "10.1016/j.scp.2026.102602"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">From crop waste to drug leads: enzymatic synthesis of cynaropicrin esters with promising leishmanicidal activity</li>
+  </ol>
+</nav>
+```

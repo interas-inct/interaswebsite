@@ -1,0 +1,32 @@
+---
+title: "Dose‐rate dependence and IMRT QA suitability of EBT3 radiochromic films for pulse reduced dose‐rate radiotherapy (PRDR) dosimetry"
+date: 2023-11-30
+author:
+  - name: "Ahtesham Ullah Khan"
+  - name: "Jeff Radtke"
+  - name: "Clifford G. Hammer"
+  - name: "Julia Ziege Malyshev"
+  - name: "Brett Morris"
+  - name: "Carri K. Glide‐Hurst"
+  - name: "Larry A. DeWerd"
+  - name: "Wesley S. Culberson"
+  - name: "R. A. Bayliss"
+abstract: >
+  BACKGROUND: Pulsed reduced dose rate (PRDR) is an emerging radiotherapy technique for recurrent diseases. It is pertinent that the linac beam characteristics are evaluated for PRDR dose rates and a suitable dosimeter is employed for IMRT QA. PURPOSE: This study sought to investigate the pulse characteristics of a 6 MV photon beam during PRDR irradiations on a commercial linac. The feasibility of using EBT3 radiochromic film for use in IMRT QA was also investigated by comparing its response to a commercial diode array phantom. METHODS: A plastic scintillator detector was employed to measure the photon pulse characteristics across nominal repetition rates (NRRs) in the 5-600 MU/min range. Film was irradiated with dose rates in the 0.033-4 Gy/min range to study the dose rate dependence. Five clinical PRDR treatment plans were selected for IMRT QA with the Delta4 phantom and EBT3 film sheets. The planned and measured dose were compared using gamma analysis with a criterion of 3%/3 mm. EBT3 film QA was performed using a cumulative technique and a weighting factor technique. RESULTS: Negligible differences were observed in the pulse width and height data between the investigated NRRs. The pulse width was measured to be 3.15 ± 0.01 μ s $mu s$ and the PRF was calculated to be 3-357 Hz for the 5-600 MU/min NRRs. The EBT3 film was found to be dose rate independent within 3%. The gamma pass rates (GPRs) were above 99% and 90% for the Delta4 phantom and the EBT3 film using the cumulative QA method, respectively. GPRs as low as 80% were noted for the weighting factor EBT3 QA method. CONCLUSIONS: Altering the NRRs changes the mean dose rate while the instantaneous dose rate remains constant. The EBT3 film was found to be suitable for PRDR dosimetry and IMRT QA with minimal dose rate dependence.
+categories: [Artigo]
+citation: 
+  container-title: "Journal of Applied Clinical Medical Physics"
+  volume: "25"
+  issue: "1"
+  doi: "10.1002/acm2.14229"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Dose‐rate dependence and IMRT QA suitability of EBT3 radiochromic films for pulse reduced dose‐rate radiotherapy (PRDR) dosimetry</li>
+  </ol>
+</nav>
+```

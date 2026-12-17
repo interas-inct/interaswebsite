@@ -2,19 +2,17 @@
 title: "Revealing the intrinsic nature of Eu-doped lead phosphate: A study using density functional theory"
 date: 2023-10-01
 author:
-  - name: Rodrigues, Aldimar Machado
-  - name: Santos, Willian Oliveira
-  - name: Rodrigues, Jocelia Silva Machado
-  - name: De Novais, Erico Raimundo Pereira
-  - name: De Oliveira, Glaura Caroena Azevedo
-  - name: Novais, Andrea De Lima Ferreira
-  - name: Souza, Divanizia Do Nascimento
-abstract: > 
-  Resumo não disponível.
+  - name: "Aldimar Machado Rodrigues"
+  - name: "Willian Oliveira Santos"
+  - name: "Jocelia Silva Machado Rodrigues"
+  - name: "Erico Raimundo Pereira De Novais"
+  - name: "Glaura Caroena Azevedo De Oliveira"
+  - name: "Andrea De Lima Ferreira Novais"
+  - name: "Divanizia Do Nascimento Souza"
 categories: [Artigo]
 citation: 
   container-title: "Physica B: Condensed Matter"
-  volume: 666
+  volume: "666"
   doi: "10.1016/j.physb.2023.415104"
 ---
 

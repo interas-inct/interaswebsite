@@ -1,0 +1,30 @@
+---
+title: "Parasite burden, genetic profiling and geographic distribution of Trypanosoma cruzi detected in chronic Chagas disease patients from Córdoba, Argentina"
+date: 2026-02-22
+author:
+  - name: "Daniela A. Velázquez López"
+  - name: "Romina Laura Blasco"
+  - name: "Mariana S. Montamat"
+  - name: "Paola Carolina Bazán"
+  - name: "Luciana P. Campagno"
+  - name: "Camila N. Barrionuevo"
+  - name: "Jesica Ayelen Dimmer"
+  - name: "Héctor Walter Rivarola"
+  - name: "Alejandra L. Báez"
+  - name: "María Silvina Lo Presti"
+categories: [Artigo]
+citation: 
+  container-title: "Acta Tropica"
+  volume: "276"
+  doi: "10.1016/j.actatropica.2026.108030"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Parasite burden, genetic profiling and geographic distribution of Trypanosoma cruzi detected in chronic Chagas disease patients from Córdoba, Argentina</li>
+  </ol>
+</nav>
+```

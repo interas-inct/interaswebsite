@@ -1,0 +1,35 @@
+---
+title: "Advanced multimodal imaging: FLIM, PLIM, and FluoRaman enabled by novel diarylacetylene probes"
+date: 2026-01-19
+author:
+  - name: "Joshua G Hughes"
+  - name: "Dimitrios Tsikritsis"
+  - name: "Alexandra Elizabeth Bailie"
+  - name: "Camilla Dondi"
+  - name: "Eva Dias"
+  - name: "Helen H. Fielding"
+  - name: "Natalie A. Belsey"
+  - name: "Michael J Shaw"
+  - name: "Stanley W. Botchway"
+  - name: "Carrie A. Ambler"
+  - name: "John M. Girkin"
+  - name: "David R. Chisholm"
+abstract: >
+  In drug design, understanding the subcellular localisation and physicochemical behaviour of candidate molecules is essential for optimising their efficacy and elucidating their mechanisms of action. Imaging probes are routinely employed for this purpose, though most studies rely on a single imaging modality. By integrating multiple imaging techniques into a multimodal system, a more comprehensive understanding of localisation, microenvironment, and physicochemical interactions can be achieved. Yet, there remains a scarcity of specialised imaging probes with well-defined photophysical profiles, especially those that combine luminescence with a Raman-active tag in the cell-silent region, where signal clarity is maximised. Such probes could function independently or be conjugated to drugs or targeting moieties as dual-mode imaging tags. In this study, we showcase the application of a suite of advanced imaging modalities: fluorescence microscopy (CLSM); Fluorescence Lifetime Imaging Microscopy (FLIM); Phosphorescence Lifetime Imaging Microscopy (PLIM); and simultaneous fluorescence and Raman spectroscopy (FluoRaman). The modalities were exemplified by a series of novel, highly solvatochromic diarylacetylene-based photosensitisers that feature alkyne Raman tags and exhibit diverse subcellular localisation.
+categories: [Artigo]
+citation: 
+  container-title: "The Analyst"
+  volume: "151"
+  issue: "2"
+  doi: "10.1039/d5an00953g"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Advanced multimodal imaging: FLIM, PLIM, and FluoRaman enabled by novel diarylacetylene probes</li>
+  </ol>
+</nav>
+```

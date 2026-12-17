@@ -1,0 +1,30 @@
+---
+title: "P0401"
+date: 2026-11-01
+author:
+  - name: "Ana Gabryele Moreira dos Santos"
+  - name: "Adriana Aparecida Flosi"
+  - name: "Karina Waiswol Boccaletti"
+  - name: "Antonio Cassio Assis Assis Pellizzon"
+  - name: "Carla Daruich de Souza"
+  - name: "Lucas Verdi Angelocci"
+  - name: "Sofia Giaccone Thomaz"
+  - name: "Eder Jose do Carmo"
+  - name: "Maria Elisa Chuery Martins Rostelato"
+categories: [Artigo]
+citation: 
+  container-title: "Brachytherapy"
+  volume: "25"
+  issue: "6"
+  doi: "10.1016/j.brachy.2026.07.146"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">P0401</li>
+  </ol>
+</nav>
+```

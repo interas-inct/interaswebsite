@@ -11,15 +11,15 @@ about:
   template: jolla
   
   links:
-    - icon: link
-      text: Lattes
-      href: ""
     - icon: mortarboard
       text: scholar
       href: "https://scholar.google.com/citations?hl=en&user=ynBsk4kAAAAJ"
     - icon: bank
       text: Instituição
       href: "https://www.uni-wuerzburg.de/en/university/"
+    - icon: person-badge
+      text: ORCID
+      href: "https://orcid.org/0000-0001-6668-364X"
 ---
 
 ```{=html}
@@ -46,3 +46,40 @@ about:
 ### Atuação no Projeto
 
 Em seu grupo na Universität Würzburg (Alemanha) irá avaliar o papel do sistema imune no coração.
+
+<!-- INTERAS:AUTO-START -->
+### Indicadores Bibliométricos (OpenAlex)
+
+- **Índice h:** 25 | **Índice i10:** 37 | **Citações:** 2766 | **Obras indexadas:** 83
+
+### Publicações no INTERAS (28)
+
+- **2026** — [Proteomic analysis of mediastinal lymph nodes after myocardial infarction](/publicacoes/artigos/mahmud_proteomic_2026.qmd) (*Journal of Molecular and Cellular Cardiology Plus*)
+- **2026** — [Heart-specific T cell responses: from antigens to disease mechanisms](/publicacoes/artigos/ramos_heart_2026.qmd) (*Nature Reviews Cardiology*)
+- **2026** — [Immune responses following myocardial infarction in aged mice](/publicacoes/artigos/melika_immune_2026.qmd) (*Journal of Molecular and Cellular Cardiology*)
+- **2026** — [Cytomegalovirus Latency Fuels Inflammation Following Myocardial Infarction](/publicacoes/artigos/dapergola_cytomegalovirus_2026.qmd) (*Circulation Research*)
+- **2026** — [Enhanced myelopoiesis and myeloid TREM1 upregulation link obesity with adverse outcomes after myocardial infarction](/publicacoes/artigos/gladow_enhanced_2026.qmd) (*Basic Research in Cardiology*)
+- **2026** — [Type I IFN signaling shapes subset-specific monocyte fates in the injured myocardium](/publicacoes/artigos/sakalli_type_2026.qmd) (*Journal of Clinical Investigation*)
+- **2026** — [A distinct T-cell receptor signature associates with cardiac outcome in myocardial infarction patients](/publicacoes/artigos/gouge_distinct_2026.qmd) (*Cardiovascular Research*)
+- **2026** — [A human-on-human assay for detecting anti-myocardial antibodies in patients with myocardial disease](/publicacoes/artigos/auer_human_2026.qmd) (*Frontiers in Immunology*)
+- **2026** — [T Cell Receptor Repertoires Across the Continuum of Vascular, Myocardial, and Age‐Related Diseases](/publicacoes/artigos/richter_cell_2026.qmd) (*Immunological Reviews*)
+- **2026** — [Enhanced Levels of MYHCA peptides in Mediastinal Lymph Nodes Following Myocardial Infarction: MMP-2 as a Potential Protease in the Generation of Antigenic Peptides](/publicacoes/artigos/mahmud_enhanced_2026.qmd) (*Journal of Molecular and Cellular Cardiology Plus*)
+- **2025** — [Cardioimmunologic Response Patterns After an Acute Heart Failure Event: Design and First Results of AHF-ImmunoCS](/publicacoes/artigos/beyersdorf_cardioimmunologic_2025.qmd) (*ESC Heart Failure*)
+- **2025** — [High interleukin-8 serum levels independently predict long-term all-cause mortality in chronic heart failure](/publicacoes/artigos/traub_high_2025.qmd) (*Frontiers in Cardiovascular Medicine*)
+- **2025** — [B cells promote atrial fibrillation via autoantibodies](/publicacoes/artigos/yamazoe_cells_2025.qmd) (*Nature Cardiovascular Research*)
+- **2025** — [Unravelling inflammation: the critical role of ETS2 in macrophage activation and chronic disease](/publicacoes/artigos/benaicha_unravelling_2025.qmd) (*Cardiovascular Research*)
+- **2025** — [Illuminating Cardiac Remodeling: Insights From [18 F]‐Fluorodeoxyglucose Positron Emission Tomography Imaging in Plakoglobin‐Associated Arrhythmogenic Cardiomyopathy](/publicacoes/artigos/williams_illuminating_2025.qmd) (*Journal of the American Heart Association*)
+- **2025** — [Roadmap for alleviating the manifestations of ageing in the cardiovascular system](/publicacoes/artigos/liberale_roadmap_2025.qmd) (*Nature Reviews Cardiology*)
+- **2024** — [Latent cytomegalovirus infection causes substantial alterations in cardiac cell composition and confers poorer left ventricular function after experimental myocardial infarction in a murine model](/publicacoes/artigos/sustic_latent_2024.qmd) (*Cardiologia Croatica*)
+- **2024** — [Interface Between Cardioimmunology, Myocardial Health, and Disease: A Compendium](/publicacoes/artigos/ramos_interface_2024.qmd) (*Circulation Research*)
+- **2024** — [Exploring T Cell Receptor Repertoires in Myocardial Diseases](/publicacoes/artigos/ashour_exploring_2024.qmd) (*Circulation Research*)
+- **2024** — [Characterizing the immune response to myocardial infarction in pigs](/publicacoes/artigos/schnitter_characterizing_2024.qmd) (*Basic Research in Cardiology*)
+- **2024** — [Role of CD4+ T-cells for regulating splenic myelopoiesis and monocyte differentiation after experimental myocardial infarction](/publicacoes/artigos/gladow_role_2024.qmd) (*Basic Research in Cardiology*)
+- **2023** — [Prevalence of Anti-Beta-1 Antibody 6 Months After Hospitalization for Acute Heart Failure Predicts Adverse Outcome](/publicacoes/artigos/morbach_prevalence_2023.qmd) (*ESC Heart Failure*)
+- **2023** — [Extracellular Matrix Protein-1 as a Mediator of Inflammation-Induced Fibrosis After Myocardial Infarction](/publicacoes/artigos/hardy_extracellular_2023.qmd) (*JACC: Basic to Translational Science*)
+- **2023** — [Cardioimmunology: the new frontier!](/publicacoes/artigos/sattler_cardioimmunology_2023.qmd) (*European Heart Journal*)
+- **2023** — [An interferon gamma response signature links myocardial aging and immunosenescence](/publicacoes/artigos/ashour_interferon_2023.qmd) (*Cardiovascular Research*)
+- **2023** — [Platelet-Derived MicroRNAs Regulate Cardiac Remodeling After Myocardial Ischemia](/publicacoes/artigos/schutte_platelet_2023.qmd) (*Circulation Research*)
+- **2023** — [Myocardial Milieu Favors Local Differentiation of Regulatory T Cells](/publicacoes/artigos/delgobo_myocardial_2023.qmd) (*Circulation Research*)
+- **2023** — [Characterization of the effect of the GLUT-1 inhibitor BAY-876 on T cells and macrophages](/publicacoes/artigos/chen_characterization_2023.qmd) (*European Journal of Pharmacology*)
+<!-- INTERAS:AUTO-END -->

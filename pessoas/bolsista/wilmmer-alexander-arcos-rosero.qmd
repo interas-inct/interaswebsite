@@ -11,15 +11,15 @@ about:
   template: jolla
   
   links:
-    - icon: link
-      text: Lattes
-      href: ""
     - icon: mortarboard
       text: scholar
       href: "https://scholar.google.com/citations?hl=en&user=-Zze748AAAAJ"
     - icon: bank
       text: Instituição
       href: "http://www.ipen.br"
+    - icon: person-badge
+      text: ORCID
+      href: "https://orcid.org/0009-0002-4828-4199"
 ---
 
 ```{=html}
@@ -46,3 +46,19 @@ Físico-Química Orgânica
 ### Atuação no Projeto
 
 Síntese e caracterização de nanopartículas de ouro (AuNPs) radioativa e não-radioativa; funcionalização das nanopartículas para direcionamento ao tumor.
+
+<!-- INTERAS:AUTO-START -->
+### Indicadores Bibliométricos (OpenAlex)
+
+- **Índice h:** 5 | **Índice i10:** 3 | **Citações:** 252 | **Obras indexadas:** 18
+
+### Publicações no INTERAS (7)
+
+- **2026** — [Intratumoral 198Au Nanobrachytherapy Reduces Tumor Growth and Metastasis in a Murine Model of Triple-Negative Breast Cancer](/publicacoes/artigos/pinto_intratumoral_2026.qmd) (*ACS Omega*)
+- **2025** — [Evaluation of<sup>198</sup> Au Nanoparticles Coated with Gum Arabic for Prostate Cancer: A Contextual Comparison with BSA-Coated](/publicacoes/artigos/barbezan_evaluation_2025.qmd) (*ACS Omega*)
+- **2024** — [Using a Monte Carlo simulation to analyze the ideal activity for a phosphorus-32 polymeric brachytherapy source for paraspinal tumors](/publicacoes/artigos/hajj_using_2024.qmd) (*Radiation Physics and Chemistry*)
+- **2024** — [Review of Advances in Coating and Functionalization of Gold Nanoparticles: From Theory to Biomedical Application](/publicacoes/artigos/arcos_rosero_review_2024.qmd) (*Pharmaceutics*)
+- **2024** — [Radioactive gold nanoparticles coated with BSA: A promising approach for prostate cancer treatment](/publicacoes/artigos/barbezan_radioactive_2024.qmd) (*Nanotheranostics*)
+- **2024** — [Calculation of the Budget of Uncertainty on Measurements Size Nanoparticles Using Dynamic Light Scattering](/publicacoes/artigos/geraldes_calculation_2024.qmd) (*Journal of the Brazilian Chemical Society*)
+- **2022** — [Comparative analysis between radioactive seed localization and wire-guided for non-palpable breast cancer surgery](/publicacoes/artigos/ferreira_comparative_2022.qmd) (*Brazilian Journal of Radiation Sciences*)
+<!-- INTERAS:AUTO-END -->

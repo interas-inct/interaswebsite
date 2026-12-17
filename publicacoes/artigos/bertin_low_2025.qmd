@@ -2,15 +2,13 @@
 title: "The low evidence to treat elderly patients with head and neck cancer"
 date: 2025-12-01
 author:
-  - name: Bertin, Beatriz
-  - name: Kowalski, Luiz Paulo
-  - name: Matos, Leandro Luongo
-abstract: > 
-  Resumo não disponível.
+  - name: "Beatriz Bertin"
+  - name: "Luiz Paulo Kowalski"
+  - name: "Leandro Luongo Matos"
 categories: [Artigo]
 citation: 
   container-title: "Oral Oncology"
-  volume: 171
+  volume: "171"
   doi: "10.1016/j.oraloncology.2025.107764"
 ---
 

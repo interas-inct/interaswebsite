@@ -1,0 +1,27 @@
+---
+title: "Organic Light-Emitting Diode Based Fluorescence-Linked Immunosorbent Assay for SARS-CoV-2 Antibody Detection"
+date: 2022-12-05
+author:
+  - name: "Cheng Lian"
+  - name: "Dan F. Young"
+  - name: "Richard E. Randall"
+  - name: "Ifor D. W. Samuel"
+abstract: >
+  Immunodiagnostics have been widely used in the detection of disease biomarkers. The conventional immunological tests in central laboratories require expensive equipment and, for non-specialists, the tests are technically demanding and time-consuming, which has prevented their use by the public. Thus, point-of-care tests (POCT), such as lateral flow immunoassays, are being, or have been, developed as more convenient and low-cost methods for immunodiagnostics. However, the sensitivity of such tests is often a concern. Here, a fluorescence-linked immunosorbent assay (FLISA) using organic light-emitting diodes (OLEDs) as excitation light sources was investigated as a way forward for the development of compact and sensitive POCTs. Phycoerythrin (PE) was selected as the fluorescent dye, and OLEDs were designed with different emission spectra. The leakage light of different OLEDs for exciting PE was then investigated to reduce the background noise and improve the sensitivity of the system. Finally, as proof-of-principle that OLED-based technology can be successfully further developed for POCT, antibodies to severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) in human serum was detected by OLED-FLISA.
+categories: [Artigo]
+citation: 
+  container-title: "Biosensors"
+  volume: "12"
+  issue: "12"
+  doi: "10.3390/bios12121125"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Organic Light-Emitting Diode Based Fluorescence-Linked Immunosorbent Assay for SARS-CoV-2 Antibody Detection</li>
+  </ol>
+</nav>
+```

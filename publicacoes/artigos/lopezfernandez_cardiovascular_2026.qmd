@@ -1,0 +1,58 @@
+---
+title: "Cardiovascular Safety at the Heart of Cancer Care: a European Society of Cardiology-Cardiovascular Round Table Report"
+date: 2026-12-09
+author:
+  - name: "Teresa López‐Fernández"
+  - name: "Cecilia Marianne Linde"
+  - name: "Susanna Price"
+  - name: "Massimiliano Camilli"
+  - name: "Pietro Ameri"
+  - name: "Steve J. Archibald"
+  - name: "Marianne Camille Aznar"
+  - name: "Jutta K Bergler-Klein"
+  - name: "Giuseppe Boriani"
+  - name: "Annamaria Brioli"
+  - name: "Chiara Bucciarelli‐Ducci"
+  - name: "Filippo Crea"
+  - name: "Evandro de Azambuja"
+  - name: "Mirko De Melis"
+  - name: "Victoria Delgado"
+  - name: "Dimitrios T. Farmakis"
+  - name: "Thorsten Fuereder"
+  - name: "Antonio Gómez‐Outes"
+  - name: "Valentina Guarneri"
+  - name: "Geeta Gulati"
+  - name: "Joerg Herrmann"
+  - name: "Alar Irs"
+  - name: "Thomas Felix Lüscher"
+  - name: "Emiliano Horacio Medei"
+  - name: "Mariana Mirabel"
+  - name: "Giuseppina Novo"
+  - name: "Eigil Samset"
+  - name: "Attila Sebe"
+  - name: "Richard Stephens"
+  - name: "Paaladinesh Thavendiranathan"
+  - name: "Carlo Gabriele Tocchetti"
+  - name: "Peter van der Meer"
+  - name: "Patrick J W S Vrijlandt"
+  - name: "André Ziegler"
+  - name: "Ilaria Torre"
+  - name: "Bettina Johanna Kraus"
+  - name: "Alexander Richard Lyon"
+abstract: >
+  Advances in oncologic therapies have improved survival of patients with cancer; however, cardiovascular toxicity has emerged as a major determinant of long-term outcomes. Contemporary anticancer treatments are associated with complex, multifaceted, and sometimes delayed cardiovascular effects, which may not have been fully captured by previous oncology and cardio-oncology trial designs or adequately reflected in current monitoring strategies. These challenges were addressed during the European Society of Cardiology (ESC) Cardiovascular Round Table (CRT) on Cardio-Oncology, which convened experts from academia, regulatory bodies, industry, and patient advocates. Discussions, structured around plenary and breakout sessions, focused on persistent gaps in cardiovascular risk assessment, surveillance, and endpoint harmonization across clinical studies and real-world practice. Key priorities included the development of personalized cardiovascular risk stratification approaches integrating clinical data, advanced imaging, serum biomarkers, artificial intelligence and machine learning-enabled digital health tools, as well as improved representation of patients with pre-existing cardiovascular disease in cancer trials and vice-versa. Additional needs included the adoption of a common, standardized minimum cardiovascular dataset to support comparability across studies and systematic involvement of cardio-oncology experts in haemato-oncology trial design. Another recurring theme was the gap between guideline recommendations and real-world practice, driven by variability in resources and expertise, underscoring the need for broader awareness, greater dissemination of best practice and targeted education. The CRT highlighted the key role of the ESC in advancing a co-ordinated roadmap to embed cardiovascular safety at the heart of modern cancer care.
+categories: [Artigo]
+citation: 
+  container-title: "European Heart Journal"
+  doi: "10.1093/eurheartj/ehag916"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Cardiovascular Safety at the Heart of Cancer Care: a European Society of Cardiology-Cardiovascular Round Table Report</li>
+  </ol>
+</nav>
+```

@@ -2,19 +2,17 @@
 title: "Comparison of biofilm models for producing artificial active white spot lesions"
 date: 2024-01-01
 author:
-  - name: Araujo, Erika Michele Dos Santos
-  - name: Vidal, Cristina De Mattos Pimenta
-  - name: Zhu, Min
-  - name: Banas, Jeffrey A.
-  - name: Freitas, Anderson Zanardi De
-  - name: Wetter, Niklaus Ursus
-  - name: Matos, Adriana Bona
-abstract: > 
-  Resumo não disponível.
+  - name: "Erika Michele Dos Santos Araujo"
+  - name: "Cristina De Mattos Pimenta Vidal"
+  - name: "Min Zhu"
+  - name: "Jeffrey A. Banas"
+  - name: "Anderson Zanardi De Freitas"
+  - name: "Niklaus Ursus Wetter"
+  - name: "Adriana Bona Matos"
 categories: [Artigo]
 citation: 
   container-title: "Journal of Applied Oral Science"
-  volume: 32
+  volume: "32"
   doi: "10.1590/1678-7757-2023-0458"
 ---
 

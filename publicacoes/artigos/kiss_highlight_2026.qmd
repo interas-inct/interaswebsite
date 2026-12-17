@@ -1,0 +1,48 @@
+---
+title: "Highlight selection of radiochemistry and radiopharmacy developments by editorial board"
+date: 2026-03-26
+author:
+  - name: "Oliver C. Kiss"
+  - name: "Iván Peñuelas"
+  - name: "Ana Rey"
+  - name: "Zhi Yang"
+  - name: "Nic Gillings"
+  - name: "Ambi Pillai"
+  - name: "Emiliano Cazzola"
+  - name: "Raymond M. Reilly"
+  - name: "Carlotta Taddei"
+  - name: "Jeff Liu"
+  - name: "Michael van Dam"
+  - name: "Shozo Furumoto"
+  - name: "Junbo Zhang"
+  - name: "Emerson Soares Bernardes"
+  - name: "Filippo Lodi"
+  - name: "Winnie Deuther‐Conrad"
+  - name: "Ya-Yao Huang"
+  - name: "Yohannes Jorge Lagebo"
+  - name: "Fany Pricile Ekoume"
+  - name: "Miguel Angel Avila-Rodriguez"
+  - name: "Beverley Summers"
+  - name: "Amal Elrefaei"
+  - name: "Maria Salgueiro"
+  - name: "Catarina F. Ramogida"
+  - name: "Peter J. H. Scott"
+abstract: >
+  BACKGROUND: The Editorial Board of EJNMMI Radiopharmacy and Chemistry releases a biannual highlight commentary to update the readership on trends in the field of radiopharmaceutical development and application of radiopharmaceuticals. MAIN BODY: This selection of highlights provides commentary on 25 different topics selected by each co-authoring Editorial Board member addressing a variety of aspects ranging from novel radiochemistry to first-in-human application of novel radiopharmaceuticals. CONCLUSION: Trends in radiochemistry and radiopharmacy are highlighted. Hot topics cover the entire scope of EJNMMI Radiopharmacy and Chemistry, demonstrating the progress in the research field in many aspects.
+categories: [Artigo]
+citation: 
+  container-title: "EJNMMI Radiopharmacy and Chemistry"
+  volume: "11"
+  issue: "1"
+  doi: "10.1186/s41181-026-00443-1"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Highlight selection of radiochemistry and radiopharmacy developments by editorial board</li>
+  </ol>
+</nav>
+```

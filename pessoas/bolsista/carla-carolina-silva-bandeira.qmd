@@ -14,12 +14,12 @@ about:
     - icon: link
       text: Lattes
       href: "http://lattes.cnpq.br/8747638151964577"
-    - icon: mortarboard
-      text: scholar
-      href: ""
     - icon: bank
       text: Instituição
       href: "http://www.ufabc.br"
+    - icon: person-badge
+      text: ORCID
+      href: "https://orcid.org/0000-0003-4565-8693"
 ---
 
 ```{=html}
@@ -46,3 +46,18 @@ Prop. Óticas e Espectrosc. da Mat. Condens; Outras Inter. da Mat. com Rad. e Pa
 ### Atuação no Projeto
 
 Irá desenvolver substratos SERS para caracterização de biofluidos no contexto deste projeto.
+
+<!-- INTERAS:AUTO-START -->
+### Indicadores Bibliométricos (OpenAlex)
+
+- **Índice h:** 3 | **Índice i10:** 1 | **Citações:** 53 | **Obras indexadas:** 18
+
+### Publicações no INTERAS (6)
+
+- **2026** — [Ordering of diphenylalanine micro/nanotubes prepared in PDMS microchannels with and without electric field](/publicacoes/artigos/carlos_ordering_2026.qmd) (*Materials Science and Engineering: B*)
+- **2026** — [Vibrational and electronic spectral analysis of Hepcidin-25 hormone: Perspectives for hyperinflammation diagnosis](/publicacoes/artigos/alape_vibrational_2026.qmd) (*Spectrochimica Acta Part A: Molecular and Biomolecular Spectroscopy*)
+- **2025** — [In situ investigation of water-alcohol binary solutions in a PDMS microfluidic device by Raman microspectroscopy](/publicacoes/artigos/batista_situ_2025.qmd) (*Journal of Molecular Structure*)
+- **2025** — [Enhanced transdermal permeation of caffeine through a skin model using electric field-induced lipid vesicles: a novel approach for drug transport](/publicacoes/artigos/machado_enhanced_2025.qmd) (*Physical Chemistry Chemical Physics*)
+- **2024** — [Infrared spectroscopy as a predictive tool for the severity of COVID-19 using patient's saliva: A strategy to avoid hyperinflammation](/publicacoes/artigos/borges_infrared_2024.qmd) (*Spectrochimica Acta Part A: Molecular and Biomolecular Spectroscopy*)
+- **2023** — [Solvent-dependent formation kinetics of L,L-diphenylalanine micro/nanotubes](/publicacoes/artigos/bandeira_solvent-dependent_2023.qmd) (*Physical Chemistry Chemical Physics*)
+<!-- INTERAS:AUTO-END -->

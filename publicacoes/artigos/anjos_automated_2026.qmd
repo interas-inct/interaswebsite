@@ -1,0 +1,25 @@
+---
+title: "Automated 1D-CNN Preprocessing of FTIR Spectra for Antibiotic Monitoring"
+date: 2026-12-10
+author:
+  - name: "Vinicius Pereira dos Anjos"
+  - name: "Daniela FT da Silva"
+  - name: "Mário O. de Menezes"
+  - name: "Denise Maria Zezéll"
+abstract: >
+  A 1D-CNN was developed to automate the preprocessing of FTIR spectra from an antibiotic degradation model. The CNN accurately reproduced a conventional gold-standard preprocessing workflow, demonstrating strong spectral similarity and excellent clustering performance (ARI = 0.9933; NMI = 0.9878), enabling rapid, standardized, and automated FTIR preprocessing.
+categories: [Artigo]
+citation: 
+  container-title: "Zenodo (CERN European Organization for Nuclear Research)"
+  doi: "10.5281/zenodo.25052070"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Automated 1D-CNN Preprocessing of FTIR Spectra for Antibiotic Monitoring</li>
+  </ol>
+</nav>
+```

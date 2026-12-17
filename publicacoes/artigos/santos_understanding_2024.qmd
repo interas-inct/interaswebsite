@@ -2,20 +2,18 @@
 title: "Understanding the optoelectronic and vibrational properties of MB<sub>4</sub>O<sub>7</sub> , using density functional theory, where M = Yb or Ce"
 date: 2024-11-01
 author:
-  - name: Santos, Willian O.
-  - name: Dos Santos, Allan W.S.
-  - name: Ferreira, Fernanda Carla Lima
-  - name: De Novais, Erico Raimundo Pereira
-  - name: Rodrigues, Aldimar Machado
-  - name: Frazão, Nilton Ferreira
-  - name: De Lima Ferreira Novais, Andrea
-  - name: Do Nascimento Souza, Divanizia
-abstract: > 
-  Resumo não disponível.
+  - name: "Willian O. Santos"
+  - name: "Allan W.S. Dos Santos"
+  - name: "Fernanda Carla Lima Ferreira"
+  - name: "Erico Raimundo Pereira De Novais"
+  - name: "Aldimar Machado Rodrigues"
+  - name: "Nilton Ferreira Frazão"
+  - name: "Andrea De Lima Ferreira Novais"
+  - name: "Divanizia Do Nascimento Souza"
 categories: [Artigo]
 citation: 
   container-title: "Optical Materials"
-  volume: 157
+  volume: "157"
   doi: "10.1016/j.optmat.2024.116210"
 ---
 

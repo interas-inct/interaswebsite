@@ -1,0 +1,29 @@
+---
+title: "Differential associations between treatment delay and survival across head and neck cancer subsites: a national hospital-based framework for risk-stratified prioritization"
+date: 2026-10-07
+author:
+  - name: "Adolfo Cotarelli Sasaki"
+  - name: "Lilian A. Boe"
+  - name: "Alana J. Eagan"
+  - name: "Snehal G. Patel"
+  - name: "Raquel Ajub Moysés"
+  - name: "Luiz Paulo Kowalski"
+  - name: "Leandro Luongo Matos"
+abstract: >
+  PURPOSE: Delays in time to treatment initiation (TTI) have been associated with inferior outcomes in head and neck cancer, yet prior studies have typically evaluated tumors collectively, assuming uniform time sensitivity across diseases. This study quantified subsite- and stage-specific associations between TTI and overall survival (OS) and derived groups of tumors with similar TTI-mortality associations. METHODS: We conducted a retrospective cohort study using the National Cancer Database (2010-2017), including adults with head and neck malignancies treated with curative intent. Multivariable Cox models estimated adjusted hazard ratios (HRs) for OS across each subsite-stage combination. Tumors were clustered according to the TTI threshold at which mortality risk became significantly elevated. RESULTS: The cohort included 211,406 patients. Early-stage tongue, floor of the mouth and glottic tumors, along with advanced tonsil and base of tongue cancers, showed increased mortality when TTI exceeded 30 days, forming the most time-sensitive category. Other tumors showed increased mortality at 60 days or 90 days. Salivary gland, lip and most advanced cancers showed no significant increase in mortality until ≥120 days. OS trajectories varied across the derived groups, reflecting heterogeneous associations between treatment timing and survival. CONCLUSION: Treatment delay has heterogeneous associations with mortality across head and neck subsites and stages. This derived framework identifies four TTI-sensitivity groups based on the timing at which excess adjusted mortality was observed. These findings may inform risk-stratified prioritization when treatment capacity is constrained but should not be interpreted as evidence that intentional treatment delay is clinically safe.
+categories: [Artigo]
+citation: 
+  container-title: "Oral Oncology"
+  volume: "182"
+  doi: "10.1016/j.oraloncology.2026.108168"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Differential associations between treatment delay and survival across head and neck cancer subsites: a national hospital-based framework for risk-stratified prioritization</li>
+  </ol>
+</nav>
+```

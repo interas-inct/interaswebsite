@@ -1,0 +1,25 @@
+---
+title: "Dose distribution in a cervix phantom quality-assurance using two computer modeling approaches"
+date: 2026-10-02
+author:
+  - name: "Junio O. Maciel"
+  - name: "José Rafael S. Ferreira"
+  - name: "Rogério M.V. Silva"
+  - name: "William Souza de Santos"
+  - name: "Divanízia N. Souza"
+categories: [Artigo]
+citation: 
+  container-title: "Applied Radiation and Isotopes"
+  volume: "239"
+  doi: "10.1016/j.apradiso.2026.112978"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Dose distribution in a cervix phantom quality-assurance using two computer modeling approaches</li>
+  </ol>
+</nav>
+```

@@ -20,6 +20,9 @@ about:
     - icon: bank
       text: Instituição
       href: "http://www.usp.br"
+    - icon: person-badge
+      text: ORCID
+      href: "https://orcid.org/0000-0001-9481-0108"
 ---
 
 ```{=html}
@@ -46,3 +49,40 @@ Odontologia, Odontopediatria, LASER
 ### Atuação no Projeto
 
 Utilizar os lasers de alta potência no tratamento cirúrgico de lesões dos tecidos moles orais em pacientes que apresentem tumores benignos, lesões vasculares e lesões potencialmente cancerizáveis. As lesões removidas serão encaminhadas para exames histopatológicos (Departamento de Patologia da FOUSP). A eficácia da aplicação de lasers de alta potência no tratamento de lesões da mucosa oral será avaliada dentro dos seguintes critérios: ausência de recidiva após 1 (no mínimo) de seguimento clínico, conforto do paciente no pós- operatório, sintomatologia e uso de medicamentos analgésicos e antiinflamatórios. Promover treinamento de profissionais e atuar na difusào cientifica.
+
+<!-- INTERAS:AUTO-START -->
+### Grupo de Pesquisa no INTERAS
+
+- [Laboratório de Biofotônica Aplicada](/grupos/lab_biofotonica.qmd)
+
+### Indicadores Bibliométricos (OpenAlex)
+
+- **Índice h:** 15 | **Índice i10:** 18 | **Citações:** 668 | **Obras indexadas:** 72
+
+### Publicações no INTERAS (24)
+
+- **2026** — [High-power diode laser-assisted reintervention for recurrent fibrotic ankyloglossia following two scalpel frenectomies: a case report with 23-month follow-up](/publicacoes/artigos/silvestre_high_2026.qmd) (*Lasers in Dental Science*)
+- **2026** — [Photobiomodulation for temporomandibular disorders: A conceptual evidence map from an umbrella review](/publicacoes/artigos/schapochnik_photobiomodulation_2026.qmd) (*Lasers in Dental Science*)
+- **2026** — [Laser surgical management of proliferative verrucous leukoplakia: a case report.](/publicacoes/artigos/silva_laser_2026.qmd) (*PubMed*)
+- **2026** — [Laser as an Adjunct in Endodontic Treatment in Dogs: Perspectives on a Conservative, Effective, and Safe Approach](/publicacoes/artigos/scatena_laser_2026.qmd) (*Journal of Veterinary Dentistry*)
+- **2026** — [Non‐Invasive Management of Osteoradionecrosis With Intra‐ and Extraoral Fistulas Using Combined Photodynamic and Photobiomodulation Therapy: A Case Report](/publicacoes/artigos/simoes_noninvasive_2026.qmd) (*Special Care in Dentistry*)
+- **2026** — [Prosthetic rehabilitation associated with the use of high-power laser following pelveglossectomy and radiotherapy for oral squamous cell carcinoma: A clinical report](/publicacoes/artigos/pinto_prosthetic_2026.qmd) (*Journal of Prosthetic Dentistry*)
+- **2026** — [Effects of Photobiomodulation Therapy in Lateral Luxation of Anterior Permanent Teeth: A Randomized, Double‐Blind Clinical Trial](/publicacoes/artigos/belmonte_effects_2026.qmd) (*Dental Traumatology*)
+- **2025** — [350 - Optimizing Surgical Access and Tooth Movement: Multimodal Lasers for Orthodontic Traction of an Impacted Canine](/publicacoes/artigos/dantas_optimizing_2025.qmd) (*Journal of the World Federation of Orthodontists*)
+- **2025** — [In vitro study of high-power Er: YAG laser parameters for the management of dentin hypersensitivity in hypomineralized permanent teeth](/publicacoes/artigos/marinho_vitro_2025.qmd) (*Lasers in Medical Science*)
+- **2025** — [Use of antimicrobial photodynamic therapy and high-power Er:YAG laser in the treatment of drug- or radiation-induced bone necrosis: Case series](/publicacoes/artigos/freitas_antimicrobial_2025.qmd) (*National Journal of Maxillofacial Surgery*)
+- **2025** — [Laser scalp and photobiomodulation as an alternative for patients with drug-induced gingival hyperplasia: a case report](/publicacoes/artigos/baldo_laser_2025.qmd) (*Contribuciones a las Ciencias Sociales*)
+- **2024** — [Photobiomodulation Therapy in the Delayed Treatment of Nerve Injury Secondary to Orthognathic Surgery. A Case Report](/publicacoes/artigos/betancourt_photobiomodulation_2024.qmd) (*International Journal of Morphology*)
+- **2024** — [Diode Laser Frenectomy as a Safe and Effective Surgical Option for Lingual Ankyloglossia: A Case Report](/publicacoes/artigos/santos_rodrigues_diode_2024.qmd) (*Cureus*)
+- **2024** — [Photobiomodulation Therapy in the Management of Late Complications After Facial Filling](/publicacoes/artigos/melo_photobiomodulation_2024.qmd) (*Cureus*)
+- **2024** — [Bilateral lipomatous hamartoma of the tongue: A case report in a child with oral‐facial‐digital syndrome type VI](/publicacoes/artigos/queiroz_bilateral_2024.qmd) (*Special Care in Dentistry*)
+- **2023** — [Use of both the diode and Er : YAG lasers in esthetic crown lengthening with the aid of digitally guided dual technique: 3 years follow‐up](/publicacoes/artigos/benitez_both_2023.qmd) (*Journal of Esthetic and Restorative Dentistry*)
+- **2023** — [Use of Phototherapy and Er-YAG Laser in the Management of Mandible Osteoradionecrosis: A Case Report](/publicacoes/artigos/freitas_phototherapy_2023.qmd) (*Journal of lasers in medical sciences*)
+- **2023** — [Photobiomodulation, Transmucosal Laser Irradiation of Blood, or B complex as alternatives to treat Covid-19 Related Long-Term Taste Impairment: double-blind randomized clinical trial](/publicacoes/artigos/cardoso_soares_photobiomodulation_2023.qmd) (*Lasers in Medical Science*)
+- **2023** — [Excision of Pyogenic Granuloma (PG) With Diode Laser on the Lower Lip in an Unusual Location: A Case Report](/publicacoes/artigos/azevedo_excision_2023.qmd) (*Cureus*)
+- **2023** — [Antimicrobial Photodynamic Therapy in the Approach of Complication After Implantation of Spiculated Polydioxanone Threads](/publicacoes/artigos/carrasco_antimicrobial_2023.qmd) (*Cureus*)
+- **2023** — [Infrared Laser Therapy Effectiveness Evaluation in Temporomandibular Disorders Using Electromyography - A Preliminary Study](/publicacoes/artigos/arnaud_infrared_2023.qmd) (*Zenodo (CERN European Organization for Nuclear Research)*)
+- **2023** — [THE MULTIDISCIPLINARITY IMPORTANCE IN REHABILITATION AFTER THE VERRUCOUS CARCINOMA DIAGNOSIS: A CASE REPORT](/publicacoes/artigos/pinto_multidisciplinarity_2023.qmd) (*Oral Surgery Oral Medicine Oral Pathology and Oral Radiology*)
+- **2023** — [COVID-19-Related Long-Term Taste Impairment: Symptom Length, Related Taste, Smell Disturbances, and Sample Characteristics](/publicacoes/artigos/soares_covid_2023.qmd) (*Cureus*)
+- **2023** — [Importance of the Right Protocol in Using a Diode Laser (980 nm) for Small Oral Vascular Malformation Treatment](/publicacoes/artigos/vidor_importance_2023.qmd) (*Cureus*)
+<!-- INTERAS:AUTO-END -->

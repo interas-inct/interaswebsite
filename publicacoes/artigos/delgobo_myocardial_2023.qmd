@@ -1,0 +1,38 @@
+---
+title: "Myocardial Milieu Favors Local Differentiation of Regulatory T Cells"
+date: 2023-02-06
+author:
+  - name: "Murilo Delgobo"
+  - name: "Emil Weiß"
+  - name: "DiyaaElDin Ashour"
+  - name: "Leon Richter"
+  - name: "Lisa Popiolkowski"
+  - name: "Panagiota Arampatzi"
+  - name: "Verena Stangl"
+  - name: "Paula-Anahi Arias-Loza"
+  - name: "Encarnita Mariotti‐Ferrandiz"
+  - name: "Peter P. Rainer"
+  - name: "Antoine‐Emmanuel Saliba"
+  - name: "Burkhard Ludewig"
+  - name: "Ulrich Hofmann"
+  - name: "Stefan Frantz"
+  - name: "Gustavo Campos Ramos"
+abstract: >
+  BACKGROUND: In the past years, several studies investigated how distinct immune cell subsets affects post-myocardial infarction repair. However, whether and how the tissue environment controls these local immune responses has remained poorly understood. We sought to investigate how antigen-specific T-helper cells differentiate under myocardial milieu's influence. METHODS: We used a transgenic T cell receptor (TCR-M) model and major histocompatibility complex-II tetramers, both myosin-specific, combined with single-cell transcriptomics (single-cell RNA sequencing [scRNA-seq]) and functional phenotyping to elucidate how the antigen-specific CD4+ T cells differentiate in the murine infarcted myocardium and influence tissue repair. Additionally, we transferred proinflammatory versus regulatory predifferentiated TCR-M-cells to dissect how they specially contribute to post-myocardial infarction inflammation. RESULTS: Flow cytometry and scRNA-/TCR-seq analyses revealed that transferred TCR-M cells acquired an induced regulatory phenotype (induced regulatory T cell) in the infarcted myocardium and blunted local inflammation. Myocardial TCR-M cells differentiated into 2 main lineages enriched with either cell activation and profibrotic transcripts (eg, Tgfb1) or suppressor immune checkpoints (eg, Pdcd1), which we also found in human myocardial tissue. These cells produced high levels of LAP (latency-associated peptide) and inhibited IL-17 (interleukin-17) responses. Endogenous myosin-specific T-helper cells, identified using genetically barcoded tetramers, also accumulated in infarcted hearts and exhibited a regulatory phenotype. Notably, TCR-M cells that were predifferentiated toward a regulatory phenotype in vitro maintained stable in vivo FOXP3 (Forkhead box P3) expression and anti-inflammatory activity whereas TH17 partially converted toward a regulatory phenotype in the injured myocardium. Overall, the myosin-specific Tregs dampened post-myocardial infarction inflammation, suppressed neighboring T cells, and were associated with improved cardiac function. CONCLUSIONS: These findings provide novel evidence that the heart and its draining lymph nodes actively shape local immune responses by promoting the differentiation of antigen-specific Tregs poised with suppressive function.
+categories: [Artigo]
+citation: 
+  container-title: "Circulation Research"
+  volume: "132"
+  issue: "5"
+  doi: "10.1161/circresaha.122.322183"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Myocardial Milieu Favors Local Differentiation of Regulatory T Cells</li>
+  </ol>
+</nav>
+```

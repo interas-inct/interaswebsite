@@ -1,0 +1,4 @@
+# Lista de DOIs a serem ignorados pelo scripts/sync_openalex.py (um por linha).
+# Linhas iniciadas com # são comentários.
+# Exemplo:
+# 10.1234/exemplo.fora.de.escopo

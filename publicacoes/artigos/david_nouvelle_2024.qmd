@@ -1,0 +1,26 @@
+---
+title: "Une nouvelle cause de lupus monogénique: Des mutations de la protéine UNC93B1"
+date: 2024-11-01
+author:
+  - name: "Clémence David"
+  - name: "Julien Fouchet"
+  - name: "Bénédicte Manoury"
+  - name: "Marie‐Louise Frémond"
+  - name: "Alice Lepelley"
+categories: [Artigo]
+citation: 
+  container-title: "médecine/sciences"
+  volume: "40"
+  issue: "11"
+  doi: "10.1051/medsci/2024146"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Une nouvelle cause de lupus monogénique: Des mutations de la protéine UNC93B1</li>
+  </ol>
+</nav>
+```

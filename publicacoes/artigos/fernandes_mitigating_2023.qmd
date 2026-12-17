@@ -2,18 +2,16 @@
 title: "Mitigating skin tone bias in linear array in vivo photoacoustic imaging with short-lag spatial coherence beamforming"
 date: 2023-10-01
 author:
-  - name: Fernandes, Guilherme S.P.
-  - name: Uliana, João H.
-  - name: Bachmann, Luciano
-  - name: Carneiro, Antonio A.O.
-  - name: Lediju Bell, Muyinatu A.
-  - name: Pavan, Theo Z.
-abstract: > 
-  Resumo não disponível.
+  - name: "Guilherme S.P. Fernandes"
+  - name: "João H. Uliana"
+  - name: "Luciano Bachmann"
+  - name: "Antonio A.O. Carneiro"
+  - name: "Muyinatu A. Lediju Bell"
+  - name: "Theo Z. Pavan"
 categories: [Artigo]
 citation: 
   container-title: "Photoacoustics"
-  volume: 33
+  volume: "33"
   doi: "10.1016/j.pacs.2023.100555"
 ---
 

@@ -1,0 +1,27 @@
+---
+title: "Suspension Analysis: an Innovative Approach for the Determination of Total Carbohydrates in Beans by Spectrophotometry"
+date: 2025-09-04
+author:
+  - name: "Ryan Guilherme Maurício França da Silva"
+  - name: "Micherlane Maria da Silva"
+  - name: "Iago José Santos da Silva"
+  - name: "Elvis Joacir de França"
+  - name: "Maria José da Silva"
+  - name: "Mário T. Kato"
+categories: [Artigo]
+citation: 
+  container-title: "Food Analytical Methods"
+  volume: "18"
+  issue: "11"
+  doi: "10.1007/s12161-025-02874-z"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Suspension Analysis: an Innovative Approach for the Determination of Total Carbohydrates in Beans by Spectrophotometry</li>
+  </ol>
+</nav>
+```

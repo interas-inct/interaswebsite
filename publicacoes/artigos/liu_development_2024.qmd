@@ -1,0 +1,30 @@
+---
+title: "Development of novel ionization chambers for reference dosimetry in electron flash radiotherapy"
+date: 2024-09-23
+author:
+  - name: "Kevin Liu"
+  - name: "Shannon M. Holmes"
+  - name: "Ahtesham Ullah Khan"
+  - name: "Brian D. Hooten"
+  - name: "Larry A. DeWerd"
+  - name: "Emil Schüler"
+  - name: "Sam A. Beddar"
+abstract: >
+  BACKGROUND: Reference dosimetry in ultra-high dose rate (UHDR) beamlines is significantly hindered by limitations in conventional ionization chamber design. In particular, conventional chambers suffer from severe charge collection efficiency (CCE) degradation in high dose per pulse (DPP) beams. PURPOSE: The aim of this study was to optimize the design and performance of parallel plate ion chambers for use in UHDR dosimetry applications, and evaluate their potential as reference class chambers for calibration purposes. Three chamber designs were produced to determine the influence of the ion chamber response on electrode separation, field strength, and collection volume on the ion chamber response under UHDR and ultra-high dose per pulse (UHDPP) conditions. METHODS: Three chambers were designed and produced: the A11-VAR (0.2-1.0 mm electrode gap, 20 mm diameter collector), the A11-TPP (0.3 mm electrode gap, 20 mm diameter collector), and the A30 (0.3 mm electrode gap, 5.4 mm diameter collector). The chambers underwent full characterization using an UHDR 9 MeV electron beam with individually varied beam parameters of pulse repetition frequency (PRF, 10-120 Hz), pulse width (PW, 0.5-4 µs), and pulse amplitude (0.01-9 Gy/pulse). The response of the ion chambers was evaluated as a function of the DPP, PRF, PW, dose rate, electric field strength, and electrode gap. RESULTS: The chamber response was found to be dependent on DPP and PW, and these dependencies were mitigated with larger electric field strengths and smaller electrode spacing. At a constant electric field strength, we measured a larger CCE as a function of DPP for ion chambers with a smaller electrode gap in the A11-VAR. For ion chambers with identical electrode gap (A11-TPP and A30), higher electric field strengths were found to yield better CCE at higher DPP. A PW dependence was observed at low electric field strengths (500 V/mm) for DPP values ranging from 1 to 5 Gy at PWs ranging from 0.5 to 4 µs, but at electric field strengths of 1000 V/mm and higher, these effects become negligible. CONCLUSION: This study confirmed that the CCE of ion chambers depends strongly on the electrode spacing and the electric field strength, and also on the DPP and the PW of the UHDR beam. A significant finding of this study is that although chamber performance does depend on PW, the effect on the CCE becomes negligible with reduced electrode spacing and increased electric field. A CCE of ≥95% was achieved for DPPs of up to 5 Gy with no observable dependence on PW using the A30 chamber, while still achieving an acceptable performance in conventional dose rate beams, opening up the possibility for this type of chamber to be used as a reference class chamber for calibration purposes of electron FLASH beamlines.
+categories: [Artigo]
+citation: 
+  container-title: "Medical Physics"
+  volume: "51"
+  issue: "12"
+  doi: "10.1002/mp.17425"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Development of novel ionization chambers for reference dosimetry in electron flash radiotherapy</li>
+  </ol>
+</nav>
+```

@@ -14,12 +14,12 @@ about:
     - icon: link
       text: Lattes
       href: "http://lattes.cnpq.br/4316802948459669"
-    - icon: mortarboard
-      text: scholar
-      href: ""
     - icon: bank
       text: Instituição
       href: "http://www.ipen.br"
+    - icon: person-badge
+      text: ORCID
+      href: "https://orcid.org/0000-0002-6555-2776"
 ---
 
 ```{=html}
@@ -46,3 +46,9 @@ Clínica Odontológica, Implantodontia, Cirurgia Oral Menor, Laserterapia
 ### Atuação no Projeto
 
 Desenvolvimento de protocolo clinico da colocação de implantes em pacientes em associação a terapia fotodinamica antimicrobiana.
+
+<!-- INTERAS:AUTO-START -->
+### Indicadores Bibliométricos (OpenAlex)
+
+- **Índice h:** 1 | **Índice i10:** 0 | **Citações:** 7 | **Obras indexadas:** 3
+<!-- INTERAS:AUTO-END -->

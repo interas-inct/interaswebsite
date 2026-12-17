@@ -1,0 +1,23 @@
+---
+title: "Comparative Analysis Of Bacterial Isolation Rates From Corneal Scrapes And Corneal Impression Membranes In Cases Suspected Microbial Keratitis"
+date: 2024-01-01
+author:
+  - name: "Rebecca Gorton"
+  - name: "Nicholas Stone"
+  - name: "Su-Yin Koay"
+  - name: "Khayam Naderi"
+categories: [Artigo]
+citation: 
+  container-title: "ESCRS Abstracts"
+  doi: "10.82333/qef7-af13"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Comparative Analysis Of Bacterial Isolation Rates From Corneal Scrapes And Corneal Impression Membranes In Cases Suspected Microbial Keratitis</li>
+  </ol>
+</nav>
+```

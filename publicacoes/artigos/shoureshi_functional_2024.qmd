@@ -1,0 +1,34 @@
+---
+title: "Functional-Molecular Mechanisms of Sympathetic-Parasympathetic Dysfunction in PVC-Induced Cardiomyopathy Revealed by Dual Stressor PVC-Exercise Challenge"
+date: 2024-07-10
+author:
+  - name: "Pouria Shoureshi"
+  - name: "Zain Ahmad"
+  - name: "Rahul Myadam"
+  - name: "Li Wang"
+  - name: "Brianna Rose"
+  - name: "Jaime Balderas‐Villalobos"
+  - name: "Juana Maria de Lourdes Medina Contreras"
+  - name: "Anindita Das"
+  - name: "Ilija Uzelac"
+  - name: "Károly Kaszala"
+  - name: "Kenneth A. Ellenbogen"
+  - name: "José F. Huizar"
+  - name: "Alex Y. Tan"
+categories: [Artigo]
+citation: 
+  container-title: "JACC. Clinical electrophysiology"
+  volume: "10"
+  issue: "10"
+  doi: "10.1016/j.jacep.2024.05.009"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Functional-Molecular Mechanisms of Sympathetic-Parasympathetic Dysfunction in PVC-Induced Cardiomyopathy Revealed by Dual Stressor PVC-Exercise Challenge</li>
+  </ol>
+</nav>
+```

@@ -2,17 +2,15 @@
 title: "Development of CaSO4:RE,Li (RE = Tm, Eu, Tb) composites for thermally or optically stimulated luminescence dosimetry"
 date: 2024-08-01
 author:
-  - name: Junot, Danilo O.
-  - name: Galeano, Diego C.
-  - name: Silva, Anderson M.B.
-  - name: Souza, Divanizia N.
-  - name: Caldas, Linda V.E.
-abstract: > 
-  Resumo não disponível.
+  - name: "Danilo O. Junot"
+  - name: "Diego C. Galeano"
+  - name: "Anderson M.B. Silva"
+  - name: "Divanizia N. Souza"
+  - name: "Linda V.E. Caldas"
 categories: [Artigo]
 citation: 
   container-title: "Radiation Measurements"
-  volume: 176
+  volume: "176"
   doi: "10.1016/j.radmeas.2024.107217"
 ---
 

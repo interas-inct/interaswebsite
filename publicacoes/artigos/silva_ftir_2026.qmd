@@ -1,0 +1,29 @@
+---
+title: "FTIR Spectroscopy of Blood Serum with SVM for Renal Damage Biomarker Detection in 177Lu-DOTATATE-Irradiated Mice"
+date: 2026-12-10
+author:
+  - name: "Daniela FT da Silva"
+  - name: "Elaine Bortoleti de Araújo"
+  - name: "Fabio F.A. da Silva"
+  - name: "Jhonatas P. M. Pereira"
+  - name: "Tania Mateus Yoshimura"
+  - name: "Vinícius Anjos"
+  - name: "Emerson Soares Bernardes"
+  - name: "D. M. Zezell"
+abstract: >
+  FTIR spectroscopy of blood serum from 177Lu-DOTATATE-irradiated female BALB/c mice (0, 10, 50 MBq) was combined with linear SVM to identify renal damage biomarkers. Analysis of 56 samples revealed dose-dependent biochemical alterations in the Amide I region (AUC = 0.768, 5-fold stratified cross-validation).
+categories: [Artigo]
+citation: 
+  container-title: "Zenodo (CERN European Organization for Nuclear Research)"
+  doi: "10.5281/zenodo.25055426"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">FTIR Spectroscopy of Blood Serum with SVM for Renal Damage Biomarker Detection in 177Lu-DOTATATE-Irradiated Mice</li>
+  </ol>
+</nav>
+```

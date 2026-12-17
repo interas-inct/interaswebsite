@@ -2,19 +2,17 @@
 title: "Innovative defect engineering: A novel synthesis approach for an efficient Ti3+-TiO2/SiO2 gas-phase-photocatalyst under UV–VIS radiation"
 date: 2025-07-01
 author:
-  - name: Gusmão, Carolina
-  - name: Palharim, Priscila Hasse
-  - name: Ramos, Bruno
-  - name: Gouvêa, Douglas
-  - name: Júnior, Orlando Rodrigues
-  - name: Teixeira, Antonio Carlos Silva Costa
-abstract: > 
-  Resumo não disponível.
+  - name: "Carolina Gusmão"
+  - name: "Priscila Hasse Palharim"
+  - name: "Bruno Ramos"
+  - name: "Douglas Gouvêa"
+  - name: "Orlando Rodrigues Júnior"
+  - name: "Antonio Carlos Silva Costa Teixeira"
 categories: [Artigo]
 citation: 
   container-title: "Ceramics International"
-  volume: 51
-  issue: 18
+  volume: "51"
+  issue: "18"
   doi: "10.1016/j.ceramint.2025.03.172"
 ---
 

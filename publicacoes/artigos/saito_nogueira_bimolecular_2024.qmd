@@ -2,23 +2,21 @@
 title: "Bimolecular Profile of Tobacco Users by Infrared Spectroscopy and Machine Learning Approaches"
 date: 2024-01-01
 author:
-  - name: Saito Nogueira, Marcelo
-  - name: Caroline Queiroz Costa, Natalia
-  - name: Baroudi, Kusai
-  - name: Clara De Moura Santos Coelho Ferreira, Maria
-  - name: Maria Santos Dias Da Silva, Sara
-  - name: Barbosa Leal, Leonardo
-  - name: Arthur Augusto Castro, Pedro
-  - name: Peralta, Felipe
-  - name: Maria Zezell, Denise
-  - name: Felipe Das Chagas E Silva De Carvalho, Luis
-abstract: > 
-  Resumo não disponível.
+  - name: "Marcelo Saito Nogueira"
+  - name: "Natalia Caroline Queiroz Costa"
+  - name: "Kusai Baroudi"
+  - name: "Maria Clara De Moura Santos Coelho Ferreira"
+  - name: "Sara Maria Santos Dias Da Silva"
+  - name: "Leonardo Barbosa Leal"
+  - name: "Pedro Arthur Augusto Castro"
+  - name: "Felipe Peralta"
+  - name: "Denise Maria Zezell"
+  - name: "Luis Felipe Das Chagas E Silva De Carvalho"
 categories: [Artigo]
 citation: 
   container-title: "Journal of Pharmacy and Pharmacology Research"
-  volume: 8
-  issue: 4
+  volume: "8"
+  issue: "4"
   doi: "10.26502/fjppr.0101"
 ---
 

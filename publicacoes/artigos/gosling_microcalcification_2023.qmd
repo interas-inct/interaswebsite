@@ -1,0 +1,63 @@
+---
+title: "Microcalcification crystallography as a potential marker of DCIS recurrence"
+date: 2023-06-08
+author:
+  - name: "Sarah B. Gosling"
+  - name: "Emily L. Arnold"
+  - name: "Samantha K. Davies"
+  - name: "Hannah L. Cross"
+  - name: "Ihssane Bouybayoune"
+  - name: "Doriana Calabrese"
+  - name: "Jayakrupakar Nallala"
+  - name: "Sarah E. Pinder"
+  - name: "Liping Fu"
+  - name: "Esther H. Lips"
+  - name: "Lorraine M. King"
+  - name: "Jeffrey R. Marks"
+  - name: "Allison H. S. Hall"
+  - name: "Lars J. Grimm"
+  - name: "Thomas Lynch"
+  - name: "Donna Pinto"
+  - name: "Hilary Stobart"
+  - name: "E. Shelley Hwang"
+  - name: "Jelle Wesseling"
+  - name: "Kalotina Geraki"
+  - name: "Nicholas Stone"
+  - name: "Iain Douglas Lyburn"
+  - name: "Charlene Greenwood"
+  - name: "Keith D. Rogers"
+  - name: "Alastair Mark Thompson"
+  - name: "Serena Nik‐Zainal"
+  - name: "Elinor J. Sawyer"
+  - name: "Helen Ruth Davies"
+  - name: "P. Andrew Futreal"
+  - name: "Nicholas E. Navin"
+  - name: "Jos Jonkers"
+  - name: "Jacco van Rheenen"
+  - name: "Fariba Behbod"
+  - name: "Marjanka K. Schmidt"
+  - name: "Lodewyk F.A. Wessels"
+  - name: "Daniel William Rea"
+  - name: "Proteeti Bhattacharjee"
+  - name: "Deborah E. Collyar"
+  - name: "Ellen Verschuur"
+  - name: "Marja van Oirsouw"
+abstract: >
+  Ductal carcinoma in-situ (DCIS) accounts for 20-25% of all new breast cancer diagnoses. DCIS has an uncertain risk of progression to invasive breast cancer and a lack of predictive biomarkers may result in relatively high levels (textasciitilde 75%) of overtreatment. To identify unique prognostic biomarkers of invasive progression, crystallographic and chemical features of DCIS microcalcifications have been explored. Samples from patients with at least 5-years of follow up and no known recurrence (174 calcifications in 67 patients) or ipsilateral invasive breast cancer recurrence (179 microcalcifications in 57 patients) were studied. Significant differences were noted between the two groups including whitlockite relative mass, hydroxyapatite and whitlockite crystal maturity and, elementally, sodium to calcium ion ratio. A preliminary predictive model for DCIS to invasive cancer progression was developed from these parameters with an AUC of 0.797. These results provide insights into the differing DCIS tissue microenvironments, and how these impact microcalcification formation.
+categories: [Artigo]
+citation: 
+  container-title: "Scientific Reports"
+  volume: "13"
+  issue: "1"
+  doi: "10.1038/s41598-023-33547-8"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Microcalcification crystallography as a potential marker of DCIS recurrence</li>
+  </ol>
+</nav>
+```

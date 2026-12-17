@@ -2,25 +2,23 @@
 title: "Early-life metabolic dysfunction impairs cognition and mitochondrial function in mice"
 date: 2023-07-01
 author:
-  - name: Vilela, Wembley Rodrigues
-  - name: Bellozi, Paula Maria Quaglio
-  - name: Picolo, Victor Luna
-  - name: Cavadas, Bruna Neves
-  - name: Marques, Keila Valentina Silva
-  - name: Pereira, Louise Tavares Garcia
-  - name: Guirao, Ainhoa Rodriguez De Yurre
-  - name: Amato, Angélica Amorim
-  - name: Magalhães, Kelly Grace
-  - name: Mortari, Márcia Renata
-  - name: Medei, Emiliano Horacio
-  - name: Goulart, Jair Trapé
-  - name: De Bem, Andreza Fabro
-abstract: > 
-  Resumo não disponível.
+  - name: "Wembley Rodrigues Vilela"
+  - name: "Paula Maria Quaglio Bellozi"
+  - name: "Victor Luna Picolo"
+  - name: "Bruna Neves Cavadas"
+  - name: "Keila Valentina Silva Marques"
+  - name: "Louise Tavares Garcia Pereira"
+  - name: "Ainhoa Rodriguez De Yurre Guirao"
+  - name: "Angélica Amorim Amato"
+  - name: "Kelly Grace Magalhães"
+  - name: "Márcia Renata Mortari"
+  - name: "Emiliano Horacio Medei"
+  - name: "Jair Trapé Goulart"
+  - name: "Andreza Fabro De Bem"
 categories: [Artigo]
 citation: 
   container-title: "The Journal of Nutritional Biochemistry"
-  volume: 117
+  volume: "117"
   doi: "10.1016/j.jnutbio.2023.109352"
 ---
 

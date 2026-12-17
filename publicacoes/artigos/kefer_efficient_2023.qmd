@@ -1,0 +1,33 @@
+---
+title: "Efficient Intramolecular Singlet Fission in Spiro-Linked Heterodimers"
+date: 2023-08-03
+author:
+  - name: "Oskar Kefer"
+  - name: "Lukas Ahrens"
+  - name: "Jie Han"
+  - name: "Nikolaus Wollscheid"
+  - name: "Erik Misselwitz"
+  - name: "Frank Röminger"
+  - name: "Jan Freudenberg"
+  - name: "Andreas Dreuw"
+  - name: "Uwe H. F. Bunz"
+  - name: "Tiago Buckup"
+abstract: >
+  We investigate intramolecular singlet fission (iSF) of spiro-linked azaacene heterodimers by time-resolved spectroscopy and quantum chemical calculations. Combining two different azaacenes through a nonconjugated linker using condensation chemistry furnishes azaacene heterodimers. Compared to their homodimers, iSF quantum yields are improved at an extended absorption range. The driving force of iSF, the energy difference ΔEiSF between the S1 state and the correlated triplet pair 1(TT), is tuned by the nature of the heterodimers. iSF is exothermic in all of the herein studied molecules. The overall quantum yield for triplet exciton formation reaches approximately 174%. This novel concept exploits large energy differences between singlet electronic states in combination with spatially fixed chromophores, which achieves efficient heterogeneous iSF, if the through-space interaction between the chromophores is minimal.
+categories: [Artigo]
+citation: 
+  container-title: "Journal of the American Chemical Society"
+  volume: "145"
+  issue: "32"
+  doi: "10.1021/jacs.3c05518"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Efficient Intramolecular Singlet Fission in Spiro-Linked Heterodimers</li>
+  </ol>
+</nav>
+```

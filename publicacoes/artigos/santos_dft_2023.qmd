@@ -2,18 +2,16 @@
 title: "DFT and DFPT calculations of the structural, electronic, optical, vibrational and thermodynamic properties of silicon tetraborate"
 date: 2023-06-01
 author:
-  - name: Santos, Willian Oliveira
-  - name: Rodrigues, Aldimar Machado
-  - name: De Novais, Erico Raimundo Pereira
-  - name: Frazão, Nilton Ferreira
-  - name: Novais, Andréa De Lima Ferreira
-  - name: Souza, Divanizia Do Nascimento
-abstract: > 
-  Resumo não disponível.
+  - name: "Willian Oliveira Santos"
+  - name: "Aldimar Machado Rodrigues"
+  - name: "Erico Raimundo Pereira De Novais"
+  - name: "Nilton Ferreira Frazão"
+  - name: "Andréa De Lima Ferreira Novais"
+  - name: "Divanizia Do Nascimento Souza"
 categories: [Artigo]
 citation: 
   container-title: "Computational Condensed Matter"
-  volume: 35
+  volume: "35"
   doi: "10.1016/j.cocom.2023.e00796"
 ---
 

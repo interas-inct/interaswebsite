@@ -1,0 +1,33 @@
+---
+title: "Dominance of photo over chromatic acclimation strategies by habitat-forming mesophotic red algae"
+date: 2023-10-04
+author:
+  - name: "Sofie E. Voerman"
+  - name: "Beauregard C. Marsh"
+  - name: "Ricardo G. Bahia"
+  - name: "Guilherme H. Pereira‐Filho"
+  - name: "Ana Clara F. Becker"
+  - name: "Gilberto Menezes Amado-Filho"
+  - name: "Arvydas Ruseckas"
+  - name: "Graham A. Turnbull"
+  - name: "Ifor D. W. Samuel"
+  - name: "Heidi L. Burdett"
+abstract: >
+  Red coralline algae are the deepest living macroalgae, capable of creating spatially complex reefs from the intertidal to 100+ m depth with global ecological and biogeochemical significance. How these algae maintain photosynthetic function under increasingly limiting light intensity and spectral availability is key to explaining their large depth distribution. Here, we investigated the photo- and chromatic acclimation and morphological change of free-living red coralline algae towards mesophotic depths in the Fernando do Noronha archipelago, Brazil. From 13 to 86 m depth, thalli tended to become smaller and less complex. We observed a dominance of the photo-acclimatory response, characterized by an increase in photosynthetic efficiency and a decrease in maximum electron transport rate. Chromatic acclimation was generally stable across the euphotic-mesophotic transition with no clear depth trend. Taxonomic comparisons suggest these photosynthetic strategies are conserved to at least the Order level. Light saturation necessitated the use of photoprotection to 65 m depth, while optimal light levels were met at 86 m. Changes to the light environment (e.g. reduced water clarity) due to human activities therefore places these mesophotic algae at risk of light limitation, necessitating the importance of maintaining good water quality for the conservation and protection of mesophotic habitats.
+categories: [Artigo]
+citation: 
+  container-title: "Proceedings of the Royal Society B: Biological Sciences"
+  volume: "290"
+  issue: "2008"
+  doi: "10.1098/rspb.2023.1329"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Dominance of photo over chromatic acclimation strategies by habitat-forming mesophotic red algae</li>
+  </ol>
+</nav>
+```

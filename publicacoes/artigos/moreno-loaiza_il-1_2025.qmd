@@ -2,69 +2,67 @@
 title: "IL-1β enhances susceptibility to atrial fibrillation in mice by acting through resident macrophages and promoting caspase-1 expression"
 date: 2025-02-06
 author:
-  - name: Moreno-Loaiza, Oscar
-  - name: Soares, Vinicius Cardoso
-  - name: De Assumpção Souza, Manuela
-  - name: Vera-Nuñez, Narendra
-  - name: Rodriguez De Yurre Guirao, Ainhoa
-  - name: Da Silva, Tatiana Pereira
-  - name: Pozes, Ana Beatriz
-  - name: Perticarrari, Larissa
-  - name: Monteiro, Evelin
-  - name: Albino, Maria Clara
-  - name: Silva, Sophia Barros
-  - name: Dias, Suelen Silva Gomes
-  - name: Maciel, Leonardo
-  - name: Muzi-Filho, Humberto
-  - name: De Oliveira, Dahienne Ferreira
-  - name: Braga, Bruno Cabral
-  - name: Diniz, Luan Pereira
-  - name: Cruz, Mario Costa
-  - name: Barbosa, Simone Reis
-  - name: Castro-Junior, Archimedes Barbosa
-  - name: Conde, Luciana
-  - name: Cabral-Castro, Mauro Jorge
-  - name: De Souza, Olga Ferreira
-  - name: Tavares Pinheiro, Martha Valéria
-  - name: Araújo De Oliveira Junior, Nilson
-  - name: Rezende De Siqueira, Leonardo
-  - name: Cosenza, Rodrigo Periquito
-  - name: Munhoz Da Fontoura, Claudio
-  - name: Secco, Jose Carlos Pizzolante
-  - name: Da Rocha Ferreira, Juliana
-  - name: Silvestre De Sousa, Andréa
-  - name: Albuquerque, Denilson
-  - name: Luiz, Ronir Raggio
-  - name: Nicolau-Neto, Pedro
-  - name: Pretti, Marco Antonio
-  - name: Boroni, Mariana
-  - name: Bonamino, Martin Hernán
-  - name: Kasai-Brunswick, Tais Hanae
-  - name: Mello, Debora Bastos
-  - name: Gonçalves-Silva, Triciana
-  - name: Ramos, Isalira Peroba
-  - name: Bozza, Fernando A.
-  - name: Madeiro, João Paulo Do Vale
-  - name: Pedrosa, Roberto Coury
-  - name: Carneiro-Ramos, Marcela Sorelli
-  - name: Da Silva Martinho, Herculano
-  - name: Bozza, Patrícia T.
-  - name: Mesquita De Souza, Fernanda
-  - name: Victor Lucena Da Silva, Gabriel
-  - name: Cunha, Thiago M.
-  - name: Uzelac, Ilija
-  - name: Fenton, Flavio
-  - name: Moll-Bernardes, Renata
-  - name: Paiva, Claudia N.
-  - name: Escobar, Ariel L.
-  - name: Medei, Emiliano
-abstract: > 
-  Resumo não disponível.
+  - name: "Oscar Moreno-Loaiza"
+  - name: "Vinicius Cardoso Soares"
+  - name: "Manuela De Assumpção Souza"
+  - name: "Narendra Vera-Nuñez"
+  - name: "Ainhoa Rodriguez De Yurre Guirao"
+  - name: "Tatiana Pereira Da Silva"
+  - name: "Ana Beatriz Pozes"
+  - name: "Larissa Perticarrari"
+  - name: "Evelin Monteiro"
+  - name: "Maria Clara Albino"
+  - name: "Sophia Barros Silva"
+  - name: "Suelen Silva Gomes Dias"
+  - name: "Leonardo Maciel"
+  - name: "Humberto Muzi-Filho"
+  - name: "Dahienne Ferreira De Oliveira"
+  - name: "Bruno Cabral Braga"
+  - name: "Luan Pereira Diniz"
+  - name: "Mario Costa Cruz"
+  - name: "Simone Reis Barbosa"
+  - name: "Archimedes Barbosa Castro-Junior"
+  - name: "Luciana Conde"
+  - name: "Mauro Jorge Cabral-Castro"
+  - name: "Olga Ferreira De Souza"
+  - name: "Martha Valéria Tavares Pinheiro"
+  - name: "Nilson Araújo De Oliveira Junior"
+  - name: "Leonardo Rezende De Siqueira"
+  - name: "Rodrigo Periquito Cosenza"
+  - name: "Claudio Munhoz Da Fontoura"
+  - name: "Jose Carlos Pizzolante Secco"
+  - name: "Juliana Da Rocha Ferreira"
+  - name: "Andréa Silvestre De Sousa"
+  - name: "Denilson Albuquerque"
+  - name: "Ronir Raggio Luiz"
+  - name: "Pedro Nicolau-Neto"
+  - name: "Marco Antonio Pretti"
+  - name: "Mariana Boroni"
+  - name: "Martin Hernán Bonamino"
+  - name: "Tais Hanae Kasai-Brunswick"
+  - name: "Debora Bastos Mello"
+  - name: "Triciana Gonçalves-Silva"
+  - name: "Isalira Peroba Ramos"
+  - name: "Fernando A. Bozza"
+  - name: "João Paulo Do Vale Madeiro"
+  - name: "Roberto Coury Pedrosa"
+  - name: "Marcela Sorelli Carneiro-Ramos"
+  - name: "Herculano Da Silva Martinho"
+  - name: "Patrícia T. Bozza"
+  - name: "Fernanda Mesquita De Souza"
+  - name: "Gabriel Victor Lucena Da Silva"
+  - name: "Thiago M. Cunha"
+  - name: "Ilija Uzelac"
+  - name: "Flavio Fenton"
+  - name: "Renata Moll-Bernardes"
+  - name: "Claudia N. Paiva"
+  - name: "Ariel L. Escobar"
+  - name: "Emiliano Medei"
 categories: [Artigo]
 citation: 
   container-title: "Nature Cardiovascular Research"
-  volume: 4
-  issue: 3
+  volume: "4"
+  issue: "3"
   doi: "10.1038/s44161-025-00610-8"
 ---
 

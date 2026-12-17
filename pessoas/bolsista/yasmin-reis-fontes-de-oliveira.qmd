@@ -14,9 +14,6 @@ about:
     - icon: link
       text: Lattes
       href: "http://lattes.cnpq.br/9838035983957926"
-    - icon: mortarboard
-      text: scholar
-      href: ""
     - icon: bank
       text: Instituição
       href: "http://www.ipen.br"
@@ -46,3 +43,9 @@ Odonotologia, Laserterapia, Biofotonica
 ### Atuação no Projeto
 
 -
+
+<!-- INTERAS:AUTO-START -->
+### Publicações no INTERAS (1)
+
+- **2023** — [Caries Preventive Action of Nd:YAG and Fluoride in Three Different pH Conditions: FTIR Spectroscopy and SEM Evaluation](/publicacoes/artigos/caramel-juvino_caries_2023.qmd) (*Photonics*)
+<!-- INTERAS:AUTO-END -->

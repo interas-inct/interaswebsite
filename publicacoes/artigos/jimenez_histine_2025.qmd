@@ -2,21 +2,19 @@
 title: "Histine, carbohydrates/polysaccharides, and proteins with β -sheet conformation as promising staging markers for oral squamous cell carcinoma"
 date: 2025-11-01
 author:
-  - name: Jimenez, Gabrielle
-  - name: Foiani, Letícia
-  - name: Figueiredo, Julia Toledo
-  - name: Sá Alves, Mariana
-  - name: Sá Rodrigues, Nayara
-  - name: Bandeira, Celso Muller
-  - name: Alves, Mônica Ghislaine Oliveira
-  - name: Dias Almeida, Janete
-  - name: Da Silva Martinho, Herculano
-abstract: > 
-  Resumo não disponível.
+  - name: "Gabrielle Jimenez"
+  - name: "Letícia Foiani"
+  - name: "Julia Toledo Figueiredo"
+  - name: "Mariana Sá Alves"
+  - name: "Nayara Sá Rodrigues"
+  - name: "Celso Muller Bandeira"
+  - name: "Mônica Ghislaine Oliveira Alves"
+  - name: "Janete Dias Almeida"
+  - name: "Herculano Da Silva Martinho"
 categories: [Artigo]
 citation: 
   container-title: "Spectrochimica Acta Part A: Molecular and Biomolecular Spectroscopy"
-  volume: 340
+  volume: "340"
   doi: "10.1016/j.saa.2025.126296"
 ---
 

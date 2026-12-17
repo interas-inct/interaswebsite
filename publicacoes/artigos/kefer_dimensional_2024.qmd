@@ -1,0 +1,26 @@
+---
+title: "Two-dimensional coherent electronic spectrometer with switchable multi-color configurations"
+date: 2024-02-01
+author:
+  - name: "Oskar Kefer"
+  - name: "Pavel V. Kolesnichenko"
+  - name: "Tiago Buckup"
+abstract: >
+  Broadband implementation of two-dimensional electronic spectroscopy (2DES) is a desirable goal for numerous research groups, yet achieving it presents considerable challenges. An effective strategy to mitigate these challenges is the utilization of two-color approaches, effectively broadening the spectral bandwidth accessible with 2DES. Here, we present a simple approach to include multi-color configurations based on adjustable mirror mounts. This enables seamless toggling between single-color, two-color, and transient 2DES within the same spectroscopic apparatus, which is benchmarked on two common laser dyes, Rhodamine 6G and Nile blue. Upon mixing the dyes, single-color 2DES shows overlapping signals, whereas a high selectivity toward Nile blue responses is maintained in two-color and transient 2DES, owing to the fully resonant excitation that is spectrally shifted relative to the detection window. This method is readily implemented in other setups with similar experimental layouts and can be used as a simple solution to overcome existing bandwidth limitations. With the inclusion of transient 2DES, additional insights into excited-state processes can be gained due to its increased sensitivity toward excited-state coherences.
+categories: [Artigo]
+citation: 
+  container-title: "Review of Scientific Instruments"
+  volume: "95"
+  issue: "2"
+  doi: "10.1063/5.0186915"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Two-dimensional coherent electronic spectrometer with switchable multi-color configurations</li>
+  </ol>
+</nav>
+```

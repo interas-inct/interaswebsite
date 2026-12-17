@@ -1,0 +1,25 @@
+---
+title: "Radiomics of SEM Images of NdYAG Laser Irradiated Dental Enamel: Effect of the Number of Irradiations and Subsequent Fluoride Application"
+date: 2026-12-10
+author:
+  - name: "Júlia G. Cavalero"
+  - name: "Daniela FT da Silva"
+  - name: "Carlos P. Eduardo"
+  - name: "Denise Maria Zezéll"
+abstract: >
+  Radiomics quantified morphological changes in human enamel treated with multiple NdYAG laser irradiations and fluoride. Principal Component Analysis demonstrated that multiple irradiations significantly increased textural complexity. Fluoride application significantly modified the radiomic profile after a single irradiation. Radiomic analysis effectively clustered the morphological trends of the evaluated surfaces.
+categories: [Artigo]
+citation: 
+  container-title: "Zenodo (CERN European Organization for Nuclear Research)"
+  doi: "10.5281/zenodo.25055451"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Radiomics of SEM Images of NdYAG Laser Irradiated Dental Enamel: Effect of the Number of Irradiations and Subsequent Fluoride Application</li>
+  </ol>
+</nav>
+```

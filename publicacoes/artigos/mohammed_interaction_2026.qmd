@@ -1,0 +1,33 @@
+---
+title: "Interaction of Polymer of Intrinsic Microporosity PIM-1 with Explosive Analytes at the Molecular Level: Combined Experiment and Computational Modeling"
+date: 2026-04-18
+author:
+  - name: "Salam Mohammed"
+  - name: "Edward B. Ogugu"
+  - name: "Ramakant Sharma"
+  - name: "Dominic Taylor"
+  - name: "Graeme Cooke"
+  - name: "Neil B. McKeown"
+  - name: "Glib Baryshnikov"
+  - name: "Hans Ågren"
+  - name: "Ifor D. W. Samuel"
+  - name: "Graham A. Turnbull"
+abstract: >
+  This work investigates the molecular-level interactions between fluorescent microporous polymer PIM-1 and nitroaromatic explosives relevant to thin-film sensing. Thin films of PIM-1 were exposed to 2,4-dinitrotoluene (DNT) and 2,4,6-trinitrotoluene (TNT), and changes in the steady-state absorption and emission spectra were measured. Responses to nonexplosive aromatics such as benzene were also evaluated for comparison. Complementary electronic-structure calculations predicted optical spectra and determined binding energies of the PIM-1-analyte complexes. The results agree with the experiment and show that the association of nitroaromatic molecules alters PIM-1 energy levels and frontier orbital arrangements, indicating significant electronic interactions that enable photoexcited electron transfer. While the excited-state properties can be modeled using a single polymer repeat unit, binding requires at least three units, with DNT/TNT accommodated into a pocket in the contorted polymer backbone. These combined insights help us understand the molecular sensing interaction in PIM-1 for selective nitroaromatic detection and may help guide molecular design for binding interactions that enhance future sensor development.
+categories: [Artigo]
+citation: 
+  container-title: "The Journal of Physical Chemistry C"
+  volume: "130"
+  issue: "22"
+  doi: "10.1021/acs.jpcc.5c08293"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Interaction of Polymer of Intrinsic Microporosity PIM-1 with Explosive Analytes at the Molecular Level: Combined Experiment and Computational Modeling</li>
+  </ol>
+</nav>
+```

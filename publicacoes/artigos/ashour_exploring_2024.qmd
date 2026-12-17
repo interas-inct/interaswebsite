@@ -1,0 +1,28 @@
+---
+title: "Exploring T Cell Receptor Repertoires in Myocardial Diseases"
+date: 2024-06-06
+author:
+  - name: "DiyaaElDin Ashour"
+  - name: "Kenz Le Gouge"
+  - name: "Peter P. Rainer"
+  - name: "Encarnita Mariotti‐Ferrandiz"
+  - name: "Gustavo Campos Ramos"
+abstract: >
+  Mounting experimental and clinical evidence has revealed that adaptive immune mechanisms targeting myocardial antigens are triggered by different forms of cardiac injury and impact disease progression. B and T lymphocytes recognize specific antigens via unique adaptive immune receptors generated through a somatic rearrangement process that generates a potential repertoire of 1019 unique receptors. While the adaptive immune receptor repertoire diversity provides the basis for immunologic specificity, making sense of it can be a challenging task. In the present review, we discuss key aspects underlying the generation of TCRs (T cell receptors) and emerging tools for their study in the context of myocardial diseases. Moreover, we outline how exploring TCR repertoires could lead to a deeper understanding of myocardial pathophysiological principles and potentially serve as diagnostic tools.
+categories: [Artigo]
+citation: 
+  container-title: "Circulation Research"
+  volume: "134"
+  issue: "12"
+  doi: "10.1161/circresaha.124.323661"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Exploring T Cell Receptor Repertoires in Myocardial Diseases</li>
+  </ol>
+</nav>
+```

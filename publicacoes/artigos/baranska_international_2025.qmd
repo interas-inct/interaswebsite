@@ -1,0 +1,29 @@
+---
+title: "The international society for clinical spectroscopy; reflections on the first 10 years"
+date: 2025-07-21
+author:
+  - name: "Małgorzata Barańśka"
+  - name: "Hugh James Byrne"
+  - name: "Peter Gardner"
+  - name: "Alex Henderson"
+  - name: "Nicholas Stone"
+  - name: "Bayden R. Wood"
+abstract: >
+  The article provides a perspective overview of the development and current status of the field of biomedical spectroscopy, on the occasion of the tenth anniversary of the foundation of the International Society for Clinical Spectroscopy (CLIRSPEC). It provides a background into the prior evolution of the field, and international community, and rationale for the foundation of the legal entity, CLIRSPEC. It describes the continued dissemination and educational activities associated with the society, and maps out key technical developments, as well as trends towards clinical translation, and future perspectives.
+categories: [Artigo]
+citation: 
+  container-title: "The Analyst"
+  volume: "150"
+  issue: "15"
+  doi: "10.1039/d5an00419e"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">The international society for clinical spectroscopy; reflections on the first 10 years</li>
+  </ol>
+</nav>
+```

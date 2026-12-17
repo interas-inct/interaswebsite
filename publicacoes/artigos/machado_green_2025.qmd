@@ -2,17 +2,15 @@
 title: "Green synthesis of silica-coated gold nanoparticles employing femtosecond laser, solid targets, and water"
 date: 2025-01-27
 author:
-  - name: Machado, N. G. P.
-  - name: Raele, M. P.
-  - name: Jimenez-Villar, E.
-  - name: De Rossi, W.
-abstract: > 
-  Resumo não disponível.
+  - name: "N. G. P. Machado"
+  - name: "M. P. Raele"
+  - name: "E. Jimenez-Villar"
+  - name: "W. De Rossi"
 categories: [Artigo]
 citation: 
   container-title: "Discover Nano"
-  volume: 20
-  issue: 1
+  volume: "20"
+  issue: "1"
   doi: "10.1186/s11671-024-04141-2"
 ---
 

@@ -2,19 +2,17 @@
 title: "From AKI to CKD: Role of miRNAs in disease progression"
 date: 2025-10-01
 author:
-  - name: Carneiro-Ramos, Marcela Sorelli
-  - name: Neres-Santos, Raquel Silva
-  - name: Da Silva, Jéssica Verônica
-  - name: Bedin, Beatriz Favero
-  - name: Parletta, Aline Cristina
-  - name: Honda, Lara Mei
-  - name: Junho, Carolina Victoria Cruz
-abstract: > 
-  Resumo não disponível.
+  - name: "Marcela Sorelli Carneiro-Ramos"
+  - name: "Raquel Silva Neres-Santos"
+  - name: "Jéssica Verônica Da Silva"
+  - name: "Beatriz Favero Bedin"
+  - name: "Aline Cristina Parletta"
+  - name: "Lara Mei Honda"
+  - name: "Carolina Victoria Cruz Junho"
 categories: [Artigo]
 citation: 
   container-title: "Life Sciences"
-  volume: 378
+  volume: "378"
   doi: "10.1016/j.lfs.2025.123836"
 ---
 

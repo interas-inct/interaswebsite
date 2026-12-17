@@ -2,19 +2,17 @@
 title: "Photodynamic therapy offers a novel approach to managing miltefosine-resistant cutaneous leishmaniasis"
 date: 2024-08-01
 author:
-  - name: Cabral, Fernanda V.
-  - name: Riahi, Mina
-  - name: Persheyev, Saydulla
-  - name: Lian, Cheng
-  - name: Cortez, Mauro
-  - name: Samuel, Ifor D.W.
-  - name: Ribeiro, Martha S.
-abstract: > 
-  Resumo não disponível.
+  - name: "Fernanda V. Cabral"
+  - name: "Mina Riahi"
+  - name: "Saydulla Persheyev"
+  - name: "Cheng Lian"
+  - name: "Mauro Cortez"
+  - name: "Ifor D.W. Samuel"
+  - name: "Martha S. Ribeiro"
 categories: [Artigo]
 citation: 
   container-title: "Biomedicine & Pharmacotherapy"
-  volume: 177
+  volume: "177"
   doi: "10.1016/j.biopha.2024.116881"
 ---
 

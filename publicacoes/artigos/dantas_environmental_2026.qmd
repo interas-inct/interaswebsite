@@ -1,0 +1,28 @@
+---
+title: "Environmental fate of atrazine in surface water: The dual role of photoaged microplastics in adsorption and photodegradation"
+date: 2026-09-29
+author:
+  - name: "Ádila de Oliveira Sampaio Dantas"
+  - name: "Gabriel D. Braga"
+  - name: "Raíssa Quaiatti Antonelli"
+  - name: "Geovânia Cordeiro de Assis"
+  - name: "Priscila Hasse Palharim"
+  - name: "Guilhermino J. M. Fechine"
+  - name: "Orlando Rodrigues"
+  - name: "Antônio Carlos Silva Costa Teixeira"
+categories: [Artigo]
+citation: 
+  container-title: "Journal of Photochemistry and Photobiology A: Chemistry"
+  volume: "484"
+  doi: "10.1016/j.jphotochem.2026.117751"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Environmental fate of atrazine in surface water: The dual role of photoaged microplastics in adsorption and photodegradation</li>
+  </ol>
+</nav>
+```

@@ -1,0 +1,26 @@
+---
+title: "2-[¹³¹I]Iodomelatonin for Breast Cancer: Synthesis, Stability, Biodistribution, and Antitumor Activity in MCF-7 Xenografts"
+date: 2026-03-01
+author:
+  - name: "Maria Ângela Pepe Carneiro"
+  - name: "Fabio Fernando Alves da Silva"
+  - name: "Arian Pérez Nario"
+  - name: "Maria Renata Brandão Freire"
+  - name: "Emerson Soares Bernardes"
+categories: [Artigo]
+citation: 
+  container-title: "Journal of medical imaging and radiation sciences"
+  volume: "57"
+  issue: "2"
+  doi: "10.1016/j.jmir.2026.102319"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">2-[¹³¹I]Iodomelatonin for Breast Cancer: Synthesis, Stability, Biodistribution, and Antitumor Activity in MCF-7 Xenografts</li>
+  </ol>
+</nav>
+```

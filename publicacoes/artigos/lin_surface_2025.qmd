@@ -1,0 +1,70 @@
+---
+title: "Surface-Enhanced Raman Spectroscopy for Biomedical Applications: Recent Advances and Future Challenges"
+date: 2025-02-24
+author:
+  - name: "Lynlee L. Lin"
+  - name: "Ramón A. Álvarez‐Puebla"
+  - name: "Luis M. Liz‐Marzán"
+  - name: "Matt Trau"
+  - name: "Jing Wang"
+  - name: "Laura Fabris"
+  - name: "Xiang Wang"
+  - name: "Guokun Liu"
+  - name: "Shuping Xu"
+  - name: "Xiao Han"
+  - name: "Liangbao Yang"
+  - name: "Aiguo Shen"
+  - name: "Shikuan Yang"
+  - name: "Yikai Xu"
+  - name: "Chunchun Li"
+  - name: "Jinqing Huang"
+  - name: "Shao-Chuang Liu"
+  - name: "Jian‐An Huang"
+  - name: "Indrajit Srivastava"
+  - name: "Ming Li"
+  - name: "Limei Tian"
+  - name: "Lam Bang Thanh Nguyen"
+  - name: "Xinyuan Bi"
+  - name: "Dana Cialla‐May"
+  - name: "Pavel Matousek"
+  - name: "Nicholas Stone"
+  - name: "Randy P. Carney"
+  - name: "Wei Ji"
+  - name: "Wei Song"
+  - name: "Zhou Chen"
+  - name: "In Yee Phang"
+  - name: "Malou Henriksen‐Lacey"
+  - name: "Haoran Chen"
+  - name: "Zongyu Wu"
+  - name: "Heng Guo"
+  - name: "Hao Ma"
+  - name: "Gennadii Ustinov"
+  - name: "Si-Heng Luo"
+  - name: "Sara Mosca"
+  - name: "Benjamin Gardner"
+  - name: "Yi‐Tao Long"
+  - name: "Jürgen J Popp"
+  - name: "Bin W. Ren"
+  - name: "Shuming Nie"
+  - name: "Bing Zhao"
+  - name: "Xing Yi Ling"
+  - name: "Jian Ye"
+abstract: >
+  The year 2024 marks the 50th anniversary of the discovery of surface-enhanced Raman spectroscopy (SERS). Over recent years, SERS has experienced rapid development and became a critical tool in biomedicine with its unparalleled sensitivity and molecular specificity. This review summarizes the advancements and challenges in SERS substrates, nanotags, instrumentation, and spectral analysis for biomedical applications. We highlight the key developments in colloidal and solid SERS substrates, with an emphasis on surface chemistry, hotspot design, and 3D hydrogel plasmonic architectures. Additionally, we introduce recent innovations in SERS nanotags, including those with interior gaps, orthogonal Raman reporters, and near-infrared-II-responsive properties, along with biomimetic coatings. Emerging technologies such as optical tweezers, plasmonic nanopores, and wearable sensors have expanded SERS capabilities for single-cell and single-molecule analysis. Advances in spectral analysis, including signal digitalization, denoising, and deep learning algorithms, have improved the quantification of complex biological data. Finally, this review discusses SERS biomedical applications in nucleic acid detection, protein characterization, metabolite analysis, single-cell monitoring, and in vivo deep Raman spectroscopy, emphasizing its potential for liquid biopsy, metabolic phenotyping, and extracellular vesicle diagnostics. The review concludes with a perspective on clinical translation of SERS, addressing commercialization potentials and the challenges in deep tissue in vivo sensing and imaging.
+categories: [Artigo]
+citation: 
+  container-title: "ACS Applied Materials & Interfaces"
+  volume: "17"
+  issue: "11"
+  doi: "10.1021/acsami.4c17502"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Surface-Enhanced Raman Spectroscopy for Biomedical Applications: Recent Advances and Future Challenges</li>
+  </ol>
+</nav>
+```

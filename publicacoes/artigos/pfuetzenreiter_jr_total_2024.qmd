@@ -2,20 +2,18 @@
 title: "Total laryngectomy vs. non-surgical organ preservation in advanced laryngeal cancer: a metanalysis"
 date: 2024-05-01
 author:
-  - name: Pfuetzenreiter Jr., Elio Gilberto
-  - name: Ferreron, Gabriela Feltrini
-  - name: Sadka, Julia Zumerkorn
-  - name: Souza, Ana Beatriz Pádua De
-  - name: Matos, Leandro Luongo
-  - name: Kowalski, Luiz Paulo
-  - name: Dedivitis, Rogério Aparecido
-abstract: > 
-  Resumo não disponível.
+  - name: "Elio Gilberto Pfuetzenreiter Jr."
+  - name: "Gabriela Feltrini Ferreron"
+  - name: "Julia Zumerkorn Sadka"
+  - name: "Ana Beatriz Pádua De Souza"
+  - name: "Leandro Luongo Matos"
+  - name: "Luiz Paulo Kowalski"
+  - name: "Rogério Aparecido Dedivitis"
 categories: [Artigo]
 citation: 
   container-title: "Brazilian Journal of Otorhinolaryngology"
-  volume: 90
-  issue: 3
+  volume: "90"
+  issue: "3"
   doi: "10.1016/j.bjorl.2024.101404"
 ---
 

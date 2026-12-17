@@ -1,0 +1,28 @@
+---
+title: "Influence of Mn2+ Co-doping on the luminescence mechanisms and TL response of CaSO4:Dy phosphors"
+date: 2026-10-30
+author:
+  - name: "Marcelo F.S. Santos"
+  - name: "Matheus S.C. de Oliveira"
+  - name: "Danilo Oliveira Junot"
+  - name: "Neilo Marcos Trindade"
+  - name: "Marcos V. dos S. Rezende"
+  - name: "Andréa de Lima Ferreira Novais"
+  - name: "Divanízia N. Souza"
+  - name: "Anderson M.B. Silva"
+categories: [Artigo]
+citation: 
+  container-title: "Journal of Luminescence"
+  volume: "301"
+  doi: "10.1016/j.jlumin.2026.122265"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Influence of Mn2+ Co-doping on the luminescence mechanisms and TL response of CaSO4:Dy phosphors</li>
+  </ol>
+</nav>
+```

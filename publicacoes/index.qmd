@@ -10,7 +10,7 @@ listing:
       - "date desc"
       - "title desc"
       - "author desc"
-    sort-ui: [title, author, date]
+    sort-ui: [date, title, author]
     filter-ui: [title, author, date]
   - id: patents
     contents: "patentes/*.qmd"

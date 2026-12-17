@@ -1,0 +1,28 @@
+---
+title: "Digital methylation-specific PCR: New applications for liquid biopsy"
+date: 2024-01-01
+author:
+  - name: "Gabriela Casani Cardoso"
+  - name: "Fernando Augusto de Oliveira Ganzella"
+  - name: "Guilherme Miniskiskosky"
+  - name: "Regiane Stafim da Cunha"
+  - name: "Edneia Amancio de Souza Ramos"
+abstract: >
+  Epigenetic analysis is a fundamental part of understanding pathophysiological processes with potential applications in diagnosis, prognosis, and assessment of disease susceptibility. Epigenetic changes have been widely studied in chronic obstructive pulmonary disease (COPD), but currently, there is no molecular marker used to improve the treatment of patients. Furthermore, this progressive disease is a risk factor for the development of more severe COVID-19. Methylation-specific polymerase chain reaction (MSP-PCR) plays an important role in the analysis of DNA methylation profiles, and it is one of the most widely used techniques. In this context, the combination of MSP-PCR with emerging PCR technologies, such as digital PCR (dPCR), results in more accurate analyses of the DNA methylation profile of the genes under study. In this study, we propose the application of the MSP-dPCR technique to evaluate the methylation profile of the ADAM33 gene from saliva samples and lung tissue biopsies of patients with COPD and COVID-19. MSP-dPCR generated a measurable prediction of gene methylation rate, with the potential application of this combined technology for diagnostic and prognostic purposes. It has also proven to be a powerful tool for liquid biopsy applications.
+categories: [Artigo]
+citation: 
+  container-title: "BioMolecular Concepts"
+  volume: "15"
+  issue: "1"
+  doi: "10.1515/bmc-2022-0041"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Digital methylation-specific PCR: New applications for liquid biopsy</li>
+  </ol>
+</nav>
+```

@@ -2,17 +2,15 @@
 title: "Autocorrelation Optical Coherence Tomography (Au-OCT) of Complex Morphologies and Moving Samples"
 date: 2024-10-01
 author:
-  - name: Raele, Marcus Paulo
-  - name: Amaral, Marcello Magri
-  - name: Machado, Noé Gabriel Pinheiro
-  - name: De Freitas, Anderson Zanardi
-abstract: > 
-  Resumo não disponível.
+  - name: "Marcus Paulo Raele"
+  - name: "Marcello Magri Amaral"
+  - name: "Noé Gabriel Pinheiro Machado"
+  - name: "Anderson Zanardi De Freitas"
 categories: [Artigo]
 citation: 
   container-title: "Brazilian Journal of Physics"
-  volume: 54
-  issue: 5
+  volume: "54"
+  issue: "5"
   doi: "10.1007/s13538-024-01513-y"
 ---
 

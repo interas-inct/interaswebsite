@@ -20,6 +20,9 @@ about:
     - icon: bank
       text: Instituição
       href: "http://www.ipen.br"
+    - icon: person-badge
+      text: ORCID
+      href: "https://orcid.org/0000-0003-2943-6097"
 ---
 
 ```{=html}
@@ -46,3 +49,29 @@ Produção de Radioisótopos, Aplicações Industriais de Radioisótopos, Produ�
 ### Atuação no Projeto
 
 Responsável pelo desenvolvimento de novas tecnologias para tratamento de câncer com radiações ionizantes, em especial a nanobraquiterapia, e pelo Laboratório de Produção de Fontes Radioativas para Radioterapia do IPEN, que produz e distribui fontes radioativas para os hospitais, desde 1997. Os principais desafios incluem: síntese e caracterização de nanopartículas de ouro (AuNPs) radioativa e não-radioativa; funcionalização das nanopartículas para direcionamento ao tumor; ensaios de citotoxicidade in vitro; ensaios em modelo animal de tumor de próstata; associação da Terapia com Laser de Baixa Potência à nanobraquiterapia in vivo; desenvolvimento de ensaios pré-clínicos de câncer de próstata para investigar o efeito biológico da associação das radiações ionizante e não ionizante; realização de ensaios clínicos para aumentar o nível de evidências na literatura científica, ao uso de fontes radioativas em câncer, auxiliando nas tomadas de decisões na Saúde; dosimetria em radioterapia.
+
+<!-- INTERAS:AUTO-START -->
+### Indicadores Bibliométricos (OpenAlex)
+
+- **Índice h:** 11 | **Índice i10:** 11 | **Citações:** 1084 | **Obras indexadas:** 107
+
+### Publicações no INTERAS (17)
+
+- **2026** — [P0401](/publicacoes/artigos/santos_p0401_2026.qmd) (*Brachytherapy*)
+- **2026** — [Use of a 3D-printed Anthropomorphic Head and Neck Phantom to Train Radiotherapy Healthcare Workers](/publicacoes/artigos/araujo_printed_2026.qmd) (*Health Physics*)
+- **2026** — [Dosimetry with LIF:Mg,Ti (TLD-100) for locating non-paubable breast cancer using Iodine-125 seeds](/publicacoes/artigos/santos_dosimetry_2026.qmd) (*Physica Medica*)
+- **2026** — [Intratumoral 198Au Nanobrachytherapy Reduces Tumor Growth and Metastasis in a Murine Model of Triple-Negative Breast Cancer](/publicacoes/artigos/pinto_intratumoral_2026.qmd) (*ACS Omega*)
+- **2026** — [Monte Carlo simulations to evaluate geometric variations of a new Iodine-125 seed](/publicacoes/artigos/de_chico_monte_2026.qmd) (*Biomedical Physics & Engineering Express*)
+- **2026** — [Analysis of iodine-126 contamination in the production of iodine-125 at the IEA-R1 reactor for brachytherapy applications](/publicacoes/artigos/medeiros_analysis_2026.qmd) (*Journal of Radioanalytical and Nuclear Chemistry*)
+- **2025** — [Evaluation of<sup>198</sup> Au Nanoparticles Coated with Gum Arabic for Prostate Cancer: A Contextual Comparison with BSA-Coated](/publicacoes/artigos/barbezan_evaluation_2025.qmd) (*ACS Omega*)
+- **2025** — [In silico dosimetry for a prostate cancer treatment using <sup>198</sup> Au nanoparticles](/publicacoes/artigos/angelocci_silico_2025.qmd) (*Biomedical Physics & Engineering Express*)
+- **2025** — [Evaluation of the Uncertainty in the Measurement of Nanoparticle Size and Concentration by Single Particle Inductively Coupled Plasma Mass Spectrometry Technique](/publicacoes/artigos/n_geraldes_evaluation_2025.qmd) (*Journal of the Brazilian Chemical Society*)
+- **2024** — [The Radioactive Seed localization For Impalpable Breast Cancer Conservative Surgery: Meta-Analysis](/publicacoes/artigos/ferreira_radioactive_2024_a.qmd) (*Jornal de Assistência Farmacêutica e Farmacoeconomia*)
+- **2024** — [Using a Monte Carlo simulation to analyze the ideal activity for a phosphorus-32 polymeric brachytherapy source for paraspinal tumors](/publicacoes/artigos/hajj_using_2024.qmd) (*Radiation Physics and Chemistry*)
+- **2024** — [Radioactive Seed Localization for Nonpalpable Breast Lesions: Systematic Review and Meta-Analysis](/publicacoes/artigos/ferreira_radioactive_2024.qmd) (*Diagnostics*)
+- **2024** — [Review of Advances in Coating and Functionalization of Gold Nanoparticles: From Theory to Biomedical Application](/publicacoes/artigos/arcos_rosero_review_2024.qmd) (*Pharmaceutics*)
+- **2024** — [Radioactive gold nanoparticles coated with BSA: A promising approach for prostate cancer treatment](/publicacoes/artigos/barbezan_radioactive_2024.qmd) (*Nanotheranostics*)
+- **2024** — [Calculation of the Budget of Uncertainty on Measurements Size Nanoparticles Using Dynamic Light Scattering](/publicacoes/artigos/geraldes_calculation_2024.qmd) (*Journal of the Brazilian Chemical Society*)
+- **2023** — [Noninvasive Red Laser Intervention before Radiotherapy of Triple-negative Breast Cancer in a Murine Model](/publicacoes/artigos/silva_noninvasive_2023.qmd) (*Radiation Research*)
+- **2022** — [Comparative analysis between radioactive seed localization and wire-guided for non-palpable breast cancer surgery](/publicacoes/artigos/ferreira_comparative_2022.qmd) (*Brazilian Journal of Radiation Sciences*)
+<!-- INTERAS:AUTO-END -->

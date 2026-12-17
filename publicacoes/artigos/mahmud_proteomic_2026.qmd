@@ -1,0 +1,30 @@
+---
+title: "Proteomic analysis of mediastinal lymph nodes after myocardial infarction"
+date: 2026-11-30
+author:
+  - name: "Zabed Mahmud"
+  - name: "Bridgette Hartley"
+  - name: "Greta Mattavelli"
+  - name: "Angela Riedel"
+  - name: "Shu Luo"
+  - name: "Olivier Julien"
+  - name: "Gustavo Campos Ramos"
+  - name: "Richard Schulz"
+abstract: >
+  Cardiac myosin heavy chain alpha (MYHCA) is not only a key heart muscle protein but is also identified as a cardiac antigen that can be targeted by T cells during myocardial infarction (MI) and acute myocarditis. Following cardiomyocyte cell death, MYHCA is released into the interstitial space and transported to mediastinal lymph nodes (MedLN), where it is presented to specific T cells. Male C57BL/6J mice were studied at day 2 post-MI. Heart-draining MedLN and distant sub-iliac lymph nodes (siLN) were dissected to isolate interstitial fluid. Proteins in these samples were analyzed via tandem mass spectrometry. Proteomic analysis of lymph node samples revealed significant enrichment of MYHCA tryptic peptides in the MedLN compared to those in the distant siLN of MI mice, indicating enhanced peptide drainage closer to the heart post-MI. Semi-tryptic peptide analysis pinpointed matrix metalloproteinase-2 (MMP-2) and cathepsins D/E as candidate proteases that may potentially be generating antigenic peptides. We used recombinant MMP-2 to cleave full-length myosin and myosin S1 fragments in vitro, identifying potential MYHCA cleavage hotspots. This study highlights dynamic changes in the processing of cardiac proteins and their lymphatic drainage under baseline and post-MI conditions. The proposed MMP-2-mediated MYHCA cleavage map provides novel insights into how cardiac proteins become accessible to immune cells, laying the groundwork for future epitope mapping studies.
+categories: [Artigo]
+citation: 
+  container-title: "Journal of Molecular and Cellular Cardiology Plus"
+  volume: "18"
+  doi: "10.1016/j.jmccpl.2026.100947"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Proteomic analysis of mediastinal lymph nodes after myocardial infarction</li>
+  </ol>
+</nav>
+```

@@ -14,12 +14,12 @@ about:
     - icon: link
       text: Lattes
       href: "http://lattes.cnpq.br/2599156909197631"
-    - icon: mortarboard
-      text: scholar
-      href: ""
     - icon: bank
       text: Instituição
       href: "http://www.ipen.br"
+    - icon: person-badge
+      text: ORCID
+      href: "https://orcid.org/0000-0002-0029-7313"
 ---
 
 ```{=html}
@@ -46,3 +46,35 @@ Imagem Molecular, Glicobiologia tumoral, Glicoimunologia, Inflamação e Câncer
 ### Atuação no Projeto
 
 Desenvolver radiofármacos baseados em anticorpos como estratégia diagnóstica e terapêutica no combate ao câncer. O desenvolvimento de radio-imunoconjugados tem como potencial não só prever o nível de progressão da doença oncológica, como também auxiliar no planejamento do tratamento e na monitorização da resposta ao tratamento em pacientes com câncer. Entre os principais desafios encontram-se: (1) radiomarcação de anticorpos com radioisótopos emissores de pósitron para imagem diagnóstica por Tomografia por Emissão de Pósitron (PET) e radioisótopos emissores gama para a imagem diagnóstica por Tomografia por Emissão de Fóton Único (SPECT) e respectivo controle de qualidade; (2) Desenvolvimento de ensaios pré-clínicos in vitro para investigar a imunoreatividade dos radio-imunoconjugados; (3) Desenvolvimento de modelos tumorais in vivo relevantes para a realização de ensaios pré-clinicos de imagem PET/SPECT, biodistribuição e farmacocinética.
+
+<!-- INTERAS:AUTO-START -->
+### Indicadores Bibliométricos (OpenAlex)
+
+- **Índice h:** 26 | **Índice i10:** 51 | **Citações:** 2085 | **Obras indexadas:** 131
+
+### Publicações no INTERAS (23)
+
+- **2026** — [Development of a Graft Tumor Model of Glioblastoma in Mice](/publicacoes/artigos/silva_development_2026_b.qmd) (*Journal of Clinical Images*)
+- **2026** — [FTIR Vibrational Spectroscopy as a Photonic Tool for Monitoring Breast Cancer Therapy Response](/publicacoes/artigos/freire_ftir_2026.qmd) (*Zenodo (CERN European Organization for Nuclear Research)*)
+- **2026** — [FTIR Spectroscopy of Blood Serum with SVM for Renal Damage Biomarker Detection in 177Lu-DOTATATE-Irradiated Mice](/publicacoes/artigos/silva_ftir_2026.qmd) (*Zenodo (CERN European Organization for Nuclear Research)*)
+- **2026** — [Experimental Determination of Ultrashort Laser Pulse Micromachining Parameters for Complex Geometries in BK7 Glass](/publicacoes/artigos/gomes_experimental_2026.qmd) (*Zenodo (CERN European Organization for Nuclear Research)*)
+- **2026** — [Intratumoral 198Au Nanobrachytherapy Reduces Tumor Growth and Metastasis in a Murine Model of Triple-Negative Breast Cancer](/publicacoes/artigos/pinto_intratumoral_2026.qmd) (*ACS Omega*)
+- **2026** — [Highlight selection of radiochemistry and radiopharmacy developments by editorial board](/publicacoes/artigos/kiss_highlight_2026.qmd) (*EJNMMI Radiopharmacy and Chemistry*)
+- **2026** — [Investigation of Antitumor Activity of Modified Citrus Pectin: Oral and Intravenous Administration Assessed via Molecular Imaging](/publicacoes/artigos/silva_investigation_2026.qmd) (*Biomacromolecules*)
+- **2026** — [Galectin-3 as a Candidate Nephroprotective Adjunct in 177Lu-DOTATATE Therapy: Acute and Chronic Findings in Mice](/publicacoes/artigos/pereira_galectin_2026.qmd) (*Journal of medical imaging and radiation sciences*)
+- **2026** — [2-[¹³¹I]Iodomelatonin for Breast Cancer: Synthesis, Stability, Biodistribution, and Antitumor Activity in MCF-7 Xenografts](/publicacoes/artigos/carneiro_131i_2026.qmd) (*Journal of medical imaging and radiation sciences*)
+- **2026** — [Influence of Ketogenic Diet Lipid Composition on Anxiety-Like Behavior and Neurometabolic Profile in Healthy Rats](/publicacoes/artigos/gurgel_influence_2026.qmd) (*Molecular Neurobiology*)
+- **2025** — [Evaluation of<sup>198</sup> Au Nanoparticles Coated with Gum Arabic for Prostate Cancer: A Contextual Comparison with BSA-Coated](/publicacoes/artigos/barbezan_evaluation_2025.qmd) (*ACS Omega*)
+- **2025** — [High-efficiency [18F]fluoride pre-concentration using a laser-micromachined anion-exchange micro-cartridge](/publicacoes/artigos/gomes_high-efficiency_2025.qmd) (*EJNMMI Radiopharmacy and Chemistry*)
+- **2024** — [Plant-derived polyphenolic compounds: nanodelivery through polysaccharide-based systems to improve the biological properties](/publicacoes/artigos/rosales_plant-derived_2024.qmd) (*Critical Reviews in Food Science and Nutrition*)
+- **2024** — [In Vivo HOXB7 Gene Silencing and Cotreatment with Tamoxifen for Luminal A Breast Cancer Therapy](/publicacoes/artigos/valle_vivo_2024.qmd) (*Pharmaceuticals*)
+- **2024** — [A study of the oral bioavailability and biodistribution increase of Nanoencapsulation-driven Delivering radiolabeled anthocyanins](/publicacoes/artigos/rosales_study_2024.qmd) (*Food Research International*)
+- **2024** — [The Pattern of GH Action in the Mouse Brain](/publicacoes/artigos/menezes_pattern_2024.qmd) (*Endocrinology*)
+- **2024** — [Recognition of breast cancer subtypes using FTIR hyperspectral data](/publicacoes/artigos/farooq_recognition_2024.qmd) (*Spectrochimica Acta Part A: Molecular and Biomolecular Spectroscopy*)
+- **2024** — [Radioactive gold nanoparticles coated with BSA: A promising approach for prostate cancer treatment](/publicacoes/artigos/barbezan_radioactive_2024.qmd) (*Nanotheranostics*)
+- **2023** — [Development of glycan-targeted nanoparticles as a novel therapeutic opportunity for gastric cancer treatment](/publicacoes/artigos/dos_santos_development_2023.qmd) (*Cancer Nanotechnology*)
+- **2023** — [Comparison of three 18F-labeled 2-nitroimidazoles for imaging hypoxia in breast cancer xenografts: [18F]FBNA, [18F]FAZA and [18F]FMISO](/publicacoes/artigos/dos_santos_comparison_2023.qmd) (*Nuclear Medicine and Biology*)
+- **2023** — [O mercado de radiofármacos no Brasil: situação atual e perspectivas](/publicacoes/artigos/almeida_mercado_2023.qmd) (*Cuadernos de Educación y Desarrollo*)
+- **2023** — [Rapid identification of breast cancer subtypes using micro-FTIR and machine learning methods](/publicacoes/artigos/farooq_rapid_2023.qmd) (*Applied Optics*)
+- **2022** — [Selection of aptamers against the Jagged-1 protein](/publicacoes/artigos/silva_selection_2022.qmd) (*Brazilian Journal of Radiation Sciences*)
+<!-- INTERAS:AUTO-END -->

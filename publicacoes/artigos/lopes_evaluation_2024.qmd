@@ -2,19 +2,17 @@
 title: "Evaluation of low-kV energy X-ray radiation effect on breast cancer cells incubated with gold nanoparticles capped with aminolevulinic acid, methyl aminolevulinate, and gamma-aminobutyric acid"
 date: 2024-05-01
 author:
-  - name: Lopes, Isabela Santos
-  - name: Santos, Noemy Rodrigues
-  - name: Da Silva, Giovana Dias
-  - name: Dos Santos, Leonardo Camargo
-  - name: Potiens, Maria Da Penha Albuquerque
-  - name: Vieira, Daniel Perez
-  - name: Courrol, Lilia Coronato
-abstract: > 
-  Resumo não disponível.
+  - name: "Isabela Santos Lopes"
+  - name: "Noemy Rodrigues Santos"
+  - name: "Giovana Dias Da Silva"
+  - name: "Leonardo Camargo Dos Santos"
+  - name: "Maria Da Penha Albuquerque Potiens"
+  - name: "Daniel Perez Vieira"
+  - name: "Lilia Coronato Courrol"
 categories: [Artigo]
 citation: 
   container-title: "Radiation Physics and Chemistry"
-  volume: 218
+  volume: "218"
   doi: "10.1016/j.radphyschem.2024.111549"
 ---
 

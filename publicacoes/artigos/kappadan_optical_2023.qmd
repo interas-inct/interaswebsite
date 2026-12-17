@@ -1,0 +1,32 @@
+---
+title: "Optical mapping of contracting hearts"
+date: 2023-03-19
+author:
+  - name: "Vineesh Kappadan"
+  - name: "Anies Sohi"
+  - name: "Ulrich Parlitz"
+  - name: "Stefan Luther"
+  - name: "Ilija Uzelac"
+  - name: "Flavio H. Fenton"
+  - name: "Nicholas Simon Peters"
+  - name: "Jan Christoph"
+  - name: "Fu Siong Ng"
+abstract: >
+  Optical mapping is a widely used tool to record and visualize the electrophysiological properties in a variety of myocardial preparations such as Langendorff-perfused isolated hearts, coronary-perfused wedge preparations, and cell culture monolayers. Motion artifact originating from the mechanical contraction of the myocardium creates a significant challenge to performing optical mapping of contracting hearts. Hence, to minimize the motion artifact, cardiac optical mapping studies are mostly performed on non-contracting hearts, where the mechanical contraction is removed using pharmacological excitation-contraction uncouplers. However, such experimental preparations eliminate the possibility of electromechanical interaction, and effects such as mechano-electric feedback cannot be studied. Recent developments in computer vision algorithms and ratiometric techniques have opened the possibility of performing optical mapping studies on isolated contracting hearts. In this review, we discuss the existing techniques and challenges of optical mapping of contracting hearts.
+categories: [Artigo]
+citation: 
+  container-title: "The Journal of Physiology"
+  volume: "601"
+  issue: "8"
+  doi: "10.1113/jp283683"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Optical mapping of contracting hearts</li>
+  </ol>
+</nav>
+```

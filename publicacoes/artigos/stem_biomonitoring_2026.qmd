@@ -1,0 +1,31 @@
+---
+title: "Biomonitoring: Inferences about Particulate Matter on Tillandsia Leaf Surfaces"
+date: 2026-10-26
+author:
+  - name: "Nair Stem"
+  - name: "Maurício Pereira da Silva"
+  - name: "José Carlos dos Santos"
+  - name: "José Antonio Sevidanes da Matta"
+  - name: "Eduardo Landulfo"
+  - name: "J C Ulrich"
+  - name: "Daniel de Oliveira Campos"
+  - name: "Edson Gonçalves Moreira"
+abstract: >
+  Objective: This study investigates the morphology and elemental composition of particles deposited on Tillandsia usneoides leaves, focusing on trace element identification and potential interference from foliar fertilizer in air pollution biomonitoring Theoretical Framework: Plant-based biomonitoring is a cost-effective alternative for assessing atmospheric pollution, particularly in remote areas with limited access to conventional monitoring systems. Understanding particle deposition and potential interferences is essential to improving its reliability. Method: Leaf samples were evaluated under six different conditions. Particle morphology and elemental composition were analyzed using SEM-EDS, while trace elements and foliar fertilizer were characterized using INAA and ICP-OES, respectively. PM2.5 concentrations were also monitored using low-cost sensors. Results and Discussion: Elemental analysis enabled the identification of probable particle sources. Phosphorus (P), potassium (K), copper (Cu), and manganese (Mn) were detected in samples exposed for 20 days, suggesting potential interference from foliar fertilizer. Soil resuspension and atmospheric deposition were also identified as probable sources. The average PM2.5 concentration was 6.2 mg/m³ monitored by low-cost sensors. Research Implications: The results indicate that foliar fertilizer can significantly interfere with biomonitoring results and should be considered when interpreting elemental data. Originality/Value: This preliminary study highlights fertilizer interference in plant-based biomonitoring and emphasizes the need for more precise sampling and analytical procedures.
+categories: [Artigo]
+citation: 
+  container-title: "Revista de Gestão Social e Ambiental"
+  volume: "20"
+  issue: "10"
+  doi: "10.24857/rgsa.v20n10-011"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Biomonitoring: Inferences about Particulate Matter on Tillandsia Leaf Surfaces</li>
+  </ol>
+</nav>
+```
