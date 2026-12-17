@@ -1,0 +1,28 @@
+---
+title: "A RARE CASE OF PERIPHERAL ODONTOGENIC KERATOCYST: A CASE REPORT AND REVIEW OF LITERATURE."
+date: 2024-06-01
+author:
+  - name: "Giovana dos Santos Toledo"
+  - name: "Luis Augusto de Almeida SILVA"
+  - name: "Thayná Melo de Lima Morais"
+  - name: "Felipe da Silva Peralta"
+  - name: "Dárcio Kitakawa"
+  - name: "Ana Lia Anbinder"
+  - name: "Luis Felipe das Chagas e Silva de Carvalho"
+categories: [Artigo]
+citation: 
+  container-title: "Oral Surgery Oral Medicine Oral Pathology and Oral Radiology"
+  volume: "137"
+  issue: "6"
+  doi: "10.1016/j.oooo.2023.12.233"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">A RARE CASE OF PERIPHERAL ODONTOGENIC KERATOCYST: A CASE REPORT AND REVIEW OF LITERATURE.</li>
+  </ol>
+</nav>
+```

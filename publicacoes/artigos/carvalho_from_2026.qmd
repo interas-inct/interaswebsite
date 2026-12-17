@@ -1,0 +1,25 @@
+---
+title: "From Bench to Chairside: Vibrational Spectroscopy in Stomatology and Oral Pathology"
+date: 2026-09-23
+author:
+  - name: "Luis Felipe das Chagas e Silva de Carvalho"
+  - name: "Hugh James Byrne"
+abstract: >
+  Vibrational spectroscopy, specifically based on infrared absorption and Raman scattering, has emerged as a viable alternative to current biomedical diagnostic techniques, providing label-free, biochemically based early disease detection and precise diagnosis. Potential applications, specifically in stomatology and oral pathology, are described, highlighting chairside analysis of saliva, in vivo probing of suspicious lesions and surgical margins, and histology laboratory-based analyses of biopsy samples. Key challenges to implementation are discussed, and perspectives on future deployment of the techniques are presented.
+categories: [Artigo]
+citation: 
+  container-title: "International Dental Journal"
+  volume: "76"
+  issue: "6"
+  doi: "10.1016/j.identj.2026.111165"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">From Bench to Chairside: Vibrational Spectroscopy in Stomatology and Oral Pathology</li>
+  </ol>
+</nav>
+```

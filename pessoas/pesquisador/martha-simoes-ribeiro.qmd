@@ -55,10 +55,11 @@ Desenvolver estratégias terapêuticas de vanguarda baseadas em radiações e si
 
 - **Índice h:** 51 | **Índice i10:** 124 | **Citações:** 9374 | **Obras indexadas:** 269
 
-### Publicações no INTERAS (32)
+### Publicações no INTERAS (33)
 
 - **2026** — [Optical Clearing Agents Outperform Mechanical Compression in Reducing Porcine Skin Attenuation](/publicacoes/artigos/silva_optical_2026.qmd) (*Zenodo (CERN European Organization for Nuclear Research)*)
 - **2026** — [Development and dosimetric characterization of a custom lead shielding device for localized X-ray irradiation of breast tumors in mice](/publicacoes/artigos/umisedo_development_2026.qmd) (*Radiation Physics and Chemistry*)
+- **2026** — [Prognostic Value of Adverse Pathological Features in Early‐Stage Oral Cavity Squamous Cell Carcinoma: A Systematic Review and Meta‐Analysis](/publicacoes/artigos/castro_prognostic_2026.qmd) (*Head & Neck*)
 - **2026** — [Advances in gold and silver nanoplatforms for photon therapies in breast cancer](/publicacoes/artigos/santos_advances_2026.qmd) (*Biophysical Reviews*)
 - **2026** — [Autofluorescence Imaging and Methylene Blue‐Mediated Photodynamic Therapy for Early Detection and Management of Subclinical Actinic Cheilitis](/publicacoes/artigos/araujo_autofluorescence_2026.qmd) (*Journal of Biophotonics*)
 - **2026** — [A Biomimetic Breast Tumor‐On‐Chip Platform Reveals Mesenchymal Marker Upregulation Following Gold Nanorod Photothermal Therapy](/publicacoes/artigos/salvego_biomimetic_2026.qmd) (*Small*)

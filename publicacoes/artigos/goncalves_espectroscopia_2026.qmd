@@ -1,0 +1,29 @@
+---
+title: "ESPECTROSCOPIA FTIR APLICADA À CARACTERIZAÇÃO DE FORMULAÇÕES REGENERATIVAS CONTENDO PDRN"
+date: 2026-10-08
+author:
+  - name: "Aline Larissa Gonçalves"
+  - name: "Analice De Oliveira"
+  - name: "Fernando Togni-Gonçalves"
+  - name: "Stephanie da Silveira Pessanha"
+  - name: "Luis Felipe das Chagas e Silva de Carvalho"
+  - name: "Sheila Cavalca Cortelli"
+abstract: >
+  Objetivo: Comparar as características moleculares de duas formulações contendo polidesoxirribonucleotídeos (PDRN), comercializadas pela nomenclatura de EVO e TETRA PDRN, por meio da espectroscopia no infravermelho com transformada de Fourier (FTIR), visando comprovar a presença dos ativos descritos na formulação e identificar o impacto das diferenças relacionadas aos componentes bioativos no mecanismo de entrega do princípio ativo. Métodos: As amostras EVO e TETRA PDRN foram analisadas por espectroscopia FTIR na região do infravermelho médio. Os espectros obtidos foram submetidos à identificação e atribuição das bandas características com base em dados da literatura científica, permitindo a correlação dos sinais observados com grupos funcionais e componentes estruturais presentes nas formulações. A interpretação dos espectros foi realizada por meio da comparação entre as bandas identificadas e os constituintes declarados de cada produto. Resultados: Ambas as formulações apresentaram bandas compatíveis com a presença de PDRN, incluindo sinais característicos do esqueleto fosfato e das bases nitrogenadas. A amostra EVO apresentou bandas atribuídas ao ácido hialurônico e à niacinamida, corroborando a composição declarada. Em contrapartida, a amostra TETRA demonstrou bandas relacionadas a estruturas lipídicas, compatíveis com a presença de exossomos. A presença de ácido hialurônico na formulação EVO pode favorecer maior hidratação tecidual e uma liberação mais gradual do PDRN, contribuindo para efeitos estéticos perceptíveis em menor prazo. Em contrapartida, a presença de exossomos na formulação TETRA sugere um potencial aumento da comunicação célula-célula, podendo favorecer processos como angiogênese, síntese de colágeno e reparação tecidual, o que a torna promissora para aplicações que demandem maior regeneração dos tecidos. Conclusão: A espectroscopia FTIR permitiu diferenciar as formulações EVO e TETRA, evidenciando componentes estruturais específicos que podem influenciar a forma de disponibilização do PDRN e suas potenciais aplicações em processos regenerativos.
+categories: [Artigo]
+citation: 
+  container-title: "AESTHETIC OROFACIAL SCIENCE"
+  volume: "7"
+  issue: "3"
+  doi: "10.51670/aos.v7i3.344"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">ESPECTROSCOPIA FTIR APLICADA À CARACTERIZAÇÃO DE FORMULAÇÕES REGENERATIVAS CONTENDO PDRN</li>
+  </ol>
+</nav>
+```

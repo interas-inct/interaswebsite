@@ -45,9 +45,7 @@ Odontologia
 Desenvolvimento de um hidrogel combinado com biocerâmica e terapia fotodinâmica para reparo ósseoar
 
 <!-- INTERAS:AUTO-START -->
-### Publicações no INTERAS (3)
+### Publicações no INTERAS (1)
 
 - **2026** — [Influence of Ketogenic Diet Lipid Composition on Anxiety-Like Behavior and Neurometabolic Profile in Healthy Rats](/publicacoes/artigos/gurgel_influence_2026.qmd) (*Molecular Neurobiology*)
-- **2025** — [Impact of Photobiomodulation on the Pro-Osteogenic Activity of Dental Pulp Mesenchymal Stem/Stromal Cells](/publicacoes/artigos/fernandes_impact_2025.qmd) (*International Journal of Molecular Sciences*)
-- **2025** — [Effect of Simvastatin Combined with Photobiomodulation Therapy on Orthodontic Tooth Movement and the Expression of Metalloproteinases and Inhibitors - An Experimental Study](/publicacoes/artigos/fernandes_effect_2025.qmd) (*Lasers in Medical Science*)
 <!-- INTERAS:AUTO-END -->

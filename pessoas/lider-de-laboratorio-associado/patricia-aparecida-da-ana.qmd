@@ -52,9 +52,10 @@ Empregar a Biofotônica e a óptica biomédica para desenvolver estratégias dia
 
 - **Índice h:** 21 | **Índice i10:** 37 | **Citações:** 1548 | **Obras indexadas:** 103
 
-### Publicações no INTERAS (3)
+### Publicações no INTERAS (4)
 
 - **2026** — [FTIR plasma spectroscopy: a novel optical biomarker of sepsis progression](/publicacoes/artigos/pereira_ftir_2026.qmd) (*Journal of Critical Care*)
+- **2025** — [Promotion effect of nickel on the stability of NiMnAl catalysts for the PET glycolysis](/publicacoes/artigos/nascimento_promotion_2025.qmd) (*Catalysis Today*)
 - **2024** — [Structural changes in the crystal lattice in enamel under Er,Cr:YSGG laser irradiation and oven heated by Rietveld analysis](/publicacoes/artigos/rabelo_neto_structural_2024.qmd) (*Laser Physics*)
 - **2022** — [Effect of Er, Cr: YSGG laser irradiation in the physics properties of different dentin bonding systems](/publicacoes/artigos/brianezzi_effect_2022.qmd) (*Research Society and Development*)
 <!-- INTERAS:AUTO-END -->

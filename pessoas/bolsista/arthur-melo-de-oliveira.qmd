@@ -17,6 +17,9 @@ about:
     - icon: bank
       text: Instituição
       href: "http://www.usp.br"
+    - icon: person-badge
+      text: ORCID
+      href: "https://orcid.org/0009-0006-0286-6619"
 ---
 
 ```{=html}
@@ -45,12 +48,7 @@ Física Médica
 Simulações de Monte Carlo para propagação de radiação óptica na pele
 
 <!-- INTERAS:AUTO-START -->
-### Publicações no INTERAS (6)
+### Publicações no INTERAS (1)
 
-- **2026** — [Laser surgical management of proliferative verrucous leukoplakia: a case report.](/publicacoes/artigos/silva_laser_2026.qmd) (*PubMed*)
-- **2025** — [Histine, carbohydrates/polysaccharides, and proteins with β -sheet conformation as promising staging markers for oral squamous cell carcinoma](/publicacoes/artigos/jimenez_histine_2025.qmd) (*Spectrochimica Acta Part A: Molecular and Biomolecular Spectroscopy*)
-- **2025** — [Identification of Aerobic Salivary Microorganisms in Patients With Oral Squamous Cell Carcinoma Using MALDI‐TOF MS: Preliminary Findings From a Pilot Study](/publicacoes/artigos/da_silvamoreira_identification_2025.qmd) (*Rapid Communications in Mass Spectrometry*)
-- **2025** — [Decoding E-Cigarette Secrets: Unveiling Saliva and E-Liquid Composition through Fourier-Transform Infrared Spectroscopy](/publicacoes/artigos/carvalho_decoding_2025.qmd) (*ACS Omega*)
 - **2024** — [Acute toxicity and biodistribution assessment of quantum dots conjugated to lectins from Schinus terebinthifolia leaves (SteLL) and Punica granatum sarcotesta (PgTeL)](/publicacoes/artigos/oliveira_acute_2024.qmd) (*Drug and Chemical Toxicology*)
-- **2024** — [Oral Mucosa and Saliva Alterations Related to Vape](/publicacoes/artigos/carvalho_oral_2024.qmd) (*Clinical and Experimental Dental Research*)
 <!-- INTERAS:AUTO-END -->

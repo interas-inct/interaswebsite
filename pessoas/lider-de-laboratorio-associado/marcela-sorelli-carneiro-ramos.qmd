@@ -56,7 +56,7 @@ Coordenar as investigação dos processos inflamatórios derivados de doenças c
 
 - **Índice h:** 27 | **Índice i10:** 45 | **Citações:** 1953 | **Obras indexadas:** 108
 
-### Publicações no INTERAS (15)
+### Publicações no INTERAS (14)
 
 - **2026** — [The Comparison between Different Extracellular Vesicle Isolation Methods by AFM-IR Nanospectroscopy](/publicacoes/artigos/da_silva_comparison_2026.qmd) (*Analytical Chemistry*)
 - **2025** — [One toxin, two outcomes: Indoxyl sulfate drives renal but not cardiac injury Post-AKI](/publicacoes/artigos/fogaca-ruiz_one_2025.qmd) (*Biochemical and Biophysical Research Communications*)
@@ -64,7 +64,6 @@ Coordenar as investigação dos processos inflamatórios derivados de doenças c
 - **2025** — [From AKI to CKD: Role of miRNAs in disease progression](/publicacoes/artigos/carneiro-ramos_aki_2025.qmd) (*Life Sciences*)
 - **2025** — [IL-1β enhances susceptibility to atrial fibrillation in mice by acting through resident macrophages and promoting caspase-1 expression](/publicacoes/artigos/moreno-loaiza_il-1_2025.qmd) (*Nature Cardiovascular Research*)
 - **2024** — [Renal ischemia and reperfusion impact the purinergic signaling in a vascular bed distant from the injured site](/publicacoes/artigos/stabile_renal_2024.qmd) (*Biochimie*)
-- **2024** — [A prognostic model for use before elective surgery to estimate the risk of postoperative pulmonary complications (GSU-Pulmonary Score): a development and validation study in three international cohorts](/publicacoes/artigos/bravo_prognostic_2024.qmd) (*The Lancet Digital Health*)
 - **2024** — [In Vitro Bactericidal Activity of Biogenic Copper Oxide Nanoparticles for <i>Neisseria gonorrhoeae</i> with Enhanced Compatibility for Human Cells](/publicacoes/artigos/santana_vitro_2024.qmd) (*ACS Applied Materials & Interfaces*)
 - **2024** — [Blood collection tube components interference on spectral signatures of chronic kidney disease probed by micro-reflectance Fourier-transform infrared spectroscopy on serum](/publicacoes/artigos/da_silva_blood_2024.qmd) (*Vibrational Spectroscopy*)
 - **2024** — [Nitric Oxide Plays a Dual Role in Cardiorenal Syndrome in Vitro Model](/publicacoes/artigos/marchini_armentano_nitric_2024.qmd) (*Cellular Physiology and Biochemistry*)

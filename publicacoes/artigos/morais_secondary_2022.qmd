@@ -1,0 +1,28 @@
+---
+title: "Secondary syphilis in oral cavity: Case report and literature review"
+date: 2022-12-12
+author:
+  - name: "Thayná Melo de Lima Morais"
+  - name: "Dárcio Kitakawa"
+  - name: "Felipe da Silva Peralta"
+  - name: "Sabrina Gonzales"
+  - name: "Luis Felipe das Chagas e Silva de Carvalho"
+abstract: >
+  Introduction: Syphilis is the most common sexually transmitted infection and may have heterogeneous clinical features. There are several studies that report the incidence and clinical features of secondary syphilis, but little emphasis is placed on unusual clinical patterns. Here, we report a case of secondary intraoral syphilis with the appearance of whitish plaques. Case Report: A 30-year-old woman complained of multiple plaques in the oral cavity that had not healed for 15 days. An incisional biopsy was performed and revealed histological features consistent with syphilis. Serological test of venereal disease research laboratory (VDRL) and fluorescent treponemal antibody absorption (FTA-ABS) were reactive. Diagnosis of secondary syphilis was closed. The patient underwent penicillin therapy. Conclusion: In conclusion, secondary syphilis can become a potential diagnostic challenge due to the distinct clinical spectrum.
+categories: [Artigo]
+citation: 
+  container-title: "International Journal of Case Reports and Images"
+  volume: "13"
+  issue: "2"
+  doi: "10.5348/101366z01tm2022cr"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Secondary syphilis in oral cavity: Case report and literature review</li>
+  </ol>
+</nav>
+```

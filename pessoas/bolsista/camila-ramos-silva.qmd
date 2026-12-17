@@ -55,14 +55,13 @@ Realizará estudos de avaliação pré-clinica de fotobiomodulação combinada �
 
 - **Índice h:** 6 | **Índice i10:** 1 | **Citações:** 64 | **Obras indexadas:** 24
 
-### Publicações no INTERAS (14)
+### Publicações no INTERAS (13)
 
 - **2026** — [Optical Clearing Agents Outperform Mechanical Compression in Reducing Porcine Skin Attenuation](/publicacoes/artigos/silva_optical_2026.qmd) (*Zenodo (CERN European Organization for Nuclear Research)*)
 - **2026** — [Development and dosimetric characterization of a custom lead shielding device for localized X-ray irradiation of breast tumors in mice](/publicacoes/artigos/umisedo_development_2026.qmd) (*Radiation Physics and Chemistry*)
 - **2026** — [Advances in gold and silver nanoplatforms for photon therapies in breast cancer](/publicacoes/artigos/santos_advances_2026.qmd) (*Biophysical Reviews*)
 - **2026** — [Comparing the Effects of Chemical Optical Clearing Agents and Mechanical Compression on the Optical Attenuation of Porcine Skin](/publicacoes/artigos/silva_comparing_2026.qmd) (*Journal of Biophotonics*)
 - **2026** — [CD39 regulates P2RX7-mediated lung necrotic lesions in severe experimental tuberculosis](/publicacoes/artigos/almeida-santos_cd39_2026.qmd) (*Mucosal Immunology*)
-- **2026** — [Inflammasome Activation by Neutrophil Extracellular Traps (NETs) in the MDA-MB-231 Human Breast Cancer Cell Line](/publicacoes/artigos/silva_inflammasome_2026.qmd) (*International Journal of Molecular Sciences*)
 - **2026** — [Porphyrin-coated gold nanoparticles associated with X-rays and proton therapy in the treatment of triple-negative breast cancer](/publicacoes/artigos/silva_porphyrin-coated_2026.qmd) (*Nanoscale Advances*)
 - **2025** — [Unveiling the Effect of Scanning Speed on the Corrosion and Tribological Performance of Electron Beam Melted (EBM) Ti-6Al-4V-ELI Alloy](/publicacoes/artigos/pieretti_unveiling_2025.qmd) (*Materials*)
 - **2025** — [S-Bend and Y Waveguide Architectures in Germanate Glasses Irradiated by Femtosecond Laser](/publicacoes/artigos/fernandes_s-bend_2025.qmd) (*Micromachines*)

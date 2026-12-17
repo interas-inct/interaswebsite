@@ -20,6 +20,9 @@ about:
     - icon: bank
       text: Instituição
       href: "http://www.unitau.br"
+    - icon: person-badge
+      text: ORCID
+      href: "https://orcid.org/0000-0003-1063-4624"
 ---
 
 ```{=html}
@@ -48,9 +51,17 @@ Nanobiotecnologia, Estomatologia, Câncer Bucal
 Será responsável por investigar amostras de salivas de pacientes com câncer bucal e normasis visando 1) padronizar a caracterização do biofluído em indivíduos saudáveis como grupo comparador; 2) investigar fatores confundidores do paciente (por exemplo, fumantes versus não fumantes); 3) investigar condições potencialmente malignas. Sua abordagem terá viés diretamente clínico, em conjunto com a CK Estomatologia e outros parceiros neste projeto.
 
 <!-- INTERAS:AUTO-START -->
-### Publicações no INTERAS (21)
+### Indicadores Bibliométricos (OpenAlex)
+
+- **Índice h:** 16 | **Índice i10:** 20 | **Citações:** 630 | **Obras indexadas:** 79
+
+### Publicações no INTERAS (33)
 
 - **2026** — [AI-driven infrared spectroscopy in salivary oral leukoplakia](/publicacoes/artigos/silva_driven_2026.qmd) (*Clinical Oral Investigations*)
+- **2026** — [Predicting the Risk of Proteinuria Based on Blood Plasma Fourier‐Transform Infrared Spectroscopy and Machine Learning Algorithms From Pregnant Women and Newborns](/publicacoes/artigos/ferreira_predicting_2026.qmd) (*Analytical Science Advances*)
+- **2026** — [ESPECTROSCOPIA FTIR APLICADA À CARACTERIZAÇÃO DE FORMULAÇÕES REGENERATIVAS CONTENDO PDRN](/publicacoes/artigos/goncalves_espectroscopia_2026.qmd) (*AESTHETIC OROFACIAL SCIENCE*)
+- **2026** — [From Bench to Chairside: Vibrational Spectroscopy in Stomatology and Oral Pathology](/publicacoes/artigos/carvalho_from_2026.qmd) (*International Dental Journal*)
+- **2026** — [Systemic metabolic signatures of apical periodontitis detected by Fourier-transform infrared spectroscopy in a rat model](/publicacoes/artigos/marinho_systemic_2026.qmd) (*Photodiagnosis and Photodynamic Therapy*)
 - **2026** — [Comparative FT-IR Spectroscopy Salivary Profiles of University Students: E-Cigarette Users vs Nonusers](/publicacoes/artigos/ferreira_comparative_2026.qmd) (*ACS Omega*)
 - **2026** — [Saliva Spectral Signature and LINE‐1 Methylation in Oral Cells: Impact of Air Pollution in São Paulo State Residents](/publicacoes/artigos/nunes_saliva_2026.qmd) (*Scientifica*)
 - **2025** — [Response on the comment: Comment on 'Infrared spectroscopy for fast screening of diabetes and periodontitis' authored by Ivan Bratchenko and Lyudmila Bracthenko](/publicacoes/artigos/nogueira_response_2025.qmd) (*Photodiagnosis and Photodynamic Therapy*)
@@ -58,9 +69,14 @@ Será responsável por investigar amostras de salivas de pacientes com câncer b
 - **2025** — [FTIR Spectroscopy Analysis of Bound Water in Dried Saliva Samples: Differentiation of Smoking and Non-Smoking Groups and Implications for Oral Cancer Risk](/publicacoes/artigos/ferreira_ftir_2025.qmd) (*Technology in Cancer Research & Treatment*)
 - **2025** — [Cortisone Analysis by FTIR Spectroscopy: In Vitro Study](/publicacoes/artigos/arcas_cortisone_2025.qmd) (*Processes*)
 - **2025** — [Machine learning combined with infrared spectroscopy for detection of hypertension pregnancy: towards newborn and pregnant blood analysis](/publicacoes/artigos/da_silva_machine_2025.qmd) (*BMC Pregnancy and Childbirth*)
+- **2025** — [Surgical treatment of giant cell fibroma in the aesthetic area: case report and 1-year clinical follow-up](/publicacoes/artigos/teixeira_surgical_2025.qmd) (*Oral Surgery Oral Medicine Oral Pathology and Oral Radiology*)
+- **2025** — [Osteomyelitis in the mandibular torus: case report](/publicacoes/artigos/vieira_osteomyelitis_2025.qmd) (*Oral Surgery Oral Medicine Oral Pathology and Oral Radiology*)
 - **2024** — [High-Wavenumber Infrared Spectroscopy of Blood Plasma for Pre-Eclampsia Detection with Machine Learning](/publicacoes/artigos/reganin_monteiro_high-wavenumber_2024.qmd) (*Photonics*)
 - **2024** — [Editorial: Technological innovations for improved prevention and diagnosis of oral disease](/publicacoes/artigos/carvalho_editorial_2024.qmd) (*Frontiers in Oral Health*)
 - **2024** — [A rare case of a vascular benign tumor in oral cavity – Case report](/publicacoes/artigos/morais_rare_2024.qmd) (*Research, Society and Development*)
+- **2024** — [SURGICAL TREATMENT OF LIPOMA IN THE BORDER OF THE TONGUE: CASE REPORT AND FOLLOW-UP OF 4 YEARS.](/publicacoes/artigos/guimaraes_surgical_2024.qmd) (*Oral Surgery Oral Medicine Oral Pathology and Oral Radiology*)
+- **2024** — [OPTICAL TOOLS FOR EARLY DIAGNOSIS PURPOSES - LITERATURE REVIEW OF FT-IR SPECTROSCOPY APPLICATIONS.](/publicacoes/artigos/silva_optical_2024.qmd) (*Oral Surgery Oral Medicine Oral Pathology and Oral Radiology*)
+- **2024** — [A RARE CASE OF PERIPHERAL ODONTOGENIC KERATOCYST: A CASE REPORT AND REVIEW OF LITERATURE.](/publicacoes/artigos/toledo_rare_2024.qmd) (*Oral Surgery Oral Medicine Oral Pathology and Oral Radiology*)
 - **2024** — [Espectroscopia FT-IR para avaliação de pacientes com pré-diabetes Nidia](/publicacoes/artigos/castro_dos_santos_espectroscopia_2024.qmd) (*Brazilian Journal of Periodontology*)
 - **2024** — [A Clinical Appearance of Traumatic Fibroma with a Distinct and Rare Histological Diagnosis –insights of Pseudo Perineurioma – Case Report](/publicacoes/artigos/ribeiro_clinical_2024.qmd) (*The Open Dentistry Journal*)
 - **2024** — [Infrared spectroscopy for fast screening of diabetes and periodontitis](/publicacoes/artigos/da_silva_infrared_2024.qmd) (*Photodiagnosis and Photodynamic Therapy*)
@@ -68,7 +84,10 @@ Será responsável por investigar amostras de salivas de pacientes com câncer b
 - **2024** — [Bimolecular Profile of Tobacco Users by Infrared Spectroscopy and Machine Learning Approaches](/publicacoes/artigos/saito_nogueira_bimolecular_2024.qmd) (*Journal of Pharmacy and Pharmacology Research*)
 - **2023** — [Fibroma ossificante periférico maxilar gigante: relato de caso](/publicacoes/artigos/barreto_fibroma_2023.qmd) (*Brazilian Journal of Periodontology*)
 - **2023** — [Providing potential solutions by using FT-IR spectroscopy for biofluid analysis: Clinical impact of optical screening and diagnostic tests](/publicacoes/artigos/das_chagas_e_silva_de_carvalho_providing_2023.qmd) (*Photodiagnosis and Photodynamic Therapy*)
+- **2023** — [Erythema multiforme: A case report with oral manifestations](/publicacoes/artigos/kitakawa_erythema_2023.qmd) (*International Journal of Case Reports and Images*)
 - **2023** — [Oral cancer and the importance of the dental surgeon for early diagnosis](/publicacoes/artigos/cunha_oral_2023.qmd) (*Journal Archives of Health*)
 - **2023** — [Potential Role of Fourier Transform Infrared Spectroscopy as a Screening Approach for Breast Cancer](/publicacoes/artigos/faria_potential_2023.qmd) (*Applied Spectroscopy*)
 - **2023** — [Surface-Enhanced Raman Analysis of Uric Acid and Hypoxanthine Analysis in Fractionated Bodily Fluids](/publicacoes/artigos/tian_surface-enhanced_2023.qmd) (*Nanomaterials*)
+- **2022** — [Secondary syphilis in oral cavity: Case report and literature review](/publicacoes/artigos/morais_secondary_2022.qmd) (*International Journal of Case Reports and Images*)
+- **2022** — [Calcifying odontogenic cyst causing an atypical complication: Case report](/publicacoes/artigos/barreto_calcifying_2022.qmd) (*International Journal of Case Reports and Images*)
 <!-- INTERAS:AUTO-END -->

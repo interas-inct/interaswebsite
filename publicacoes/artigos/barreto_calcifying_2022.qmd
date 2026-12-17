@@ -1,0 +1,29 @@
+---
+title: "Calcifying odontogenic cyst causing an atypical complication: Case report"
+date: 2022-12-12
+author:
+  - name: "Anna Laura Almeida Barreto"
+  - name: "Estevam Rubens Utumi"
+  - name: "Dárcio Kitakawa"
+  - name: "Felipe da Silva Peralta"
+  - name: "Thayná Melo de Lima Morais"
+  - name: "Luis Felipe das Chagas e Silva de Carvalho"
+abstract: >
+  Introduction: Calcifying odontogenic cyst (COC) is a benign cystic type of odontogenic tumor, without neoplastic character and unusual in nature. Its development is slow and asymptomatic, being characterized by a mass that affects the maxilla and mandible. Case Report: A 40-year-old male presented with mild extra and intraoral facial swelling in the region of the right upper incisors, without symptoms. On intraoral examination, he observed intact and normal colored buccal mucosa. Radiographic examination showed a radiolucent lesion between teeth 11 and 12. Excisional biopsy was performed. The histological diagnosis was calcifying odontogenic cyst. Conclusion: Calcifying cyst is an uncommon odontogenic cyst that most often occurs in the maxilla. However, it should be in the differential diagnosis of other odontogenic lesions. In addition, after conservative surgical removal, long-term follow-up is recommended. Because, although rare, recurrence can occur.
+categories: [Artigo]
+citation: 
+  container-title: "International Journal of Case Reports and Images"
+  volume: "13"
+  issue: "2"
+  doi: "10.5348/101368z01ab2022cr"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Calcifying odontogenic cyst causing an atypical complication: Case report</li>
+  </ol>
+</nav>
+```

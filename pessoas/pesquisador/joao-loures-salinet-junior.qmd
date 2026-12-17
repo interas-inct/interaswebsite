@@ -17,6 +17,9 @@ about:
     - icon: bank
       text: Instituição
       href: "http://www.ufabc.br"
+    - icon: person-badge
+      text: ORCID
+      href: "https://orcid.org/0000-0003-2906-9397"
 ---
 
 ```{=html}
@@ -45,7 +48,15 @@ Engenharia Biomédica, Bioengenharia, Instrumentação Odontológica e Médico-H
 A fibrilação atrial (FA) é a arritmia cardíaca sustentada mais frequente na prática clínica, considerada uma epidemia cardiovascular não infecciosa crônica, com sérias ameaças à saúde humana, e grande consumo de recursos. Devido à complexidade dessa arritmia e grande sensibilidade a erros pelos atuais sistemas comerciais, a localização das áreas responsáveis pelo disparo e manutenção da FA, para cauterização e eliminação da arritmia, é o atual desafio clínico. Este projeto visa caracterizar o miocárdio através da biofotônica e a óptica biomédica, relacionando-o com os padrões e mecanismos a serem observados durante um modelo experimental in situ de FA induzida em coelhos, através do mapeamento óptico panorâmico e elétrico simultaneamente, de forma a possibilitar a geração de mapas eletrofisiológicos e eletrocardiográficos mais realísticos com a fisiopatologia da FA, que podem ser posteriormente trasladados para a prática clínica, através do aprimoramento dos equipamentos comerciais.
 
 <!-- INTERAS:AUTO-START -->
-### Publicações no INTERAS (1)
+### Indicadores Bibliométricos (OpenAlex)
 
+- **Índice h:** 16 | **Índice i10:** 21 | **Citações:** 695 | **Obras indexadas:** 149
+
+### Publicações no INTERAS (5)
+
+- **2026** — [Concordance and Divergence Between Simultaneous Optical and Electrical Mapping of Cardiac Arrhythmias in Langendorff-Perfused Rabbit Hearts](/publicacoes/artigos/ullah_concordance_2026.qmd) (*Physiological Measurement*)
+- **2026** — [Recurrence analysis of cardiac arrhythmias: A systematic review of methods, substrate characterisation and clinical translation](/publicacoes/artigos/moualla_recurrence_2026.qmd) (*Computers in Biology and Medicine*)
+- **2026** — [Peak-to-Peak Voltage Mapping Reveals Dynamic Arrhythmogenic Substrate Behavior in Isolated Rabbit Hearts](/publicacoes/artigos/gomes_peak_2026.qmd) (*Annals of Biomedical Engineering*)
+- **2026** — [The impact of regularisation methods for ECGI reconstructions during regular rhythms in an animal torso-tank model](/publicacoes/artigos/quadros_impact_2026.qmd) (*Computers in Biology and Medicine*)
 - **2025** — [An integrated platform for 2‐D and 3‐D optical and electrical mapping of arrhythmias in Langendorff‐perfused rabbit hearts](/publicacoes/artigos/siles_integrated_2025.qmd) (*The Journal of Physiology*)
 <!-- INTERAS:AUTO-END -->

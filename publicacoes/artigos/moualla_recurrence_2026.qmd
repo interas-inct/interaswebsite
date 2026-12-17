@@ -1,0 +1,23 @@
+---
+title: "Recurrence analysis of cardiac arrhythmias: A systematic review of methods, substrate characterisation and clinical translation"
+date: 2026-10-22
+author:
+  - name: "Mohammad Moualla"
+  - name: "José Gomes"
+  - name: "João Loures Salinet Jr."
+categories: [Artigo]
+citation: 
+  container-title: "Computers in Biology and Medicine"
+  volume: "217"
+  doi: "10.1016/j.compbiomed.2026.112015"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Recurrence analysis of cardiac arrhythmias: A systematic review of methods, substrate characterisation and clinical translation</li>
+  </ol>
+</nav>
+```

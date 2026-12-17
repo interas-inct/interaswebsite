@@ -1,0 +1,27 @@
+---
+title: "Concordance and Divergence Between Simultaneous Optical and Electrical Mapping of Cardiac Arrhythmias in Langendorff-Perfused Rabbit Hearts"
+date: 2026-12-09
+author:
+  - name: "Saleem Ullah"
+  - name: "Jimena Siles"
+  - name: "Tainan Neves"
+  - name: "José Gomes"
+  - name: "Vinicius Silva"
+  - name: "João Loures Salinet Jr."
+abstract: >
+  OBJECTIVE: Optical mapping with voltage-sensitive dyes and contact electrical mapping with multi-electrode arrays (MEAs) are the two principal experimental techniques for studying cardiac arrhythmia mechanisms, yet a systematic evaluation of their agreement across a range of rhythm complexities has been lacking. APPROACH: This study used simultaneous panoramic optical and contact electrical recordings from Langendorff-perfused rabbit hearts (n = 16 analysable preparations) to compare activation patterns, dominant frequency (DF), and organization index (OI) across organized rhythms (atrial tachycardia [AT], ventricular tachycardia [VT], ventricular alternans) and disorganized rhythms (atrial fibrillation [AF], ventricular fibrillation [VF]). MAIN RESULTS: During organized rhythms, both modalities agreed on the earliest activation site, propagation direction, DF (within 0.5 Hz), and OI. During fibrillation, the modalities diverged in local activation time (LAT) maps, phase singularity detection, and spectral metrics, with divergence more pronounced during VF than AF. Optical mapping showed a rotor during VF that was invisible to the 16-electrode array, while optical OI marginally exceeded electrical OI during AF. SIGNIFICANCE: These findings establish that the reliability of cross-modality comparison depends on rhythm complexity and define the conditions under which sparse electrical recordings can and cannot substitute for high- resolution optical data.
+categories: [Artigo]
+citation: 
+  container-title: "Physiological Measurement"
+  doi: "10.1088/1361-6579/aecc94"
+---
+
+```{=html}
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="../../index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="../index.html">Publicações</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Concordance and Divergence Between Simultaneous Optical and Electrical Mapping of Cardiac Arrhythmias in Langendorff-Perfused Rabbit Hearts</li>
+  </ol>
+</nav>
+```

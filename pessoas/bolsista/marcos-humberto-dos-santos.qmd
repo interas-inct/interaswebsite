@@ -45,10 +45,9 @@ Radiologia Odontológica
 AVALIAÇÃO IN VITRO DE DIFERENTES GRAUS DE CÁRIES PROXIMAIS UTILIZANDO TOMOGRAFIA DE COERÊNCIA ÓPTICA.
 
 <!-- INTERAS:AUTO-START -->
-### Publicações no INTERAS (4)
+### Publicações no INTERAS (3)
 
 - **2026** — [Short-term depuration reduces the levels of microplastics of a commercial mussel from Eastern Amazon](/publicacoes/artigos/rodrigues_short_2026.qmd) (*Environmental Science and Pollution Research*)
 - **2025** — [DFT to study the structural, optoelectronic and mechanical properties of CuNiPd and Cu2PPd2 alloys](/publicacoes/artigos/pereira_dos_santos_dft_2025.qmd) (*Journal of Alloys and Compounds*)
-- **2024** — [Heart function enhancement by an Nrf2-activating antioxidant in acute Y-strain Chagas disease, but not in chronic Colombian or Y-strain](/publicacoes/artigos/mata-santos_heart_2024.qmd) (*PLOS Neglected Tropical Diseases*)
 - **2024** — [A prognostic model for use before elective surgery to estimate the risk of postoperative pulmonary complications (GSU-Pulmonary Score): a development and validation study in three international cohorts](/publicacoes/artigos/bravo_prognostic_2024.qmd) (*The Lancet Digital Health*)
 <!-- INTERAS:AUTO-END -->
