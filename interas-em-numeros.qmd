@@ -16,13 +16,14 @@ library(dplyr)
 library(plotly)
 library(visNetwork)
 library(DT)
+library(knitr)
 
 dados <- readRDS("scripts/dados_bibliometria.rds")
 resumo <- dados$resumo_geral
 serie <- dados$serie_anual
 redes <- dados$redes_por_periodo
 
-plotar_rede_vis <- function(rede_obj, height = "540px") {
+plotar_rede_vis <- function(rede_obj, height = "480px") {
   if (is.null(rede_obj) || nrow(rede_obj$nodes) == 0) {
     return(htmltools::p(class = "text-muted", "Sem colaborações registradas neste período."))
   }
@@ -39,13 +40,13 @@ plotar_rede_vis <- function(rede_obj, height = "540px") {
     ) |>
     visOptions(
       highlightNearest = list(enabled = TRUE, degree = 1, hover = TRUE),
-      nodesIdSelection = list(enabled = TRUE, main = "Selecionar pesquisador")
+      nodesIdSelection = list(enabled = TRUE, main = "Selecionar pesquisador", style = "max-width: 100%;")
     ) |>
-    visLegend(width = 0.16, position = "right", main = "ICT / Vínculo") |>
+    visLegend(width = 0.2, position = "right", main = "ICT / Vínculo") |>
     visInteraction(navigationButtons = TRUE, tooltipDelay = 120)
 }
 
-truncar_rotulo <- function(x, n = 34L) {
+truncar_rotulo <- function(x, n = 22L) {
   ifelse(nchar(x) > n, paste0(substr(x, 1, n - 1L), "…"), x)
 }
 
@@ -118,17 +119,19 @@ Esta seção apresenta a análise bibliométrica e de redes sociais científicas
 
 A série histórica evidencia não apenas o crescimento do volume anual de publicações desde a criação do INCT no final de 2022, mas o **adensamento progressivo da atuação em rede** — medido pela proporção de artigos com coautoria entre diferentes ICTs do consórcio e pela expansão do maior componente conectado.
 
+### Produção Anual vs. Taxas de Colaboração
+
 ```{r evolucao-producao}
-plot_ly(serie, x = ~factor(year)) |>
+plot_ly(serie, x = ~factor(year), height = 380) |>
   add_bars(
     y = ~n_artigos,
-    name = "Total de Artigos",
+    name = "Artigos",
     marker = list(color = "rgba(33, 113, 181, 0.78)"),
     yaxis = "y"
   ) |>
   add_trace(
     y = ~pct_intra_inct,
-    name = "% Intra-INCT (≥ 2 ICTs)",
+    name = "% Intra-INCT (≥2 ICTs)",
     type = "scatter",
     mode = "lines+markers",
     line = list(color = "#d95f02", width = 3),
@@ -145,27 +148,28 @@ plot_ly(serie, x = ~factor(year)) |>
     yaxis = "y2"
   ) |>
   layout(
-    title = "Produção Anual vs. Taxas de Colaboração Intra-INCT e Internacional",
-    xaxis = list(title = "Ano"),
-    yaxis = list(title = "Número de Artigos"),
+    xaxis = list(title = ""),
+    yaxis = list(title = "Artigos"),
     yaxis2 = list(
-      title = "Percentual (%)",
+      title = "%",
       overlaying = "y",
       side = "right",
       range = c(0, 100)
     ),
-    legend = list(orientation = "h", y = -0.22),
-    margin = list(b = 75),
+    legend = list(orientation = "h", x = 0, y = 1.04, yanchor = "bottom"),
+    margin = list(t = 55, b = 35, l = 48, r = 45),
     hovermode = "x unified"
   ) |>
-  config(displaylogo = FALSE)
+  config(displayModeBar = FALSE, responsive = TRUE)
 ```
 
+### Crescimento e Integração da Rede de Coautoria
+
 ```{r evolucao-topologia}
-plot_ly(serie, x = ~factor(year)) |>
+plot_ly(serie, x = ~factor(year), height = 380) |>
   add_trace(
     y = ~n_nos,
-    name = "Pesquisadores INTERAS na Rede",
+    name = "Pesquisadores na Rede",
     type = "scatter",
     mode = "lines+markers",
     line = list(color = "#2b8cbe", width = 3),
@@ -173,7 +177,7 @@ plot_ly(serie, x = ~factor(year)) |>
   ) |>
   add_trace(
     y = ~maior_componente,
-    name = "Maior Componente Conectado",
+    name = "Maior Componente",
     type = "scatter",
     mode = "lines+markers",
     line = list(color = "#756bb1", width = 3),
@@ -181,37 +185,43 @@ plot_ly(serie, x = ~factor(year)) |>
   ) |>
   add_bars(
     y = ~n_arestas,
-    name = "Conexões (Pares de Coautoria)",
+    name = "Conexões (Pares)",
     marker = list(color = "rgba(150, 150, 150, 0.35)")
   ) |>
   layout(
-    title = "Crescimento e Integração da Rede de Coautoria INTERAS",
-    xaxis = list(title = "Ano"),
+    xaxis = list(title = ""),
     yaxis = list(title = "Contagem"),
-    legend = list(orientation = "h", y = -0.22),
-    margin = list(b = 75),
+    legend = list(orientation = "h", x = 0, y = 1.04, yanchor = "bottom"),
+    margin = list(t = 55, b = 35, l = 48, r = 15),
     hovermode = "x unified"
   ) |>
-  config(displaylogo = FALSE)
+  config(displayModeBar = FALSE, responsive = TRUE)
 ```
 
+### Resumo Numérico Anual (2022–2026)
+
 ```{r tabela-anual}
-serie |>
+#| results: asis
+tbl_anual <- serie |>
   transmute(
     Ano = year,
     `Artigos (.bib)` = n_artigos,
-    `Indexados OpenAlex` = n_oa,
-    `Intra-INCT (≥2 ICTs)` = paste0(n_intra_inct, " (", pct_intra_inct, "%)"),
+    `OpenAlex` = n_oa,
+    `Intra-INCT` = paste0(n_intra_inct, " (", pct_intra_inct, "%)"),
     `Internacionais` = paste0(n_internacional, " (", pct_internacional, "%)"),
-    `Nós (Pesquisadores)` = n_nos,
+    `Nós` = n_nos,
     `Conexões` = n_arestas,
     `Densidade` = densidade,
-    `Maior Componente` = maior_componente
-  ) |>
-  DT::datatable(
-    options = list(dom = "t", pageLength = 10, ordering = FALSE, scrollX = TRUE, language = dt_lang_pt),
-    rownames = FALSE
+    `Maior Comp.` = maior_componente
   )
+
+cat('<div class="table-responsive">\n')
+cat(knitr::kable(
+  tbl_anual,
+  format = "html",
+  table.attr = 'class="table table-sm table-striped table-hover text-nowrap align-middle"'
+))
+cat('\n</div>\n')
 ```
 
 ---
@@ -261,9 +271,9 @@ A tabela abaixo lista os pesquisadores com maior número de conexões internas (
 ```{r tabela-hubs}
 redes[["Acumulada (2022–2026)"]]$hubs_df |>
   DT::datatable(
-    options = list(pageLength = 10, order = list(list(3, "desc")), scrollX = TRUE, language = dt_lang_pt),
+    options = list(pageLength = 10, order = list(list(3, "desc")), autoWidth = FALSE, language = dt_lang_pt),
     rownames = FALSE,
-    colnames = c("Pesquisador", "ICT", "Artigos no período", "Coautores INTERAS (Grau)", "Intermediação (Ponte)")
+    colnames = c("Pesquisador", "ICT", "Artigos", "Coautores (Grau)", "Intermediação")
   )
 ```
 
@@ -271,13 +281,15 @@ redes[["Acumulada (2022–2026)"]]$hubs_df |>
 
 ## Alcance Institucional e Internacionalização
 
+### Top 15 Instituições Participantes
+
 ```{r instituicoes-paises}
 if (nrow(dados$instituicoes_df) > 0) {
   top_inst <- dados$instituicoes_df |>
     head(15) |>
     arrange(n_artigos) |>
     mutate(
-      inst_curta = truncar_rotulo(inst_name, 34L),
+      inst_curta = truncar_rotulo(inst_name, 22L),
       inst_label = factor(inst_curta, levels = unique(inst_curta)),
       origem = ifelse(!is.na(country_code) & country_code == "BR", "Brasil", "Exterior")
     )
@@ -291,18 +303,20 @@ if (nrow(dados$instituicoes_df) > 0) {
     color = ~origem,
     colors = c("Brasil" = "#2171b5", "Exterior" = "#1b9e77"),
     type = "bar",
-    orientation = "h"
+    orientation = "h",
+    height = 420
   ) |>
     layout(
-      title = "Top 15 Instituições com Maior Participação nos Artigos do INTERAS",
       xaxis = list(title = "Número de Artigos"),
-      yaxis = list(title = "", automargin = TRUE),
-      margin = list(l = 10, r = 15, b = 65),
-      legend = list(orientation = "h", y = -0.18)
+      yaxis = list(title = "", automargin = TRUE, tickfont = list(size = 11)),
+      margin = list(l = 5, r = 12, t = 45, b = 40),
+      legend = list(orientation = "h", x = 0, y = 1.03, yanchor = "bottom")
     ) |>
-    config(displaylogo = FALSE)
+    config(displayModeBar = FALSE, responsive = TRUE)
 }
 ```
+
+### Principais Países Parceiros (além do Brasil)
 
 ```{r paises-parceiros}
 top_paises <- dados$paises_df |>
@@ -321,15 +335,15 @@ if (nrow(top_paises) > 0) {
     y = ~pais,
     type = "bar",
     orientation = "h",
-    marker = list(color = "#1b9e77")
+    marker = list(color = "#1b9e77"),
+    height = 400
   ) |>
     layout(
-      title = "Principais Países Parceiros (além do Brasil)",
-      xaxis = list(title = "Número de Artigos em Coautoria"),
-      yaxis = list(title = "", automargin = TRUE),
-      margin = list(l = 10, r = 15)
+      xaxis = list(title = "Artigos em Coautoria"),
+      yaxis = list(title = "", automargin = TRUE, tickfont = list(size = 11)),
+      margin = list(l = 5, r = 12, t = 15, b = 40)
     ) |>
-    config(displaylogo = FALSE)
+    config(displayModeBar = FALSE, responsive = TRUE)
 }
 ```
 
@@ -337,38 +351,43 @@ if (nrow(top_paises) > 0) {
 
 ## Principais Tópicos e Periódicos
 
+### Evolução Temporal dos Principais Tópicos
+
 ```{r evolucao-tematica}
 if (!is.null(dados$conceitos_anual) && nrow(dados$conceitos_anual) > 0) {
   plot_ly(
     dados$conceitos_anual,
     x = ~factor(year),
     y = ~n_artigos,
-    color = ~conceito,
+    color = ~truncar_rotulo(conceito, 24L),
+    text = ~conceito,
+    hovertemplate = "%{text}<br>Ano: %{x}<br>Ocorrências: %{y}<extra></extra>",
     type = "scatter",
-    mode = "lines+markers"
+    mode = "lines+markers",
+    height = 380
   ) |>
     layout(
-      title = "Evolução Temporal dos Principais Tópicos (2022–2026)",
-      xaxis = list(title = "Ano"),
+      xaxis = list(title = ""),
       yaxis = list(title = "Ocorrências"),
-      legend = list(orientation = "h", y = -0.28),
-      margin = list(b = 90),
+      legend = list(orientation = "h", x = 0, y = 1.04, yanchor = "bottom", font = list(size = 10)),
+      margin = list(t = 85, b = 35, l = 45, r = 12),
       hovermode = "x unified"
     ) |>
-    config(displaylogo = FALSE)
+    config(displayModeBar = FALSE, responsive = TRUE)
 }
 ```
 
 ::: {.grid}
 
 ::: {.g-col-12 .g-col-md-6}
+#### Principais Conceitos Temáticos
 ```{r conceitos-top}
 if (!is.null(dados$conceitos_df) && nrow(dados$conceitos_df) > 0) {
   top_conc <- dados$conceitos_df |>
     head(15) |>
     arrange(n_artigos) |>
     mutate(
-      conc_curto = truncar_rotulo(conceito, 28L),
+      conc_curto = truncar_rotulo(conceito, 22L),
       conceito_lbl = factor(conc_curto, levels = unique(conc_curto))
     )
 
@@ -380,27 +399,28 @@ if (!is.null(dados$conceitos_df) && nrow(dados$conceitos_df) > 0) {
     hovertemplate = "%{text}<br>Ocorrências: %{x}<extra></extra>",
     type = "bar",
     orientation = "h",
-    marker = list(color = "#6a51a3")
+    marker = list(color = "#6a51a3"),
+    height = 400
   ) |>
     layout(
-      title = "Principais Conceitos Temáticos (OpenAlex)",
       xaxis = list(title = "Ocorrências"),
-      yaxis = list(title = "", automargin = TRUE),
-      margin = list(l = 10, r = 15)
+      yaxis = list(title = "", automargin = TRUE, tickfont = list(size = 11)),
+      margin = list(l = 5, r = 12, t = 10, b = 40)
     ) |>
-    config(displaylogo = FALSE)
+    config(displayModeBar = FALSE, responsive = TRUE)
 }
 ```
 :::
 
 ::: {.g-col-12 .g-col-md-6}
+#### Principais Periódicos de Publicação
 ```{r fontes-top}
 if (!is.null(dados$fontes_df) && nrow(dados$fontes_df) > 0) {
   top_src <- dados$fontes_df |>
     head(12) |>
     arrange(Artigos) |>
     mutate(
-      per_curto = truncar_rotulo(Periodico, 30L),
+      per_curto = truncar_rotulo(Periodico, 22L),
       per_lbl = factor(per_curto, levels = unique(per_curto))
     )
 
@@ -412,15 +432,15 @@ if (!is.null(dados$fontes_df) && nrow(dados$fontes_df) > 0) {
     hovertemplate = "%{text}<br>Artigos: %{x}<extra></extra>",
     type = "bar",
     orientation = "h",
-    marker = list(color = "#d95f02")
+    marker = list(color = "#d95f02"),
+    height = 400
   ) |>
     layout(
-      title = "Principais Periódicos de Publicação",
       xaxis = list(title = "Artigos"),
-      yaxis = list(title = "", automargin = TRUE),
-      margin = list(l = 10, r = 15)
+      yaxis = list(title = "", automargin = TRUE, tickfont = list(size = 11)),
+      margin = list(l = 5, r = 12, t = 10, b = 40)
     ) |>
-    config(displaylogo = FALSE)
+    config(displayModeBar = FALSE, responsive = TRUE)
 }
 ```
 :::
