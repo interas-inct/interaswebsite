@@ -68,24 +68,129 @@ conceitos_anual <- conceitos_raw |>
   dplyr::group_by(year, conceito) |>
   dplyr::summarise(n_artigos = dplyr::n(), .groups = "drop")
 
-fontes_df <- tryCatch({
-  if (!has_bibliometrix) stop("bibliometrix não instalado (requer libpoppler-cpp-dev)")
-  M_bib <- bibliometrix::oa2bibliometrix(works_oa)
-  res_bib <- bibliometrix::biblioAnalysis(M_bib)
-  sr <- as.data.frame(res_bib$Sources[1:min(15, length(res_bib$Sources))])
-  names(sr) <- c("Periodico", "Artigos")
-  sr$Periodico <- as.character(sr$Periodico)
-  sr$Artigos <- as.integer(sr$Artigos)
-  sr
+cat("\n=== 6. Calculando métricas de impacto, citações, Acesso Aberto e periódicos ===\n")
+works_alvo <- works_oa[works_oa$publication_year %in% anos_alvo, , drop = FALSE]
+cites_vec <- sort(ifelse(is.na(works_alvo$cited_by_count), 0L, as.integer(works_alvo$cited_by_count)), decreasing = TRUE)
+h_index_inct <- sum(cites_vec >= seq_along(cites_vec))
+i10_index_inct <- sum(cites_vec >= 10L)
+
+resumo_impacto <- list(
+  total_citacoes = sum(cites_vec, na.rm = TRUE),
+  media_citacoes = round(mean(cites_vec, na.rm = TRUE), 1),
+  mediana_citacoes = stats::median(cites_vec, na.rm = TRUE),
+  max_citacoes = if (length(cites_vec) > 0) max(cites_vec, na.rm = TRUE) else 0L,
+  h_index_inct = h_index_inct,
+  i10_index_inct = i10_index_inct,
+  fwci_medio = if ("fwci" %in% names(works_alvo)) round(mean(works_alvo$fwci, na.rm = TRUE), 2) else NA_real_,
+  pct_acima_mundial = if ("fwci" %in% names(works_alvo)) round(100 * mean(works_alvo$fwci >= 1, na.rm = TRUE), 1) else NA_real_,
+  pct_oa = if ("is_oa" %in% names(works_alvo)) round(100 * mean(works_alvo$is_oa, na.rm = TRUE), 1) else NA_real_,
+  n_oa_aberto = if ("is_oa" %in% names(works_alvo)) sum(works_alvo$is_oa, na.rm = TRUE) else 0L
+)
+
+citacoes_anuais_df <- tryCatch({
+  cby_list <- lapply(seq_len(nrow(works_alvo)), function(i) {
+    cby <- works_alvo$counts_by_year[[i]]
+    if (is.null(cby) || !is.data.frame(cby) || nrow(cby) == 0) return(NULL)
+    data.frame(year = as.integer(cby$year), citacoes = as.integer(cby$cited_by_count), stringsAsFactors = FALSE)
+  })
+  dplyr::bind_rows(cby_list) |>
+    dplyr::filter(year %in% anos_alvo) |>
+    dplyr::group_by(year) |>
+    dplyr::summarise(citacoes_ano = sum(citacoes, na.rm = TRUE), .groups = "drop") |>
+    dplyr::arrange(year) |>
+    dplyr::mutate(citacoes_acumuladas = cumsum(citacoes_ano))
 }, error = function(e) {
-  warning("Fallback em fontes_df (oa2bibliometrix): ", e$message)
-  bib_df |>
-    dplyr::filter(!is.na(journal) & journal != "") |>
-    dplyr::count(journal, sort = TRUE, name = "Artigos") |>
-    dplyr::rename(Periodico = journal) |>
-    utils::head(15)
+  data.frame(year = integer(), citacoes_ano = integer(), citacoes_acumuladas = integer())
 })
 
+impacto_por_ano_df <- works_alvo |>
+  dplyr::group_by(year = publication_year) |>
+  dplyr::summarise(
+    n_obras = dplyr::n(),
+    citacoes_totais = sum(cited_by_count, na.rm = TRUE),
+    fwci_medio = round(mean(fwci, na.rm = TRUE), 2),
+    pct_oa = round(100 * mean(is_oa, na.rm = TRUE), 1),
+    .groups = "drop"
+  ) |>
+  dplyr::arrange(year)
+
+oa_labels <- c(
+  gold = "Ouro (Gold OA)",
+  hybrid = "Híbrido (Hybrid)",
+  diamond = "Diamante (Diamond OA)",
+  green = "Verde (Repositório)",
+  bronze = "Bronze (Leitura gratuita)",
+  closed = "Fechado (Acesso restrito)"
+)
+oa_status_df <- works_alvo |>
+  dplyr::filter(!is.na(oa_status) & oa_status != "") |>
+  dplyr::count(oa_status, sort = TRUE, name = "n_artigos") |>
+  dplyr::mutate(
+    status_label = ifelse(oa_status %in% names(oa_labels), unname(oa_labels[oa_status]), oa_status),
+    pct = round(100 * n_artigos / sum(n_artigos), 1)
+  )
+
+ods_pt <- c(
+  "Good health and well-being" = "ODS 3: Saúde e Bem-Estar",
+  "Quality education" = "ODS 4: Educação de Qualidade",
+  "Clean water and sanitation" = "ODS 6: Água Potável e Saneamento",
+  "Affordable and clean energy" = "ODS 7: Energia Limpa e Acessível",
+  "Industry, innovation and infrastructure" = "ODS 9: Indústria, Inovação e Infraestrutura",
+  "Sustainable cities and communities" = "ODS 11: Cidades e Comunidades Sustentáveis",
+  "Responsible consumption and production" = "ODS 12: Consumo e Produção Responsáveis",
+  "Climate action" = "ODS 13: Ação Contra a Mudança Global do Clima",
+  "Life below water" = "ODS 14: Vida na Água",
+  "Life on land" = "ODS 15: Vida Terrestre",
+  "Zero hunger" = "ODS 2: Fome Zero e Agricultura Sustentável",
+  "No poverty" = "ODS 1: Erradicação da Pobreza"
+)
+ods_df <- tryCatch({
+  if ("sustainable_development_goals" %in% names(works_alvo)) {
+    sdg_list <- lapply(seq_len(nrow(works_alvo)), function(i) {
+      sdg <- works_alvo$sustainable_development_goals[[i]]
+      if (is.null(sdg) || !is.data.frame(sdg) || nrow(sdg) == 0) return(NULL)
+      sdg <- sdg[sdg$score >= 0.4, , drop = FALSE]
+      if (nrow(sdg) == 0) return(NULL)
+      data.frame(ods_en = unique(as.character(sdg$display_name)), stringsAsFactors = FALSE)
+    })
+    dplyr::bind_rows(sdg_list) |>
+      dplyr::count(ods_en, sort = TRUE, name = "n_artigos") |>
+      dplyr::mutate(ods = ifelse(ods_en %in% names(ods_pt), unname(ods_pt[ods_en]), ods_en)) |>
+      utils::head(10)
+  } else {
+    data.frame(ods = character(), n_artigos = integer())
+  }
+}, error = function(e) {
+  data.frame(ods = character(), n_artigos = integer())
+})
+
+# Top periódicos enriquecidos com métricas do endpoint sources do OpenAlex
+fontes_base <- works_alvo |>
+  dplyr::filter(!is.na(source_display_name) & source_display_name != "") |>
+  dplyr::group_by(source_id, Periodico = source_display_name) |>
+  dplyr::summarise(
+    Artigos = dplyr::n(),
+    Citacoes_INCT = sum(cited_by_count, na.rm = TRUE),
+    FWCI_Medio = round(mean(fwci, na.rm = TRUE), 2),
+    .groups = "drop"
+  ) |>
+  dplyr::arrange(dplyr::desc(Artigos), dplyr::desc(Citacoes_INCT)) |>
+  utils::head(20)
+
+sources_oa <- enriquecer_sources_openalex(fontes_base$source_id, cache_path = "local_only/cache_openalex_sources.rds")
+fontes_df <- fontes_base |>
+  dplyr::left_join(
+    sources_oa |> dplyr::select(source_id, IF_2yr = mean_citedness_2yr, H_Index_Periodico = h_index, Acesso_Aberto = is_oa),
+    by = "source_id"
+  ) |>
+  dplyr::mutate(IF_2yr = round(IF_2yr, 2)) |>
+  dplyr::select(Periodico, Artigos, Citacoes_INCT, FWCI_Medio, IF_2yr, H_Index_Periodico, Acesso_Aberto)
+
+resultado$resumo_impacto <- resumo_impacto
+resultado$citacoes_anuais_df <- citacoes_anuais_df
+resultado$impacto_por_ano_df <- impacto_por_ano_df
+resultado$oa_status_df <- oa_status_df
+resultado$ods_df <- ods_df
 resultado$conceitos_df <- conceitos_df
 resultado$conceitos_anual <- conceitos_anual
 resultado$fontes_df <- fontes_df

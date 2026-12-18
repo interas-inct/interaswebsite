@@ -159,3 +159,72 @@ enriquecer_openalex <- function(bib_df,
 
   list(works_oa = cache_df, bib_df = bib_df)
 }
+
+enriquecer_sources_openalex <- function(source_ids,
+                                        cache_path = "local_only/cache_openalex_sources.rds",
+                                        batch_size = 50L) {
+  sids <- unique(na.omit(as.character(source_ids)))
+  sids <- sids[sids != ""]
+  if (length(sids) == 0) {
+    return(data.frame(
+      source_id = character(), display_name = character(),
+      mean_citedness_2yr = numeric(), h_index = integer(),
+      i10_index = integer(), is_oa = logical(),
+      stringsAsFactors = FALSE
+    ))
+  }
+
+  cache_dir <- dirname(cache_path)
+  if (!dir.exists(cache_dir)) dir.create(cache_dir, recursive = TRUE, showWarnings = FALSE)
+  cache_df <- if (file.exists(cache_path)) readRDS(cache_path) else NULL
+
+  cached_ids <- if (!is.null(cache_df) && nrow(cache_df) > 0) cache_df$source_id else character(0)
+  faltantes <- setdiff(sids, cached_ids)
+
+  if (length(faltantes) > 0) {
+    batches <- split(faltantes, ceiling(seq_along(faltantes) / batch_size))
+    for (b_idx in seq_along(batches)) {
+      b_ids <- batches[[b_idx]]
+      cat(sprintf("  Sources OpenAlex lote %d/%d (%d periódicos)...\n", b_idx, length(batches), length(b_ids)))
+      res <- tryCatch(
+        openalexR::oa_fetch(entity = "sources", identifier = b_ids, verbose = FALSE),
+        error = function(e) { warning("Erro ao buscar sources: ", e$message); NULL }
+      )
+      if (!is.null(res) && nrow(res) > 0) {
+        parsed <- lapply(seq_len(nrow(res)), function(i) {
+          ss <- res$summary_stats[[i]]
+          mc2 <- if (!is.null(ss) && "2yr_mean_citedness" %in% names(ss)) as.numeric(ss[["2yr_mean_citedness"]]) else NA_real_
+          hind <- if (!is.null(ss) && "h_index" %in% names(ss)) as.integer(ss[["h_index"]]) else NA_integer_
+          i10 <- if (!is.null(ss) && "i10_index" %in% names(ss)) as.integer(ss[["i10_index"]]) else NA_integer_
+          data.frame(
+            source_id = as.character(res$id[i]),
+            display_name = as.character(res$display_name[i]),
+            mean_citedness_2yr = mc2,
+            h_index = hind,
+            i10_index = i10,
+            is_oa = isTRUE(res$is_oa[i]),
+            stringsAsFactors = FALSE
+          )
+        })
+        novos <- dplyr::bind_rows(parsed)
+        cache_df <- if (is.null(cache_df)) {
+          novos
+        } else {
+          dplyr::bind_rows(cache_df, novos) |> dplyr::distinct(source_id, .keep_all = TRUE)
+        }
+        saveRDS(cache_df, cache_path)
+      }
+      Sys.sleep(0.15)
+    }
+  }
+
+  if (is.null(cache_df)) {
+    return(data.frame(
+      source_id = character(), display_name = character(),
+      mean_citedness_2yr = numeric(), h_index = integer(),
+      i10_index = integer(), is_oa = logical(),
+      stringsAsFactors = FALSE
+    ))
+  }
+  cache_df[cache_df$source_id %in% sids, , drop = FALSE]
+}

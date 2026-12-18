@@ -20,6 +20,7 @@ library(knitr)
 
 dados <- readRDS("scripts/dados_bibliometria.rds")
 resumo <- dados$resumo_geral
+impacto <- dados$resumo_impacto
 serie <- dados$serie_anual
 redes <- dados$redes_por_periodo
 
@@ -79,35 +80,67 @@ Esta seção apresenta a análise bibliométrica e de redes sociais científicas
 
 ::: {.grid}
 
-::: {.g-col-12 .g-col-md-3}
-::: {.card .text-center .p-3 .shadow-sm}
+::: {.g-col-6 .g-col-md-3}
+::: {.card .kpi-card .text-center .p-3 .shadow-sm}
 ### `r resumo$total_artigos_bib`
 **Publicações Curadas**  
 <small class="text-muted">`r if (resumo$n_outros_bib > 0) paste0(resumo$n_artigos_bib, " artigos + ", resumo$n_outros_bib, " outros (", resumo$periodo_label, ")") else paste0("Base INTERAS (", resumo$periodo_label, ")")`</small>
 :::
 :::
 
-::: {.g-col-12 .g-col-md-3}
-::: {.card .text-center .p-3 .shadow-sm}
+::: {.g-col-6 .g-col-md-3}
+::: {.card .kpi-card .kpi-network .text-center .p-3 .shadow-sm}
 ### `r resumo$membros_interas_conectados`
 **Pesquisadores INTERAS**  
 <small class="text-muted">Ativos na rede de publicações</small>
 :::
 :::
 
-::: {.g-col-12 .g-col-md-3}
-::: {.card .text-center .p-3 .shadow-sm}
+::: {.g-col-6 .g-col-md-3}
+::: {.card .kpi-card .kpi-network .text-center .p-3 .shadow-sm}
 ### `r paste0(resumo$pct_intra_inct_total, "%")`
 **Coautoria Intra-INCT**  
 <small class="text-muted">`r resumo$n_intra_inct_total` artigos entre ≥ 2 ICTs</small>
 :::
 :::
 
-::: {.g-col-12 .g-col-md-3}
-::: {.card .text-center .p-3 .shadow-sm}
+::: {.g-col-6 .g-col-md-3}
+::: {.card .kpi-card .kpi-open .text-center .p-3 .shadow-sm}
 ### `r resumo$total_paises_parceiros`
 **Países Parceiros**  
 <small class="text-muted">`r paste0(resumo$pct_internacional_total, "%")` com coautoria internacional</small>
+:::
+:::
+
+::: {.g-col-6 .g-col-md-3}
+::: {.card .kpi-card .kpi-impact .text-center .p-3 .shadow-sm}
+### `r format(impacto$total_citacoes, big.mark = ".", decimal.mark = ",")`
+**Citações Recebidas**  
+<small class="text-muted">Média `r impacto$media_citacoes` / artigo (máx. `r impacto$max_citacoes`)</small>
+:::
+:::
+
+::: {.g-col-6 .g-col-md-3}
+::: {.card .kpi-card .kpi-impact .text-center .p-3 .shadow-sm}
+### `r impacto$h_index_inct`
+**h-index do INCT**  
+<small class="text-muted">i10-index: `r impacto$i10_index_inct` artigos (≥10 cit.)</small>
+:::
+:::
+
+::: {.g-col-6 .g-col-md-3}
+::: {.card .kpi-card .kpi-impact .text-center .p-3 .shadow-sm}
+### `r impacto$fwci_medio`
+**FWCI Médio**  
+<small class="text-muted">`r paste0(round((impacto$fwci_medio - 1) * 100), "%")` acima da média mundial (1,0)</small>
+:::
+:::
+
+::: {.g-col-6 .g-col-md-3}
+::: {.card .kpi-card .kpi-open .text-center .p-3 .shadow-sm}
+### `r paste0(impacto$pct_oa, "%")`
+**Acesso Aberto**  
+<small class="text-muted">`r impacto$n_oa_aberto` obras em Open Access</small>
 :::
 :::
 
@@ -359,6 +392,154 @@ if (nrow(top_paises) > 0) {
 
 ---
 
+## Impacto Científico e Ciência Aberta
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-6}
+### Evolução das Citações Recebidas
+```{r citacoes-evolucao}
+if (!is.null(dados$citacoes_anuais_df) && nrow(dados$citacoes_anuais_df) > 0) {
+  plot_ly(dados$citacoes_anuais_df, x = ~factor(year), height = 360) |>
+    add_bars(
+      y = ~citacoes_ano,
+      name = "Citações no Ano",
+      marker = list(color = "rgba(33, 113, 181, 0.78)"),
+      yaxis = "y"
+    ) |>
+    add_trace(
+      y = ~citacoes_acumuladas,
+      name = "Acumulado",
+      type = "scatter",
+      mode = "lines+markers",
+      line = list(color = "#d95f02", width = 3),
+      marker = list(size = 8, color = "#d95f02"),
+      yaxis = "y2"
+    ) |>
+    layout(
+      xaxis = list(title = ""),
+      yaxis = list(title = "No Ano"),
+      yaxis2 = list(title = "Acumulado", overlaying = "y", side = "right"),
+      legend = list(orientation = "h", x = 0, y = 1.04, yanchor = "bottom"),
+      margin = list(t = 50, b = 35, l = 48, r = 52),
+      hovermode = "x unified"
+    ) |>
+    config(displayModeBar = FALSE, responsive = TRUE)
+}
+```
+:::
+
+::: {.g-col-12 .g-col-md-6}
+### Impacto Normalizado (FWCI) por Ano
+```{r fwci-anual}
+fwci_df <- dados$impacto_por_ano_df |> filter(n_obras >= 5, !is.na(fwci_medio))
+if (nrow(fwci_df) > 0) {
+  plot_ly(fwci_df, x = ~factor(year), height = 360) |>
+    add_bars(
+      y = ~fwci_medio,
+      name = "FWCI Médio",
+      marker = list(color = ~ifelse(fwci_medio >= 1, "#1b9e77", "#756bb1")),
+      customdata = ~n_obras,
+      hovertemplate = "Ano %{x}<br>FWCI médio: %{y}<br>Obras: %{customdata}<extra></extra>"
+    ) |>
+    layout(
+      xaxis = list(title = ""),
+      yaxis = list(title = "FWCI (1,0 = Média Mundial)"),
+      shapes = list(
+        list(
+          type = "line", x0 = -0.5, x1 = nrow(fwci_df) - 0.5,
+          y0 = 1, y1 = 1,
+          line = list(color = "#d95f02", width = 2, dash = "dash")
+        )
+      ),
+      annotations = list(
+        list(
+          x = 0, y = 1.04, xref = "paper", yref = "y",
+          text = "Média Mundial (1,0)", showarrow = FALSE,
+          font = list(size = 11, color = "#d95f02"), xanchor = "left"
+        )
+      ),
+      margin = list(t = 35, b = 35, l = 48, r = 15),
+      showlegend = FALSE
+    ) |>
+    config(displayModeBar = FALSE, responsive = TRUE)
+}
+```
+:::
+
+:::
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-6}
+### Distribuição de Acesso Aberto
+```{r oa-status-chart}
+if (!is.null(dados$oa_status_df) && nrow(dados$oa_status_df) > 0) {
+  oa_cols <- c(
+    "Ouro (Gold OA)" = "#e6ab02",
+    "Híbrido (Hybrid)" = "#66a61e",
+    "Diamante (Diamond OA)" = "#1b9e77",
+    "Verde (Repositório)" = "#7570b3",
+    "Bronze (Leitura gratuita)" = "#d95f02",
+    "Fechado (Acesso restrito)" = "#999999"
+  )
+  plot_ly(
+    dados$oa_status_df,
+    labels = ~status_label,
+    values = ~n_artigos,
+    type = "pie",
+    hole = 0.52,
+    textinfo = "percent",
+    hovertemplate = "%{label}<br>Artigos: %{value} (%{percent})<extra></extra>",
+    marker = list(colors = unname(oa_cols[dados$oa_status_df$status_label])),
+    height = 360
+  ) |>
+    layout(
+      legend = list(orientation = "h", x = 0, y = -0.05, font = list(size = 11)),
+      margin = list(t = 15, b = 60, l = 10, r = 10)
+    ) |>
+    config(displayModeBar = FALSE, responsive = TRUE)
+}
+```
+:::
+
+::: {.g-col-12 .g-col-md-6}
+### Alinhamento aos ODS da ONU
+```{r ods-chart}
+if (!is.null(dados$ods_df) && nrow(dados$ods_df) > 0) {
+  top_ods <- dados$ods_df |>
+    head(8) |>
+    arrange(n_artigos) |>
+    mutate(
+      ods_curto = truncar_rotulo(ods, 24L),
+      ods_lbl = factor(ods_curto, levels = unique(ods_curto))
+    )
+
+  plot_ly(
+    top_ods,
+    x = ~n_artigos,
+    y = ~ods_lbl,
+    customdata = ~ods,
+    hovertemplate = "%{customdata}<br>Artigos: %{x}<extra></extra>",
+    type = "bar",
+    orientation = "h",
+    marker = list(color = "#2b8cbe"),
+    height = 360
+  ) |>
+    layout(
+      xaxis = list(title = "Artigos Associados"),
+      yaxis = list(title = "", automargin = TRUE, tickfont = list(size = 11)),
+      margin = list(l = 5, r = 12, t = 15, b = 40)
+    ) |>
+    config(displayModeBar = FALSE, responsive = TRUE)
+}
+```
+:::
+
+:::
+
+---
+
 ## Principais Tópicos e Periódicos
 
 ### Evolução Temporal dos Principais Tópicos
@@ -423,7 +604,7 @@ if (!is.null(dados$conceitos_df) && nrow(dados$conceitos_df) > 0) {
 :::
 
 ::: {.g-col-12 .g-col-md-6}
-#### Principais Periódicos de Publicação
+#### Principais Periódicos (Volume e Impacto 2 anos)
 ```{r fontes-top}
 if (!is.null(dados$fontes_df) && nrow(dados$fontes_df) > 0) {
   top_src <- dados$fontes_df |>
@@ -431,18 +612,31 @@ if (!is.null(dados$fontes_df) && nrow(dados$fontes_df) > 0) {
     arrange(Artigos) |>
     mutate(
       per_curto = truncar_rotulo(Periodico, 22L),
-      per_lbl = factor(per_curto, levels = unique(per_curto))
+      per_lbl = factor(per_curto, levels = unique(per_curto)),
+      if_val = ifelse(is.na(IF_2yr), 0, IF_2yr),
+      hover_txt = paste0(
+        Periodico,
+        "<br>Artigos INTERAS: ", Artigos,
+        "<br>Citações INCT: ", Citacoes_INCT,
+        "<br>Impacto 2a (OpenAlex): ", ifelse(is.na(IF_2yr), "N/D", IF_2yr),
+        "<br>H-index periódico: ", ifelse(is.na(H_Index_Periodico), "N/D", H_Index_Periodico)
+      )
     )
 
   plot_ly(
     top_src,
     x = ~Artigos,
     y = ~per_lbl,
-    customdata = ~Periodico,
-    hovertemplate = "%{customdata}<br>Artigos: %{x}<extra></extra>",
+    customdata = ~hover_txt,
+    hovertemplate = "%{customdata}<extra></extra>",
     type = "bar",
     orientation = "h",
-    marker = list(color = "#d95f02"),
+    marker = list(
+      color = ~if_val,
+      colorscale = "YlOrRd",
+      reversescale = TRUE,
+      colorbar = list(title = "IF 2a", len = 0.7)
+    ),
     height = 400
   ) |>
     layout(
@@ -456,6 +650,20 @@ if (!is.null(dados$fontes_df) && nrow(dados$fontes_df) > 0) {
 :::
 
 :::
+
+### Detalhamento dos Principais Periódicos (OpenAlex Sources)
+
+```{r tabela-periodicos}
+if (!is.null(dados$fontes_df) && nrow(dados$fontes_df) > 0) {
+  dados$fontes_df |>
+    mutate(Acesso_Aberto = ifelse(Acesso_Aberto, "Sim", "Não/Híbrido")) |>
+    DT::datatable(
+      options = list(pageLength = 10, order = list(list(1, "desc")), autoWidth = FALSE, language = dt_lang_pt),
+      rownames = FALSE,
+      colnames = c("Periódico", "Artigos", "Citações INCT", "FWCI Médio", "Impacto 2a", "H-index", "Open Access")
+    )
+}
+```
 
 ---
 
