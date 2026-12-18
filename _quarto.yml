@@ -14,6 +14,7 @@ project:
     - "grupos"
     - "contato.qmd"
     - "sobre-o-interas.qmd"
+    - "interas-em-numeros.qmd"
     - "videos"
     - "publicacoes/patentes/*.qmd"
 
@@ -51,8 +52,8 @@ website:
           href: areas-de-pesquisa.qmd
         - text: "GRUPOS E LABORATÓRIOS"
           href: grupos.qmd
-#        - text: O INCT EM NÚMEROS
-#          href: interas-em-numeros.qmd
+        - text: "O INCT EM NÚMEROS"
+          href: interas-em-numeros.qmd
         - text: CONTATO
           href: contato.qmd
       - text: "PRODUÇÃO"

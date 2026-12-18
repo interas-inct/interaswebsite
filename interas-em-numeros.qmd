@@ -1,0 +1,456 @@
+---
+title: "O INCT em Números"
+subtitle: "Evolução da Produção Científica e da Rede de Colaboração do INCT INTERAS (2022–2026)"
+toc: true
+toc-title: "Nesta página"
+execute:
+  echo: false
+  warning: false
+  message: false
+  freeze: false
+  cache: false
+---
+
+```{r setup}
+library(dplyr)
+library(plotly)
+library(visNetwork)
+library(DT)
+
+dados <- readRDS("scripts/dados_bibliometria.rds")
+resumo <- dados$resumo_geral
+serie <- dados$serie_anual
+redes <- dados$redes_por_periodo
+
+plotar_rede_vis <- function(rede_obj, height = "540px") {
+  if (is.null(rede_obj) || nrow(rede_obj$nodes) == 0) {
+    return(htmltools::p(class = "text-muted", "Sem colaborações registradas neste período."))
+  }
+  set.seed(42)
+  visNetwork(rede_obj$nodes, rede_obj$edges, height = height, width = "100%") |>
+    visIgraphLayout(layout = "layout_with_fr") |>
+    visNodes(
+      font = list(size = 13),
+      scaling = list(min = 10, max = 38)
+    ) |>
+    visEdges(
+      color = list(color = "rgba(130, 145, 165, 0.45)", highlight = "#0d6efd"),
+      smooth = list(enabled = TRUE, type = "continuous")
+    ) |>
+    visOptions(
+      highlightNearest = list(enabled = TRUE, degree = 1, hover = TRUE),
+      nodesIdSelection = list(enabled = TRUE, main = "Selecionar pesquisador")
+    ) |>
+    visLegend(width = 0.16, position = "right", main = "ICT / Vínculo") |>
+    visInteraction(navigationButtons = TRUE, tooltipDelay = 120)
+}
+
+truncar_rotulo <- function(x, n = 34L) {
+  ifelse(nchar(x) > n, paste0(substr(x, 1, n - 1L), "…"), x)
+}
+
+nome_pais_pt <- function(codes) {
+  mapa <- c(
+    US = "Estados Unidos", GB = "Reino Unido", DE = "Alemanha", FR = "França",
+    ES = "Espanha", IT = "Itália", PT = "Portugal", CA = "Canadá",
+    CN = "China", JP = "Japão", AU = "Austrália", NL = "Países Baixos",
+    CH = "Suíça", BE = "Bélgica", SE = "Suécia", AT = "Áustria",
+    PL = "Polônia", IN = "Índia", KR = "Coreia do Sul", AR = "Argentina",
+    CL = "Chile", CO = "Colômbia", MX = "México", ZA = "África do Sul",
+    DK = "Dinamarca", NO = "Noruega", FI = "Finlândia", IE = "Irlanda",
+    CZ = "República Tcheca", RU = "Rússia", TR = "Turquia", IL = "Israel"
+  )
+  out <- ifelse(codes %in% names(mapa), paste0(unname(mapa[codes]), " (", codes, ")"), codes)
+  out
+}
+
+dt_lang_pt <- list(
+  search = "Buscar:",
+  lengthMenu = "Mostrar _MENU_ registros",
+  info = "Mostrando _START_ a _END_ de _TOTAL_ registros",
+  infoEmpty = "Nenhum registro disponível",
+  zeroRecords = "Nenhum registro correspondente encontrado",
+  paginate = list(previous = "Anterior", `next` = "Próxima")
+)
+```
+
+Esta seção apresenta a análise bibliométrica e de redes sociais científicas do **INCT INTERAS**, construída a partir da base curada de publicações do instituto enriquecida com metadados abertos do **OpenAlex** e cruzada com o cadastro de pesquisadores e laboratórios participantes.
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-3}
+::: {.card .text-center .p-3 .shadow-sm}
+### `r resumo$total_artigos_bib`
+**Publicações Curadas**  
+<small class="text-muted">Base INTERAS (2022–2026)</small>
+:::
+:::
+
+::: {.g-col-12 .g-col-md-3}
+::: {.card .text-center .p-3 .shadow-sm}
+### `r resumo$membros_interas_conectados`
+**Pesquisadores INTERAS**  
+<small class="text-muted">Ativos na rede de publicações</small>
+:::
+:::
+
+::: {.g-col-12 .g-col-md-3}
+::: {.card .text-center .p-3 .shadow-sm}
+### `r paste0(resumo$pct_intra_inct_total, "%")`
+**Coautoria Intra-INCT**  
+<small class="text-muted">`r resumo$n_intra_inct_total` artigos entre ≥ 2 ICTs</small>
+:::
+:::
+
+::: {.g-col-12 .g-col-md-3}
+::: {.card .text-center .p-3 .shadow-sm}
+### `r resumo$total_paises_parceiros`
+**Países Parceiros**  
+<small class="text-muted">`r paste0(resumo$pct_internacional_total, "%")` com coautoria internacional</small>
+:::
+:::
+
+:::
+
+---
+
+## Evolução Temporal da Colaboração (2022–2026)
+
+A série histórica evidencia não apenas o crescimento do volume anual de publicações desde a criação do INCT no final de 2022, mas o **adensamento progressivo da atuação em rede** — medido pela proporção de artigos com coautoria entre diferentes ICTs do consórcio e pela expansão do maior componente conectado.
+
+```{r evolucao-producao}
+plot_ly(serie, x = ~factor(year)) |>
+  add_bars(
+    y = ~n_artigos,
+    name = "Total de Artigos",
+    marker = list(color = "rgba(33, 113, 181, 0.78)"),
+    yaxis = "y"
+  ) |>
+  add_trace(
+    y = ~pct_intra_inct,
+    name = "% Intra-INCT (≥ 2 ICTs)",
+    type = "scatter",
+    mode = "lines+markers",
+    line = list(color = "#d95f02", width = 3),
+    marker = list(size = 8, color = "#d95f02"),
+    yaxis = "y2"
+  ) |>
+  add_trace(
+    y = ~pct_internacional,
+    name = "% Internacional",
+    type = "scatter",
+    mode = "lines+markers",
+    line = list(color = "#1b9e77", width = 3, dash = "dot"),
+    marker = list(size = 8, color = "#1b9e77"),
+    yaxis = "y2"
+  ) |>
+  layout(
+    title = "Produção Anual vs. Taxas de Colaboração Intra-INCT e Internacional",
+    xaxis = list(title = "Ano"),
+    yaxis = list(title = "Número de Artigos"),
+    yaxis2 = list(
+      title = "Percentual (%)",
+      overlaying = "y",
+      side = "right",
+      range = c(0, 100)
+    ),
+    legend = list(orientation = "h", y = -0.22),
+    margin = list(b = 75),
+    hovermode = "x unified"
+  ) |>
+  config(displaylogo = FALSE)
+```
+
+```{r evolucao-topologia}
+plot_ly(serie, x = ~factor(year)) |>
+  add_trace(
+    y = ~n_nos,
+    name = "Pesquisadores INTERAS na Rede",
+    type = "scatter",
+    mode = "lines+markers",
+    line = list(color = "#2b8cbe", width = 3),
+    marker = list(size = 8)
+  ) |>
+  add_trace(
+    y = ~maior_componente,
+    name = "Maior Componente Conectado",
+    type = "scatter",
+    mode = "lines+markers",
+    line = list(color = "#756bb1", width = 3),
+    marker = list(size = 8)
+  ) |>
+  add_bars(
+    y = ~n_arestas,
+    name = "Conexões (Pares de Coautoria)",
+    marker = list(color = "rgba(150, 150, 150, 0.35)")
+  ) |>
+  layout(
+    title = "Crescimento e Integração da Rede de Coautoria INTERAS",
+    xaxis = list(title = "Ano"),
+    yaxis = list(title = "Contagem"),
+    legend = list(orientation = "h", y = -0.22),
+    margin = list(b = 75),
+    hovermode = "x unified"
+  ) |>
+  config(displaylogo = FALSE)
+```
+
+```{r tabela-anual}
+serie |>
+  transmute(
+    Ano = year,
+    `Artigos (.bib)` = n_artigos,
+    `Indexados OpenAlex` = n_oa,
+    `Intra-INCT (≥2 ICTs)` = paste0(n_intra_inct, " (", pct_intra_inct, "%)"),
+    `Internacionais` = paste0(n_internacional, " (", pct_internacional, "%)"),
+    `Nós (Pesquisadores)` = n_nos,
+    `Conexões` = n_arestas,
+    `Densidade` = densidade,
+    `Maior Componente` = maior_componente
+  ) |>
+  DT::datatable(
+    options = list(dom = "t", pageLength = 10, ordering = FALSE, scrollX = TRUE, language = dt_lang_pt),
+    rownames = FALSE
+  )
+```
+
+---
+
+## Rede Interativa de Coautoria: Hubs e Pesquisadores-Ponte
+
+Cada nó representa um pesquisador cadastrado no **INCT INTERAS**, colorido pela sua **ICT de vínculo**. O tamanho do nó é proporcional ao número de coautores internos (**grau**), evidenciando os **hubs** de colaboração. Clique em qualquer nó ou use o seletor para inspecionar suas conexões diretas; navegue pelas abas para acompanhar a evolução ano a ano.
+
+::: {.panel-tabset}
+
+### Acumulada (2022–2026)
+```{r rede-acumulada}
+plotar_rede_vis(redes[["Acumulada (2022–2026)"]])
+```
+
+### 2022
+```{r rede-2022}
+plotar_rede_vis(redes[["2022"]])
+```
+
+### 2023
+```{r rede-2023}
+plotar_rede_vis(redes[["2023"]])
+```
+
+### 2024
+```{r rede-2024}
+plotar_rede_vis(redes[["2024"]])
+```
+
+### 2025
+```{r rede-2025}
+plotar_rede_vis(redes[["2025"]])
+```
+
+### 2026
+```{r rede-2026}
+plotar_rede_vis(redes[["2026"]])
+```
+
+:::
+
+### Principais Hubs e Pontes da Rede (2022–2026)
+
+A tabela abaixo lista os pesquisadores com maior número de conexões internas (**grau**) e maior **centralidade de intermediação** (*betweenness*), indicando quem atua como ponte entre diferentes grupos e instituições do INCT.
+
+```{r tabela-hubs}
+redes[["Acumulada (2022–2026)"]]$hubs_df |>
+  DT::datatable(
+    options = list(pageLength = 10, order = list(list(3, "desc")), scrollX = TRUE, language = dt_lang_pt),
+    rownames = FALSE,
+    colnames = c("Pesquisador", "ICT", "Artigos no período", "Coautores INTERAS (Grau)", "Intermediação (Ponte)")
+  )
+```
+
+---
+
+## Alcance Institucional e Internacionalização
+
+```{r instituicoes-paises}
+if (nrow(dados$instituicoes_df) > 0) {
+  top_inst <- dados$instituicoes_df |>
+    head(15) |>
+    arrange(n_artigos) |>
+    mutate(
+      inst_curta = truncar_rotulo(inst_name, 34L),
+      inst_label = factor(inst_curta, levels = unique(inst_curta)),
+      origem = ifelse(!is.na(country_code) & country_code == "BR", "Brasil", "Exterior")
+    )
+
+  plot_ly(
+    top_inst,
+    x = ~n_artigos,
+    y = ~inst_label,
+    text = ~inst_name,
+    hovertemplate = "%{text}<br>Artigos: %{x}<extra></extra>",
+    color = ~origem,
+    colors = c("Brasil" = "#2171b5", "Exterior" = "#1b9e77"),
+    type = "bar",
+    orientation = "h"
+  ) |>
+    layout(
+      title = "Top 15 Instituições com Maior Participação nos Artigos do INTERAS",
+      xaxis = list(title = "Número de Artigos"),
+      yaxis = list(title = "", automargin = TRUE),
+      margin = list(l = 10, r = 15, b = 65),
+      legend = list(orientation = "h", y = -0.18)
+    ) |>
+    config(displaylogo = FALSE)
+}
+```
+
+```{r paises-parceiros}
+top_paises <- dados$paises_df |>
+  filter(country_code != "BR") |>
+  head(15) |>
+  arrange(n_artigos) |>
+  mutate(
+    pais_nome = nome_pais_pt(country_code),
+    pais = factor(pais_nome, levels = unique(pais_nome))
+  )
+
+if (nrow(top_paises) > 0) {
+  plot_ly(
+    top_paises,
+    x = ~n_artigos,
+    y = ~pais,
+    type = "bar",
+    orientation = "h",
+    marker = list(color = "#1b9e77")
+  ) |>
+    layout(
+      title = "Principais Países Parceiros (além do Brasil)",
+      xaxis = list(title = "Número de Artigos em Coautoria"),
+      yaxis = list(title = "", automargin = TRUE),
+      margin = list(l = 10, r = 15)
+    ) |>
+    config(displaylogo = FALSE)
+}
+```
+
+---
+
+## Principais Tópicos e Periódicos
+
+```{r evolucao-tematica}
+if (!is.null(dados$conceitos_anual) && nrow(dados$conceitos_anual) > 0) {
+  plot_ly(
+    dados$conceitos_anual,
+    x = ~factor(year),
+    y = ~n_artigos,
+    color = ~conceito,
+    type = "scatter",
+    mode = "lines+markers"
+  ) |>
+    layout(
+      title = "Evolução Temporal dos Principais Tópicos (2022–2026)",
+      xaxis = list(title = "Ano"),
+      yaxis = list(title = "Ocorrências"),
+      legend = list(orientation = "h", y = -0.28),
+      margin = list(b = 90),
+      hovermode = "x unified"
+    ) |>
+    config(displaylogo = FALSE)
+}
+```
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-6}
+```{r conceitos-top}
+if (!is.null(dados$conceitos_df) && nrow(dados$conceitos_df) > 0) {
+  top_conc <- dados$conceitos_df |>
+    head(15) |>
+    arrange(n_artigos) |>
+    mutate(
+      conc_curto = truncar_rotulo(conceito, 28L),
+      conceito_lbl = factor(conc_curto, levels = unique(conc_curto))
+    )
+
+  plot_ly(
+    top_conc,
+    x = ~n_artigos,
+    y = ~conceito_lbl,
+    text = ~conceito,
+    hovertemplate = "%{text}<br>Ocorrências: %{x}<extra></extra>",
+    type = "bar",
+    orientation = "h",
+    marker = list(color = "#6a51a3")
+  ) |>
+    layout(
+      title = "Principais Conceitos Temáticos (OpenAlex)",
+      xaxis = list(title = "Ocorrências"),
+      yaxis = list(title = "", automargin = TRUE),
+      margin = list(l = 10, r = 15)
+    ) |>
+    config(displaylogo = FALSE)
+}
+```
+:::
+
+::: {.g-col-12 .g-col-md-6}
+```{r fontes-top}
+if (!is.null(dados$fontes_df) && nrow(dados$fontes_df) > 0) {
+  top_src <- dados$fontes_df |>
+    head(12) |>
+    arrange(Artigos) |>
+    mutate(
+      per_curto = truncar_rotulo(Periodico, 30L),
+      per_lbl = factor(per_curto, levels = unique(per_curto))
+    )
+
+  plot_ly(
+    top_src,
+    x = ~Artigos,
+    y = ~per_lbl,
+    text = ~Periodico,
+    hovertemplate = "%{text}<br>Artigos: %{x}<extra></extra>",
+    type = "bar",
+    orientation = "h",
+    marker = list(color = "#d95f02")
+  ) |>
+    layout(
+      title = "Principais Periódicos de Publicação",
+      xaxis = list(title = "Artigos"),
+      yaxis = list(title = "", automargin = TRUE),
+      margin = list(l = 10, r = 15)
+    ) |>
+    config(displaylogo = FALSE)
+}
+```
+:::
+
+:::
+
+---
+
+::: {.callout-note collapse="true"}
+## Nota Metodológica e Reprodutibilidade
+
+- **Fonte primária:** `INTERAS_atualizado.bib` (`r resumo$total_artigos_bib` publicações curadas), enriquecida por DOI via API pública do **OpenAlex** (`r resumo$total_artigos_oa` obras indexadas recuperadas).
+- **Desambiguação e vínculo institucional:** os autores foram casados por **ORCID** (e, na ausência deste, por correspondência normalizada de nome) com o cadastro oficial em `pessoas/`.
+- **Colaboração Intra-INCT:** definida como publicações que reúnem pesquisadores vinculados a **2 ou mais ICTs distintas** participantes do INCT INTERAS.
+- **Processamento em R:** métricas topológicas calculadas com `igraph`, visualizações interativas com `visNetwork` e `plotly`. Última atualização dos dados: `r dados$atualizado_em`.
+:::
+
+```{=html}
+<script>
+document.addEventListener("shown.bs.tab", function () {
+  window.dispatchEvent(new Event("resize"));
+  if (window.HTMLWidgets && typeof window.HTMLWidgets.findAll === "function") {
+    document.querySelectorAll(".visNetwork").forEach(function (el) {
+      var widget = window.HTMLWidgets.find("#" + el.id);
+      if (widget && widget.chart && typeof widget.chart.fit === "function") {
+        widget.chart.redraw();
+        widget.chart.fit({ animation: false });
+      }
+    });
+  }
+});
+</script>
+```

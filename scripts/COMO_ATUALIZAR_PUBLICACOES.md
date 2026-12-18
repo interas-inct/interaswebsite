@@ -11,7 +11,8 @@ Este documento descreve como executar e automatizar o pipeline de atualização 
 | **1. Coleta OpenAlex** | `scripts/sync_openalex.py` | Lê os ORCIDs em `pessoas/**/*.qmd`, consulta artigos publicados a partir de `2022-12-01` no OpenAlex e deduplica contra o `.bib` mestre. |
 | **2. Geração de `.qmd`** | `gera_pub_bib2.R` | Converte o `.bib` consolidado em arquivos `.qmd` em `publicacoes/artigos/` de forma **incremental** (preserva inalterados e remove órfãos). |
 | **3. Enriquecimento de perfis** | `scripts/enrich_profiles.py` | Atualiza os indicadores do OpenAlex (*h-index*, *i10*, citações), a lista de publicações e os links de grupo em `pessoas/**/*.qmd`. |
-| **4. Renderização e publicação** | `quarto render` + `git push` | Compila o site estático em `docs/` e publica via GitHub Pages. |
+| **4. Bibliometria e redes** | `scripts/analise_bibliometrica.R` | Enriquece os DOIs via OpenAlex (com cache em `local_only/`), calcula redes temporais (2022–2026) e grava `scripts/dados_bibliometria.rds` para `interas-em-numeros.qmd`. |
+| **5. Renderização e publicação** | `quarto render` + `git push` | Compila o site estático em `docs/` e publica via GitHub Pages. |
 
 ---
 
@@ -32,13 +33,17 @@ Rscript gera_pub_bib2.R
 # 3. Atualizar métricas OpenAlex e listas de publicações nos perfis
 python3 scripts/enrich_profiles.py
 
-# 4. Renderizar o site completo em docs/
+# 4. Atualizar dados bibliométricos e redes para "O INCT em Números"
+# (Na primeira execução, garanta os pacotes R: Rscript scripts/R/check_packages.R)
+Rscript scripts/analise_bibliometrica.R
+
+# 5. Renderizar o site completo em docs/
 quarto render
 
-# 5. Revisar alterações e publicar
+# 6. Revisar alterações e publicar
 git status
-git add INTERAS_atualizado.bib publicacoes/ pessoas/ docs/
-git commit -m "Atualização periódica de publicações via OpenAlex/ORCID"
+git add INTERAS_atualizado.bib publicacoes/ pessoas/ scripts/dados_bibliometria.rds docs/
+git commit -m "Atualização periódica de publicações e bibliometria via OpenAlex/ORCID"
 git push origin main
 ```
 
@@ -78,6 +83,7 @@ cd /home/mario/docs/Projetos/IPEN/INCT_INTERAS_202212/interaswebsite
 python3 scripts/sync_openalex.py --base-bib INTERAS_atualizado.bib
 Rscript gera_pub_bib2.R
 python3 scripts/enrich_profiles.py
+Rscript scripts/analise_bibliometrica.R
 quarto render
 ```
 
@@ -124,16 +130,17 @@ jobs:
         uses: r-lib/actions/setup-r@v2
 
       - name: Instalar pacotes R necessários
-        run: Rscript -e 'install.packages(c("biblio", "glue"), repos="https://cloud.r-project.org")'
+        run: Rscript scripts/R/check_packages.R && Rscript -e 'install.packages(c("biblio", "glue"), repos="https://cloud.r-project.org")'
 
       - name: Instalar Quarto
         uses: quarto-dev/quarto-actions/setup@v2
 
-      - name: Sincronizar OpenAlex, perfis e renderizar site
+      - name: Sincronizar OpenAlex, perfis, bibliometria e renderizar site
         run: |
           python3 scripts/sync_openalex.py --base-bib INTERAS_atualizado.bib
           Rscript gera_pub_bib2.R
           python3 scripts/enrich_profiles.py
+          Rscript scripts/analise_bibliometrica.R
           quarto render
 
       - name: Abrir Pull Request com as atualizações
