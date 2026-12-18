@@ -37,10 +37,13 @@ python3 scripts/enrich_profiles.py
 # (Na primeira execução, garanta os pacotes R: Rscript scripts/R/check_packages.R)
 Rscript scripts/analise_bibliometrica.R
 
-# 5. Renderizar o site completo em docs/
+# 5. (Opcional) Gerar o Relatório Executivo em PDF para a Coordenação em local_only/
+quarto render scripts/relatorio_executivo_coordenacao_interas.qmd && mv scripts/relatorio_executivo_coordenacao_interas.pdf local_only/
+
+# 6. Renderizar o site completo em docs/
 quarto render
 
-# 6. Revisar alterações e publicar
+# 7. Revisar alterações e publicar
 git status
 git add INTERAS_atualizado.bib publicacoes/ pessoas/ scripts/dados_bibliometria.rds docs/
 git commit -m "Atualização periódica de publicações e bibliometria via OpenAlex/ORCID"
@@ -84,6 +87,7 @@ python3 scripts/sync_openalex.py --base-bib INTERAS_atualizado.bib
 Rscript gera_pub_bib2.R
 python3 scripts/enrich_profiles.py
 Rscript scripts/analise_bibliometrica.R
+quarto render scripts/relatorio_executivo_coordenacao_interas.qmd && mv scripts/relatorio_executivo_coordenacao_interas.pdf local_only/
 quarto render
 ```
 
