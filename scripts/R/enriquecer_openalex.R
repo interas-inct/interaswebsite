@@ -43,6 +43,7 @@ ler_bib_dois <- function(bib_path = "INTERAS_atualizado.bib") {
     bloco <- substr(txt, ini, fim)
 
     key_m <- regmatches(bloco, regexpr("^@[a-zA-Z]+\\{([^,]+),", bloco, perl = TRUE))
+    bibtype <- tolower(sub("^@([a-zA-Z]+)\\{.*$", "\\1", key_m))
     bibkey <- sub("^@[a-zA-Z]+\\{([^,]+),$", "\\1", key_m)
 
     date_val <- extrair_campo_bib(bloco, "date")
@@ -60,6 +61,7 @@ ler_bib_dois <- function(bib_path = "INTERAS_atualizado.bib") {
 
     data.frame(
       bibkey = trimws(bibkey),
+      bibtype = trimws(bibtype),
       title = extrair_campo_bib(bloco, "title"),
       year = ano,
       doi = normalizar_doi(doi_raw),

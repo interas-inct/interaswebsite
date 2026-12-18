@@ -28,7 +28,8 @@ cat(sprintf("Obras recuperadas no OpenAlex: %d\n", nrow(works_oa)))
 
 cat("\n=== 4. Extraindo autorias e calculando métricas de rede ===\n")
 auth_df <- extrair_autorias_oa(works_oa, bib_df)
-resultado <- calcular_metricas_e_redes(auth_df, bib_df, members_df, anos_alvo = 2022:2026)
+anos_alvo <- sort(unique(na.omit(bib_df$year[bib_df$year >= 2022L])))
+resultado <- calcular_metricas_e_redes(auth_df, bib_df, members_df, anos_alvo = anos_alvo)
 
 cat("\n=== 5. Extraindo tópicos/conceitos e resumo bibliometrix ===\n")
 conceitos_raw <- tryCatch({
@@ -47,7 +48,7 @@ conceitos_raw <- tryCatch({
       data.frame(year = as.integer(yr), conceito = as.character(ct$display_name), stringsAsFactors = FALSE)
     })
     dplyr::bind_rows(cl) |>
-      dplyr::filter(!is.na(conceito), !is.na(year), year %in% 2022:2026)
+      dplyr::filter(!is.na(conceito), !is.na(year), year %in% anos_alvo)
   } else {
     data.frame(year = integer(), conceito = character())
   }

@@ -63,3 +63,13 @@ Criar a seção **O INCT em Números** (`interas-em-numeros.qmd`) no site oficia
      - **Rede de Coautoria INTERAS:** abas por período (*Acumulada 2022–2026*, *2022*, *2023*, *2024*, *2025*, *2026*) com `visNetwork`, nós coloridos por grupo/ICT, tamanho por grau (*hubs*) e tabela resumida de *hubs* e *pontes* (*betweenness*).
      - **Rede Institucional & Internacionalização:** top instituições parceiras e distribuição geográfica.
      - **Mapa Temático:** evolução e agrupamento dos principais tópicos/conceitos.
+
+---
+
+## 6. Decisão de Consistência Dinâmica (Zero Hardcode de Anos e Tipos)
+
+Para garantir que futuras execuções incrementais do pipeline (`sync_openalex.py` + `gera_pub_bib2.R` + `analise_bibliometrica.R`) mantenham **100% de consistência numérica** entre o arquivo mestre `INTERAS_atualizado.bib`, a listagem de **Produção** (`Artigo` vs. `Outros`) e a página **O INCT em Números**:
+
+1. **Período dinâmico (`anos_alvo`):** `analise_bibliometrica.R` e `calcular_metricas_e_redes()` derivam `anos_alvo` automaticamente dos anos presentes em `INTERAS_atualizado.bib` (`>= 2022`), incluindo publicações *early access* de anos futuros (ex.: 2027) sem necessidade de editar scripts ou `.qmd`.
+2. **Chave acumulada estável (`"acumulada"`):** as redes anuais e a rede acumulada usam chaves estáveis no `.rds` e geram dinamicamente as abas Bootstrap no `interas-em-numeros.qmd` para todos os anos encontrados.
+3. **Discriminação por `bibtype`:** `ler_bib_dois()` extrai o tipo de entrada BibTeX (`@article` vs. `@misc`/outros), permitindo que o card principal exiba o total completo do `.bib` acompanhado do detalhamento dinâmico (`N artigos + M outros`), conciliando integralmente o total com o filtro `Artigo (N)` da página de Produção e com os relatórios da coordenação.

@@ -1,6 +1,6 @@
 ---
 title: "O INCT em Números"
-subtitle: "Evolução da Produção Científica e da Rede de Colaboração do INCT INTERAS (2022–2026)"
+subtitle: "Evolução da Produção Científica e da Rede de Colaboração do INCT INTERAS"
 toc: true
 toc-title: "Nesta página"
 execute:
@@ -83,7 +83,7 @@ Esta seção apresenta a análise bibliométrica e de redes sociais científicas
 ::: {.card .text-center .p-3 .shadow-sm}
 ### `r resumo$total_artigos_bib`
 **Publicações Curadas**  
-<small class="text-muted">Base INTERAS (2022–2026)</small>
+<small class="text-muted">`r if (resumo$n_outros_bib > 0) paste0(resumo$n_artigos_bib, " artigos + ", resumo$n_outros_bib, " outros (", resumo$periodo_label, ")") else paste0("Base INTERAS (", resumo$periodo_label, ")")`</small>
 :::
 :::
 
@@ -115,7 +115,7 @@ Esta seção apresenta a análise bibliométrica e de redes sociais científicas
 
 ---
 
-## Evolução Temporal da Colaboração (2022–2026)
+## Evolução Temporal da Colaboração (`r resumo$periodo_label`)
 
 A série histórica evidencia não apenas o crescimento do volume anual de publicações desde a criação do INCT no final de 2022, mas o **adensamento progressivo da atuação em rede** — medido pela proporção de artigos com coautoria entre diferentes ICTs do consórcio e pela expansão do maior componente conectado.
 
@@ -198,7 +198,7 @@ plot_ly(serie, x = ~factor(year), height = 380) |>
   config(displayModeBar = FALSE, responsive = TRUE)
 ```
 
-### Resumo Numérico Anual (2022–2026)
+### Resumo Numérico Anual (`r resumo$periodo_label`)
 
 ```{r tabela-anual}
 #| results: asis
@@ -230,46 +230,56 @@ cat('\n</div>\n')
 
 Cada nó representa um pesquisador cadastrado no **INCT INTERAS**, colorido pela sua **ICT de vínculo**. O tamanho do nó é proporcional ao número de coautores internos (**grau**), evidenciando os **hubs** de colaboração. Clique em qualquer nó ou use o seletor para inspecionar suas conexões diretas; navegue pelas abas para acompanhar a evolução ano a ano.
 
-::: {.panel-tabset}
+```{r redes-abas}
+periodos_chaves <- c("acumulada", as.character(serie$year))
+periodos_rotulos <- c(paste0("Acumulada (", resumo$periodo_label, ")"), as.character(serie$year))
 
-### Acumulada (2022–2026)
-```{r rede-acumulada}
-plotar_rede_vis(redes[["Acumulada (2022–2026)"]])
+nav_items <- lapply(seq_along(periodos_chaves), function(i) {
+  chave <- periodos_chaves[i]
+  rotulo <- periodos_rotulos[i]
+  ativo <- if (i == 1L) "active" else ""
+  sel <- if (i == 1L) "true" else "false"
+  htmltools::tags$li(
+    class = "nav-item",
+    role = "presentation",
+    htmltools::tags$button(
+      class = paste("nav-link", ativo),
+      id = paste0("tab-", chave),
+      `data-bs-toggle` = "tab",
+      `data-bs-target` = paste0("#pane-", chave),
+      type = "button",
+      role = "tab",
+      `aria-controls` = paste0("pane-", chave),
+      `aria-selected` = sel,
+      rotulo
+    )
+  )
+})
+
+tab_panes <- lapply(seq_along(periodos_chaves), function(i) {
+  chave <- periodos_chaves[i]
+  ativo <- if (i == 1L) "tab-pane fade show active" else "tab-pane fade"
+  htmltools::tags$div(
+    class = ativo,
+    id = paste0("pane-", chave),
+    role = "tabpanel",
+    `aria-labelledby` = paste0("tab-", chave),
+    plotar_rede_vis(redes[[chave]])
+  )
+})
+
+htmltools::tagList(
+  htmltools::tags$ul(class = "nav nav-tabs", id = "rede-tabs", role = "tablist", nav_items),
+  htmltools::tags$div(class = "tab-content pt-3", id = "rede-tabs-content", tab_panes)
+)
 ```
 
-### 2022
-```{r rede-2022}
-plotar_rede_vis(redes[["2022"]])
-```
-
-### 2023
-```{r rede-2023}
-plotar_rede_vis(redes[["2023"]])
-```
-
-### 2024
-```{r rede-2024}
-plotar_rede_vis(redes[["2024"]])
-```
-
-### 2025
-```{r rede-2025}
-plotar_rede_vis(redes[["2025"]])
-```
-
-### 2026
-```{r rede-2026}
-plotar_rede_vis(redes[["2026"]])
-```
-
-:::
-
-### Principais Hubs e Pontes da Rede (2022–2026)
+### Principais Hubs e Pontes da Rede (`r resumo$periodo_label`)
 
 A tabela abaixo lista os pesquisadores com maior número de conexões internas (**grau**) e maior **centralidade de intermediação** (*betweenness*), indicando quem atua como ponte entre diferentes grupos e instituições do INCT.
 
 ```{r tabela-hubs}
-redes[["Acumulada (2022–2026)"]]$hubs_df |>
+redes[["acumulada"]]$hubs_df |>
   DT::datatable(
     options = list(pageLength = 10, order = list(list(3, "desc")), autoWidth = FALSE, language = dt_lang_pt),
     rownames = FALSE,

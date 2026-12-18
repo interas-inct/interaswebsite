@@ -254,7 +254,10 @@ construir_rede_periodo <- function(auth_interas, anos_filtro = NULL) {
   )
 }
 
-calcular_metricas_e_redes <- function(auth_df, bib_df, members_df, anos_alvo = 2022:2026) {
+calcular_metricas_e_redes <- function(auth_df, bib_df, members_df, anos_alvo = NULL) {
+  if (is.null(anos_alvo)) {
+    anos_alvo <- sort(unique(na.omit(bib_df$year[bib_df$year >= 2022L])))
+  }
   auth_enr <- casar_membros_interas(auth_df, members_df)
 
   # Resumo por artigo (apenas dos presentes no OpenAlex)
@@ -298,7 +301,7 @@ calcular_metricas_e_redes <- function(auth_df, bib_df, members_df, anos_alvo = 2
   serie_anual <- dplyr::bind_rows(serie_list)
 
   redes_por_periodo <- list()
-  redes_por_periodo[["Acumulada (2022–2026)"]] <- construir_rede_periodo(auth_enr, anos_filtro = anos_alvo)
+  redes_por_periodo[["acumulada"]] <- construir_rede_periodo(auth_enr, anos_filtro = anos_alvo)
   for (yr in anos_alvo) {
     redes_por_periodo[[as.character(yr)]] <- construir_rede_periodo(auth_enr, anos_filtro = yr)
   }
@@ -318,11 +321,17 @@ calcular_metricas_e_redes <- function(auth_df, bib_df, members_df, anos_alvo = 2
 
   bib_alvo <- bib_df[bib_df$year %in% anos_alvo, , drop = FALSE]
   art_oa_alvo <- art_oa_summary[art_oa_summary$year %in% anos_alvo, , drop = FALSE]
+  n_artigos_bib <- if ("bibtype" %in% names(bib_alvo)) sum(bib_alvo$bibtype == "article", na.rm = TRUE) else nrow(bib_alvo)
+  n_outros_bib <- nrow(bib_alvo) - n_artigos_bib
+  periodo_label <- if (length(anos_alvo) > 0) paste0(min(anos_alvo), "–", max(anos_alvo)) else ""
 
   resumo_geral <- list(
+    periodo_label = periodo_label,
     total_artigos_bib = nrow(bib_alvo),
+    n_artigos_bib = n_artigos_bib,
+    n_outros_bib = n_outros_bib,
     total_artigos_oa = dplyr::n_distinct(art_oa_alvo$work_id),
-    membros_interas_conectados = nrow(redes_por_periodo[["Acumulada (2022–2026)"]]$nodes),
+    membros_interas_conectados = nrow(redes_por_periodo[["acumulada"]]$nodes),
     total_membros_cadastrados = nrow(members_df),
     n_intra_inct_total = sum(art_oa_alvo$is_intra_inct, na.rm = TRUE),
     pct_intra_inct_total = if (nrow(art_oa_alvo) > 0) round(100 * mean(art_oa_alvo$is_intra_inct, na.rm = TRUE), 1) else 0,
