@@ -185,11 +185,11 @@ truncar <- function(x, n = 34L) {
 
 # Resumo Executivo
 
-Desde a sua instituição no final de 2022, o **Instituto Nacional de Ciência e Tecnologia das Radiações na Saúde (INCT INTERAS)** consolidou uma trajetória expressiva de produção científica, integração interinstitucional e projeção internacional. Os dados curados até `r mes_ano_min` demonstram que o instituto não apenas ampliou o volume de publicações em áreas estratégicas para a saúde e tecnologias das radiações, mas cumpriu com êxito sua missão estruturante: **induzir colaboração em rede entre grupos e Instituições Científicas e Tecnológicas (ICTs) brasileiras**.
+Desde a sua instituição no final de 2022, o **Instituto Nacional de Ciência e Tecnologia das Radiações na Saúde (INCT INTERAS)** consolidou uma trajetória expressiva de produção científica, integração interinstitucional e projeção internacional. Os dados curados até `r mes_ano_min` evidenciam que o instituto não apenas ampliou o volume de publicações em áreas estratégicas para a saúde e tecnologias das radiações, mas fortaleceu progressivamente a **colaboração em rede entre grupos e Instituições Científicas e Tecnológicas (ICTs) brasileiras**.
 
-No recorte acumulado (**`r resumo$periodo_label`**), o INCT INTERAS reúne **`r resumo$total_artigos_bib` publicações curadas** (`r resumo$n_artigos_bib` artigos em periódicos e `r resumo$n_outros_bib` outros registros técnicos/bibliográficos), das quais **`r resumo$total_artigos_oa` obras (`r round(100 * resumo$total_artigos_oa / resumo$total_artigos_bib, 1)`%)** encontram-se indexadas e enriquecidas na base aberta **OpenAlex**. Sobre esse conjunto indexado, o instituto acumula **`r fmt_int(impacto$total_citacoes)` citações**, alcançando um **h-index agregado de `r impacto$h_index_inct`** (`r impacto$i10_index_inct` publicações com 10 ou mais citações) e um **Field-Weighted Citation Impact (FWCI) médio de `r fmt_dec(impacto$fwci_medio)`** — índice **`r fwci_pct`% superior à média mundial de referência (`1,0`)** para publicações da mesma área, ano e tipo documental.
+No recorte acumulado (**`r resumo$periodo_label`**), o INCT INTERAS reúne **`r resumo$total_artigos_bib` publicações curadas** (`r resumo$n_artigos_bib` artigos em periódicos e `r resumo$n_outros_bib` outros registros técnicos/bibliográficos), das quais **`r resumo$total_artigos_oa` obras (`r round(100 * resumo$total_artigos_oa / resumo$total_artigos_bib, 1)`%)** encontram-se indexadas e enriquecidas na base aberta **OpenAlex**. Sobre esse subconjunto indexado, o instituto acumula **`r fmt_int(impacto$total_citacoes)` citações**, alcançando um **h-index agregado de `r impacto$h_index_inct`** (`r impacto$i10_index_inct` publicações com 10 ou mais citações) e um **Field-Weighted Citation Impact (FWCI) médio de `r fmt_dec(impacto$fwci_medio)`** (mediana **`r fmt_dec(impacto$fwci_mediana)`**, sobre `r impacto$fwci_n_validos` obras com FWCI calculado) — média **`r fwci_pct`% superior à referência mundial (`1,0`)** para publicações da mesma área, ano e tipo documental.
 
-Do ponto de vista da atuação em rede, **`r resumo$membros_interas_conectados`** pesquisadores cadastrados no portal (`r resumo$total_membros_cadastrados` perfis totais) participam ativamente da rede de coautoria. Observa-se uma transição clara entre o ponto de partida em 2022 — quando não havia coautorias inter-ICTs registradas (`r s2022$pct_intra_inct`%) e o maior componente conectado reunia apenas `r s2022$maior_componente` pesquisadores — e o ciclo recente, no qual a colaboração **intra-INCT** ($\ge 2$ ICTs do instituto em um mesmo artigo) atingiu **`r pico_intra$pct_intra_inct`%** em `r pico_intra$year` e o maior componente conectado saltou para **`r pico_comp$maior_componente` pesquisadores** integrados. Paralelamente, **`r paste0(resumo$pct_internacional_total, "%")`** da produção (`r resumo$n_internacional_total` artigos) envolve parcerias internacionais com **`r resumo$total_paises_parceiros` países** e **`r resumo$total_instituicoes` instituições** distintas, com **`r paste0(impacto$pct_oa, "%")`** das obras disponibilizadas em **Acesso Aberto**.
+Do ponto de vista da atuação em rede, **`r resumo$membros_interas_conectados`** pesquisadores cadastrados no portal (`r resumo$total_membros_cadastrados` perfis totais) participam ativamente da rede de coautoria. Considerando os anos completos de operação (2023 a `r ultimo_ano_df$year`), a colaboração **intra-INCT** ($\ge 2$ ICTs do instituto em um mesmo artigo, calculada sobre as obras indexadas no OpenAlex) evoluiu de **`r serie$pct_intra_inct[serie$year == 2023]`%** em 2023 para **`r pico_intra$pct_intra_inct`%** em `r pico_intra$year`, enquanto o maior componente conectado passou de `r serie$maior_componente[serie$year == 2023]` para **`r pico_comp$maior_componente` pesquisadores** integrados (partindo do marco inaugural de dezembro de 2022, com `r s2022$maior_componente` pesquisadores conectados). Paralelamente, **`r paste0(resumo$pct_internacional_total, "%")`** das obras indexadas (`r resumo$n_internacional_total` artigos) envolvem parcerias internacionais com **`r resumo$total_paises_parceiros` países** e **`r resumo$total_instituicoes` instituições** distintas, com **`r paste0(impacto$pct_oa, "%")`** em **Acesso Aberto**.
 
 ```{=latex}
 \vspace{0.3em}
@@ -203,10 +203,10 @@ Do ponto de vista da atuação em rede, **`r resumo$membros_interas_conectados`*
 Produção & Pub. curadas (`r resumo$periodo_label`) & \textbf{`r resumo$total_artigos_bib`} (`r resumo$n_artigos_bib` art. + `r resumo$n_outros_bib` outr.) \\
 Indexação & Obras enriquecidas via OpenAlex & \textbf{`r resumo$total_artigos_oa`} (`r round(100 * resumo$total_artigos_oa / resumo$total_artigos_bib, 1)`\%) \\
 Rede Interna & Pesq. INTERAS conectados & \textbf{`r resumo$membros_interas_conectados`} de `r resumo$total_membros_cadastrados` cadastrados \\
-Sinergia & Coaut. intra-INCT ($\ge 2$ ICTs) & \textbf{`r resumo$n_intra_inct_total`} artigos (`r resumo$pct_intra_inct_total`\%) \\
-Internac. & Coaut. internac. / países parc. & \textbf{`r resumo$n_internacional_total`} art. (`r resumo$pct_internacional_total`\%) / \textbf{`r resumo$total_paises_parceiros` países} \\
+Sinergia & Coaut. intra-INCT ($\ge 2$ ICTs, base OA) & \textbf{`r resumo$n_intra_inct_total`} artigos (`r resumo$pct_intra_inct_total`\%) \\
+Internac. & Coaut. internac. (base OA) / países & \textbf{`r resumo$n_internacional_total`} art. (`r resumo$pct_internacional_total`\%) / \textbf{`r resumo$total_paises_parceiros` países} \\
 Impacto & Cit. totais / h-index / i10-index INCT & \textbf{`r fmt_int(impacto$total_citacoes)`} / \textbf{`r impacto$h_index_inct`} / \textbf{`r impacto$i10_index_inct`} \\
-Qual. Relativa & FWCI médio (ref. mund. = 1,00) & \textbf{`r fmt_dec(impacto$fwci_medio)`} (+`r fwci_pct`\% acima da média) \\
+Qual. Relativa & FWCI médio / med. (ref. = 1,00) & \textbf{`r fmt_dec(impacto$fwci_medio)`} / \textbf{`r fmt_dec(impacto$fwci_mediana)`} (+`r fwci_pct`\% média) \\
 Ciência Aberta & Pub. Acesso Aberto & \textbf{`r impacto$n_oa_aberto`} obras (`r impacto$pct_oa`\%) \\
 \bottomrule
 \end{tabular}
@@ -217,23 +217,24 @@ Ciência Aberta & Pub. Acesso Aberto & \textbf{`r impacto$n_oa_aberto`} obras (`
 
 # Evolução da Produção Científica e Consolidação da Rede
 
-A série histórica anual permite acompanhar a maturação do INCT INTERAS desde sua criação. Em 2022 (início do projeto em dezembro), registram-se `r s2022$n_artigos` publicações na base curada, seguidas por um patamar consistente de alta produtividade nos anos consolidados seguintes (entre `r min(anos_consolidados$n_artigos[anos_consolidados$year > 2022])` e `r max(anos_consolidados$n_artigos)` artigos/ano).
+A série histórica anual permite acompanhar a maturação do INCT INTERAS desde sua instituição em dezembro de 2022. Nesse mês inaugural, registram-se `r s2022$n_artigos` publicações na base curada, seguidas por um patamar consistente de alta produtividade nos anos completos seguintes (entre `r min(anos_consolidados$n_artigos[anos_consolidados$year > 2022])` e `r max(anos_consolidados$n_artigos)` artigos/ano).
 
-Mais relevante do que o volume bruto é a **mudança estrutural na conectividade interna**: em 2022, a rede apresentava densidade de ``r sprintf("%.4f", s2022$densidade)``, apenas `r s2022$n_arestas` pares de coautoria e `r s2022$n_componentes` componentes desconexos (maior componente com `r s2022$maior_componente` pesquisadores). Já no auge da integração (`r pico_comp$year`), a densidade saltou para ``r sprintf("%.4f", pico_comp$densidade)``, alcançando **`r pico_comp$n_arestas` conexões diretas** entre pesquisadores do INCT e unificando **`r pico_comp$maior_componente` membros** no maior componente conectado.
+Mais relevante do que o volume bruto é o **adensamento progressivo da conectividade interna** entre anos completos: em 2023, a rede apresentava densidade de ``r sprintf("%.4f", serie$densidade[serie$year == 2023])``, `r serie$n_arestas[serie$year == 2023]` pares de coautoria e `r serie$maior_componente[serie$year == 2023]` pesquisadores no maior componente conectado. Já em `r pico_comp$year`, a densidade alcançou ``r sprintf("%.4f", pico_comp$densidade)``, com **`r pico_comp$n_arestas` conexões diretas** e **`r pico_comp$maior_componente` membros** integrados no maior componente (nota: não há série histórica pré-2022 neste levantamento, e 2022 reflete apenas dezembro).
 
 ```{r fig-evolucao, fig.width=8.2, fig.height=3.6, out.width="100%"}
 serie_plot <- serie |> filter(n_artigos >= 5)
+scale_p1 <- max(serie_plot$n_artigos, na.rm = TRUE) / max(1, max(serie_plot$pct_intra_inct, na.rm = TRUE))
 
 p1 <- ggplot(serie_plot, aes(x = factor(year))) +
   geom_col(aes(y = n_artigos), fill = "#2171B5", alpha = 0.85, width = 0.58) +
-  geom_line(aes(y = pct_intra_inct * 25, group = 1, color = "% Intra-INCT (≥2 ICTs)"), linewidth = 1.1) +
-  geom_point(aes(y = pct_intra_inct * 25, color = "% Intra-INCT (≥2 ICTs)"), size = 2.6) +
+  geom_line(aes(y = pct_intra_inct * scale_p1, group = 1, color = "% Intra-INCT (≥2 ICTs)"), linewidth = 1.1) +
+  geom_point(aes(y = pct_intra_inct * scale_p1, color = "% Intra-INCT (≥2 ICTs)"), size = 2.6) +
   scale_y_continuous(
     name = "Artigos Publicados",
-    sec.axis = sec_axis(~ . / 25, name = "% Intra-INCT")
+    sec.axis = sec_axis(~ . / scale_p1, name = "% Intra-INCT (base OA)")
   ) +
   scale_color_manual(values = c("% Intra-INCT (≥2 ICTs)" = "#D95F02")) +
-  labs(title = "Produção Anual e Sinergia Intra-INCT", subtitle = "Barras: volume anual | Linha: % de artigos com ≥2 ICTs", x = NULL) +
+  labs(title = "Produção Anual e Sinergia Intra-INCT", subtitle = "Barras: volume .bib | Linha: % com ≥2 ICTs (sobre OA)", x = NULL) +
   theme_editorial
 
 p2 <- ggplot(serie_plot, aes(x = factor(year))) +
@@ -262,7 +263,7 @@ serie |>
     `Densidade` = sprintf("%.4f", densidade),
     `Maior Comp.` = maior_componente
   ) |>
-  kable(booktabs = TRUE, caption = paste0("Métricas anuais de produção, colaboração e topologia da rede INTERAS (", resumo$periodo_label, ")."))
+  kable(booktabs = TRUE, caption = paste0("Métricas anuais de produção, colaboração (percentuais sobre obras OpenAlex) e topologia da rede INTERAS (", resumo$periodo_label, "; 2022 corresponde apenas a dezembro)."))
 ```
 
 ---
@@ -288,18 +289,19 @@ redes[["acumulada"]]$hubs_df |>
 
 Além do crescimento estrutural da rede, a repercussão científica da produção do INCT INTERAS cresceu de forma acelerada. Considerando o histórico de citações recebidas ano a ano (`counts_by_year`), a evolução registrada foi de `r cit_serie_txt` — alcançando **`r fmt_int(impacto$total_citacoes)` citações totais**.
 
-O indicador normalizado **FWCI** reforça a qualidade dessa produção: a média global do INCT é **`r fmt_dec(impacto$fwci_medio)`**, com **`r impacto$pct_acima_mundial`%** de todo o portfólio superando a linha de base internacional (`FWCI >= 1,0`). No eixo de **Ciência Aberta**, **`r impacto$pct_oa`%** (`r impacto$n_oa_aberto` obras) estão disponíveis gratuitamente em modalidades *Gold* (`r oa_count("gold")`), *Hybrid* (`r oa_count("hybrid")`), *Diamond* (`r oa_count("diamond")`), *Green* (`r oa_count("green")`) e *Bronze* (`r oa_count("bronze")`).
+O indicador normalizado **FWCI** reforça a qualidade dessa produção: a média global do INCT é **`r fmt_dec(impacto$fwci_medio)`** (mediana **`r fmt_dec(impacto$fwci_mediana)`**, `r impacto$fwci_n_validos` obras avaliadas), com **`r impacto$pct_acima_mundial`%** do portfólio superando a linha de base internacional (`FWCI >= 1,0`). Ressalva-se que publicações mais recentes (`r ultimo_ano_df$year`) possuem janela de citação ainda curta (< 12 meses). No eixo de **Ciência Aberta**, **`r impacto$pct_oa`%** (`r impacto$n_oa_aberto` obras) estão disponíveis gratuitamente em modalidades *Gold* (`r oa_count("gold")`), *Hybrid* (`r oa_count("hybrid")`), *Diamond* (`r oa_count("diamond")`), *Green* (`r oa_count("green")`) e *Bronze* (`r oa_count("bronze")`).
 
 ```{r fig-impacto, fig.width=8.2, fig.height=3.6, out.width="100%"}
 fwci_df <- dados$impacto_por_ano_df |> filter(n_obras >= 5, !is.na(fwci_medio))
+scale_p3 <- max(cit_df$citacoes_acumuladas, na.rm = TRUE) / max(1, max(cit_df$citacoes_ano, na.rm = TRUE))
 
 p3 <- ggplot(cit_df, aes(x = factor(year))) +
   geom_col(aes(y = citacoes_ano), fill = "#2171B5", alpha = 0.85, width = 0.58) +
-  geom_line(aes(y = citacoes_acumuladas / 2, group = 1, color = "Acumulado"), linewidth = 1.1) +
-  geom_point(aes(y = citacoes_acumuladas / 2, color = "Acumulado"), size = 2.6) +
+  geom_line(aes(y = citacoes_acumuladas / scale_p3, group = 1, color = "Acumulado"), linewidth = 1.1) +
+  geom_point(aes(y = citacoes_acumuladas / scale_p3, color = "Acumulado"), size = 2.6) +
   scale_y_continuous(
     name = "Citações no Ano",
-    sec.axis = sec_axis(~ . * 2, name = "Citações Acumuladas")
+    sec.axis = sec_axis(~ . * scale_p3, name = "Citações Acumuladas")
   ) +
   scale_color_manual(values = c("Acumulado" = "#D95F02")) +
   labs(title = "Evolução das Citações Recebidas", subtitle = "Barras: citações anuais | Linha: acumulado", x = NULL) +
@@ -335,7 +337,7 @@ dados$fontes_df |>
   kable(
     booktabs = TRUE,
     col.names = c("Periódico", "Artigos", "Citações", "FWCI", "IF 2a (OA)", "H-index", "Open Access"),
-    caption = "Top 12 periódicos por volume de publicação do INCT INTERAS com métricas de impacto do OpenAlex."
+    caption = "Top 12 periódicos por volume de publicação do INCT INTERAS. Nota: 'IF 2a (OA)' corresponde à média de citações em 2 anos no OpenAlex (proxy aberto, distinto do JIF Clarivate)."
   )
 ```
 
@@ -367,10 +369,10 @@ ggplot(top_inst, aes(x = n_artigos, y = inst_curta, fill = origem)) +
 
 Os indicadores reunidos oferecem respaldo quantitativo sólido para posicionar o **INCT INTERAS** como um polo de excelência e integração nacional em ciências e tecnologias das radiações aplicadas à saúde:
 
-1. **Comprovação empírica do efeito-rede do INCT:** O salto de `r s2022$pct_intra_inct`% para `r pico_intra$pct_intra_inct`% na taxa de coautoria intra-INCT (atingindo `r resumo$n_intra_inct_total` artigos multi-ICT até o presente) e a unificação do maior componente conectado de `r s2022$maior_componente` para `r pico_comp$maior_componente` pesquisadores demonstram que o financiamento e a governança em rede superaram a mera soma de produções laboratoriais isoladas.
-2. **Impacto científico acima da referência global:** Um **FWCI médio de `r fmt_dec(impacto$fwci_medio)`**, aliado a **`r fmt_int(impacto$total_citacoes)` citações** e **h-index `r impacto$h_index_inct`**, evidencia que a produção do instituto possui relevância internacional competitiva, com rápida curva de absorção pela literatura mundial (`r fmt_int(cit_ultimo$citacoes_ano)` citações recebidas apenas em `r cit_ultimo$year`).
+1. **Consolidação progressiva da atuação em rede:** Entre os anos completos de operação (2023 a `r ultimo_ano_df$year`), a taxa de coautoria intra-INCT cresceu de `r serie$pct_intra_inct[serie$year == 2023]`% para `r pico_intra$pct_intra_inct`% (somando `r resumo$n_intra_inct_total` artigos multi-ICT na base OpenAlex) e o maior componente conectado avançou de `r serie$maior_componente[serie$year == 2023]` para `r pico_comp$maior_componente` pesquisadores. Embora não haja série histórica pré-2022 para isolamento causal estrito, os indicadores evidenciam adensamento consistente da colaboração durante a vigência do INCT.
+2. **Impacto científico acima da referência global:** Um **FWCI médio de `r fmt_dec(impacto$fwci_medio)`** (mediana `r fmt_dec(impacto$fwci_mediana)`), aliado a **`r fmt_int(impacto$total_citacoes)` citações** e **h-index `r impacto$h_index_inct`**, evidencia que a produção do instituto possui relevância internacional competitiva, com rápida curva de absorção pela literatura mundial (`r fmt_int(cit_ultimo$citacoes_ano)` citações recebidas apenas em `r cit_ultimo$year`).
 3. **Compromisso com a Ciência Aberta e impacto social:** O índice de **`r impacto$pct_oa`% em Acesso Aberto** amplia a visibilidade dos resultados financiados com recursos públicos, enquanto a forte concentração no **`r dados$ods_df$ods[1]`** alinha o portfólio diretamente às prioridades nacionais de saúde pública.
-4. **Oportunidades para o próximo ciclo da Coordenação:**
+4. **Oportunidades e ressalvas metodológicas para o próximo ciclo:**
    - **Fomentar chamadas internas inter-ICTs** direcionadas a conectar os subgrupos periféricos ainda fora do componente principal (`r ultimo_ano_df$n_componentes` componentes no recorte de `r ultimo_ano_df$year`), aproveitando a atuação dos pesquisadores-ponte já identificados.
-   - **Completar a cobertura de ORCIDs** entre os `r resumo$total_membros_cadastrados` membros cadastrados no portal (`r resumo$membros_interas_conectados` já conectados na rede), garantindo que futuras rodadas automáticas capturem 100% das colaborações.
+   - **Completar a cobertura de ORCIDs** entre os `r resumo$total_membros_cadastrados` membros cadastrados no portal (`r resumo$membros_interas_conectados` já conectados na rede), reduzindo a dependência de casamento por nome e capturando 100% das colaborações futuras.
    - **Valorizar a seleção estratégica de periódicos** com `FWCI >= 1,0` e forte alcance aberto, consolidando a visibilidade internacional do instituto junto às agências de fomento (CNPq/MCTI).

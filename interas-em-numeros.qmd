@@ -132,7 +132,7 @@ Esta seção apresenta a análise bibliométrica e de redes sociais científicas
 ::: {.card .kpi-card .kpi-impact .text-center .p-3 .shadow-sm}
 ### `r impacto$fwci_medio`
 **FWCI Médio**  
-<small class="text-muted">`r paste0(round((impacto$fwci_medio - 1) * 100), "%")` acima da média mundial (1,0)</small>
+<small class="text-muted">Mediana: `r impacto$fwci_mediana` | Ref. mundial = 1,0</small>
 :::
 :::
 
@@ -672,7 +672,8 @@ if (!is.null(dados$fontes_df) && nrow(dados$fontes_df) > 0) {
 
 - **Fonte primária:** `INTERAS_atualizado.bib` (`r resumo$total_artigos_bib` publicações curadas), enriquecida por DOI via API pública do **OpenAlex** (`r resumo$total_artigos_oa` obras indexadas recuperadas).
 - **Desambiguação e vínculo institucional:** os autores foram casados por **ORCID** (e, na ausência deste, por correspondência normalizada de nome) com o cadastro oficial em `pessoas/`.
-- **Colaboração Intra-INCT:** definida como publicações que reúnem pesquisadores vinculados a **2 ou mais ICTs distintas** participantes do INCT INTERAS.
+- **Colaboração Intra-INCT e Internacional:** calculadas sobre o subconjunto de `r resumo$total_artigos_oa` obras indexadas no OpenAlex; "Intra-INCT" indica publicações reunindo pesquisadores vinculados a **2 ou mais ICTs distintas** participantes do INCT INTERAS.
+- **Impacto de Periódicos:** `Impacto 2a` corresponde à métrica `2yr_mean_citedness` do endpoint *Sources* do OpenAlex (proxy aberto de citações em 2 anos, distinto do JIF Clarivate).
 - **Processamento em R:** métricas topológicas calculadas com `igraph`, visualizações interativas com `visNetwork` e `plotly`. Última atualização dos dados: `r dados$atualizado_em`.
 :::
 

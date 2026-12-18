@@ -30,10 +30,10 @@ extrair_autorias_oa <- function(works_oa, bib_df) {
     w <- works_oa[i, ]
     wid <- as.character(w$id)
     wdoi <- if ("doi" %in% names(w)) normalizar_doi(as.character(w$doi)) else NA_character_
-    yr <- if ("publication_year" %in% names(w) && !is.na(w$publication_year)) {
-      as.integer(w$publication_year)
-    } else if (!is.na(wdoi) && wdoi %in% names(doi_year_map)) {
+    yr <- if (!is.na(wdoi) && wdoi %in% names(doi_year_map) && !is.na(doi_year_map[[wdoi]])) {
       as.integer(doi_year_map[[wdoi]])
+    } else if ("publication_year" %in% names(w) && !is.na(w$publication_year)) {
+      as.integer(w$publication_year)
     } else {
       NA_integer_
     }

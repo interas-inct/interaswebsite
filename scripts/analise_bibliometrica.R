@@ -23,8 +23,17 @@ cat(sprintf("Publicações no .bib: %d (%d com DOI)\n", nrow(bib_df), sum(!is.na
 
 cat("\n=== 3. Enriquecendo via OpenAlex (com cache) ===\n")
 oa_res <- enriquecer_openalex(bib_df, cache_path = "local_only/cache_openalex_bibliometria.rds", batch_size = 50L)
-works_oa <- oa_res$works_oa
-cat(sprintf("Obras recuperadas no OpenAlex: %d\n", nrow(works_oa)))
+dois_ativos <- unique(na.omit(bib_df$doi))
+works_oa <- oa_res$works_oa |>
+  dplyr::filter(doi %in% dois_ativos) |>
+  dplyr::distinct(id, .keep_all = TRUE)
+doi_year_map <- stats::setNames(bib_df$year, bib_df$doi)
+works_oa$year_bib <- ifelse(
+  !is.na(works_oa$doi) & works_oa$doi %in% names(doi_year_map),
+  as.integer(doi_year_map[works_oa$doi]),
+  as.integer(works_oa$publication_year)
+)
+cat(sprintf("Obras recuperadas no OpenAlex (filtradas pelo .bib ativo): %d\n", nrow(works_oa)))
 
 cat("\n=== 4. Extraindo autorias e calculando métricas de rede ===\n")
 auth_df <- extrair_autorias_oa(works_oa, bib_df)
@@ -37,7 +46,7 @@ conceitos_raw <- tryCatch({
   if (!is.null(col_tema)) {
     cl <- lapply(seq_len(nrow(works_oa)), function(i) {
       ct <- works_oa[[col_tema]][[i]]
-      yr <- works_oa$publication_year[i]
+      yr <- works_oa$year_bib[i]
       if (is.null(ct) || !is.data.frame(ct) || nrow(ct) == 0) return(NULL)
       if ("level" %in% names(ct) && "score" %in% names(ct)) {
         ct <- ct[ct$level %in% c(1, 2) & ct$score >= 0.3, , drop = FALSE]
@@ -69,7 +78,7 @@ conceitos_anual <- conceitos_raw |>
   dplyr::summarise(n_artigos = dplyr::n(), .groups = "drop")
 
 cat("\n=== 6. Calculando métricas de impacto, citações, Acesso Aberto e periódicos ===\n")
-works_alvo <- works_oa[works_oa$publication_year %in% anos_alvo, , drop = FALSE]
+works_alvo <- works_oa[works_oa$year_bib %in% anos_alvo, , drop = FALSE]
 cites_vec <- sort(ifelse(is.na(works_alvo$cited_by_count), 0L, as.integer(works_alvo$cited_by_count)), decreasing = TRUE)
 h_index_inct <- sum(cites_vec >= seq_along(cites_vec))
 i10_index_inct <- sum(cites_vec >= 10L)
@@ -82,6 +91,8 @@ resumo_impacto <- list(
   h_index_inct = h_index_inct,
   i10_index_inct = i10_index_inct,
   fwci_medio = if ("fwci" %in% names(works_alvo)) round(mean(works_alvo$fwci, na.rm = TRUE), 2) else NA_real_,
+  fwci_mediana = if ("fwci" %in% names(works_alvo)) round(stats::median(works_alvo$fwci, na.rm = TRUE), 2) else NA_real_,
+  fwci_n_validos = if ("fwci" %in% names(works_alvo)) sum(!is.na(works_alvo$fwci)) else 0L,
   pct_acima_mundial = if ("fwci" %in% names(works_alvo)) round(100 * mean(works_alvo$fwci >= 1, na.rm = TRUE), 1) else NA_real_,
   pct_oa = if ("is_oa" %in% names(works_alvo)) round(100 * mean(works_alvo$is_oa, na.rm = TRUE), 1) else NA_real_,
   n_oa_aberto = if ("is_oa" %in% names(works_alvo)) sum(works_alvo$is_oa, na.rm = TRUE) else 0L
@@ -104,11 +115,12 @@ citacoes_anuais_df <- tryCatch({
 })
 
 impacto_por_ano_df <- works_alvo |>
-  dplyr::group_by(year = publication_year) |>
+  dplyr::group_by(year = year_bib) |>
   dplyr::summarise(
     n_obras = dplyr::n(),
     citacoes_totais = sum(cited_by_count, na.rm = TRUE),
     fwci_medio = round(mean(fwci, na.rm = TRUE), 2),
+    fwci_mediana = round(stats::median(fwci, na.rm = TRUE), 2),
     pct_oa = round(100 * mean(is_oa, na.rm = TRUE), 1),
     .groups = "drop"
   ) |>
